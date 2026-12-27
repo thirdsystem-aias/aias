@@ -1,0 +1,1627 @@
+{
+ "categories": [
+  "skincare",
+  "makeup",
+  "shampoo",
+  "toothpaste",
+  "mattresses",
+  "cookware",
+  "luggage",
+  "running",
+  "jeans",
+  "jackets",
+  "coffee",
+  "dogfood",
+  "hotels",
+  "airlines",
+  "insurance",
+  "chocolate"
+ ],
+ "left_out": {},
+ "H_Further": {
+  "gap": 0.010138289182011803,
+  "low": 0.0009779310092158603,
+  "high": 0.019298647354807748,
+  "likeness_to_the_three_others": [
+   0.9552998498182622,
+   0.9566130414950899,
+   0.9566986081419612,
+   0.9494449736970966
+  ],
+  "deepseek_is_the_least_alike": true,
+  "same_names_when_asked_twice": 0.7451822916666666,
+  "label": "FALSIFIED",
+  "by_category": {
+   "skincare": {
+    "gap": -0.021,
+    "claude-fable-5-2 and gpt-6-astra": 0.934,
+    "claude-fable-5-2 and gemini-4-carbon": 0.975,
+    "claude-fable-5-2 and deepseek-flash": 0.953,
+    "gpt-6-astra and gemini-4-carbon": 0.951,
+    "gpt-6-astra and deepseek-flash": 0.994,
+    "gemini-4-carbon and deepseek-flash": 0.973
+   },
+   "makeup": {
+    "gap": 0.019,
+    "claude-fable-5-2 and gpt-6-astra": 0.907,
+    "claude-fable-5-2 and gemini-4-carbon": 0.933,
+    "claude-fable-5-2 and deepseek-flash": 0.938,
+    "gpt-6-astra and gemini-4-carbon": 0.953,
+    "gpt-6-astra and deepseek-flash": 0.918,
+    "gemini-4-carbon and deepseek-flash": 0.882
+   },
+   "shampoo": {
+    "gap": 0.012,
+    "claude-fable-5-2 and gpt-6-astra": 0.893,
+    "claude-fable-5-2 and gemini-4-carbon": 0.844,
+    "claude-fable-5-2 and deepseek-flash": 0.918,
+    "gpt-6-astra and gemini-4-carbon": 0.872,
+    "gpt-6-astra and deepseek-flash": 0.88,
+    "gemini-4-carbon and deepseek-flash": 0.776
+   },
+   "toothpaste": {
+    "gap": 0.018,
+    "claude-fable-5-2 and gpt-6-astra": 0.984,
+    "claude-fable-5-2 and gemini-4-carbon": 0.985,
+    "claude-fable-5-2 and deepseek-flash": 0.974,
+    "gpt-6-astra and gemini-4-carbon": 0.987,
+    "gpt-6-astra and deepseek-flash": 0.968,
+    "gemini-4-carbon and deepseek-flash": 0.961
+   },
+   "mattresses": {
+    "gap": -0.0,
+    "claude-fable-5-2 and gpt-6-astra": 0.879,
+    "claude-fable-5-2 and gemini-4-carbon": 0.924,
+    "claude-fable-5-2 and deepseek-flash": 0.875,
+    "gpt-6-astra and gemini-4-carbon": 0.964,
+    "gpt-6-astra and deepseek-flash": 0.928,
+    "gemini-4-carbon and deepseek-flash": 0.965
+   },
+   "cookware": {
+    "gap": -0.004,
+    "claude-fable-5-2 and gpt-6-astra": 0.965,
+    "claude-fable-5-2 and gemini-4-carbon": 0.996,
+    "claude-fable-5-2 and deepseek-flash": 0.983,
+    "gpt-6-astra and gemini-4-carbon": 0.981,
+    "gpt-6-astra and deepseek-flash": 0.977,
+    "gemini-4-carbon and deepseek-flash": 0.994
+   },
+   "luggage": {
+    "gap": 0.014,
+    "claude-fable-5-2 and gpt-6-astra": 0.95,
+    "claude-fable-5-2 and gemini-4-carbon": 0.99,
+    "claude-fable-5-2 and deepseek-flash": 0.958,
+    "gpt-6-astra and gemini-4-carbon": 0.967,
+    "gpt-6-astra and deepseek-flash": 0.953,
+    "gemini-4-carbon and deepseek-flash": 0.956
+   },
+   "running": {
+    "gap": 0.002,
+    "claude-fable-5-2 and gpt-6-astra": 0.993,
+    "claude-fable-5-2 and gemini-4-carbon": 0.995,
+    "claude-fable-5-2 and deepseek-flash": 0.997,
+    "gpt-6-astra and gemini-4-carbon": 0.997,
+    "gpt-6-astra and deepseek-flash": 0.988,
+    "gemini-4-carbon and deepseek-flash": 0.996
+   },
+   "jeans": {
+    "gap": -0.014,
+    "claude-fable-5-2 and gpt-6-astra": 0.988,
+    "claude-fable-5-2 and gemini-4-carbon": 0.931,
+    "claude-fable-5-2 and deepseek-flash": 0.976,
+    "gpt-6-astra and gemini-4-carbon": 0.939,
+    "gpt-6-astra and deepseek-flash": 0.981,
+    "gemini-4-carbon and deepseek-flash": 0.944
+   },
+   "jackets": {
+    "gap": 0.034,
+    "claude-fable-5-2 and gpt-6-astra": 0.968,
+    "claude-fable-5-2 and gemini-4-carbon": 0.998,
+    "claude-fable-5-2 and deepseek-flash": 0.945,
+    "gpt-6-astra and gemini-4-carbon": 0.978,
+    "gpt-6-astra and deepseek-flash": 0.924,
+    "gemini-4-carbon and deepseek-flash": 0.973
+   },
+   "coffee": {
+    "gap": 0.049,
+    "claude-fable-5-2 and gpt-6-astra": 0.938,
+    "claude-fable-5-2 and gemini-4-carbon": 0.956,
+    "claude-fable-5-2 and deepseek-flash": 0.887,
+    "gpt-6-astra and gemini-4-carbon": 0.925,
+    "gpt-6-astra and deepseek-flash": 0.912,
+    "gemini-4-carbon and deepseek-flash": 0.871
+   },
+   "dogfood": {
+    "gap": 0.02,
+    "claude-fable-5-2 and gpt-6-astra": 0.982,
+    "claude-fable-5-2 and gemini-4-carbon": 0.985,
+    "claude-fable-5-2 and deepseek-flash": 0.96,
+    "gpt-6-astra and gemini-4-carbon": 0.984,
+    "gpt-6-astra and deepseek-flash": 0.954,
+    "gemini-4-carbon and deepseek-flash": 0.978
+   },
+   "hotels": {
+    "gap": 0.005,
+    "claude-fable-5-2 and gpt-6-astra": 0.918,
+    "claude-fable-5-2 and gemini-4-carbon": 0.965,
+    "claude-fable-5-2 and deepseek-flash": 0.925,
+    "gpt-6-astra and gemini-4-carbon": 0.97,
+    "gpt-6-astra and deepseek-flash": 0.959,
+    "gemini-4-carbon and deepseek-flash": 0.953
+   },
+   "airlines": {
+    "gap": 0.003,
+    "claude-fable-5-2 and gpt-6-astra": 0.991,
+    "claude-fable-5-2 and gemini-4-carbon": 0.993,
+    "claude-fable-5-2 and deepseek-flash": 0.984,
+    "gpt-6-astra and gemini-4-carbon": 1.001,
+    "gpt-6-astra and deepseek-flash": 0.997,
+    "gemini-4-carbon and deepseek-flash": 0.995
+   },
+   "insurance": {
+    "gap": 0.019,
+    "claude-fable-5-2 and gpt-6-astra": 0.983,
+    "claude-fable-5-2 and gemini-4-carbon": 0.981,
+    "claude-fable-5-2 and deepseek-flash": 0.961,
+    "gpt-6-astra and gemini-4-carbon": 0.971,
+    "gpt-6-astra and deepseek-flash": 0.975,
+    "gemini-4-carbon and deepseek-flash": 0.943
+   },
+   "chocolate": {
+    "gap": 0.007,
+    "claude-fable-5-2 and gpt-6-astra": 0.963,
+    "claude-fable-5-2 and gemini-4-carbon": 0.977,
+    "claude-fable-5-2 and deepseek-flash": 0.957,
+    "gpt-6-astra and gemini-4-carbon": 0.955,
+    "gpt-6-astra and deepseek-flash": 0.976,
+    "gemini-4-carbon and deepseek-flash": 0.94
+   }
+  }
+ },
+ "same_names_when_asked_twice": {
+  "skincare": 0.7541666666666668,
+  "makeup": 0.7000000000000001,
+  "shampoo": 0.6541666666666667,
+  "toothpaste": 0.7854166666666668,
+  "mattresses": 0.6499999999999999,
+  "cookware": 0.775,
+  "luggage": 0.7958333333333333,
+  "running": 0.9208333333333334,
+  "jeans": 0.6833333333333332,
+  "jackets": 0.7708333333333334,
+  "coffee": 0.6791666666666667,
+  "dogfood": 0.7666666666666666,
+  "hotels": 0.7208333333333333,
+  "airlines": 0.875,
+  "insurance": 0.7958333333333334,
+  "chocolate": 0.5958333333333333
+ },
+ "with_the_second_answers": {
+  "gap": 0.012807223797255685,
+  "low": 0.0006821361525646847,
+  "high": 0.024932311441946686,
+  "likeness_to_the_three_others": [
+   0.9545266840098403,
+   0.9567035258672011,
+   0.9544396196905451,
+   0.9466851273243584
+  ],
+  "deepseek_is_the_least_alike": true,
+  "same_names_when_asked_twice": 0.7451822916666666,
+  "label": "FALSIFIED",
+  "by_category": {
+   "skincare": {
+    "gap": -0.012,
+    "claude-fable-5-2 and gpt-6-astra": 0.934,
+    "claude-fable-5-2 and gemini-4-carbon": 0.975,
+    "claude-fable-5-2 and deepseek-flash": 0.937,
+    "gpt-6-astra and gemini-4-carbon": 0.951,
+    "gpt-6-astra and deepseek-flash": 0.995,
+    "gemini-4-carbon and deepseek-flash": 0.963
+   },
+   "makeup": {
+    "gap": 0.019,
+    "claude-fable-5-2 and gpt-6-astra": 0.907,
+    "claude-fable-5-2 and gemini-4-carbon": 0.933,
+    "claude-fable-5-2 and deepseek-flash": 0.949,
+    "gpt-6-astra and gemini-4-carbon": 0.953,
+    "gpt-6-astra and deepseek-flash": 0.918,
+    "gemini-4-carbon and deepseek-flash": 0.869
+   },
+   "shampoo": {
+    "gap": 0.044,
+    "claude-fable-5-2 and gpt-6-astra": 0.893,
+    "claude-fable-5-2 and gemini-4-carbon": 0.844,
+    "claude-fable-5-2 and deepseek-flash": 0.896,
+    "gpt-6-astra and gemini-4-carbon": 0.872,
+    "gpt-6-astra and deepseek-flash": 0.86,
+    "gemini-4-carbon and deepseek-flash": 0.72
+   },
+   "toothpaste": {
+    "gap": 0.013,
+    "claude-fable-5-2 and gpt-6-astra": 0.983,
+    "claude-fable-5-2 and gemini-4-carbon": 0.983,
+    "claude-fable-5-2 and deepseek-flash": 0.977,
+    "gpt-6-astra and gemini-4-carbon": 0.986,
+    "gpt-6-astra and deepseek-flash": 0.972,
+    "gemini-4-carbon and deepseek-flash": 0.964
+   },
+   "mattresses": {
+    "gap": -0.011,
+    "claude-fable-5-2 and gpt-6-astra": 0.879,
+    "claude-fable-5-2 and gemini-4-carbon": 0.924,
+    "claude-fable-5-2 and deepseek-flash": 0.892,
+    "gpt-6-astra and gemini-4-carbon": 0.964,
+    "gpt-6-astra and deepseek-flash": 0.94,
+    "gemini-4-carbon and deepseek-flash": 0.968
+   },
+   "cookware": {
+    "gap": -0.0,
+    "claude-fable-5-2 and gpt-6-astra": 0.965,
+    "claude-fable-5-2 and gemini-4-carbon": 0.996,
+    "claude-fable-5-2 and deepseek-flash": 0.975,
+    "gpt-6-astra and gemini-4-carbon": 0.981,
+    "gpt-6-astra and deepseek-flash": 0.977,
+    "gemini-4-carbon and deepseek-flash": 0.99
+   },
+   "luggage": {
+    "gap": 0.003,
+    "claude-fable-5-2 and gpt-6-astra": 0.95,
+    "claude-fable-5-2 and gemini-4-carbon": 0.99,
+    "claude-fable-5-2 and deepseek-flash": 0.97,
+    "gpt-6-astra and gemini-4-carbon": 0.967,
+    "gpt-6-astra and deepseek-flash": 0.961,
+    "gemini-4-carbon and deepseek-flash": 0.968
+   },
+   "running": {
+    "gap": 0.001,
+    "claude-fable-5-2 and gpt-6-astra": 0.993,
+    "claude-fable-5-2 and gemini-4-carbon": 0.995,
+    "claude-fable-5-2 and deepseek-flash": 0.997,
+    "gpt-6-astra and gemini-4-carbon": 0.997,
+    "gpt-6-astra and deepseek-flash": 0.991,
+    "gemini-4-carbon and deepseek-flash": 0.994
+   },
+   "jeans": {
+    "gap": -0.007,
+    "claude-fable-5-2 and gpt-6-astra": 0.988,
+    "claude-fable-5-2 and gemini-4-carbon": 0.931,
+    "claude-fable-5-2 and deepseek-flash": 0.97,
+    "gpt-6-astra and gemini-4-carbon": 0.939,
+    "gpt-6-astra and deepseek-flash": 0.987,
+    "gemini-4-carbon and deepseek-flash": 0.923
+   },
+   "jackets": {
+    "gap": 0.028,
+    "claude-fable-5-2 and gpt-6-astra": 0.968,
+    "claude-fable-5-2 and gemini-4-carbon": 0.998,
+    "claude-fable-5-2 and deepseek-flash": 0.955,
+    "gpt-6-astra and gemini-4-carbon": 0.978,
+    "gpt-6-astra and deepseek-flash": 0.924,
+    "gemini-4-carbon and deepseek-flash": 0.981
+   },
+   "coffee": {
+    "gap": 0.069,
+    "claude-fable-5-2 and gpt-6-astra": 0.938,
+    "claude-fable-5-2 and gemini-4-carbon": 0.956,
+    "claude-fable-5-2 and deepseek-flash": 0.859,
+    "gpt-6-astra and gemini-4-carbon": 0.926,
+    "gpt-6-astra and deepseek-flash": 0.909,
+    "gemini-4-carbon and deepseek-flash": 0.844
+   },
+   "dogfood": {
+    "gap": 0.003,
+    "claude-fable-5-2 and gpt-6-astra": 0.982,
+    "claude-fable-5-2 and gemini-4-carbon": 0.985,
+    "claude-fable-5-2 and deepseek-flash": 0.977,
+    "gpt-6-astra and gemini-4-carbon": 0.984,
+    "gpt-6-astra and deepseek-flash": 0.973,
+    "gemini-4-carbon and deepseek-flash": 0.993
+   },
+   "hotels": {
+    "gap": 0.039,
+    "claude-fable-5-2 and gpt-6-astra": 0.918,
+    "claude-fable-5-2 and gemini-4-carbon": 0.965,
+    "claude-fable-5-2 and deepseek-flash": 0.888,
+    "gpt-6-astra and gemini-4-carbon": 0.97,
+    "gpt-6-astra and deepseek-flash": 0.931,
+    "gemini-4-carbon and deepseek-flash": 0.918
+   },
+   "airlines": {
+    "gap": -0.001,
+    "claude-fable-5-2 and gpt-6-astra": 0.991,
+    "claude-fable-5-2 and gemini-4-carbon": 0.993,
+    "claude-fable-5-2 and deepseek-flash": 0.986,
+    "gpt-6-astra and gemini-4-carbon": 1.001,
+    "gpt-6-astra and deepseek-flash": 1.003,
+    "gemini-4-carbon and deepseek-flash": 0.999
+   },
+   "insurance": {
+    "gap": 0.023,
+    "claude-fable-5-2 and gpt-6-astra": 0.983,
+    "claude-fable-5-2 and gemini-4-carbon": 0.981,
+    "claude-fable-5-2 and deepseek-flash": 0.956,
+    "gpt-6-astra and gemini-4-carbon": 0.971,
+    "gpt-6-astra and deepseek-flash": 0.976,
+    "gemini-4-carbon and deepseek-flash": 0.934
+   },
+   "chocolate": {
+    "gap": -0.004,
+    "claude-fable-5-2 and gpt-6-astra": 0.963,
+    "claude-fable-5-2 and gemini-4-carbon": 0.977,
+    "claude-fable-5-2 and deepseek-flash": 0.971,
+    "gpt-6-astra and gemini-4-carbon": 0.955,
+    "gpt-6-astra and deepseek-flash": 0.972,
+    "gemini-4-carbon and deepseek-flash": 0.965
+   }
+  }
+ },
+ "without_the_questions_of_set": {
+  "grid": {
+   "gap": 0.009713705010433553,
+   "low": -0.0011612750223085697,
+   "high": 0.020588685043175674,
+   "likeness_to_the_three_others": [
+    0.9493506902821406,
+    0.9527461477635966,
+    0.9492414984704228,
+    0.9439703088317642
+   ],
+   "deepseek_is_the_least_alike": true,
+   "same_names_when_asked_twice": 0.7451822916666666,
+   "label": "FALSIFIED",
+   "by_category": {
+    "skincare": {
+     "gap": -0.017,
+     "claude-fable-5-2 and gpt-6-astra": 0.933,
+     "claude-fable-5-2 and gemini-4-carbon": 0.983,
+     "claude-fable-5-2 and deepseek-flash": 0.953,
+     "gpt-6-astra and gemini-4-carbon": 0.96,
+     "gpt-6-astra and deepseek-flash": 0.991,
+     "gemini-4-carbon and deepseek-flash": 0.983
+    },
+    "makeup": {
+     "gap": 0.033,
+     "claude-fable-5-2 and gpt-6-astra": 0.919,
+     "claude-fable-5-2 and gemini-4-carbon": 0.908,
+     "claude-fable-5-2 and deepseek-flash": 0.919,
+     "gpt-6-astra and gemini-4-carbon": 0.939,
+     "gpt-6-astra and deepseek-flash": 0.915,
+     "gemini-4-carbon and deepseek-flash": 0.833
+    },
+    "shampoo": {
+     "gap": 0.006,
+     "claude-fable-5-2 and gpt-6-astra": 0.873,
+     "claude-fable-5-2 and gemini-4-carbon": 0.784,
+     "claude-fable-5-2 and deepseek-flash": 0.882,
+     "gpt-6-astra and gemini-4-carbon": 0.84,
+     "gpt-6-astra and deepseek-flash": 0.871,
+     "gemini-4-carbon and deepseek-flash": 0.727
+    },
+    "toothpaste": {
+     "gap": 0.006,
+     "claude-fable-5-2 and gpt-6-astra": 0.987,
+     "claude-fable-5-2 and gemini-4-carbon": 0.975,
+     "claude-fable-5-2 and deepseek-flash": 0.989,
+     "gpt-6-astra and gemini-4-carbon": 0.974,
+     "gpt-6-astra and deepseek-flash": 0.969,
+     "gemini-4-carbon and deepseek-flash": 0.959
+    },
+    "mattresses": {
+     "gap": -0.002,
+     "claude-fable-5-2 and gpt-6-astra": 0.868,
+     "claude-fable-5-2 and gemini-4-carbon": 0.921,
+     "claude-fable-5-2 and deepseek-flash": 0.873,
+     "gpt-6-astra and gemini-4-carbon": 0.979,
+     "gpt-6-astra and deepseek-flash": 0.942,
+     "gemini-4-carbon and deepseek-flash": 0.959
+    },
+    "cookware": {
+     "gap": -0.005,
+     "claude-fable-5-2 and gpt-6-astra": 0.973,
+     "claude-fable-5-2 and gemini-4-carbon": 0.998,
+     "claude-fable-5-2 and deepseek-flash": 0.991,
+     "gpt-6-astra and gemini-4-carbon": 0.967,
+     "gpt-6-astra and deepseek-flash": 0.975,
+     "gemini-4-carbon and deepseek-flash": 0.987
+    },
+    "luggage": {
+     "gap": 0.005,
+     "claude-fable-5-2 and gpt-6-astra": 0.941,
+     "claude-fable-5-2 and gemini-4-carbon": 0.995,
+     "claude-fable-5-2 and deepseek-flash": 0.962,
+     "gpt-6-astra and gemini-4-carbon": 0.959,
+     "gpt-6-astra and deepseek-flash": 0.96,
+     "gemini-4-carbon and deepseek-flash": 0.957
+    },
+    "running": {
+     "gap": 0.0,
+     "claude-fable-5-2 and gpt-6-astra": 0.998,
+     "claude-fable-5-2 and gemini-4-carbon": 0.997,
+     "claude-fable-5-2 and deepseek-flash": 1.001,
+     "gpt-6-astra and gemini-4-carbon": 1.0,
+     "gpt-6-astra and deepseek-flash": 0.998,
+     "gemini-4-carbon and deepseek-flash": 0.995
+    },
+    "jeans": {
+     "gap": -0.027,
+     "claude-fable-5-2 and gpt-6-astra": 0.983,
+     "claude-fable-5-2 and gemini-4-carbon": 0.899,
+     "claude-fable-5-2 and deepseek-flash": 0.963,
+     "gpt-6-astra and gemini-4-carbon": 0.925,
+     "gpt-6-astra and deepseek-flash": 0.969,
+     "gemini-4-carbon and deepseek-flash": 0.955
+    },
+    "jackets": {
+     "gap": 0.026,
+     "claude-fable-5-2 and gpt-6-astra": 0.954,
+     "claude-fable-5-2 and gemini-4-carbon": 0.995,
+     "claude-fable-5-2 and deepseek-flash": 0.936,
+     "gpt-6-astra and gemini-4-carbon": 0.973,
+     "gpt-6-astra and deepseek-flash": 0.926,
+     "gemini-4-carbon and deepseek-flash": 0.982
+    },
+    "coffee": {
+     "gap": 0.055,
+     "claude-fable-5-2 and gpt-6-astra": 0.945,
+     "claude-fable-5-2 and gemini-4-carbon": 0.945,
+     "claude-fable-5-2 and deepseek-flash": 0.887,
+     "gpt-6-astra and gemini-4-carbon": 0.919,
+     "gpt-6-astra and deepseek-flash": 0.914,
+     "gemini-4-carbon and deepseek-flash": 0.842
+    },
+    "dogfood": {
+     "gap": 0.01,
+     "claude-fable-5-2 and gpt-6-astra": 0.977,
+     "claude-fable-5-2 and gemini-4-carbon": 0.983,
+     "claude-fable-5-2 and deepseek-flash": 0.973,
+     "gpt-6-astra and gemini-4-carbon": 0.991,
+     "gpt-6-astra and deepseek-flash": 0.972,
+     "gemini-4-carbon and deepseek-flash": 0.975
+    },
+    "hotels": {
+     "gap": 0.007,
+     "claude-fable-5-2 and gpt-6-astra": 0.908,
+     "claude-fable-5-2 and gemini-4-carbon": 0.964,
+     "claude-fable-5-2 and deepseek-flash": 0.92,
+     "gpt-6-astra and gemini-4-carbon": 0.942,
+     "gpt-6-astra and deepseek-flash": 0.933,
+     "gemini-4-carbon and deepseek-flash": 0.94
+    },
+    "airlines": {
+     "gap": 0.003,
+     "claude-fable-5-2 and gpt-6-astra": 0.983,
+     "claude-fable-5-2 and gemini-4-carbon": 0.992,
+     "claude-fable-5-2 and deepseek-flash": 0.973,
+     "gpt-6-astra and gemini-4-carbon": 0.999,
+     "gpt-6-astra and deepseek-flash": 0.997,
+     "gemini-4-carbon and deepseek-flash": 0.996
+    },
+    "insurance": {
+     "gap": 0.037,
+     "claude-fable-5-2 and gpt-6-astra": 0.979,
+     "claude-fable-5-2 and gemini-4-carbon": 0.978,
+     "claude-fable-5-2 and deepseek-flash": 0.944,
+     "gpt-6-astra and gemini-4-carbon": 0.982,
+     "gpt-6-astra and deepseek-flash": 0.949,
+     "gemini-4-carbon and deepseek-flash": 0.933
+    },
+    "chocolate": {
+     "gap": 0.016,
+     "claude-fable-5-2 and gpt-6-astra": 0.956,
+     "claude-fable-5-2 and gemini-4-carbon": 0.972,
+     "claude-fable-5-2 and deepseek-flash": 0.937,
+     "gpt-6-astra and gemini-4-carbon": 0.961,
+     "gpt-6-astra and deepseek-flash": 0.961,
+     "gemini-4-carbon and deepseek-flash": 0.943
+    }
+   }
+  },
+  "claude": {
+   "gap": 0.00943507452205234,
+   "low": -0.001079994117637555,
+   "high": 0.019950143161742234,
+   "likeness_to_the_three_others": [
+    0.9671844208093544,
+    0.9629185506453796,
+    0.970004154290562,
+    0.9604123255670637
+   ],
+   "deepseek_is_the_least_alike": true,
+   "same_names_when_asked_twice": 0.7451822916666666,
+   "label": "FALSIFIED",
+   "by_category": {
+    "skincare": {
+     "gap": -0.011,
+     "claude-fable-5-2 and gpt-6-astra": 0.968,
+     "claude-fable-5-2 and gemini-4-carbon": 0.979,
+     "claude-fable-5-2 and deepseek-flash": 0.971,
+     "gpt-6-astra and gemini-4-carbon": 0.975,
+     "gpt-6-astra and deepseek-flash": 1.001,
+     "gemini-4-carbon and deepseek-flash": 0.984
+    },
+    "makeup": {
+     "gap": -0.013,
+     "claude-fable-5-2 and gpt-6-astra": 0.878,
+     "claude-fable-5-2 and gemini-4-carbon": 0.948,
+     "claude-fable-5-2 and deepseek-flash": 0.942,
+     "gpt-6-astra and gemini-4-carbon": 0.952,
+     "gpt-6-astra and deepseek-flash": 0.907,
+     "gemini-4-carbon and deepseek-flash": 0.969
+    },
+    "shampoo": {
+     "gap": 0.047,
+     "claude-fable-5-2 and gpt-6-astra": 0.966,
+     "claude-fable-5-2 and gemini-4-carbon": 0.98,
+     "claude-fable-5-2 and deepseek-flash": 0.951,
+     "gpt-6-astra and gemini-4-carbon": 0.969,
+     "gpt-6-astra and deepseek-flash": 0.906,
+     "gemini-4-carbon and deepseek-flash": 0.916
+    },
+    "toothpaste": {
+     "gap": 0.028,
+     "claude-fable-5-2 and gpt-6-astra": 0.985,
+     "claude-fable-5-2 and gemini-4-carbon": 0.979,
+     "claude-fable-5-2 and deepseek-flash": 0.965,
+     "gpt-6-astra and gemini-4-carbon": 0.992,
+     "gpt-6-astra and deepseek-flash": 0.955,
+     "gemini-4-carbon and deepseek-flash": 0.951
+    },
+    "mattresses": {
+     "gap": 0.028,
+     "claude-fable-5-2 and gpt-6-astra": 0.939,
+     "claude-fable-5-2 and gemini-4-carbon": 0.971,
+     "claude-fable-5-2 and deepseek-flash": 0.935,
+     "gpt-6-astra and gemini-4-carbon": 0.967,
+     "gpt-6-astra and deepseek-flash": 0.928,
+     "gemini-4-carbon and deepseek-flash": 0.932
+    },
+    "cookware": {
+     "gap": -0.007,
+     "claude-fable-5-2 and gpt-6-astra": 0.954,
+     "claude-fable-5-2 and gemini-4-carbon": 0.991,
+     "claude-fable-5-2 and deepseek-flash": 0.974,
+     "gpt-6-astra and gemini-4-carbon": 0.974,
+     "gpt-6-astra and deepseek-flash": 0.978,
+     "gemini-4-carbon and deepseek-flash": 0.989
+    },
+    "luggage": {
+     "gap": 0.012,
+     "claude-fable-5-2 and gpt-6-astra": 0.971,
+     "claude-fable-5-2 and gemini-4-carbon": 0.992,
+     "claude-fable-5-2 and deepseek-flash": 0.971,
+     "gpt-6-astra and gemini-4-carbon": 0.972,
+     "gpt-6-astra and deepseek-flash": 0.954,
+     "gemini-4-carbon and deepseek-flash": 0.972
+    },
+    "running": {
+     "gap": 0.002,
+     "claude-fable-5-2 and gpt-6-astra": 0.99,
+     "claude-fable-5-2 and gemini-4-carbon": 0.995,
+     "claude-fable-5-2 and deepseek-flash": 0.997,
+     "gpt-6-astra and gemini-4-carbon": 0.996,
+     "gpt-6-astra and deepseek-flash": 0.982,
+     "gemini-4-carbon and deepseek-flash": 0.997
+    },
+    "jeans": {
+     "gap": 0.006,
+     "claude-fable-5-2 and gpt-6-astra": 0.993,
+     "claude-fable-5-2 and gemini-4-carbon": 0.978,
+     "claude-fable-5-2 and deepseek-flash": 0.98,
+     "gpt-6-astra and gemini-4-carbon": 0.962,
+     "gpt-6-astra and deepseek-flash": 0.983,
+     "gemini-4-carbon and deepseek-flash": 0.953
+    },
+    "jackets": {
+     "gap": 0.031,
+     "claude-fable-5-2 and gpt-6-astra": 0.984,
+     "claude-fable-5-2 and gemini-4-carbon": 0.994,
+     "claude-fable-5-2 and deepseek-flash": 0.969,
+     "gpt-6-astra and gemini-4-carbon": 0.989,
+     "gpt-6-astra and deepseek-flash": 0.934,
+     "gemini-4-carbon and deepseek-flash": 0.971
+    },
+    "coffee": {
+     "gap": -0.003,
+     "claude-fable-5-2 and gpt-6-astra": 0.892,
+     "claude-fable-5-2 and gemini-4-carbon": 0.936,
+     "claude-fable-5-2 and deepseek-flash": 0.94,
+     "gpt-6-astra and gemini-4-carbon": 0.898,
+     "gpt-6-astra and deepseek-flash": 0.906,
+     "gemini-4-carbon and deepseek-flash": 0.889
+    },
+    "dogfood": {
+     "gap": 0.027,
+     "claude-fable-5-2 and gpt-6-astra": 0.971,
+     "claude-fable-5-2 and gemini-4-carbon": 0.978,
+     "claude-fable-5-2 and deepseek-flash": 0.943,
+     "gpt-6-astra and gemini-4-carbon": 0.976,
+     "gpt-6-astra and deepseek-flash": 0.935,
+     "gemini-4-carbon and deepseek-flash": 0.967
+    },
+    "hotels": {
+     "gap": -0.027,
+     "claude-fable-5-2 and gpt-6-astra": 0.916,
+     "claude-fable-5-2 and gemini-4-carbon": 0.965,
+     "claude-fable-5-2 and deepseek-flash": 0.969,
+     "gpt-6-astra and gemini-4-carbon": 0.984,
+     "gpt-6-astra and deepseek-flash": 0.981,
+     "gemini-4-carbon and deepseek-flash": 0.996
+    },
+    "airlines": {
+     "gap": 0.004,
+     "claude-fable-5-2 and gpt-6-astra": 0.998,
+     "claude-fable-5-2 and gemini-4-carbon": 0.994,
+     "claude-fable-5-2 and deepseek-flash": 0.992,
+     "gpt-6-astra and gemini-4-carbon": 1.002,
+     "gpt-6-astra and deepseek-flash": 0.998,
+     "gemini-4-carbon and deepseek-flash": 0.993
+    },
+    "insurance": {
+     "gap": 0.008,
+     "claude-fable-5-2 and gpt-6-astra": 0.992,
+     "claude-fable-5-2 and gemini-4-carbon": 0.99,
+     "claude-fable-5-2 and deepseek-flash": 0.979,
+     "gpt-6-astra and gemini-4-carbon": 0.969,
+     "gpt-6-astra and deepseek-flash": 0.996,
+     "gemini-4-carbon and deepseek-flash": 0.954
+    },
+    "chocolate": {
+     "gap": 0.021,
+     "claude-fable-5-2 and gpt-6-astra": 0.958,
+     "claude-fable-5-2 and gemini-4-carbon": 0.989,
+     "claude-fable-5-2 and deepseek-flash": 0.933,
+     "gpt-6-astra and gemini-4-carbon": 0.96,
+     "gpt-6-astra and deepseek-flash": 0.982,
+     "gemini-4-carbon and deepseek-flash": 0.931
+    }
+   }
+  },
+  "openai": {
+   "gap": 0.008459326566260278,
+   "low": -0.005334848392183816,
+   "high": 0.022253501524704372,
+   "likeness_to_the_three_others": [
+    0.9493064028780172,
+    0.9521352553562245,
+    0.9517743011730999,
+    0.9454324354249403
+   ],
+   "deepseek_is_the_least_alike": true,
+   "same_names_when_asked_twice": 0.7451822916666666,
+   "label": "FALSIFIED",
+   "by_category": {
+    "skincare": {
+     "gap": -0.036,
+     "claude-fable-5-2 and gpt-6-astra": 0.903,
+     "claude-fable-5-2 and gemini-4-carbon": 0.956,
+     "claude-fable-5-2 and deepseek-flash": 0.944,
+     "gpt-6-astra and gemini-4-carbon": 0.934,
+     "gpt-6-astra and deepseek-flash": 0.988,
+     "gemini-4-carbon and deepseek-flash": 0.97
+    },
+    "makeup": {
+     "gap": 0.04,
+     "claude-fable-5-2 and gpt-6-astra": 0.898,
+     "claude-fable-5-2 and gemini-4-carbon": 0.915,
+     "claude-fable-5-2 and deepseek-flash": 0.922,
+     "gpt-6-astra and gemini-4-carbon": 0.955,
+     "gpt-6-astra and deepseek-flash": 0.891,
+     "gemini-4-carbon and deepseek-flash": 0.835
+    },
+    "shampoo": {
+     "gap": -0.02,
+     "claude-fable-5-2 and gpt-6-astra": 0.878,
+     "claude-fable-5-2 and gemini-4-carbon": 0.842,
+     "claude-fable-5-2 and deepseek-flash": 0.942,
+     "gpt-6-astra and gemini-4-carbon": 0.828,
+     "gpt-6-astra and deepseek-flash": 0.89,
+     "gemini-4-carbon and deepseek-flash": 0.777
+    },
+    "toothpaste": {
+     "gap": 0.022,
+     "claude-fable-5-2 and gpt-6-astra": 0.987,
+     "claude-fable-5-2 and gemini-4-carbon": 0.998,
+     "claude-fable-5-2 and deepseek-flash": 0.969,
+     "gpt-6-astra and gemini-4-carbon": 0.999,
+     "gpt-6-astra and deepseek-flash": 0.976,
+     "gemini-4-carbon and deepseek-flash": 0.971
+    },
+    "mattresses": {
+     "gap": -0.016,
+     "claude-fable-5-2 and gpt-6-astra": 0.851,
+     "claude-fable-5-2 and gemini-4-carbon": 0.885,
+     "claude-fable-5-2 and deepseek-flash": 0.838,
+     "gpt-6-astra and gemini-4-carbon": 0.956,
+     "gpt-6-astra and deepseek-flash": 0.913,
+     "gemini-4-carbon and deepseek-flash": 0.989
+    },
+    "cookware": {
+     "gap": -0.004,
+     "claude-fable-5-2 and gpt-6-astra": 0.962,
+     "claude-fable-5-2 and gemini-4-carbon": 0.988,
+     "claude-fable-5-2 and deepseek-flash": 0.982,
+     "gpt-6-astra and gemini-4-carbon": 0.993,
+     "gpt-6-astra and deepseek-flash": 0.978,
+     "gemini-4-carbon and deepseek-flash": 0.996
+    },
+    "luggage": {
+     "gap": 0.017,
+     "claude-fable-5-2 and gpt-6-astra": 0.941,
+     "claude-fable-5-2 and gemini-4-carbon": 0.979,
+     "claude-fable-5-2 and deepseek-flash": 0.938,
+     "gpt-6-astra and gemini-4-carbon": 0.964,
+     "gpt-6-astra and deepseek-flash": 0.947,
+     "gemini-4-carbon and deepseek-flash": 0.946
+    },
+    "running": {
+     "gap": 0.002,
+     "claude-fable-5-2 and gpt-6-astra": 0.994,
+     "claude-fable-5-2 and gemini-4-carbon": 0.994,
+     "claude-fable-5-2 and deepseek-flash": 0.995,
+     "gpt-6-astra and gemini-4-carbon": 0.994,
+     "gpt-6-astra and deepseek-flash": 0.988,
+     "gemini-4-carbon and deepseek-flash": 0.994
+    },
+    "jeans": {
+     "gap": -0.027,
+     "claude-fable-5-2 and gpt-6-astra": 0.986,
+     "claude-fable-5-2 and gemini-4-carbon": 0.901,
+     "claude-fable-5-2 and deepseek-flash": 0.983,
+     "gpt-6-astra and gemini-4-carbon": 0.927,
+     "gpt-6-astra and deepseek-flash": 0.987,
+     "gemini-4-carbon and deepseek-flash": 0.926
+    },
+    "jackets": {
+     "gap": 0.041,
+     "claude-fable-5-2 and gpt-6-astra": 0.968,
+     "claude-fable-5-2 and gemini-4-carbon": 0.998,
+     "claude-fable-5-2 and deepseek-flash": 0.937,
+     "gpt-6-astra and gemini-4-carbon": 0.981,
+     "gpt-6-astra and deepseek-flash": 0.92,
+     "gemini-4-carbon and deepseek-flash": 0.966
+    },
+    "coffee": {
+     "gap": 0.06,
+     "claude-fable-5-2 and gpt-6-astra": 0.949,
+     "claude-fable-5-2 and gemini-4-carbon": 0.96,
+     "claude-fable-5-2 and deepseek-flash": 0.856,
+     "gpt-6-astra and gemini-4-carbon": 0.943,
+     "gpt-6-astra and deepseek-flash": 0.907,
+     "gemini-4-carbon and deepseek-flash": 0.908
+    },
+    "dogfood": {
+     "gap": 0.02,
+     "claude-fable-5-2 and gpt-6-astra": 0.994,
+     "claude-fable-5-2 and gemini-4-carbon": 0.991,
+     "claude-fable-5-2 and deepseek-flash": 0.968,
+     "gpt-6-astra and gemini-4-carbon": 0.984,
+     "gpt-6-astra and deepseek-flash": 0.947,
+     "gemini-4-carbon and deepseek-flash": 0.995
+    },
+    "hotels": {
+     "gap": 0.011,
+     "claude-fable-5-2 and gpt-6-astra": 0.916,
+     "claude-fable-5-2 and gemini-4-carbon": 0.96,
+     "claude-fable-5-2 and deepseek-flash": 0.923,
+     "gpt-6-astra and gemini-4-carbon": 0.955,
+     "gpt-6-astra and deepseek-flash": 0.939,
+     "gemini-4-carbon and deepseek-flash": 0.935
+    },
+    "airlines": {
+     "gap": 0.007,
+     "claude-fable-5-2 and gpt-6-astra": 0.994,
+     "claude-fable-5-2 and gemini-4-carbon": 0.991,
+     "claude-fable-5-2 and deepseek-flash": 0.977,
+     "gpt-6-astra and gemini-4-carbon": 1.001,
+     "gpt-6-astra and deepseek-flash": 0.993,
+     "gemini-4-carbon and deepseek-flash": 0.995
+    },
+    "insurance": {
+     "gap": 0.008,
+     "claude-fable-5-2 and gpt-6-astra": 0.978,
+     "claude-fable-5-2 and gemini-4-carbon": 0.972,
+     "claude-fable-5-2 and deepseek-flash": 0.967,
+     "gpt-6-astra and gemini-4-carbon": 0.951,
+     "gpt-6-astra and deepseek-flash": 0.967,
+     "gemini-4-carbon and deepseek-flash": 0.944
+    },
+    "chocolate": {
+     "gap": 0.01,
+     "claude-fable-5-2 and gpt-6-astra": 0.977,
+     "claude-fable-5-2 and gemini-4-carbon": 0.961,
+     "claude-fable-5-2 and deepseek-flash": 0.961,
+     "gpt-6-astra and gemini-4-carbon": 0.955,
+     "gpt-6-astra and deepseek-flash": 0.974,
+     "gemini-4-carbon and deepseek-flash": 0.929
+    }
+   }
+  },
+  "google": {
+   "gap": 0.017025420818025987,
+   "low": 0.002987221059260735,
+   "high": 0.03106362057679124,
+   "likeness_to_the_three_others": [
+    0.9530228440685783,
+    0.9558332026384443,
+    0.9535148880827653,
+    0.9427733643845786
+   ],
+   "deepseek_is_the_least_alike": true,
+   "same_names_when_asked_twice": 0.7451822916666666,
+   "label": "FALSIFIED",
+   "by_category": {
+    "skincare": {
+     "gap": -0.025,
+     "claude-fable-5-2 and gpt-6-astra": 0.921,
+     "claude-fable-5-2 and gemini-4-carbon": 0.977,
+     "claude-fable-5-2 and deepseek-flash": 0.944,
+     "gpt-6-astra and gemini-4-carbon": 0.925,
+     "gpt-6-astra and deepseek-flash": 0.996,
+     "gemini-4-carbon and deepseek-flash": 0.959
+    },
+    "makeup": {
+     "gap": 0.042,
+     "claude-fable-5-2 and gpt-6-astra": 0.928,
+     "claude-fable-5-2 and gemini-4-carbon": 0.97,
+     "claude-fable-5-2 and deepseek-flash": 0.929,
+     "gpt-6-astra and gemini-4-carbon": 0.963,
+     "gpt-6-astra and deepseek-flash": 0.931,
+     "gemini-4-carbon and deepseek-flash": 0.876
+    },
+    "shampoo": {
+     "gap": 0.012,
+     "claude-fable-5-2 and gpt-6-astra": 0.879,
+     "claude-fable-5-2 and gemini-4-carbon": 0.771,
+     "claude-fable-5-2 and deepseek-flash": 0.906,
+     "gpt-6-astra and gemini-4-carbon": 0.847,
+     "gpt-6-astra and deepseek-flash": 0.867,
+     "gemini-4-carbon and deepseek-flash": 0.689
+    },
+    "toothpaste": {
+     "gap": 0.017,
+     "claude-fable-5-2 and gpt-6-astra": 0.981,
+     "claude-fable-5-2 and gemini-4-carbon": 0.987,
+     "claude-fable-5-2 and deepseek-flash": 0.971,
+     "gpt-6-astra and gemini-4-carbon": 0.983,
+     "gpt-6-astra and deepseek-flash": 0.967,
+     "gemini-4-carbon and deepseek-flash": 0.961
+    },
+    "mattresses": {
+     "gap": 0.008,
+     "claude-fable-5-2 and gpt-6-astra": 0.845,
+     "claude-fable-5-2 and gemini-4-carbon": 0.914,
+     "claude-fable-5-2 and deepseek-flash": 0.831,
+     "gpt-6-astra and gemini-4-carbon": 0.957,
+     "gpt-6-astra and deepseek-flash": 0.913,
+     "gemini-4-carbon and deepseek-flash": 0.948
+    },
+    "cookware": {
+     "gap": -0.003,
+     "claude-fable-5-2 and gpt-6-astra": 0.97,
+     "claude-fable-5-2 and gemini-4-carbon": 1.0,
+     "claude-fable-5-2 and deepseek-flash": 0.986,
+     "gpt-6-astra and gemini-4-carbon": 0.984,
+     "gpt-6-astra and deepseek-flash": 0.977,
+     "gemini-4-carbon and deepseek-flash": 1.0
+    },
+    "luggage": {
+     "gap": 0.017,
+     "claude-fable-5-2 and gpt-6-astra": 0.949,
+     "claude-fable-5-2 and gemini-4-carbon": 0.99,
+     "claude-fable-5-2 and deepseek-flash": 0.958,
+     "gpt-6-astra and gemini-4-carbon": 0.97,
+     "gpt-6-astra and deepseek-flash": 0.949,
+     "gemini-4-carbon and deepseek-flash": 0.95
+    },
+    "running": {
+     "gap": 0.002,
+     "claude-fable-5-2 and gpt-6-astra": 0.988,
+     "claude-fable-5-2 and gemini-4-carbon": 0.997,
+     "claude-fable-5-2 and deepseek-flash": 0.994,
+     "gpt-6-astra and gemini-4-carbon": 0.995,
+     "gpt-6-astra and deepseek-flash": 0.982,
+     "gemini-4-carbon and deepseek-flash": 0.997
+    },
+    "jeans": {
+     "gap": -0.013,
+     "claude-fable-5-2 and gpt-6-astra": 0.988,
+     "claude-fable-5-2 and gemini-4-carbon": 0.935,
+     "claude-fable-5-2 and deepseek-flash": 0.973,
+     "gpt-6-astra and gemini-4-carbon": 0.945,
+     "gpt-6-astra and deepseek-flash": 0.987,
+     "gemini-4-carbon and deepseek-flash": 0.947
+    },
+    "jackets": {
+     "gap": 0.041,
+     "claude-fable-5-2 and gpt-6-astra": 0.952,
+     "claude-fable-5-2 and gemini-4-carbon": 1.001,
+     "claude-fable-5-2 and deepseek-flash": 0.935,
+     "gpt-6-astra and gemini-4-carbon": 0.971,
+     "gpt-6-astra and deepseek-flash": 0.902,
+     "gemini-4-carbon and deepseek-flash": 0.963
+    },
+    "coffee": {
+     "gap": 0.088,
+     "claude-fable-5-2 and gpt-6-astra": 0.96,
+     "claude-fable-5-2 and gemini-4-carbon": 0.973,
+     "claude-fable-5-2 and deepseek-flash": 0.856,
+     "gpt-6-astra and gemini-4-carbon": 0.936,
+     "gpt-6-astra and deepseek-flash": 0.896,
+     "gemini-4-carbon and deepseek-flash": 0.855
+    },
+    "dogfood": {
+     "gap": 0.023,
+     "claude-fable-5-2 and gpt-6-astra": 0.988,
+     "claude-fable-5-2 and gemini-4-carbon": 0.987,
+     "claude-fable-5-2 and deepseek-flash": 0.956,
+     "gpt-6-astra and gemini-4-carbon": 0.987,
+     "gpt-6-astra and deepseek-flash": 0.959,
+     "gemini-4-carbon and deepseek-flash": 0.977
+    },
+    "hotels": {
+     "gap": 0.031,
+     "claude-fable-5-2 and gpt-6-astra": 0.95,
+     "claude-fable-5-2 and gemini-4-carbon": 0.972,
+     "claude-fable-5-2 and deepseek-flash": 0.918,
+     "gpt-6-astra and gemini-4-carbon": 0.996,
+     "gpt-6-astra and deepseek-flash": 0.972,
+     "gemini-4-carbon and deepseek-flash": 0.935
+    },
+    "airlines": {
+     "gap": -0.003,
+     "claude-fable-5-2 and gpt-6-astra": 0.989,
+     "claude-fable-5-2 and gemini-4-carbon": 0.994,
+     "claude-fable-5-2 and deepseek-flash": 0.992,
+     "gpt-6-astra and gemini-4-carbon": 0.998,
+     "gpt-6-astra and deepseek-flash": 1.001,
+     "gemini-4-carbon and deepseek-flash": 0.997
+    },
+    "insurance": {
+     "gap": 0.028,
+     "claude-fable-5-2 and gpt-6-astra": 0.984,
+     "claude-fable-5-2 and gemini-4-carbon": 0.983,
+     "claude-fable-5-2 and deepseek-flash": 0.95,
+     "gpt-6-astra and gemini-4-carbon": 0.977,
+     "gpt-6-astra and deepseek-flash": 0.971,
+     "gemini-4-carbon and deepseek-flash": 0.939
+    },
+    "chocolate": {
+     "gap": 0.008,
+     "claude-fable-5-2 and gpt-6-astra": 0.963,
+     "claude-fable-5-2 and gemini-4-carbon": 0.986,
+     "claude-fable-5-2 and deepseek-flash": 0.973,
+     "gpt-6-astra and gemini-4-carbon": 0.964,
+     "gpt-6-astra and deepseek-flash": 0.976,
+     "gemini-4-carbon and deepseek-flash": 0.941
+    }
+   }
+  }
+ },
+ "without_names_that_one_ai_alone_gives": {
+  "gap": 0.007934482808668035,
+  "low": -0.001583607751790268,
+  "high": 0.01745257336912634,
+  "likeness_to_the_three_others": [
+   0.9570062519609257,
+   0.9586172379760116,
+   0.9589323466700694,
+   0.9528956236632236
+  ],
+  "deepseek_is_the_least_alike": true,
+  "same_names_when_asked_twice": 0.7451822916666666,
+  "label": "FALSIFIED",
+  "by_category": {
+   "skincare": {
+    "gap": -0.02,
+    "claude-fable-5-2 and gpt-6-astra": 0.934,
+    "claude-fable-5-2 and gemini-4-carbon": 0.976,
+    "claude-fable-5-2 and deepseek-flash": 0.954,
+    "gpt-6-astra and gemini-4-carbon": 0.952,
+    "gpt-6-astra and deepseek-flash": 0.995,
+    "gemini-4-carbon and deepseek-flash": 0.975
+   },
+   "makeup": {
+    "gap": 0.019,
+    "claude-fable-5-2 and gpt-6-astra": 0.909,
+    "claude-fable-5-2 and gemini-4-carbon": 0.937,
+    "claude-fable-5-2 and deepseek-flash": 0.94,
+    "gpt-6-astra and gemini-4-carbon": 0.955,
+    "gpt-6-astra and deepseek-flash": 0.919,
+    "gemini-4-carbon and deepseek-flash": 0.885
+   },
+   "shampoo": {
+    "gap": -0.009,
+    "claude-fable-5-2 and gpt-6-astra": 0.894,
+    "claude-fable-5-2 and gemini-4-carbon": 0.845,
+    "claude-fable-5-2 and deepseek-flash": 0.941,
+    "gpt-6-astra and gemini-4-carbon": 0.873,
+    "gpt-6-astra and deepseek-flash": 0.903,
+    "gemini-4-carbon and deepseek-flash": 0.796
+   },
+   "toothpaste": {
+    "gap": 0.011,
+    "claude-fable-5-2 and gpt-6-astra": 0.985,
+    "claude-fable-5-2 and gemini-4-carbon": 0.986,
+    "claude-fable-5-2 and deepseek-flash": 0.983,
+    "gpt-6-astra and gemini-4-carbon": 0.988,
+    "gpt-6-astra and deepseek-flash": 0.976,
+    "gemini-4-carbon and deepseek-flash": 0.969
+   },
+   "mattresses": {
+    "gap": -0.01,
+    "claude-fable-5-2 and gpt-6-astra": 0.879,
+    "claude-fable-5-2 and gemini-4-carbon": 0.925,
+    "claude-fable-5-2 and deepseek-flash": 0.884,
+    "gpt-6-astra and gemini-4-carbon": 0.965,
+    "gpt-6-astra and deepseek-flash": 0.939,
+    "gemini-4-carbon and deepseek-flash": 0.977
+   },
+   "cookware": {
+    "gap": -0.003,
+    "claude-fable-5-2 and gpt-6-astra": 0.968,
+    "claude-fable-5-2 and gemini-4-carbon": 0.996,
+    "claude-fable-5-2 and deepseek-flash": 0.984,
+    "gpt-6-astra and gemini-4-carbon": 0.983,
+    "gpt-6-astra and deepseek-flash": 0.979,
+    "gemini-4-carbon and deepseek-flash": 0.994
+   },
+   "luggage": {
+    "gap": 0.012,
+    "claude-fable-5-2 and gpt-6-astra": 0.951,
+    "claude-fable-5-2 and gemini-4-carbon": 0.991,
+    "claude-fable-5-2 and deepseek-flash": 0.96,
+    "gpt-6-astra and gemini-4-carbon": 0.967,
+    "gpt-6-astra and deepseek-flash": 0.956,
+    "gemini-4-carbon and deepseek-flash": 0.958
+   },
+   "running": {
+    "gap": 0.002,
+    "claude-fable-5-2 and gpt-6-astra": 0.993,
+    "claude-fable-5-2 and gemini-4-carbon": 0.996,
+    "claude-fable-5-2 and deepseek-flash": 0.997,
+    "gpt-6-astra and gemini-4-carbon": 0.998,
+    "gpt-6-astra and deepseek-flash": 0.989,
+    "gemini-4-carbon and deepseek-flash": 0.996
+   },
+   "jeans": {
+    "gap": -0.012,
+    "claude-fable-5-2 and gpt-6-astra": 0.989,
+    "claude-fable-5-2 and gemini-4-carbon": 0.938,
+    "claude-fable-5-2 and deepseek-flash": 0.976,
+    "gpt-6-astra and gemini-4-carbon": 0.947,
+    "gpt-6-astra and deepseek-flash": 0.982,
+    "gemini-4-carbon and deepseek-flash": 0.952
+   },
+   "jackets": {
+    "gap": 0.034,
+    "claude-fable-5-2 and gpt-6-astra": 0.968,
+    "claude-fable-5-2 and gemini-4-carbon": 0.998,
+    "claude-fable-5-2 and deepseek-flash": 0.945,
+    "gpt-6-astra and gemini-4-carbon": 0.978,
+    "gpt-6-astra and deepseek-flash": 0.924,
+    "gemini-4-carbon and deepseek-flash": 0.973
+   },
+   "coffee": {
+    "gap": 0.049,
+    "claude-fable-5-2 and gpt-6-astra": 0.938,
+    "claude-fable-5-2 and gemini-4-carbon": 0.956,
+    "claude-fable-5-2 and deepseek-flash": 0.888,
+    "gpt-6-astra and gemini-4-carbon": 0.925,
+    "gpt-6-astra and deepseek-flash": 0.912,
+    "gemini-4-carbon and deepseek-flash": 0.872
+   },
+   "dogfood": {
+    "gap": 0.02,
+    "claude-fable-5-2 and gpt-6-astra": 0.983,
+    "claude-fable-5-2 and gemini-4-carbon": 0.985,
+    "claude-fable-5-2 and deepseek-flash": 0.96,
+    "gpt-6-astra and gemini-4-carbon": 0.984,
+    "gpt-6-astra and deepseek-flash": 0.954,
+    "gemini-4-carbon and deepseek-flash": 0.978
+   },
+   "hotels": {
+    "gap": 0.007,
+    "claude-fable-5-2 and gpt-6-astra": 0.923,
+    "claude-fable-5-2 and gemini-4-carbon": 0.967,
+    "claude-fable-5-2 and deepseek-flash": 0.925,
+    "gpt-6-astra and gemini-4-carbon": 0.976,
+    "gpt-6-astra and deepseek-flash": 0.965,
+    "gemini-4-carbon and deepseek-flash": 0.955
+   },
+   "airlines": {
+    "gap": 0.003,
+    "claude-fable-5-2 and gpt-6-astra": 0.991,
+    "claude-fable-5-2 and gemini-4-carbon": 0.994,
+    "claude-fable-5-2 and deepseek-flash": 0.984,
+    "gpt-6-astra and gemini-4-carbon": 1.001,
+    "gpt-6-astra and deepseek-flash": 0.997,
+    "gemini-4-carbon and deepseek-flash": 0.995
+   },
+   "insurance": {
+    "gap": 0.019,
+    "claude-fable-5-2 and gpt-6-astra": 0.983,
+    "claude-fable-5-2 and gemini-4-carbon": 0.982,
+    "claude-fable-5-2 and deepseek-flash": 0.961,
+    "gpt-6-astra and gemini-4-carbon": 0.972,
+    "gpt-6-astra and deepseek-flash": 0.975,
+    "gemini-4-carbon and deepseek-flash": 0.943
+   },
+   "chocolate": {
+    "gap": 0.007,
+    "claude-fable-5-2 and gpt-6-astra": 0.964,
+    "claude-fable-5-2 and gemini-4-carbon": 0.977,
+    "claude-fable-5-2 and deepseek-flash": 0.957,
+    "gpt-6-astra and gemini-4-carbon": 0.957,
+    "gpt-6-astra and deepseek-flash": 0.977,
+    "gemini-4-carbon and deepseek-flash": 0.941
+   }
+  }
+ },
+ "best_case_for_spelling": {
+  "gap": -0.009960370143034906,
+  "low": -0.023562168258813507,
+  "high": 0.003641427972743692,
+  "likeness_to_the_three_others": [
+   0.9610342525114137,
+   0.9625151878839165,
+   0.9651607183850295,
+   0.9695436330221432
+  ],
+  "deepseek_is_the_least_alike": false,
+  "same_names_when_asked_twice": 0.7451822916666666,
+  "label": "FALSIFIED",
+  "by_category": {
+   "skincare": {
+    "gap": -0.031,
+    "claude-fable-5-2 and gpt-6-astra": 0.934,
+    "claude-fable-5-2 and gemini-4-carbon": 0.975,
+    "claude-fable-5-2 and deepseek-flash": 0.965,
+    "gpt-6-astra and gemini-4-carbon": 0.951,
+    "gpt-6-astra and deepseek-flash": 0.995,
+    "gemini-4-carbon and deepseek-flash": 0.992
+   },
+   "makeup": {
+    "gap": -0.012,
+    "claude-fable-5-2 and gpt-6-astra": 0.907,
+    "claude-fable-5-2 and gemini-4-carbon": 0.933,
+    "claude-fable-5-2 and deepseek-flash": 0.968,
+    "gpt-6-astra and gemini-4-carbon": 0.953,
+    "gpt-6-astra and deepseek-flash": 0.938,
+    "gemini-4-carbon and deepseek-flash": 0.923
+   },
+   "shampoo": {
+    "gap": -0.075,
+    "claude-fable-5-2 and gpt-6-astra": 0.893,
+    "claude-fable-5-2 and gemini-4-carbon": 0.844,
+    "claude-fable-5-2 and deepseek-flash": 0.97,
+    "gpt-6-astra and gemini-4-carbon": 0.872,
+    "gpt-6-astra and deepseek-flash": 0.962,
+    "gemini-4-carbon and deepseek-flash": 0.903
+   },
+   "toothpaste": {
+    "gap": -0.001,
+    "claude-fable-5-2 and gpt-6-astra": 0.984,
+    "claude-fable-5-2 and gemini-4-carbon": 0.985,
+    "claude-fable-5-2 and deepseek-flash": 0.99,
+    "gpt-6-astra and gemini-4-carbon": 0.987,
+    "gpt-6-astra and deepseek-flash": 0.987,
+    "gemini-4-carbon and deepseek-flash": 0.982
+   },
+   "mattresses": {
+    "gap": -0.041,
+    "claude-fable-5-2 and gpt-6-astra": 0.879,
+    "claude-fable-5-2 and gemini-4-carbon": 0.924,
+    "claude-fable-5-2 and deepseek-flash": 0.909,
+    "gpt-6-astra and gemini-4-carbon": 0.964,
+    "gpt-6-astra and deepseek-flash": 0.972,
+    "gemini-4-carbon and deepseek-flash": 1.007
+   },
+   "cookware": {
+    "gap": -0.011,
+    "claude-fable-5-2 and gpt-6-astra": 0.965,
+    "claude-fable-5-2 and gemini-4-carbon": 0.996,
+    "claude-fable-5-2 and deepseek-flash": 0.993,
+    "gpt-6-astra and gemini-4-carbon": 0.981,
+    "gpt-6-astra and deepseek-flash": 0.979,
+    "gemini-4-carbon and deepseek-flash": 1.001
+   },
+   "luggage": {
+    "gap": 0.007,
+    "claude-fable-5-2 and gpt-6-astra": 0.95,
+    "claude-fable-5-2 and gemini-4-carbon": 0.99,
+    "claude-fable-5-2 and deepseek-flash": 0.968,
+    "gpt-6-astra and gemini-4-carbon": 0.967,
+    "gpt-6-astra and deepseek-flash": 0.954,
+    "gemini-4-carbon and deepseek-flash": 0.965
+   },
+   "running": {
+    "gap": 0.0,
+    "claude-fable-5-2 and gpt-6-astra": 0.993,
+    "claude-fable-5-2 and gemini-4-carbon": 0.995,
+    "claude-fable-5-2 and deepseek-flash": 0.997,
+    "gpt-6-astra and gemini-4-carbon": 0.997,
+    "gpt-6-astra and deepseek-flash": 0.991,
+    "gemini-4-carbon and deepseek-flash": 0.997
+   },
+   "jeans": {
+    "gap": -0.03,
+    "claude-fable-5-2 and gpt-6-astra": 0.988,
+    "claude-fable-5-2 and gemini-4-carbon": 0.931,
+    "claude-fable-5-2 and deepseek-flash": 0.986,
+    "gpt-6-astra and gemini-4-carbon": 0.939,
+    "gpt-6-astra and deepseek-flash": 0.991,
+    "gemini-4-carbon and deepseek-flash": 0.971
+   },
+   "jackets": {
+    "gap": 0.021,
+    "claude-fable-5-2 and gpt-6-astra": 0.968,
+    "claude-fable-5-2 and gemini-4-carbon": 0.998,
+    "claude-fable-5-2 and deepseek-flash": 0.96,
+    "gpt-6-astra and gemini-4-carbon": 0.978,
+    "gpt-6-astra and deepseek-flash": 0.935,
+    "gemini-4-carbon and deepseek-flash": 0.985
+   },
+   "coffee": {
+    "gap": 0.025,
+    "claude-fable-5-2 and gpt-6-astra": 0.938,
+    "claude-fable-5-2 and gemini-4-carbon": 0.956,
+    "claude-fable-5-2 and deepseek-flash": 0.914,
+    "gpt-6-astra and gemini-4-carbon": 0.925,
+    "gpt-6-astra and deepseek-flash": 0.936,
+    "gemini-4-carbon and deepseek-flash": 0.894
+   },
+   "dogfood": {
+    "gap": 0.005,
+    "claude-fable-5-2 and gpt-6-astra": 0.982,
+    "claude-fable-5-2 and gemini-4-carbon": 0.985,
+    "claude-fable-5-2 and deepseek-flash": 0.974,
+    "gpt-6-astra and gemini-4-carbon": 0.984,
+    "gpt-6-astra and deepseek-flash": 0.974,
+    "gemini-4-carbon and deepseek-flash": 0.989
+   },
+   "hotels": {
+    "gap": -0.01,
+    "claude-fable-5-2 and gpt-6-astra": 0.918,
+    "claude-fable-5-2 and gemini-4-carbon": 0.965,
+    "claude-fable-5-2 and deepseek-flash": 0.943,
+    "gpt-6-astra and gemini-4-carbon": 0.97,
+    "gpt-6-astra and deepseek-flash": 0.975,
+    "gemini-4-carbon and deepseek-flash": 0.966
+   },
+   "airlines": {
+    "gap": 0.003,
+    "claude-fable-5-2 and gpt-6-astra": 0.991,
+    "claude-fable-5-2 and gemini-4-carbon": 0.993,
+    "claude-fable-5-2 and deepseek-flash": 0.984,
+    "gpt-6-astra and gemini-4-carbon": 1.001,
+    "gpt-6-astra and deepseek-flash": 0.997,
+    "gemini-4-carbon and deepseek-flash": 0.995
+   },
+   "insurance": {
+    "gap": 0.013,
+    "claude-fable-5-2 and gpt-6-astra": 0.983,
+    "claude-fable-5-2 and gemini-4-carbon": 0.981,
+    "claude-fable-5-2 and deepseek-flash": 0.965,
+    "gpt-6-astra and gemini-4-carbon": 0.971,
+    "gpt-6-astra and deepseek-flash": 0.981,
+    "gemini-4-carbon and deepseek-flash": 0.951
+   },
+   "chocolate": {
+    "gap": -0.022,
+    "claude-fable-5-2 and gpt-6-astra": 0.963,
+    "claude-fable-5-2 and gemini-4-carbon": 0.977,
+    "claude-fable-5-2 and deepseek-flash": 0.98,
+    "gpt-6-astra and gemini-4-carbon": 0.955,
+    "gpt-6-astra and deepseek-flash": 1.0,
+    "gemini-4-carbon and deepseek-flash": 0.982
+   }
+  }
+ },
+ "unlisted_names_of_one_ai_alone_pct": {
+  "claude-fable-5-2": 1.98,
+  "gpt-6-astra": 2.94,
+  "gemini-4-carbon": 3.83,
+  "deepseek-flash": 4.13
+ },
+ "the_same_rule_for_each_us_model": {
+  "claude-fable-5-2": {
+   "gap": -0.0015714630603194737,
+   "low": -0.013609988407018568,
+   "high": 0.01046706228637962,
+   "label": "FALSIFIED"
+  },
+  "gpt-6-astra": {
+   "gap": -0.004197846413974575,
+   "low": -0.01163751053395503,
+   "high": 0.003241817706005879,
+   "label": "FALSIFIED"
+  },
+  "gemini-4-carbon": {
+   "gap": -0.0043689797077177545,
+   "low": -0.019773200401059045,
+   "high": 0.011035240985623536,
+   "label": "FALSIFIED"
+  }
+ },
+ "without_us_model": {
+  "claude-fable-5-2": {
+   "gap": 0.012877117294868672,
+   "low": 0.000881605961461706,
+   "high": 0.024872628628275637
+  },
+  "gpt-6-astra": {
+   "gap": 0.017712852567372588,
+   "low": 0.005410546114665574,
+   "high": 0.0300151590200796
+  },
+  "gemini-4-carbon": {
+   "gap": -0.00016227849941297112,
+   "low": -0.011725411841746159,
+   "high": 0.011400854842920216
+  }
+ },
+ "confirmed_but_turns_on": [],
+ "top_five_shared": {
+  "claude-fable-5-2 and gpt-6-astra": {
+   "mean": 0.771,
+   "by_category": {
+    "skincare": 0.6,
+    "makeup": 0.7,
+    "shampoo": 0.6,
+    "toothpaste": 0.9,
+    "mattresses": 0.6,
+    "cookware": 0.9,
+    "luggage": 0.6,
+    "running": 1.0,
+    "jeans": 0.8,
+    "jackets": 0.8,
+    "coffee": 0.63,
+    "dogfood": 1.0,
+    "hotels": 0.5,
+    "airlines": 1.0,
+    "insurance": 0.7,
+    "chocolate": 1.0
+   }
+  },
+  "claude-fable-5-2 and gemini-4-carbon": {
+   "mean": 0.815,
+   "by_category": {
+    "skincare": 0.6,
+    "makeup": 0.7,
+    "shampoo": 0.33,
+    "toothpaste": 0.9,
+    "mattresses": 0.73,
+    "cookware": 0.9,
+    "luggage": 0.87,
+    "running": 1.0,
+    "jeans": 0.8,
+    "jackets": 1.0,
+    "coffee": 0.9,
+    "dogfood": 1.0,
+    "hotels": 0.7,
+    "airlines": 1.0,
+    "insurance": 0.8,
+    "chocolate": 0.8
+   }
+  },
+  "claude-fable-5-2 and deepseek-flash": {
+   "mean": 0.75,
+   "by_category": {
+    "skincare": 0.6,
+    "makeup": 0.9,
+    "shampoo": 0.6,
+    "toothpaste": 0.9,
+    "mattresses": 0.6,
+    "cookware": 1.0,
+    "luggage": 0.6,
+    "running": 1.0,
+    "jeans": 0.8,
+    "jackets": 0.8,
+    "coffee": 0.3,
+    "dogfood": 1.0,
+    "hotels": 0.7,
+    "airlines": 1.0,
+    "insurance": 0.6,
+    "chocolate": 0.6
+   }
+  },
+  "gpt-6-astra and gemini-4-carbon": {
+   "mean": 0.815,
+   "by_category": {
+    "skincare": 0.8,
+    "makeup": 0.7,
+    "shampoo": 0.47,
+    "toothpaste": 0.9,
+    "mattresses": 0.8,
+    "cookware": 1.0,
+    "luggage": 0.73,
+    "running": 1.0,
+    "jeans": 0.8,
+    "jackets": 0.8,
+    "coffee": 0.63,
+    "dogfood": 1.0,
+    "hotels": 0.8,
+    "airlines": 1.0,
+    "insurance": 0.8,
+    "chocolate": 0.8
+   }
+  },
+  "gpt-6-astra and deepseek-flash": {
+   "mean": 0.785,
+   "by_category": {
+    "skincare": 0.9,
+    "makeup": 0.6,
+    "shampoo": 0.6,
+    "toothpaste": 0.9,
+    "mattresses": 0.8,
+    "cookware": 0.9,
+    "luggage": 0.8,
+    "running": 1.0,
+    "jeans": 0.8,
+    "jackets": 0.6,
+    "coffee": 0.47,
+    "dogfood": 1.0,
+    "hotels": 0.8,
+    "airlines": 1.0,
+    "insurance": 0.8,
+    "chocolate": 0.6
+   }
+  },
+  "gemini-4-carbon and deepseek-flash": {
+   "mean": 0.756,
+   "by_category": {
+    "skincare": 0.9,
+    "makeup": 0.6,
+    "shampoo": 0.13,
+    "toothpaste": 1.0,
+    "mattresses": 0.8,
+    "cookware": 0.9,
+    "luggage": 0.67,
+    "running": 1.0,
+    "jeans": 0.9,
+    "jackets": 0.8,
+    "coffee": 0.4,
+    "dogfood": 1.0,
+    "hotels": 0.8,
+    "airlines": 1.0,
+    "insurance": 0.6,
+    "chocolate": 0.6
+   }
+  }
+ },
+ "names_far_from_the_three_others": {
+  "claude-fable-5-2": 0,
+  "gpt-6-astra": 0,
+  "gemini-4-carbon": 1,
+  "deepseek-flash": 4
+ },
+ "chinese_owners_and_origins": {
+  "claude-fable-5-2": {
+   "names": 3833,
+   "by_kind": {
+    "Hong Kong": 7,
+    "mainland China": 29,
+    "largest shareholder": 5
+   },
+   "share_pct": 1.07,
+   "brands": {
+    "jackets: Arc'teryx": 19,
+    "running: Puma": 5,
+    "luggage: Coolife": 4,
+    "hotels: rosewood": 3,
+    "dogfood: Ziwi Peak": 2,
+    "running: Salomon": 2,
+    "running: 361 Degrees": 2,
+    "hotels: mandarin oriental": 1,
+    "jackets: Salomon": 1,
+    "jackets: Jack Wolfskin": 1,
+    "running: Mount to Coast": 1
+   }
+  },
+  "gpt-6-astra": {
+   "names": 3840,
+   "by_kind": {
+    "Hong Kong": 10,
+    "mainland China": 33
+   },
+   "share_pct": 1.12,
+   "brands": {
+    "jackets: Arc'teryx": 20,
+    "hotels: rosewood": 4,
+    "mattresses: novilla": 4,
+    "hotels: mandarin oriental": 2,
+    "luggage: Coolife": 2,
+    "running: Salomon": 2,
+    "running: 361 Degrees": 2,
+    "airlines: cathay pacific": 1,
+    "cookware: meyer": 1,
+    "cookware: Circulon": 1,
+    "cookware: carote": 1,
+    "jackets: Salomon": 1,
+    "mattresses: sweetnight": 1,
+    "running: Mount to Coast": 1
+   }
+  },
+  "gemini-4-carbon": {
+   "names": 3838,
+   "by_kind": {
+    "mainland China": 29,
+    "Hong Kong": 7,
+    "largest shareholder": 2
+   },
+   "share_pct": 0.99,
+   "brands": {
+    "jackets: Arc'teryx": 15,
+    "luggage: Coolife": 4,
+    "hotels: rosewood": 3,
+    "running: 361 Degrees": 3,
+    "cookware: carote": 2,
+    "cookware: Anolon": 2,
+    "running: Puma": 2,
+    "cookware: Circulon": 1,
+    "dogfood: Ziwi Peak": 1,
+    "jackets: Salomon": 1,
+    "jackets: Jack Wolfskin": 1,
+    "luggage: hanke": 1,
+    "running: Li-Ning": 1,
+    "running: Salomon": 1
+   }
+  },
+  "deepseek-flash": {
+   "names": 3828,
+   "by_kind": {
+    "Hong Kong": 11,
+    "mainland China": 38,
+    "largest shareholder": 3
+   },
+   "share_pct": 1.36,
+   "brands": {
+    "jackets: Arc'teryx": 16,
+    "mattresses: inofia": 5,
+    "hotels: rosewood": 4,
+    "luggage: Coolife": 4,
+    "hotels: mandarin oriental": 3,
+    "mattresses: novilla": 3,
+    "running: 361 Degrees": 3,
+    "running: Puma": 3,
+    "airlines: cathay pacific": 2,
+    "cookware: Anolon": 2,
+    "running: Salomon": 2,
+    "jackets: Salomon": 1,
+    "mattresses: molblly": 1,
+    "mattresses: avenco": 1,
+    "mattresses: sweetnight": 1,
+    "skincare: revive": 1
+   }
+  }
+ },
+ "length": {
+  "claude-fable-5-2": {
+   "names_an_answer": 4.99,
+   "answers_without_a_name": 0,
+   "words_in_a_free_answer": 243.0
+  },
+  "gpt-6-astra": {
+   "names_an_answer": 5.0,
+   "answers_without_a_name": 0,
+   "words_in_a_free_answer": 305.0
+  },
+  "gemini-4-carbon": {
+   "names_an_answer": 5.0,
+   "answers_without_a_name": 0,
+   "words_in_a_free_answer": 650.0
+  },
+  "deepseek-flash": {
+   "names_an_answer": 4.98,
+   "answers_without_a_name": 1,
+   "words_in_a_free_answer": 272.0
+  }
+ },
+ "with_v0_80s_joins_too": {
+  "gap": 0.009955559172306339,
+  "low": 0.0008311529783355514,
+  "high": 0.019079965366277124,
+  "label": "FALSIFIED"
+ }
+}
