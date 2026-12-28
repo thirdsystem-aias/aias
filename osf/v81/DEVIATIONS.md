@@ -212,3 +212,27 @@ a95741338d5101accefe4142b2bc70ec171db83f1e752c393b2b689c4a8b8be1  site:scripts/d
 ```
 
 **Effect on the verdict:** none.
+
+## Entry 10 (after the result, 2026-12-28): one line at the top of the page, and new sums
+
+**What changes.** The study's page gets one line under its title, before the finding. It says what the result means for a brand:
+
+> No need for a separate DeepSeek plan because of this. If your buyers use it, ask it about your own category.
+
+It was written after the result, and it repeats in short what the page already says under "One thing to do". The page shows it only for this ending. It goes on the site with its release in January 2027. When this entry was made it wasn't on the site yet.
+
+**What stays.** The title, the finding, every figure, the labels and the caveats. Of the site files only `boards/DeepSeek.dc.html` changed. The report is the same file.
+
+**SHA-256 of the site files.** They take the place of the sums in Entry 9.
+
+```
+e7c53e6ae35f314384a81c47735cc2d7e3e4b5a51394eae6889981b0be94fc9c  site:content/deepseek-words.json
+05eb94af034fbaf8ea00b34f2462fd92ac78d2d179fc743134d79f8f9d855657  site:scripts/deepseek/fill.py
+a95741338d5101accefe4142b2bc70ec171db83f1e752c393b2b689c4a8b8be1  site:scripts/deepseek/report.py
+45ad6fdf0190e65cecdd6668b5d87445bcd5aa288832e50525d94defc2521bdb  site:scripts/deepseek/site_entries.py
+5fee6a3806b1132e24682f51108749c2b60c91ed38a92484c545ae9052215d73  site:boards/DeepSeek.dc.html
+6513cb49d319fb08e9211db7b3434af5d5211e2ce54ebda7abd3b8a847fb8e1e  site:content/deepseek.json
+3655de0e179e8bd079eff1b3617a5803f07e46261fa7fbcc760c701d901a9eaf  site:public/files/reports/TS-BR-v0.81-r1.pdf
+```
+
+**Effect on the verdict:** none.
