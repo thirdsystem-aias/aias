@@ -131,3 +131,20 @@ TS-BR-v0.96-r3 is a report in plainer words. It is now the report on the study's
 SHA-256 of the PDF: `487d891e59e834039986e02e38a300896e481852cf04720460a496a0f2fc0a38`
 
 **Effect on the questions, the rules, the registered figures and the verdicts:** none.
+
+## Entry 7 (after the result, December 27, 2026): a note on three studies that have ended
+
+**What and why.** The report and the paper show the forecasts on v0.79, v0.80 and v0.81 as open. All three studies have ended since. The study's page is to get a dated note that says so. It is planned for the site's release in January 2027 and carries the date January 4, 2027. When this entry was made it wasn't on the site yet. Its text:
+
+> Note, 4 January 2027: three more of the seven studies with forecasts have ended, and the report still shows them as open. In v0.80, another writer’s questions often changed AI’s number one (falsified, and we’d given that 89%), and we can’t say whether the models share a number one (undetermined, and we’d given that 72%). In v0.81, DeepSeek wasn’t further away by our bar (falsified, and we’d given that 22%). v0.79 stopped before any AI was asked (we’d given a stop 24%, in the paper), so its seven tests won’t be scored. No figure of the count changes, and the other forecasts aren’t scored yet. They’re in the report.
+
+**What stays.** The PDFs of the report (TS-BR-v0.96-r3) and of the paper are unchanged and still say open. `H_Next` stays unscored. It is scored once, when all seven studies have a result, or on May 31, 2027 with those that have one. The seven tests of v0.79 aren't counted, by the rule of section 5 of the registration: "A test that never ran, because its gate stopped it or because answers were missing, isn't counted." No test of v0.79 has an answer.
+
+**SHA-256 of the two PDFs**
+
+```
+487d891e59e834039986e02e38a300896e481852cf04720460a496a0f2fc0a38  papers/v0_96/TS-BR-v0.96-r3_how-often-do-we-guess-our-own-results-right.pdf
+9e9f4c7f1ad54eb6cf90f596c1d3c18f9a7626768ec7be45b31e89c9f63482ae  papers/v0_96/v0_96_paper.pdf
+```
+
+**Effect on the forecasts, the rules, the registered figures and the verdicts:** none.
