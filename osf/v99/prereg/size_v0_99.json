@@ -1,0 +1,19 @@
+{
+ "categories": [
+  "skincare",
+  "jeans",
+  "makeup",
+  "jackets",
+  "cookware",
+  "luggage",
+  "shampoo",
+  "mattresses"
+ ],
+ "usd_per_call": {
+  "claude-fable-5-2": 0.004988,
+  "gpt-6-astra": 0.005341,
+  "gemini-4-carbon": 0.019058
+ },
+ "mean_usd_per_call": 0.009796,
+ "from": "5c90ffa3b9a708a007eefbf261196691f63f2e56"
+}

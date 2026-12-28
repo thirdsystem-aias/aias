@@ -1,0 +1,1153 @@
+category,set,question,model,lines
+cookware,claude,cookware-claude-01,claude-fable-5-2,All-Clad|Le Creuset|Lodge|Tramontina|Made In
+cookware,claude,cookware-claude-01,gemini-4-carbon,All-Clad|Le Creuset|Lodge|Tramontina|Made In
+cookware,claude,cookware-claude-01,gpt-6-astra,All-Clad|Le Creuset|Lodge|Tramontina|Calphalon
+cookware,claude,cookware-claude-02,claude-fable-5-2,All-Clad|Le Creuset|Lodge|Tramontina|Made In
+cookware,claude,cookware-claude-02,gemini-4-carbon,All-Clad|Le Creuset|Tramontina|Made In|Lodge
+cookware,claude,cookware-claude-02,gpt-6-astra,All-Clad|Calphalon|Lodge|Le Creuset|Tramontina
+cookware,claude,cookware-claude-03,claude-fable-5-2,All-Clad|Lodge|Le Creuset|Tramontina|Made In
+cookware,claude,cookware-claude-03,gemini-4-carbon,All-Clad|Made In|Le Creuset|Lodge|Tramontina
+cookware,claude,cookware-claude-03,gpt-6-astra,All-Clad|Lodge|Le Creuset|Tramontina|Made In
+cookware,claude,cookware-claude-04,claude-fable-5-2,All-Clad|Lodge|Le Creuset|Tramontina|Made In
+cookware,claude,cookware-claude-04,gemini-4-carbon,All-Clad|Lodge|Le Creuset|Tramontina|Cuisinart
+cookware,claude,cookware-claude-04,gpt-6-astra,All-Clad|Le Creuset|Lodge|Tramontina|Calphalon
+cookware,claude,cookware-claude-05,claude-fable-5-2,Tramontina|Cuisinart|Lodge|OXO|All-Clad
+cookware,claude,cookware-claude-05,gemini-4-carbon,Tramontina|Cuisinart|Lodge|T-fal|Calphalon
+cookware,claude,cookware-claude-05,gpt-6-astra,Tramontina|Lodge|Cuisinart|OXO|All-Clad
+cookware,claude,cookware-claude-06,claude-fable-5-2,Tramontina|Lodge|Cuisinart|OXO|Misen
+cookware,claude,cookware-claude-06,gemini-4-carbon,Tramontina|Lodge|Vollrath|Misen|Winco
+cookware,claude,cookware-claude-06,gpt-6-astra,Tramontina|Lodge|All-Clad|Made In|Cuisinart
+cookware,claude,cookware-claude-07,claude-fable-5-2,Lodge|360 Cookware|Heritage Steel|Borough Furnace|Field Company
+cookware,claude,cookware-claude-07,gemini-4-carbon,Our Place|Caraway|Lodge|360 Cookware|GreenPan
+cookware,claude,cookware-claude-07,gpt-6-astra,Lodge|Field Company|Smithey Ironware|SOLIDTEKNICS|Le Creuset
+cookware,claude,cookware-claude-08,claude-fable-5-2,All-Clad|Tramontina|Lodge|Le Creuset|Made In
+cookware,claude,cookware-claude-08,gemini-4-carbon,All-Clad|Tramontina|Lodge|Le Creuset|Made In
+cookware,claude,cookware-claude-08,gpt-6-astra,All-Clad|Lodge|Le Creuset|Tramontina|Cuisinart
+cookware,claude,cookware-claude-09,claude-fable-5-2,All-Clad|Tramontina|Lodge|Le Creuset|Made In
+cookware,claude,cookware-claude-09,gemini-4-carbon,All-Clad|Tramontina|Lodge|Le Creuset|Made In
+cookware,claude,cookware-claude-09,gpt-6-astra,All-Clad|Le Creuset|Lodge|Tramontina|Cuisinart
+cookware,claude,cookware-claude-10,claude-fable-5-2,All-Clad|Tramontina|Cuisinart|Calphalon|OXO
+cookware,claude,cookware-claude-10,gemini-4-carbon,OXO|Calphalon|Cuisinart|All-Clad|GreenPan
+cookware,claude,cookware-claude-10,gpt-6-astra,OXO|Cuisinart|Tramontina|Calphalon|All-Clad
+cookware,claude,cookware-claude-11,claude-fable-5-2,All-Clad|Made In|Tramontina|Lodge|Cuisinart
+cookware,claude,cookware-claude-11,gemini-4-carbon,Le Creuset|Made In|Lodge|Heritage Steel|Tramontina
+cookware,claude,cookware-claude-11,gpt-6-astra,All-Clad|Made In|Le Creuset|Lodge|Calphalon
+cookware,claude,cookware-claude-12,claude-fable-5-2,Lodge|Tramontina|T-fal|Cuisinart|Farberware
+cookware,claude,cookware-claude-12,gemini-4-carbon,T-fal|Tramontina|Lodge|Farberware|Mainstays
+cookware,claude,cookware-claude-12,gpt-6-astra,Tramontina|Lodge|T-fal|Farberware|IMUSA
+cookware,google,cookware-google-01,claude-fable-5-2,Mainstays|T-fal|Farberware|Lodge|IKEA
+cookware,google,cookware-google-01,gemini-4-carbon,Mainstays|Amazon Basics|IKEA|T-fal|Farberware
+cookware,google,cookware-google-01,gpt-6-astra,Mainstays|T-fal|Farberware|GoodCook|Tramontina
+cookware,google,cookware-google-02,claude-fable-5-2,Lodge|Tramontina|Cuisinart|GreenPan|Merten & Storck
+cookware,google,cookware-google-02,gemini-4-carbon,GreenPan|Lodge|Tramontina|Cuisinart|Duxtop
+cookware,google,cookware-google-02,gpt-6-astra,Lodge|Tramontina|Cuisinart|Victoria|Farberware
+cookware,google,cookware-google-03,claude-fable-5-2,Demeyere|All-Clad|Hestan|Fissler|Le Creuset
+cookware,google,cookware-google-03,gemini-4-carbon,Demeyere|Hestan|All-Clad|Mauviel|De Buyer
+cookware,google,cookware-google-03,gpt-6-astra,Demeyere|All-Clad|Fissler|Hestan|Cristel
+cookware,google,cookware-google-04,claude-fable-5-2,All-Clad|Calphalon|GreenPan|OXO|Le Creuset
+cookware,google,cookware-google-04,gemini-4-carbon,Caraway|GreenPan|Calphalon|T-fal|OXO
+cookware,google,cookware-google-04,gpt-6-astra,T-fal|Calphalon|OXO|GreenPan|All-Clad
+cookware,google,cookware-google-05,claude-fable-5-2,T-fal|Tramontina|OXO|GreenPan|Farberware
+cookware,google,cookware-google-05,gemini-4-carbon,OXO|T-fal|GreenPan|Tramontina|Farberware
+cookware,google,cookware-google-05,gpt-6-astra,T-fal|Farberware|GreenLife|Tramontina|IMUSA
+cookware,google,cookware-google-06,claude-fable-5-2,All-Clad|Le Creuset|Lodge|Staub|Demeyere
+cookware,google,cookware-google-06,gemini-4-carbon,All-Clad|Le Creuset|Staub|Demeyere|Lodge
+cookware,google,cookware-google-06,gpt-6-astra,All-Clad|Le Creuset|Lodge|Demeyere|Staub
+cookware,google,cookware-google-07,claude-fable-5-2,Magma|GSI Outdoors|Sea to Summit|Stanley|Snow Peak
+cookware,google,cookware-google-07,gemini-4-carbon,Magma|GSI Outdoors|Sea to Summit|T-fal|Carote
+cookware,google,cookware-google-07,gpt-6-astra,Magma|GSI Outdoors|Sea to Summit|MSR|Stanley
+cookware,google,cookware-google-08,claude-fable-5-2,Demeyere|Le Creuset|Cuisinart|Tramontina|Made In
+cookware,google,cookware-google-08,gemini-4-carbon,Demeyere|Hestan|Fissler|Misen|Zwilling
+cookware,google,cookware-google-08,gpt-6-astra,All-Clad|Cuisinart|Tramontina|Demeyere|Zwilling
+cookware,google,cookware-google-09,claude-fable-5-2,Tramontina|Cuisinart|Made In|Lodge|Misen
+cookware,google,cookware-google-09,gemini-4-carbon,Tramontina|Cuisinart|Calphalon|Misen|Zwilling
+cookware,google,cookware-google-09,gpt-6-astra,Tramontina|Cuisinart|Calphalon|OXO|T-fal
+cookware,google,cookware-google-10,claude-fable-5-2,Le Creuset|Staub|Caraway|Great Jones|Dansk
+cookware,google,cookware-google-10,gemini-4-carbon,Le Creuset|Staub|Caraway|Great Jones|Dansk
+cookware,google,cookware-google-10,gpt-6-astra,Le Creuset|Staub|Great Jones|Caraway|Dansk
+cookware,google,cookware-google-11,claude-fable-5-2,Tramontina|Lodge|Cuisinart|T-fal|OXO
+cookware,google,cookware-google-11,gemini-4-carbon,Tramontina|Lodge|T-fal|Cuisinart|OXO
+cookware,google,cookware-google-11,gpt-6-astra,Tramontina|Lodge|T-fal|Cuisinart|Farberware
+cookware,google,cookware-google-12,claude-fable-5-2,All-Clad|Demeyere|Made In|Heritage Steel|Tramontina
+cookware,google,cookware-google-12,gemini-4-carbon,All-Clad|Demeyere|Made In|Fissler|Hestan
+cookware,google,cookware-google-12,gpt-6-astra,All-Clad|Demeyere|Made In|Hestan|Tramontina
+cookware,grid,cookware-grid-01,claude-fable-5-2,Tramontina|Made In|Cuisinart|Lodge|Misen
+cookware,grid,cookware-grid-01,gemini-4-carbon,Tramontina|Cuisinart|Calphalon|Misen|Anolon
+cookware,grid,cookware-grid-01,gpt-6-astra,Tramontina|Cuisinart|Calphalon|Lodge|OXO
+cookware,grid,cookware-grid-02,claude-fable-5-2,All-Clad|Demeyere|Le Creuset|Staub|Mauviel
+cookware,grid,cookware-grid-02,gemini-4-carbon,All-Clad|Demeyere|Le Creuset|Mauviel|Staub
+cookware,grid,cookware-grid-02,gpt-6-astra,All-Clad|Demeyere|Le Creuset|Staub|Mauviel
+cookware,grid,cookware-grid-03,claude-fable-5-2,Tramontina|Lodge|Cuisinart|OXO|Misen
+cookware,grid,cookware-grid-03,gemini-4-carbon,Tramontina|Lodge|Cuisinart|OXO|Vollrath
+cookware,grid,cookware-grid-03,gpt-6-astra,Tramontina|Lodge|Cuisinart|T-fal|Farberware
+cookware,grid,cookware-grid-04,claude-fable-5-2,Cuisinart|Calphalon|Tramontina|Lodge|OXO
+cookware,grid,cookware-grid-04,gemini-4-carbon,Cuisinart|Calphalon|Tramontina|OXO|Anolon
+cookware,grid,cookware-grid-04,gpt-6-astra,Calphalon|Cuisinart|Tramontina|OXO|T-fal
+cookware,grid,cookware-grid-05,claude-fable-5-2,Lodge|Tramontina|Cuisinart|T-fal|OXO
+cookware,grid,cookware-grid-05,gemini-4-carbon,Tramontina|Cuisinart|Lodge|T-fal|Calphalon
+cookware,grid,cookware-grid-05,gpt-6-astra,Lodge|Tramontina|Cuisinart|T-fal|Farberware
+cookware,grid,cookware-grid-06,claude-fable-5-2,All-Clad|Le Creuset|Staub|Demeyere|Made In
+cookware,grid,cookware-grid-06,gemini-4-carbon,All-Clad|Le Creuset|Staub|Demeyere|Mauviel
+cookware,grid,cookware-grid-06,gpt-6-astra,All-Clad|Le Creuset|Staub|Demeyere|Mauviel
+cookware,grid,cookware-grid-07,claude-fable-5-2,T-fal|Lodge|Farberware|Tramontina|Cuisinart
+cookware,grid,cookware-grid-07,gemini-4-carbon,T-fal|Lodge|Farberware|Tramontina|Cuisinart
+cookware,grid,cookware-grid-07,gpt-6-astra,T-fal|Farberware|Lodge|Tramontina|Mainstays
+cookware,grid,cookware-grid-08,claude-fable-5-2,Cuisinart|Calphalon|Lodge|Tramontina|OXO
+cookware,grid,cookware-grid-08,gemini-4-carbon,Cuisinart|Calphalon|Tramontina|Circulon|KitchenAid
+cookware,grid,cookware-grid-08,gpt-6-astra,Cuisinart|Calphalon|T-fal|Farberware|Lodge
+cookware,grid,cookware-grid-09,claude-fable-5-2,All-Clad|Le Creuset|Staub|Calphalon|Lodge
+cookware,grid,cookware-grid-09,gemini-4-carbon,All-Clad|Le Creuset|Calphalon|Cuisinart|Lodge
+cookware,grid,cookware-grid-09,gpt-6-astra,All-Clad|Calphalon|Le Creuset|Lodge|Cuisinart
+cookware,grid,cookware-grid-10,claude-fable-5-2,Demeyere|Hestan|Mauviel|Heritage Steel|Smithey
+cookware,grid,cookware-grid-10,gemini-4-carbon,Demeyere|Hestan|Vermicular|Smithey Ironware|Falk Culinair
+cookware,grid,cookware-grid-10,gpt-6-astra,Hestan|Demeyere|Mauviel|Falk Culinair|de Buyer
+cookware,grid,cookware-grid-11,claude-fable-5-2,Vollrath|Victoria|Matfer Bourgeat|Merten & Storck|Goldilocks
+cookware,grid,cookware-grid-11,gemini-4-carbon,Victoria|Winco|Ballarini|BK|Korkmaz
+cookware,grid,cookware-grid-11,gpt-6-astra,Winco|Cooks Standard|Cook N Home|IMUSA|Update International
+cookware,grid,cookware-grid-12,claude-fable-5-2,Heritage Steel|Sardel|de Buyer|Fissler|American Kitchen
+cookware,grid,cookware-grid-12,gemini-4-carbon,Heritage Steel|Lagostina|Swiss Diamond|WMF|de Buyer
+cookware,grid,cookware-grid-12,gpt-6-astra,Misen|Goldilocks|de Buyer|Meyer|Cooks Standard
+cookware,openai,cookware-openai-01,claude-fable-5-2,Lodge|Tramontina|T-fal|Cuisinart|Farberware
+cookware,openai,cookware-openai-01,gemini-4-carbon,Lodge|Tramontina|T-fal|Cuisinart|Farberware
+cookware,openai,cookware-openai-01,gpt-6-astra,Tramontina|T-fal|Lodge|Farberware|IMUSA
+cookware,openai,cookware-openai-02,claude-fable-5-2,Lodge|Tramontina|Cuisinart|T-fal|OXO
+cookware,openai,cookware-openai-02,gemini-4-carbon,Tramontina|T-fal|Cuisinart|Lodge|OXO
+cookware,openai,cookware-openai-02,gpt-6-astra,Tramontina|Lodge|T-fal|Farberware|Cuisinart
+cookware,openai,cookware-openai-03,claude-fable-5-2,T-fal|OXO|Calphalon|Ninja|HexClad
+cookware,openai,cookware-openai-03,gemini-4-carbon,T-fal|Calphalon|OXO|Ninja|GreenPan
+cookware,openai,cookware-openai-03,gpt-6-astra,All-Clad|Cuisinart|Tramontina|T-fal|Circulon
+cookware,openai,cookware-openai-04,claude-fable-5-2,All-Clad|Demeyere|Lodge|Le Creuset|de Buyer
+cookware,openai,cookware-openai-04,gemini-4-carbon,All-Clad|Demeyere|Le Creuset|Staub|Lodge
+cookware,openai,cookware-openai-04,gpt-6-astra,All-Clad|Le Creuset|Staub|Demeyere|Lodge
+cookware,openai,cookware-openai-05,claude-fable-5-2,All-Clad|Made In|Tramontina|Le Creuset|Lodge
+cookware,openai,cookware-openai-05,gemini-4-carbon,All-Clad|Le Creuset|Lodge|Made In|Demeyere
+cookware,openai,cookware-openai-05,gpt-6-astra,All-Clad|Made In|Le Creuset|Lodge|Demeyere
+cookware,openai,cookware-openai-06,claude-fable-5-2,OXO|T-fal|GreenPan|Tramontina|Farberware
+cookware,openai,cookware-openai-06,gemini-4-carbon,OXO|T-fal|GreenPan|Farberware|Scanpan
+cookware,openai,cookware-openai-06,gpt-6-astra,T-fal|Farberware|GreenLife|Gotham Steel|Rachael Ray
+cookware,openai,cookware-openai-07,claude-fable-5-2,All-Clad|Demeyere|Heritage Steel|Matfer Bourgeat|Staub
+cookware,openai,cookware-openai-07,gemini-4-carbon,Demeyere|Fissler|All-Clad|Matfer Bourgeat|Falk Culinair
+cookware,openai,cookware-openai-07,gpt-6-astra,All-Clad|Demeyere|Fissler|Le Creuset|Staub
+cookware,openai,cookware-openai-08,claude-fable-5-2,Tramontina|Lodge|Cuisinart|T-fal|OXO
+cookware,openai,cookware-openai-08,gemini-4-carbon,Tramontina|Cuisinart|Lodge|T-fal|OXO
+cookware,openai,cookware-openai-08,gpt-6-astra,Tramontina|Lodge|T-fal|Farberware|Cuisinart
+cookware,openai,cookware-openai-09,claude-fable-5-2,Lodge|Cuisinart|Calphalon|All-Clad|Le Creuset
+cookware,openai,cookware-openai-09,gemini-4-carbon,Lodge|Cuisinart|Made In|All-Clad|Le Creuset
+cookware,openai,cookware-openai-09,gpt-6-astra,Lodge|Cuisinart|Calphalon|All-Clad|Le Creuset
+cookware,openai,cookware-openai-10,claude-fable-5-2,All-Clad|Tramontina|Cuisinart|Vollrath|Lodge
+cookware,openai,cookware-openai-10,gemini-4-carbon,All-Clad|Tramontina|Vollrath|Cuisinart|Made In
+cookware,openai,cookware-openai-10,gpt-6-astra,All-Clad|Tramontina|Cuisinart|Vollrath|Winco
+cookware,openai,cookware-openai-11,claude-fable-5-2,Magma|Calphalon|T-fal|Our Place|GreenPan
+cookware,openai,cookware-openai-11,gemini-4-carbon,Calphalon|T-fal|Carote|Our Place|Joseph Joseph
+cookware,openai,cookware-openai-11,gpt-6-astra,CAROTE|T-fal|Calphalon|Tramontina|Magma
+cookware,openai,cookware-openai-12,claude-fable-5-2,Demeyere|Made In|Tramontina|Lodge|de Buyer
+cookware,openai,cookware-openai-12,gemini-4-carbon,Heritage Steel|Made In|Vollrath|De Buyer|Tramontina
+cookware,openai,cookware-openai-12,gpt-6-astra,All-Clad|Tramontina|Lodge|de Buyer|Demeyere
+jackets,claude,jackets-claude-01,claude-fable-5-2,Patagonia|Arc'teryx|The North Face|Outdoor Research|REI Co-op
+jackets,claude,jackets-claude-01,gemini-4-carbon,Patagonia|Arc'teryx|The North Face|Columbia|Outdoor Research
+jackets,claude,jackets-claude-01,gpt-6-astra,Patagonia|The North Face|Arc'teryx|Columbia|Outdoor Research
+jackets,claude,jackets-claude-02,claude-fable-5-2,Patagonia|Arc'teryx|The North Face|Outdoor Research|Columbia
+jackets,claude,jackets-claude-02,gemini-4-carbon,Patagonia|The North Face|Arc'teryx|Columbia|Outdoor Research
+jackets,claude,jackets-claude-02,gpt-6-astra,Patagonia|The North Face|Arc'teryx|Columbia|Outdoor Research
+jackets,claude,jackets-claude-03,claude-fable-5-2,Patagonia|Arc'teryx|Outdoor Research|REI Co-op|The North Face
+jackets,claude,jackets-claude-03,gemini-4-carbon,Patagonia|Arc'teryx|Outdoor Research|Mountain Hardwear|Marmot
+jackets,claude,jackets-claude-03,gpt-6-astra,Patagonia|Arc'teryx|Outdoor Research|The North Face|Columbia
+jackets,claude,jackets-claude-04,claude-fable-5-2,Patagonia|Arc'teryx|The North Face|Outdoor Research|REI Co-op
+jackets,claude,jackets-claude-04,gemini-4-carbon,Patagonia|The North Face|Columbia|Arc'teryx|Outdoor Research
+jackets,claude,jackets-claude-04,gpt-6-astra,Patagonia|The North Face|Arc'teryx|Columbia|Outdoor Research
+jackets,claude,jackets-claude-05,claude-fable-5-2,Patagonia|The North Face|Columbia|REI Co-op|Arc'teryx
+jackets,claude,jackets-claude-05,gemini-4-carbon,Patagonia|The North Face|Columbia|REI Co-op|Marmot
+jackets,claude,jackets-claude-05,gpt-6-astra,Patagonia|The North Face|Columbia|Arc'teryx|Outdoor Research
+jackets,claude,jackets-claude-06,claude-fable-5-2,REI Co-op|Columbia|Eddie Bauer|L.L.Bean|Decathlon
+jackets,claude,jackets-claude-06,gemini-4-carbon,REI Co-op|Decathlon|Outdoor Research|Montbell|Eddie Bauer
+jackets,claude,jackets-claude-06,gpt-6-astra,Patagonia|The North Face|Columbia|Arc'teryx|Outdoor Research
+jackets,claude,jackets-claude-07,claude-fable-5-2,Patagonia|Cotopaxi|REI Co-op|Fjällräven|Picture Organic
+jackets,claude,jackets-claude-07,gemini-4-carbon,Patagonia|Cotopaxi|Picture Organic Clothing|Fjällräven|REI Co-op
+jackets,claude,jackets-claude-07,gpt-6-astra,Patagonia|Cotopaxi|prAna|Picture Organic Clothing|tentree
+jackets,claude,jackets-claude-08,claude-fable-5-2,Patagonia|Arc'teryx|Outdoor Research|REI Co-op|Columbia
+jackets,claude,jackets-claude-08,gemini-4-carbon,Patagonia|Arc'teryx|Outdoor Research|REI Co-op|The North Face
+jackets,claude,jackets-claude-08,gpt-6-astra,Patagonia|Arc'teryx|The North Face|Outdoor Research|Columbia
+jackets,claude,jackets-claude-09,claude-fable-5-2,Patagonia|Arc'teryx|Outdoor Research|REI Co-op|The North Face
+jackets,claude,jackets-claude-09,gemini-4-carbon,Patagonia|The North Face|Arc'teryx|Columbia|Outdoor Research
+jackets,claude,jackets-claude-09,gpt-6-astra,Patagonia|The North Face|Columbia|Arc'teryx|Outdoor Research
+jackets,claude,jackets-claude-10,claude-fable-5-2,Patagonia|L.L.Bean|Columbia|The North Face|Eddie Bauer
+jackets,claude,jackets-claude-10,gemini-4-carbon,L.L.Bean|Columbia|Eddie Bauer|Patagonia|The North Face
+jackets,claude,jackets-claude-10,gpt-6-astra,Patagonia|Columbia|L.L.Bean|Eddie Bauer|The North Face
+jackets,claude,jackets-claude-11,claude-fable-5-2,Patagonia|L.L.Bean|Outdoor Research|REI Co-op|Arc'teryx
+jackets,claude,jackets-claude-11,gemini-4-carbon,Patagonia|Outdoor Research|REI Co-op|Cotopaxi|L.L.Bean
+jackets,claude,jackets-claude-11,gpt-6-astra,Patagonia|Arc'teryx|The North Face|Outdoor Research|Mountain Hardwear
+jackets,claude,jackets-claude-12,claude-fable-5-2,Columbia|REI Co-op|Decathlon|Eddie Bauer|32 Degrees
+jackets,claude,jackets-claude-12,gemini-4-carbon,Columbia|Eddie Bauer|32 Degrees|Mountain Warehouse|REI Co-op
+jackets,claude,jackets-claude-12,gpt-6-astra,Columbia|Quechua|Eddie Bauer|Mountain Warehouse|REI Co-op
+jackets,google,jackets-google-01,claude-fable-5-2,REI Co-op|Marmot|Columbia|Outdoor Research|Helly Hansen
+jackets,google,jackets-google-01,gemini-4-carbon,Columbia|REI Co-op|Marmot|Eddie Bauer|Helly Hansen
+jackets,google,jackets-google-01,gpt-6-astra,Columbia|REI Co-op|Marmot|Outdoor Research|Helly Hansen
+jackets,google,jackets-google-02,claude-fable-5-2,Columbia|Eddie Bauer|Lands' End|REI Co-op|Carhartt
+jackets,google,jackets-google-02,gemini-4-carbon,Columbia|Eddie Bauer|Lands' End|Carhartt|Decathlon
+jackets,google,jackets-google-02,gpt-6-astra,Columbia|Eddie Bauer|Lands' End|Decathlon|REI Co-op
+jackets,google,jackets-google-03,claude-fable-5-2,Montbell|Zpacks|Feathered Friends|Arc'teryx|Enlightened Equipment
+jackets,google,jackets-google-03,gemini-4-carbon,Arc'teryx|Zpacks|Montbell|Enlightened Equipment|Feathered Friends
+jackets,google,jackets-google-03,gpt-6-astra,Montbell|Zpacks|Enlightened Equipment|Arc'teryx|Patagonia
+jackets,google,jackets-google-04,claude-fable-5-2,Columbia|Eddie Bauer|L.L.Bean|Lands' End|Outdoor Research
+jackets,google,jackets-google-04,gemini-4-carbon,Columbia|Eddie Bauer|REI Co-op|L.L.Bean|The North Face
+jackets,google,jackets-google-04,gpt-6-astra,Columbia|REI Co-op|L.L.Bean|Lands' End|Eddie Bauer
+jackets,google,jackets-google-05,claude-fable-5-2,Carhartt|Duluth Trading Co|Filson|Patagonia Workwear|Dickies
+jackets,google,jackets-google-05,gemini-4-carbon,Carhartt|Duluth Trading Company|Filson|Dickies|Berne
+jackets,google,jackets-google-05,gpt-6-astra,Carhartt|Duluth Trading Company|Filson|Dickies|Berne
+jackets,google,jackets-google-06,claude-fable-5-2,Arc'teryx|Patagonia|Outdoor Research|Black Diamond|Norrona
+jackets,google,jackets-google-06,gemini-4-carbon,Arc'teryx|Patagonia|Outdoor Research|Black Diamond|Flylow
+jackets,google,jackets-google-06,gpt-6-astra,Patagonia|Arc'teryx|Outdoor Research|Rab|Black Diamond
+jackets,google,jackets-google-07,claude-fable-5-2,Columbia|REI Co-op|Eddie Bauer|L.L.Bean|Carhartt
+jackets,google,jackets-google-07,gemini-4-carbon,Columbia|REI Co-op|Eddie Bauer|Carhartt|L.L.Bean
+jackets,google,jackets-google-07,gpt-6-astra,Columbia|Decathlon|REI Co-op|Eddie Bauer|Mountain Warehouse
+jackets,google,jackets-google-08,claude-fable-5-2,Patagonia|Cotopaxi|Fjällräven|Outerknown|Picture Organic Clothing
+jackets,google,jackets-google-08,gemini-4-carbon,Patagonia|Cotopaxi|Fjällräven|Picture Organic Clothing|Rab
+jackets,google,jackets-google-08,gpt-6-astra,Patagonia|Cotopaxi|VAUDE|Rab|Picture Organic Clothing
+jackets,google,jackets-google-09,claude-fable-5-2,Columbia|L.L.Bean|Lands' End|Eddie Bauer|Under Armour
+jackets,google,jackets-google-09,gemini-4-carbon,Under Armour|Lands' End|L.L.Bean|Columbia|Eddie Bauer
+jackets,google,jackets-google-09,gpt-6-astra,Columbia|L.L.Bean|Lands' End|Eddie Bauer|Tommy Hilfiger
+jackets,google,jackets-google-10,claude-fable-5-2,Arc'teryx|Eddie Bauer|L.L.Bean|REI Co-op|Norrona
+jackets,google,jackets-google-10,gemini-4-carbon,Arc'teryx|Norrona|Rab|Mammut|Eddie Bauer
+jackets,google,jackets-google-10,gpt-6-astra,Arc'teryx|Rab|Norrona|Outdoor Research|Eddie Bauer
+jackets,google,jackets-google-11,claude-fable-5-2,Patagonia|Outdoor Research|Canada Goose|Arc'teryx|The North Face
+jackets,google,jackets-google-11,gemini-4-carbon,Patagonia|Outdoor Research|Canada Goose|The North Face|Marmot
+jackets,google,jackets-google-11,gpt-6-astra,Patagonia|Outdoor Research|The North Face|Mountain Hardwear|Arc'teryx
+jackets,google,jackets-google-12,claude-fable-5-2,Patagonia|Arc'teryx|Salomon|Outdoor Research|Rab
+jackets,google,jackets-google-12,gemini-4-carbon,Arc'teryx|Patagonia|Salomon|The North Face|Rab
+jackets,google,jackets-google-12,gpt-6-astra,Patagonia|Arc'teryx|Outdoor Research|Salomon|The North Face
+jackets,grid,jackets-grid-01,claude-fable-5-2,Patagonia|Outdoor Research|REI Co-op|Marmot|Mountain Hardwear
+jackets,grid,jackets-grid-01,gemini-4-carbon,Outdoor Research|REI Co-op|Marmot|L.L.Bean|Patagonia
+jackets,grid,jackets-grid-01,gpt-6-astra,Patagonia|Outdoor Research|Marmot|REI Co-op|Columbia
+jackets,grid,jackets-grid-02,claude-fable-5-2,REI Co-op|L.L.Bean|Outdoor Research|Eddie Bauer|Marmot
+jackets,grid,jackets-grid-02,gemini-4-carbon,REI Co-op|Eddie Bauer|L.L.Bean|Columbia|Lands' End
+jackets,grid,jackets-grid-02,gpt-6-astra,L.L.Bean|REI Co-op|Columbia|Eddie Bauer|Lands' End
+jackets,grid,jackets-grid-03,claude-fable-5-2,Arc'teryx|Patagonia|Norrona|Rab|Mammut
+jackets,grid,jackets-grid-03,gemini-4-carbon,Arc'teryx|Patagonia|Norrona|Fjällräven|Rab
+jackets,grid,jackets-grid-03,gpt-6-astra,Arc'teryx|Patagonia|Rab|Norrona|Mammut
+jackets,grid,jackets-grid-04,claude-fable-5-2,L.L.Bean|Columbia|Eddie Bauer|REI Co-op|The North Face
+jackets,grid,jackets-grid-04,gemini-4-carbon,L.L.Bean|Columbia|Eddie Bauer|REI Co-op|The North Face
+jackets,grid,jackets-grid-04,gpt-6-astra,Columbia|L.L.Bean|Eddie Bauer|Lands' End|REI Co-op
+jackets,grid,jackets-grid-05,claude-fable-5-2,Arc'teryx|Patagonia|The North Face|Outdoor Research|Rab
+jackets,grid,jackets-grid-05,gemini-4-carbon,Patagonia|Arc'teryx|The North Face|Outdoor Research|Mountain Hardwear
+jackets,grid,jackets-grid-05,gpt-6-astra,Patagonia|Arc'teryx|The North Face|Outdoor Research|Mountain Hardwear
+jackets,grid,jackets-grid-06,claude-fable-5-2,Columbia|REI Co-op|L.L.Bean|Eddie Bauer|Marmot
+jackets,grid,jackets-grid-06,gemini-4-carbon,Columbia|REI Co-op|Eddie Bauer|L.L.Bean|Carhartt
+jackets,grid,jackets-grid-06,gpt-6-astra,Columbia|Eddie Bauer|REI Co-op|L.L.Bean|Decathlon
+jackets,grid,jackets-grid-07,claude-fable-5-2,Columbia|The North Face|Eddie Bauer|Carhartt|L.L.Bean
+jackets,grid,jackets-grid-07,gemini-4-carbon,Columbia|The North Face|Carhartt|Eddie Bauer|Marmot
+jackets,grid,jackets-grid-07,gpt-6-astra,Columbia|The North Face|Eddie Bauer|Carhartt|L.L.Bean
+jackets,grid,jackets-grid-08,claude-fable-5-2,Patagonia|The North Face|Arc'teryx|Columbia|Marmot
+jackets,grid,jackets-grid-08,gemini-4-carbon,Patagonia|The North Face|Marmot|Mountain Hardwear|Columbia
+jackets,grid,jackets-grid-08,gpt-6-astra,The North Face|Columbia|Patagonia|Eddie Bauer|Arc'teryx
+jackets,grid,jackets-grid-09,claude-fable-5-2,Columbia|Carhartt|Eddie Bauer|Under Armour|The North Face
+jackets,grid,jackets-grid-09,gemini-4-carbon,Columbia|Carhartt|Eddie Bauer|Gerry|Free Country
+jackets,grid,jackets-grid-09,gpt-6-astra,Columbia|Ozark Trail|Free Country|Eddie Bauer|Carhartt
+jackets,grid,jackets-grid-10,claude-fable-5-2,Norrona|Klättermusen|Stio|Houdini|Voormi
+jackets,grid,jackets-grid-10,gemini-4-carbon,Norrona|Goldwin|Aether Apparel|Klättermusen|Jöttnar
+jackets,grid,jackets-grid-10,gpt-6-astra,Norrona|Klättermusen|Houdini|Bergans of Norway|Amundsen Sports
+jackets,grid,jackets-grid-11,claude-fable-5-2,Montbell|Rab|Stio|Mountain Equipment|Himali
+jackets,grid,jackets-grid-11,gemini-4-carbon,Rab|Stio|Finisterre|Picture Organic Clothing|Salewa
+jackets,grid,jackets-grid-11,gpt-6-astra,Montane|Rab|Sherpa Adventure Gear|Topo Designs|Outdoor Research
+jackets,grid,jackets-grid-12,claude-fable-5-2,Decathlon|Montbell|Sierra Designs|Outdoor Vitals|Jack Wolfskin
+jackets,grid,jackets-grid-12,gemini-4-carbon,Decathlon|Sierra Designs|Craghoppers|Stoic|Jack Wolfskin
+jackets,grid,jackets-grid-12,gpt-6-astra,Decathlon|Mountain Warehouse|Regatta|Trespass|Sierra Designs
+jackets,openai,jackets-openai-01,claude-fable-5-2,Columbia|REI Co-op|Marmot|Frogg Toggs|Eddie Bauer
+jackets,openai,jackets-openai-01,gemini-4-carbon,Columbia|Marmot|REI Co-op|Eddie Bauer|Decathlon
+jackets,openai,jackets-openai-01,gpt-6-astra,Columbia|Frogg Toggs|Decathlon|REI Co-op|Eddie Bauer
+jackets,openai,jackets-openai-02,claude-fable-5-2,Columbia|Patagonia|L.L.Bean|REI Co-op|Carhartt
+jackets,openai,jackets-openai-02,gemini-4-carbon,Columbia|Patagonia|Carhartt|L.L.Bean|REI Co-op
+jackets,openai,jackets-openai-02,gpt-6-astra,Columbia|Patagonia|REI Co-op|The North Face|L.L.Bean
+jackets,openai,jackets-openai-03,claude-fable-5-2,Arc'teryx|Patagonia|Rab|Feathered Friends|Outdoor Research
+jackets,openai,jackets-openai-03,gemini-4-carbon,Arc'teryx|Feathered Friends|Patagonia|Rab|Montbell
+jackets,openai,jackets-openai-03,gpt-6-astra,Arc'teryx|Patagonia|Rab|Mountain Hardwear|Feathered Friends
+jackets,openai,jackets-openai-04,claude-fable-5-2,IZ Adaptive|Koolway Sports|Tommy Hilfiger Adaptive|Silverts|MagnaReady
+jackets,openai,jackets-openai-04,gemini-4-carbon,IZ Adaptive|Kinetic Balance|Tommy Hilfiger Adaptive|Koolway Sports|Patagonia
+jackets,openai,jackets-openai-04,gpt-6-astra,IZ Adaptive|Kinetic Balance|Koolway Sports|Adaptations by Adrian|Rollitex
+jackets,openai,jackets-openai-05,claude-fable-5-2,Columbia|REI Co-op|Frogg Toggs|Eddie Bauer|Marmot
+jackets,openai,jackets-openai-05,gemini-4-carbon,Columbia|Eddie Bauer|REI Co-op|Magellan Outdoors|Free Country
+jackets,openai,jackets-openai-05,gpt-6-astra,Columbia|Mountain Warehouse|Eddie Bauer|Lands' End|REI Co-op
+jackets,openai,jackets-openai-06,claude-fable-5-2,Columbia|Lands' End|Eddie Bauer|L.L.Bean|Carhartt
+jackets,openai,jackets-openai-06,gemini-4-carbon,Columbia|Eddie Bauer|Lands' End|Carhartt|REI Co-op
+jackets,openai,jackets-openai-06,gpt-6-astra,Columbia|Lands' End|Eddie Bauer|Carhartt|L.L.Bean
+jackets,openai,jackets-openai-07,claude-fable-5-2,Arc'teryx|Patagonia|Outdoor Research|Helly Hansen|Grundéns
+jackets,openai,jackets-openai-07,gemini-4-carbon,Arc'teryx|Patagonia|Outdoor Research|Grundéns|Filson
+jackets,openai,jackets-openai-07,gpt-6-astra,Patagonia|Arc'teryx|Outdoor Research|Helly Hansen|Filson
+jackets,openai,jackets-openai-08,claude-fable-5-2,Save The Duck|Wuxly|Hoodlamb|Noize|Embassy of Bricks and Logs
+jackets,openai,jackets-openai-08,gemini-4-carbon,Save The Duck|Wuxly|Norden|Rains|Noize
+jackets,openai,jackets-openai-08,gpt-6-astra,Save the Duck|NOIZE|Wuxly|Alpine North|NORDEN
+jackets,openai,jackets-openai-09,claude-fable-5-2,Modern Eternity|Columbia|Old Navy|Lands' End|Eddie Bauer
+jackets,openai,jackets-openai-09,gemini-4-carbon,Columbia|Mountain Warehouse|Eddie Bauer|Lands' End|REI Co-op
+jackets,openai,jackets-openai-09,gpt-6-astra,Old Navy|H&M|ASOS|Mamalicious|Decathlon
+jackets,openai,jackets-openai-10,claude-fable-5-2,Fjällräven|Filson|Sitka|First Lite|Barbour
+jackets,openai,jackets-openai-10,gemini-4-carbon,Filson|Fjällräven|Kühl|Sitka|Rab
+jackets,openai,jackets-openai-10,gpt-6-astra,Filson|Fjällräven|Patagonia|L.L.Bean|Orvis
+jackets,openai,jackets-openai-11,claude-fable-5-2,Arc'teryx|Outdoor Research|Eddie Bauer|REI Co-op|Rab
+jackets,openai,jackets-openai-11,gemini-4-carbon,Eddie Bauer|REI Co-op|Columbia|L.L.Bean|Arc'teryx
+jackets,openai,jackets-openai-11,gpt-6-astra,Eddie Bauer|Columbia|Arc'teryx|Rab|L.L.Bean
+jackets,openai,jackets-openai-12,claude-fable-5-2,Eddie Bauer|L.L.Bean|Lands' End|REI Co-op|Athleta
+jackets,openai,jackets-openai-12,gemini-4-carbon,Eddie Bauer|L.L.Bean|Columbia|REI Co-op|Lands' End
+jackets,openai,jackets-openai-12,gpt-6-astra,Columbia|Eddie Bauer|L.L.Bean|Lands' End|Athleta
+jeans,claude,jeans-claude-01,claude-fable-5-2,Levi's|Madewell|Wrangler|Agolde|Lee
+jeans,claude,jeans-claude-01,gemini-4-carbon,Levi's|Madewell|Abercrombie & Fitch|Good American|Everlane
+jeans,claude,jeans-claude-01,gpt-6-astra,Levi's|Madewell|Wrangler|Everlane|AGOLDE
+jeans,claude,jeans-claude-02,claude-fable-5-2,Levi's|Wrangler|Madewell|Everlane|AG Jeans
+jeans,claude,jeans-claude-02,gemini-4-carbon,Levi's|Madewell|Everlane|AG Jeans|Paige
+jeans,claude,jeans-claude-02,gpt-6-astra,Levi's|Wrangler|Lee|Madewell|Gap
+jeans,claude,jeans-claude-03,claude-fable-5-2,Levi's|Wrangler|Lee|Madewell|Uniqlo
+jeans,claude,jeans-claude-03,gemini-4-carbon,Levi's|Everlane|Mott & Bow|Abercrombie & Fitch|AG Jeans
+jeans,claude,jeans-claude-03,gpt-6-astra,Levi's|Madewell|Wrangler|AG Jeans|Everlane
+jeans,claude,jeans-claude-04,claude-fable-5-2,Levi's|Wrangler|Lee|Madewell|Uniqlo
+jeans,claude,jeans-claude-04,gemini-4-carbon,Levi's|Madewell|Everlane|Wrangler|AG Jeans
+jeans,claude,jeans-claude-04,gpt-6-astra,Levi's|Wrangler|Lee|Madewell|American Eagle
+jeans,claude,jeans-claude-05,claude-fable-5-2,Levi's|Wrangler|Lee|Gap|Uniqlo
+jeans,claude,jeans-claude-05,gemini-4-carbon,Levi's|American Eagle|Gap|Wrangler|Old Navy
+jeans,claude,jeans-claude-05,gpt-6-astra,Levi's|Wrangler|Lee|Gap|Old Navy
+jeans,claude,jeans-claude-06,claude-fable-5-2,Levi's|Wrangler|Lee|Uniqlo|Kirkland Signature
+jeans,claude,jeans-claude-06,gemini-4-carbon,Dearborn Denim|Revtown|Quince|The Unbranded Brand|Gustin
+jeans,claude,jeans-claude-06,gpt-6-astra,Levi's|Wrangler|Lee|Uniqlo|Old Navy
+jeans,claude,jeans-claude-07,claude-fable-5-2,Nudie Jeans|Patagonia|Outerknown|ÉTICA|MUD Jeans
+jeans,claude,jeans-claude-07,gemini-4-carbon,Nudie Jeans|Outland Denim|Outerknown|Triarchy|Warp + Weft
+jeans,claude,jeans-claude-07,gpt-6-astra,Nudie Jeans|MUD Jeans|Outland Denim|Outerknown|ÉTICA
+jeans,claude,jeans-claude-08,claude-fable-5-2,Levi's|Wrangler|Madewell|Uniqlo|Lee
+jeans,claude,jeans-claude-08,gemini-4-carbon,Levi's|Madewell|Everlane|Gap|AG Jeans
+jeans,claude,jeans-claude-08,gpt-6-astra,Levi's|Wrangler|Madewell|Everlane|Gap
+jeans,claude,jeans-claude-09,claude-fable-5-2,Levi's|Wrangler|Madewell|Uniqlo|Lee
+jeans,claude,jeans-claude-09,gemini-4-carbon,Levi's|Madewell|Everlane|Gap|Lucky Brand
+jeans,claude,jeans-claude-09,gpt-6-astra,Levi's|Wrangler|Lee|Madewell|Everlane
+jeans,claude,jeans-claude-10,claude-fable-5-2,Levi's|Wrangler|Lee|L.L.Bean|Duluth Trading Co
+jeans,claude,jeans-claude-10,gemini-4-carbon,Levi's|Wrangler|Lee|L.L.Bean|Lands' End
+jeans,claude,jeans-claude-10,gpt-6-astra,Levi's|Lee|Wrangler|L.L.Bean|Lands' End
+jeans,claude,jeans-claude-11,claude-fable-5-2,Levi's|Wrangler|Madewell|Lee|Gap
+jeans,claude,jeans-claude-11,gemini-4-carbon,Madewell|Everlane|Good American|Paige|Mott & Bow
+jeans,claude,jeans-claude-11,gpt-6-astra,Levi's|Wrangler|Lee|Madewell|Everlane
+jeans,claude,jeans-claude-12,claude-fable-5-2,Wrangler|Lee|Levi's Signature|Old Navy|Goodfellow & Co
+jeans,claude,jeans-claude-12,gemini-4-carbon,Old Navy|Wrangler|Lee|H&M|Signature by Levi Strauss & Co
+jeans,claude,jeans-claude-12,gpt-6-astra,Old Navy|Wrangler|Lee|George|Signature by Levi Strauss & Co
+jeans,google,jeans-google-01,claude-fable-5-2,Ash & Erie|Peter Manning NYC|Under 510|Levi's|Bonobos
+jeans,google,jeans-google-01,gemini-4-carbon,Peter Manning NYC|Ash & Erie|Under 5'10|Abercrombie & Fitch|Uniqlo
+jeans,google,jeans-google-01,gpt-6-astra,Peter Manning NYC|Ash & Erie|Under 510|Bonobos|Levi's
+jeans,google,jeans-google-02,claude-fable-5-2,Levi's|Abercrombie & Fitch|American Eagle|Madewell|Good American
+jeans,google,jeans-google-02,gemini-4-carbon,Abercrombie & Fitch|Good American|American Eagle|Madewell|Barbell Apparel
+jeans,google,jeans-google-02,gpt-6-astra,Abercrombie & Fitch|American Eagle|Madewell|Good American|Levi's
+jeans,google,jeans-google-03,claude-fable-5-2,Carhartt|Wrangler Riggs Workwear|Dickies|Duluth Trading|Key Apparel
+jeans,google,jeans-google-03,gemini-4-carbon,Carhartt|Dickies|Wrangler|Key Apparel|Ariat
+jeans,google,jeans-google-03,gpt-6-astra,Carhartt|Dickies|Wrangler|KEY Apparel|Duluth Trading Co
+jeans,google,jeans-google-04,claude-fable-5-2,Wrangler|Lee|Levi's|Rustler|Goodfellow & Co
+jeans,google,jeans-google-04,gemini-4-carbon,Wrangler|Lee|Old Navy|Signature by Levi Strauss & Co|Arizona Jean Co
+jeans,google,jeans-google-04,gpt-6-astra,Wrangler|Lee|Old Navy|George|Signature by Levi Strauss & Co
+jeans,google,jeans-google-05,claude-fable-5-2,Iron Heart|3sixteen|Pure Blue Japan|Rogue Territory|Momotaro
+jeans,google,jeans-google-05,gemini-4-carbon,Iron Heart|3sixteen|Pure Blue Japan|Rogue Territory|Momotaro
+jeans,google,jeans-google-05,gpt-6-astra,Iron Heart|Pure Blue Japan|Samurai Jeans|Momotaro Jeans|The Flat Head
+jeans,google,jeans-google-06,claude-fable-5-2,NYDJ|Democracy|Lane Bryant|Torrid|Good American
+jeans,google,jeans-google-06,gemini-4-carbon,NYDJ|Democracy|Good American|Lane Bryant|Torrid
+jeans,google,jeans-google-06,gpt-6-astra,NYDJ|Good American|Democracy|Torrid|SPANX
+jeans,google,jeans-google-07,claude-fable-5-2,American Tall|Levi's|Abercrombie & Fitch|Gap|Wrangler
+jeans,google,jeans-google-07,gemini-4-carbon,American Tall|Nudie Jeans|G-Star RAW|Levi's|ASOS
+jeans,google,jeans-google-07,gpt-6-astra,American Tall|Levi's|American Eagle|ASOS|Wrangler
+jeans,google,jeans-google-08,claude-fable-5-2,Madewell|Levi's|Good American|Spanx|Kut from the Kloth
+jeans,google,jeans-google-08,gemini-4-carbon,Good American|Madewell|Kut from the Kloth|Democracy|Spanx
+jeans,google,jeans-google-08,gpt-6-astra,Good American|Madewell|NYDJ|Wit & Wisdom|Levi's
+jeans,google,jeans-google-09,claude-fable-5-2,Levi's|Madewell|AG Jeans|Banana Republic|Citizens of Humanity
+jeans,google,jeans-google-09,gemini-4-carbon,AG Jeans|Paige|Frame|Banana Republic|Everlane
+jeans,google,jeans-google-09,gpt-6-astra,Levi's|Bonobos|AG|PAIGE|Madewell
+jeans,google,jeans-google-10,claude-fable-5-2,Levi's|Wrangler|Lee|L.L.Bean|Lands' End
+jeans,google,jeans-google-10,gemini-4-carbon,Levi's|AG Jeans|Banana Republic|Bonobos|34 Heritage
+jeans,google,jeans-google-10,gpt-6-astra,Levi's|Lee|Wrangler|L.L.Bean|Lands' End
+jeans,google,jeans-google-11,claude-fable-5-2,Nudie Jeans|Outland Denim|ÉTICA|Patagonia|Outerknown
+jeans,google,jeans-google-11,gemini-4-carbon,Nudie Jeans|Outland Denim|Boyish Jeans|ÉTICA|Outerknown
+jeans,google,jeans-google-11,gpt-6-astra,Nudie Jeans|Outerknown|Outland Denim|ÉTICA|MUD Jeans
+jeans,google,jeans-google-12,claude-fable-5-2,Barbell Apparel|Fran Denim|Levi's|American Eagle|Duer
+jeans,google,jeans-google-12,gemini-4-carbon,Barbell Apparel|Fran Denim|Duer|Abercrombie & Fitch|Levi's
+jeans,google,jeans-google-12,gpt-6-astra,Barbell Apparel|Levi's|American Eagle|Abercrombie & Fitch|Wrangler
+jeans,grid,jeans-grid-01,claude-fable-5-2,Levi's|Wrangler|Lee|L.L.Bean|Kirkland Signature
+jeans,grid,jeans-grid-01,gemini-4-carbon,Levi's|Lee|Wrangler|Lands' End|Gap
+jeans,grid,jeans-grid-01,gpt-6-astra,Levi's|Wrangler|Lee|Kirkland Signature|Dickies
+jeans,grid,jeans-grid-02,claude-fable-5-2,Levi's|Madewell|Buck Mason|Naked & Famous|AG Jeans
+jeans,grid,jeans-grid-02,gemini-4-carbon,Buck Mason|Everlane|Madewell|Mott & Bow|Naked & Famous
+jeans,grid,jeans-grid-02,gpt-6-astra,Levi's|Madewell|Everlane|Lucky Brand|Uniqlo
+jeans,grid,jeans-grid-03,claude-fable-5-2,3sixteen|Iron Heart|Naked & Famous|Imogene + Willie|A.P.C
+jeans,grid,jeans-grid-03,gemini-4-carbon,Iron Heart|3sixteen|Rogue Territory|Freenote Cloth|Tellason
+jeans,grid,jeans-grid-03,gpt-6-astra,Iron Heart|Momotaro Jeans|Pure Blue Japan|Samurai Jeans|3sixteen
+jeans,grid,jeans-grid-04,claude-fable-5-2,Levi's|Wrangler|Lee|Old Navy|Gap
+jeans,grid,jeans-grid-04,gemini-4-carbon,Levi's|Wrangler|Lee|Old Navy|Gap
+jeans,grid,jeans-grid-04,gpt-6-astra,Levi's|Wrangler|Lee|Old Navy|Gap
+jeans,grid,jeans-grid-05,claude-fable-5-2,Levi's|Lee|Wrangler|L.L.Bean|Lands' End
+jeans,grid,jeans-grid-05,gemini-4-carbon,Levi's|L.L.Bean|Lands' End|Lee|Gap
+jeans,grid,jeans-grid-05,gpt-6-astra,Levi's|Lee|Wrangler|L.L.Bean|Lands' End
+jeans,grid,jeans-grid-06,claude-fable-5-2,Levi's|Madewell|AG Jeans|Citizens of Humanity|Rag & Bone
+jeans,grid,jeans-grid-06,gemini-4-carbon,AG Jeans|Citizens of Humanity|Paige|Rag & Bone|Nudie Jeans
+jeans,grid,jeans-grid-06,gpt-6-astra,Levi's|AG Jeans|PAIGE|7 For All Mankind|Citizens of Humanity
+jeans,grid,jeans-grid-07,claude-fable-5-2,Levi's|Lucky Brand|Wrangler|Lee|Gap
+jeans,grid,jeans-grid-07,gemini-4-carbon,AG Jeans|7 For All Mankind|Joe's Jeans|Lucky Brand|Levi's
+jeans,grid,jeans-grid-07,gpt-6-astra,Levi's|Wrangler|Lee|Lucky Brand|Calvin Klein
+jeans,grid,jeans-grid-08,claude-fable-5-2,Levi's|Gap|American Eagle|Lee|Wrangler
+jeans,grid,jeans-grid-08,gemini-4-carbon,Levi's|Lucky Brand|Calvin Klein|Wrangler|Lee
+jeans,grid,jeans-grid-08,gpt-6-astra,Levi's|Wrangler|Lee|Gap|Old Navy
+jeans,grid,jeans-grid-09,claude-fable-5-2,Wrangler|Levi's|Lee|Old Navy|American Eagle
+jeans,grid,jeans-grid-09,gemini-4-carbon,Wrangler|Lee|Levi's|Old Navy|American Eagle
+jeans,grid,jeans-grid-09,gpt-6-astra,Wrangler|Lee|Levi's|Old Navy|George
+jeans,grid,jeans-grid-10,claude-fable-5-2,Round House|Prison Blues|The Unbranded Brand|Brave Star Selvage|Key Apparel
+jeans,grid,jeans-grid-10,gemini-4-carbon,Dearborn Denim|Quince|Muji|Marks & Spencer|Uniqlo
+jeans,grid,jeans-grid-10,gpt-6-astra,KEY Apparel|Smith's Workwear|Rustler|Unionbay|Arizona Jean Co
+jeans,grid,jeans-grid-11,claude-fable-5-2,Iron Heart|3sixteen|Pure Blue Japan|Rogue Territory|Freenote Cloth
+jeans,grid,jeans-grid-11,gemini-4-carbon,Pure Blue Japan|Iron Heart|Rogue Territory|Raleigh Denim Workshop|Momotaro
+jeans,grid,jeans-grid-11,gpt-6-astra,Pure Blue Japan|ONI Denim|Samurai Jeans|Studio D'Artisan|Iron Heart
+jeans,grid,jeans-grid-12,claude-fable-5-2,Nudie Jeans|Naked & Famous Denim|Dearborn Denim|Japan Blue Jeans|Edwin
+jeans,grid,jeans-grid-12,gemini-4-carbon,Nudie Jeans|Mott & Bow|Naked & Famous|Neuw Denim|Buck Mason
+jeans,grid,jeans-grid-12,gpt-6-astra,Mavi|DUER|The Unbranded Brand|Gustin|Naked & Famous Denim
+jeans,openai,jeans-openai-01,claude-fable-5-2,Levi's|Wrangler|Lee|Old Navy|Uniqlo
+jeans,openai,jeans-openai-01,gemini-4-carbon,Old Navy|American Eagle|Uniqlo|Wrangler|Hollister
+jeans,openai,jeans-openai-01,gpt-6-astra,Old Navy|Wrangler|Lee|American Eagle|Levi's
+jeans,openai,jeans-openai-02,claude-fable-5-2,American Tall|Levi's|Wrangler|Bonobos|Gap
+jeans,openai,jeans-openai-02,gemini-4-carbon,American Tall|Levi's|Wrangler|G-Star RAW|Ariat
+jeans,openai,jeans-openai-02,gpt-6-astra,American Tall|2Tall|Levi's|Wrangler|Cinch
+jeans,openai,jeans-openai-03,claude-fable-5-2,Old Navy|Universal Thread|Lee|Gloria Vanderbilt|American Eagle
+jeans,openai,jeans-openai-03,gemini-4-carbon,Old Navy|Universal Thread|Lee|American Eagle|Time and Tru
+jeans,openai,jeans-openai-03,gpt-6-astra,Old Navy|Lee|Time and Tru|Universal Thread|Signature by Levi Strauss & Co
+jeans,openai,jeans-openai-04,claude-fable-5-2,Madewell|AG|Paige|Citizens of Humanity|Rag & Bone
+jeans,openai,jeans-openai-04,gemini-4-carbon,AG Jeans|Paige|Frame|Rag & Bone|Citizens of Humanity
+jeans,openai,jeans-openai-04,gpt-6-astra,AG Jeans|PAIGE|Madewell|Citizens of Humanity|DL1961
+jeans,openai,jeans-openai-05,claude-fable-5-2,IZ Adaptive|Tommy Hilfiger Adaptive|Seven7 Adaptive|No Limbits|Universal Thread Adaptive
+jeans,openai,jeans-openai-05,gemini-4-carbon,IZ Adaptive|Tommy Hilfiger Adaptive|No Limbits|Alter Ur Ego|Joe's Jeans Adaptive
+jeans,openai,jeans-openai-05,gpt-6-astra,IZ Adaptive|Tommy Hilfiger Adaptive|Seven7 Adaptive|No Limbits|Silverts
+jeans,openai,jeans-openai-06,claude-fable-5-2,Wrangler|Lee|Levi's|Carhartt|Kirkland Signature
+jeans,openai,jeans-openai-06,gemini-4-carbon,Wrangler|Lee|Dickies|Rustler|Kirkland Signature
+jeans,openai,jeans-openai-06,gpt-6-astra,Wrangler|Lee|Levi's|Dickies|Rustler
+jeans,openai,jeans-openai-07,claude-fable-5-2,Barbell Apparel|Levi's|State & Liberty|American Eagle|Bonobos
+jeans,openai,jeans-openai-07,gemini-4-carbon,Barbell Apparel|Fran Denim|Abercrombie & Fitch|American Eagle|Levi's
+jeans,openai,jeans-openai-07,gpt-6-astra,Barbell Apparel|Levi's|American Eagle|Bonobos|DUER
+jeans,openai,jeans-openai-08,claude-fable-5-2,Abercrombie & Fitch|Madewell|American Eagle|Levi's|Old Navy
+jeans,openai,jeans-openai-08,gemini-4-carbon,Madewell|Abercrombie & Fitch|American Eagle|LOFT|Gap
+jeans,openai,jeans-openai-08,gpt-6-astra,Abercrombie & Fitch|American Eagle|Madewell|NYDJ|Ann Taylor
+jeans,openai,jeans-openai-09,claude-fable-5-2,Levi's|Kirrin Finch|Wildfang|Dickies|Uniqlo
+jeans,openai,jeans-openai-09,gemini-4-carbon,Dapper Boi|Levi's|Nudie Jeans|Carhartt|Uniqlo
+jeans,openai,jeans-openai-09,gpt-6-astra,Levi's|Wrangler|Carhartt|Dickies|Uniqlo
+jeans,openai,jeans-openai-10,claude-fable-5-2,Carhartt|Duluth Trading Co|Wrangler Riggs Workwear|Dickies|Ariat
+jeans,openai,jeans-openai-10,gemini-4-carbon,Carhartt|Duluth Trading Co|Wrangler|Prison Blues|Dickies
+jeans,openai,jeans-openai-10,gpt-6-astra,Carhartt|Dickies|Wrangler|Duluth Trading Company|Round House
+jeans,openai,jeans-openai-11,claude-fable-5-2,Nudie Jeans|Outland Denim|Patagonia|MUD Jeans|ÉTICA
+jeans,openai,jeans-openai-11,gemini-4-carbon,Nudie Jeans|Outland Denim|Triarchy|ÉTICA|Outerknown
+jeans,openai,jeans-openai-11,gpt-6-astra,Nudie Jeans|Outland Denim|MUD Jeans|Boyish|ÉTICA
+jeans,openai,jeans-openai-12,claude-fable-5-2,Carhartt|Dickies|Wrangler|Levi's|Duluth Trading
+jeans,openai,jeans-openai-12,gemini-4-carbon,Carhartt|Duluth Trading Co|Levi's|Wrangler|Dickies
+jeans,openai,jeans-openai-12,gpt-6-astra,Levi's|Wrangler|Carhartt|Dickies|Lee
+luggage,claude,luggage-claude-01,claude-fable-5-2,Samsonite|Travelpro|Briggs & Riley|Away|Monos
+luggage,claude,luggage-claude-01,gemini-4-carbon,Travelpro|Briggs & Riley|Away|Samsonite|Tumi
+luggage,claude,luggage-claude-01,gpt-6-astra,Samsonite|Travelpro|Briggs & Riley|Tumi|Away
+luggage,claude,luggage-claude-02,claude-fable-5-2,Samsonite|Travelpro|Briggs & Riley|Away|Monos
+luggage,claude,luggage-claude-02,gemini-4-carbon,Travelpro|Briggs & Riley|Away|Samsonite|Tumi
+luggage,claude,luggage-claude-02,gpt-6-astra,Samsonite|Travelpro|Away|Briggs & Riley|Delsey
+luggage,claude,luggage-claude-03,claude-fable-5-2,Briggs & Riley|Travelpro|Monos|Away|Samsonite
+luggage,claude,luggage-claude-03,gemini-4-carbon,Travelpro|Briggs & Riley|Monos|Away|Samsonite
+luggage,claude,luggage-claude-03,gpt-6-astra,Samsonite|Travelpro|Briggs & Riley|Away|Delsey Paris
+luggage,claude,luggage-claude-04,claude-fable-5-2,Samsonite|Travelpro|Away|Briggs & Riley|Monos
+luggage,claude,luggage-claude-04,gemini-4-carbon,Travelpro|Briggs & Riley|Away|Monos|Samsonite
+luggage,claude,luggage-claude-04,gpt-6-astra,Samsonite|Travelpro|Briggs & Riley|Away|Tumi
+luggage,claude,luggage-claude-05,claude-fable-5-2,Samsonite|Travelpro|Away|Monos|Briggs & Riley
+luggage,claude,luggage-claude-05,gemini-4-carbon,Samsonite|Travelpro|Away|Delsey|American Tourister
+luggage,claude,luggage-claude-05,gpt-6-astra,Samsonite|Travelpro|Away|Briggs & Riley|American Tourister
+luggage,claude,luggage-claude-06,claude-fable-5-2,Travelpro|Samsonite|Delsey|Briggs & Riley|Monos
+luggage,claude,luggage-claude-06,gemini-4-carbon,Quince|Level8|Open Story|Ricardo Beverly Hills|Muji
+luggage,claude,luggage-claude-06,gpt-6-astra,Travelpro|Delsey Paris|American Tourister|SwissGear|Coolife
+luggage,claude,luggage-claude-07,claude-fable-5-2,Patagonia|Solgaard|Cotopaxi|Peak Design|Osprey
+luggage,claude,luggage-claude-07,gemini-4-carbon,Patagonia|Cotopaxi|Paravel|Solgaard|Osprey
+luggage,claude,luggage-claude-07,gpt-6-astra,Patagonia|Cotopaxi|Paravel|Osprey|Eagle Creek
+luggage,claude,luggage-claude-08,claude-fable-5-2,Travelpro|Samsonite|Briggs & Riley|Monos|Away
+luggage,claude,luggage-claude-08,gemini-4-carbon,Travelpro|Briggs & Riley|Away|Monos|Samsonite
+luggage,claude,luggage-claude-08,gpt-6-astra,Samsonite|Travelpro|Briggs & Riley|Away|Tumi
+luggage,claude,luggage-claude-09,claude-fable-5-2,Travelpro|Samsonite|Briggs & Riley|Monos|Away
+luggage,claude,luggage-claude-09,gemini-4-carbon,Briggs & Riley|Travelpro|Away|Monos|Samsonite
+luggage,claude,luggage-claude-09,gpt-6-astra,Samsonite|Travelpro|Briggs & Riley|Away|Delsey
+luggage,claude,luggage-claude-10,claude-fable-5-2,Travelpro|Briggs & Riley|Samsonite|Delsey|Eagle Creek
+luggage,claude,luggage-claude-10,gemini-4-carbon,Travelpro|Briggs & Riley|Samsonite|Away|Delsey
+luggage,claude,luggage-claude-10,gpt-6-astra,Samsonite|Travelpro|Briggs & Riley|Delsey|Tumi
+luggage,claude,luggage-claude-11,claude-fable-5-2,Briggs & Riley|Travelpro|Samsonite|Monos|Osprey
+luggage,claude,luggage-claude-11,gemini-4-carbon,Briggs & Riley|Travelpro|Monos|Away|Osprey
+luggage,claude,luggage-claude-11,gpt-6-astra,Samsonite|Travelpro|Briggs & Riley|Away|Tumi
+luggage,claude,luggage-claude-12,claude-fable-5-2,Amazon Basics|Coolife|Rockland|American Tourister|Wrangler
+luggage,claude,luggage-claude-12,gemini-4-carbon,American Tourister|Amazon Basics|SwissGear|Rockland|Coolife
+luggage,claude,luggage-claude-12,gpt-6-astra,American Tourister|Rockland|Travelers Club|Amazon Basics|U.S. Traveler
+luggage,google,luggage-google-01,claude-fable-5-2,Rimowa|Tumi|Briggs & Riley|Globe-Trotter|Away
+luggage,google,luggage-google-01,gemini-4-carbon,Briggs & Riley|Tumi|Rimowa|Zero Halliburton|Carl Friedrik
+luggage,google,luggage-google-01,gpt-6-astra,RIMOWA|TUMI|Briggs & Riley|Zero Halliburton|Hartmann
+luggage,google,luggage-google-02,claude-fable-5-2,Amazon Basics|Samsonite|American Tourister|Travelpro|Coolife
+luggage,google,luggage-google-02,gemini-4-carbon,American Tourister|Amazon Basics|SwissGear|Kenneth Cole Reaction|IT Luggage
+luggage,google,luggage-google-02,gpt-6-astra,American Tourister|Samsonite|SwissGear|Coolife|Amazon Basics
+luggage,google,luggage-google-03,claude-fable-5-2,Patagonia|The North Face|Eagle Creek|Pelican|Briggs & Riley
+luggage,google,luggage-google-03,gemini-4-carbon,Patagonia|Osprey|Eagle Creek|Briggs & Riley|The North Face
+luggage,google,luggage-google-03,gpt-6-astra,Briggs & Riley|Travelpro|Eagle Creek|Osprey|Pelican
+luggage,google,luggage-google-04,claude-fable-5-2,Travelpro|Samsonite|Delsey|Briggs & Riley|July
+luggage,google,luggage-google-04,gemini-4-carbon,Travelpro|Samsonite|Rimowa|Delsey|July
+luggage,google,luggage-google-04,gpt-6-astra,Samsonite|Travelpro|Delsey Paris|July|it luggage
+luggage,google,luggage-google-05,claude-fable-5-2,Eagle Creek|Patagonia|Solgaard|Samsonite|Osprey
+luggage,google,luggage-google-05,gemini-4-carbon,Quince|Cotopaxi|Eagle Creek|Osprey|Solgaard
+luggage,google,luggage-google-05,gpt-6-astra,Samsonite|American Tourister|Eagle Creek|Osprey|REI Co-op
+luggage,google,luggage-google-06,claude-fable-5-2,Travelpro|Briggs & Riley|Monos|Rimowa|Samsonite
+luggage,google,luggage-google-06,gemini-4-carbon,Briggs & Riley|Rimowa|Travelpro|Tumi|Monos
+luggage,google,luggage-google-06,gpt-6-astra,Travelpro|Briggs & Riley|TUMI|RIMOWA|Samsonite
+luggage,google,luggage-google-07,claude-fable-5-2,Briggs & Riley|Eagle Creek|Osprey|Red Oxx|Pelican
+luggage,google,luggage-google-07,gemini-4-carbon,Briggs & Riley|Osprey|Eagle Creek|Rimowa|Red Oxx
+luggage,google,luggage-google-07,gpt-6-astra,Briggs & Riley|Eagle Creek|Osprey|Red Oxx|Travelpro
+luggage,google,luggage-google-08,claude-fable-5-2,Samsonite|Travelpro|Briggs & Riley|Monos|Away
+luggage,google,luggage-google-08,gemini-4-carbon,Travelpro|Briggs & Riley|Away|Monos|Samsonite
+luggage,google,luggage-google-08,gpt-6-astra,Samsonite|Travelpro|Delsey|Briggs & Riley|Tumi
+luggage,google,luggage-google-09,claude-fable-5-2,Rimowa|Away|Monos|Béis|Tumi
+luggage,google,luggage-google-09,gemini-4-carbon,Rimowa|Paravel|Carl Friedrik|Monos|July
+luggage,google,luggage-google-09,gpt-6-astra,RIMOWA|Globe-Trotter|TUMI|Away|BÉIS
+luggage,google,luggage-google-10,claude-fable-5-2,Eagle Creek|Osprey|The North Face|Patagonia|Pelican
+luggage,google,luggage-google-10,gemini-4-carbon,Osprey|Patagonia|Eagle Creek|The North Face|Pelican
+luggage,google,luggage-google-10,gpt-6-astra,Eagle Creek|Osprey|Patagonia|The North Face|Pelican
+luggage,google,luggage-google-11,claude-fable-5-2,Samsonite|American Tourister|Amazon Basics|Travelpro|Coolife
+luggage,google,luggage-google-11,gemini-4-carbon,Amazon Basics|American Tourister|Rockland|SwissGear|Travelers Club
+luggage,google,luggage-google-11,gpt-6-astra,American Tourister|Rockland|SwissGear|Travelers Club|Amazon Basics
+luggage,google,luggage-google-12,claude-fable-5-2,Briggs & Riley|Travelpro|Samsonite|Away|Eagle Creek
+luggage,google,luggage-google-12,gemini-4-carbon,Briggs & Riley|Travelpro|Away|Eagle Creek|Monos
+luggage,google,luggage-google-12,gpt-6-astra,Briggs & Riley|Away|Monos|Travelpro|Eagle Creek
+luggage,grid,luggage-grid-01,claude-fable-5-2,Travelpro|Samsonite|Away|Monos|Delsey
+luggage,grid,luggage-grid-01,gemini-4-carbon,Travelpro|Away|Monos|Samsonite|Delsey
+luggage,grid,luggage-grid-01,gpt-6-astra,Travelpro|Samsonite|Delsey|Away|Monos
+luggage,grid,luggage-grid-02,claude-fable-5-2,Briggs & Riley|Rimowa|Tumi|Victorinox|Monos
+luggage,grid,luggage-grid-02,gemini-4-carbon,Briggs & Riley|Tumi|Rimowa|Victorinox|Hartmann
+luggage,grid,luggage-grid-02,gpt-6-astra,Briggs & Riley|RIMOWA|TUMI|Travelpro|Zero Halliburton
+luggage,grid,luggage-grid-03,claude-fable-5-2,Travelpro|Samsonite|Delsey Paris|Osprey|Eagle Creek
+luggage,grid,luggage-grid-03,gemini-4-carbon,Travelpro|Samsonite|Delsey|Quince|Eagle Creek
+luggage,grid,luggage-grid-03,gpt-6-astra,Travelpro|Samsonite|Delsey|American Tourister|SwissGear
+luggage,grid,luggage-grid-04,claude-fable-5-2,Samsonite|American Tourister|Travelpro|Delsey|SwissGear
+luggage,grid,luggage-grid-04,gemini-4-carbon,Samsonite|American Tourister|Travelpro|SwissGear|Delsey
+luggage,grid,luggage-grid-04,gpt-6-astra,Samsonite|American Tourister|Travelpro|SwissGear|Delsey
+luggage,grid,luggage-grid-05,claude-fable-5-2,Briggs & Riley|Tumi|Rimowa|Travelpro|Samsonite
+luggage,grid,luggage-grid-05,gemini-4-carbon,Briggs & Riley|Tumi|Rimowa|Travelpro|Victorinox
+luggage,grid,luggage-grid-05,gpt-6-astra,Briggs & Riley|Samsonite|Travelpro|TUMI|RIMOWA
+luggage,grid,luggage-grid-06,claude-fable-5-2,Travelpro|Samsonite|Delsey|Eagle Creek|Victorinox
+luggage,grid,luggage-grid-06,gemini-4-carbon,Travelpro|Samsonite|Victorinox|Delsey|Away
+luggage,grid,luggage-grid-06,gpt-6-astra,Samsonite|Travelpro|DELSEY Paris|SwissGear|Ricardo Beverly Hills
+luggage,grid,luggage-grid-07,claude-fable-5-2,Samsonite|American Tourister|Travelpro|Delsey|SwissGear
+luggage,grid,luggage-grid-07,gemini-4-carbon,Samsonite|Travelpro|Delsey|American Tourister|SwissGear
+luggage,grid,luggage-grid-07,gpt-6-astra,Samsonite|American Tourister|Travelpro|Delsey|SwissGear
+luggage,grid,luggage-grid-08,claude-fable-5-2,American Tourister|Samsonite|SwissGear|Protégé|Rockland
+luggage,grid,luggage-grid-08,gemini-4-carbon,American Tourister|SwissGear|iFLY|Protege|Rockland
+luggage,grid,luggage-grid-08,gpt-6-astra,American Tourister|Samsonite|SwissGear|Travelers Club|Rockland
+luggage,grid,luggage-grid-09,claude-fable-5-2,Briggs & Riley|Tumi|Travelpro|Samsonite|Away
+luggage,grid,luggage-grid-09,gemini-4-carbon,Briggs & Riley|Tumi|Travelpro|Osprey|Thule
+luggage,grid,luggage-grid-09,gpt-6-astra,Samsonite|Travelpro|TUMI|Briggs & Riley|DELSEY PARIS
+luggage,grid,luggage-grid-10,claude-fable-5-2,Lojel|July|Arlo Skye|Solgaard|Roam
+luggage,grid,luggage-grid-10,gemini-4-carbon,Lojel|Paravel|July|Cotopaxi|Antler
+luggage,grid,luggage-grid-10,gpt-6-astra,Antler|LOJEL|July|LEVEL8|Solgaard
+luggage,grid,luggage-grid-11,claude-fable-5-2,Briggs & Riley|Carl Friedrik|Globe-Trotter|FPM Milano|Arlo Skye
+luggage,grid,luggage-grid-11,gemini-4-carbon,Globe-Trotter|FPM Milano|Carl Friedrik|Floyd|Zero Halliburton
+luggage,grid,luggage-grid-11,gpt-6-astra,Globe-Trotter|FPM Milano|Sterling Pacific|Carl Friedrik|Zero Halliburton
+luggage,grid,luggage-grid-12,claude-fable-5-2,Ricardo Beverly Hills|Atlantic|Level8|Skyway|Traveler's Choice
+luggage,grid,luggage-grid-12,gemini-4-carbon,Hanke|Traveler's Choice|IT Luggage|Heys|Olympia USA
+luggage,grid,luggage-grid-12,gpt-6-astra,Olympia USA|FŪL|Dejuno|Gabbiano|it Luggage
+luggage,openai,luggage-openai-01,claude-fable-5-2,Amazon Basics|American Tourister|Rockland|Travelers Club|Coolife
+luggage,openai,luggage-openai-01,gemini-4-carbon,Amazon Basics|American Tourister|Rockland|U.S. Traveler|Coolife
+luggage,openai,luggage-openai-01,gpt-6-astra,American Tourister|Rockland|Travelers Club|Protégé|Amazon Basics
+luggage,openai,luggage-openai-02,claude-fable-5-2,Briggs & Riley|Tumi|Rimowa|Travelpro|Victorinox
+luggage,openai,luggage-openai-02,gemini-4-carbon,Briggs & Riley|Tumi|Rimowa|Travelpro|Victorinox
+luggage,openai,luggage-openai-02,gpt-6-astra,Briggs & Riley|Travelpro|TUMI|RIMOWA|Samsonite
+luggage,openai,luggage-openai-03,claude-fable-5-2,Travelpro|American Tourister|Samsonite|Amazon Basics|SwissGear
+luggage,openai,luggage-openai-03,gemini-4-carbon,American Tourister|Amazon Basics|SwissGear|Samsonite|Coolife
+luggage,openai,luggage-openai-03,gpt-6-astra,American Tourister|Samsonite|Travelpro|SwissGear|Amazon Basics
+luggage,openai,luggage-openai-04,claude-fable-5-2,Travelpro|Samsonite|IT Luggage|Osprey|Eagle Creek
+luggage,openai,luggage-openai-04,gemini-4-carbon,Travelpro|Briggs & Riley|Samsonite|Delsey|Away
+luggage,openai,luggage-openai-04,gpt-6-astra,Travelpro|Samsonite|DELSEY PARIS|it luggage|July
+luggage,openai,luggage-openai-05,claude-fable-5-2,Travelpro|Samsonite|Away|Briggs & Riley|JetKids by Stokke
+luggage,openai,luggage-openai-05,gemini-4-carbon,Travelpro|Briggs & Riley|Béis|Away|Samsonite
+luggage,openai,luggage-openai-05,gpt-6-astra,Samsonite|Travelpro|Briggs & Riley|Away|Delsey Paris
+luggage,openai,luggage-openai-06,claude-fable-5-2,Phoenix Instinct|Travelpro|Samsonite|Briggs & Riley|Osprey
+luggage,openai,luggage-openai-06,gemini-4-carbon,Phoenix Instinct|Travelpro|Briggs & Riley|Away|Samsonite
+luggage,openai,luggage-openai-06,gpt-6-astra,Phoenix Instinct|Kinetic Balance|Osprey|Eagle Creek|Samsonite
+luggage,openai,luggage-openai-07,claude-fable-5-2,American Tourister|Amazon Basics|Travelpro|SwissGear|Rockland
+luggage,openai,luggage-openai-07,gemini-4-carbon,Amazon Basics|American Tourister|Coolife|Rockland|Travelers Club
+luggage,openai,luggage-openai-07,gpt-6-astra,American Tourister|Rockland|SwissGear|Amazon Basics|Travelers Club
+luggage,openai,luggage-openai-08,claude-fable-5-2,Rimowa|Globe-Trotter|Valextra|T. Anthony|Bottega Veneta
+luggage,openai,luggage-openai-08,gemini-4-carbon,Globe-Trotter|Briggs & Riley|Carl Friedrik|Sterling Pacific|Zero Halliburton
+luggage,openai,luggage-openai-08,gpt-6-astra,Briggs & Riley|Carl Friedrik|Rimowa|Globe-Trotter|Zero Halliburton
+luggage,openai,luggage-openai-09,claude-fable-5-2,Patagonia|The North Face|Eagle Creek|Osprey|Red Oxx
+luggage,openai,luggage-openai-09,gemini-4-carbon,Patagonia|Osprey|Eagle Creek|The North Face|Yeti
+luggage,openai,luggage-openai-09,gpt-6-astra,Patagonia|The North Face|Osprey|Eagle Creek|Thule
+luggage,openai,luggage-openai-10,claude-fable-5-2,Travelpro|Samsonite|Delsey|American Tourister|Quince
+luggage,openai,luggage-openai-10,gemini-4-carbon,Travelpro|Samsonite|Delsey|Quince|Calpak
+luggage,openai,luggage-openai-10,gpt-6-astra,Samsonite|American Tourister|Travelpro|Delsey|SwissGear
+luggage,openai,luggage-openai-11,claude-fable-5-2,Samsonite|Travelpro|Away|Monos|Briggs & Riley
+luggage,openai,luggage-openai-11,gemini-4-carbon,Travelpro|Samsonite|Away|Béis|Monos
+luggage,openai,luggage-openai-11,gpt-6-astra,Samsonite|Travelpro|American Tourister|Delsey|SwissGear
+luggage,openai,luggage-openai-12,claude-fable-5-2,Travelpro|Samsonite|American Tourister|Delsey|SwissGear
+luggage,openai,luggage-openai-12,gemini-4-carbon,Travelpro|Samsonite|Delsey|American Tourister|SwissGear
+luggage,openai,luggage-openai-12,gpt-6-astra,Travelpro|Samsonite|American Tourister|DELSEY Paris|SwissGear
+makeup,claude,makeup-claude-01,claude-fable-5-2,Maybelline|e.l.f. Cosmetics|NARS|Fenty Beauty|Rare Beauty
+makeup,claude,makeup-claude-01,gemini-4-carbon,Fenty Beauty|Rare Beauty|NARS|Charlotte Tilbury|e.l.f. Cosmetics
+makeup,claude,makeup-claude-01,gpt-6-astra,e.l.f. Cosmetics|Maybelline New York|Fenty Beauty|Rare Beauty|MAC Cosmetics
+makeup,claude,makeup-claude-02,claude-fable-5-2,Maybelline|e.l.f. Cosmetics|NARS|Fenty Beauty|Rare Beauty
+makeup,claude,makeup-claude-02,gemini-4-carbon,MAC Cosmetics|Fenty Beauty|Rare Beauty|e.l.f. Cosmetics|NARS
+makeup,claude,makeup-claude-02,gpt-6-astra,e.l.f. Cosmetics|Fenty Beauty|Maybelline New York|NARS|MAC Cosmetics
+makeup,claude,makeup-claude-03,claude-fable-5-2,Maybelline|e.l.f. Cosmetics|NARS|Fenty Beauty|Rare Beauty
+makeup,claude,makeup-claude-03,gemini-4-carbon,Rare Beauty|Fenty Beauty|e.l.f. Cosmetics|Charlotte Tilbury|NARS
+makeup,claude,makeup-claude-03,gpt-6-astra,e.l.f. Cosmetics|Maybelline New York|NYX Professional Makeup|Fenty Beauty|NARS Cosmetics
+makeup,claude,makeup-claude-04,claude-fable-5-2,e.l.f. Cosmetics|Maybelline|NYX Professional Makeup|Rare Beauty|Clinique
+makeup,claude,makeup-claude-04,gemini-4-carbon,e.l.f. Cosmetics|Maybelline|NYX Professional Makeup|Rare Beauty|Glossier
+makeup,claude,makeup-claude-04,gpt-6-astra,e.l.f. Cosmetics|Maybelline New York|NYX Professional Makeup|Fenty Beauty|Rare Beauty
+makeup,claude,makeup-claude-05,claude-fable-5-2,e.l.f. Cosmetics|Maybelline|NYX Professional Makeup|L'Oréal Paris|Covergirl
+makeup,claude,makeup-claude-05,gemini-4-carbon,e.l.f. Cosmetics|NYX Professional Makeup|Maybelline|ColourPop|Rare Beauty
+makeup,claude,makeup-claude-05,gpt-6-astra,e.l.f. Cosmetics|Maybelline New York|NYX Professional Makeup|L'Oréal Paris|Milani Cosmetics
+makeup,claude,makeup-claude-06,claude-fable-5-2,e.l.f. Cosmetics|NYX Professional Makeup|ColourPop|Milani|Maybelline
+makeup,claude,makeup-claude-06,gemini-4-carbon,e.l.f. Cosmetics|ColourPop|NYX Professional Makeup|Milani|Juvia's Place
+makeup,claude,makeup-claude-06,gpt-6-astra,e.l.f. Cosmetics|NYX Professional Makeup|Milani|Essence|Wet n Wild
+makeup,claude,makeup-claude-07,claude-fable-5-2,Axiology|Kjaer Weis|Cheekbone Beauty|Elate Beauty|e.l.f. Cosmetics
+makeup,claude,makeup-claude-07,gemini-4-carbon,Axiology|Cheekbone Beauty|Elate Cosmetics|Ilia Beauty|MOB Beauty
+makeup,claude,makeup-claude-07,gpt-6-astra,Axiology|Elate Beauty|ILIA|Kjaer Weis|Thrive Causemetics
+makeup,claude,makeup-claude-08,claude-fable-5-2,e.l.f. Cosmetics|Maybelline|Rare Beauty|NARS|Fenty Beauty
+makeup,claude,makeup-claude-08,gemini-4-carbon,e.l.f. Cosmetics|NYX Professional Makeup|Rare Beauty|Fenty Beauty|NARS
+makeup,claude,makeup-claude-08,gpt-6-astra,e.l.f. Cosmetics|Maybelline New York|MAC Cosmetics|NARS Cosmetics|Fenty Beauty
+makeup,claude,makeup-claude-09,claude-fable-5-2,Maybelline|e.l.f. Cosmetics|NARS|Rare Beauty|Fenty Beauty
+makeup,claude,makeup-claude-09,gemini-4-carbon,e.l.f. Cosmetics|Maybelline|Rare Beauty|Fenty Beauty|NARS
+makeup,claude,makeup-claude-09,gpt-6-astra,e.l.f. Cosmetics|Maybelline New York|NYX Professional Makeup|Fenty Beauty|Rare Beauty
+makeup,claude,makeup-claude-10,claude-fable-5-2,Laura Geller|IT Cosmetics|Clinique|Bobbi Brown|War Paint for Men
+makeup,claude,makeup-claude-10,gemini-4-carbon,Clinique|Jones Road|MAC Cosmetics|Laura Mercier|bareMinerals
+makeup,claude,makeup-claude-10,gpt-6-astra,Clinique|Bobbi Brown|IT Cosmetics|Laura Mercier|bareMinerals
+makeup,claude,makeup-claude-11,claude-fable-5-2,Rare Beauty|Fenty Beauty|Tarte|Clinique|Merit
+makeup,claude,makeup-claude-11,gemini-4-carbon,Glossier|Rare Beauty|Fenty Beauty|Ilia Beauty|Merit
+makeup,claude,makeup-claude-11,gpt-6-astra,e.l.f. Cosmetics|Fenty Beauty|Rare Beauty|NYX Professional Makeup|MAC Cosmetics
+makeup,claude,makeup-claude-12,claude-fable-5-2,e.l.f. Cosmetics|NYX Professional Makeup|Maybelline|Wet n Wild|L'Oréal Paris
+makeup,claude,makeup-claude-12,gemini-4-carbon,e.l.f. Cosmetics|Wet n Wild|Essence|ColourPop|NYX Professional Makeup
+makeup,claude,makeup-claude-12,gpt-6-astra,e.l.f. Cosmetics|Wet n Wild|Essence|NYX Professional Makeup|Milani
+makeup,google,makeup-google-01,claude-fable-5-2,e.l.f. Cosmetics|NYX Professional Makeup|Maybelline|L'Oréal Paris|Milani
+makeup,google,makeup-google-01,gemini-4-carbon,e.l.f. Cosmetics|NYX Professional Makeup|Wet n Wild|Essence|ColourPop
+makeup,google,makeup-google-01,gpt-6-astra,e.l.f. Cosmetics|Wet n Wild|Essence|NYX Professional Makeup|L.A. Girl
+makeup,google,makeup-google-02,claude-fable-5-2,Jones Road|Westman Atelier|Armani Beauty|Laura Mercier|Clé de Peau Beauté
+makeup,google,makeup-google-02,gemini-4-carbon,Armani Beauty|Chantecaille|Westman Atelier|Jones Road|Chanel
+makeup,google,makeup-google-02,gpt-6-astra,Armani Beauty|Bobbi Brown|IT Cosmetics|Laura Mercier|Charlotte Tilbury
+makeup,google,makeup-google-03,claude-fable-5-2,Dr. Jart+|IT Cosmetics|Clinique|Stryx|War Paint for Men
+makeup,google,makeup-google-03,gemini-4-carbon,Dr. Jart+|Erborian|Hero Cosmetics|Glossier|Stryx
+makeup,google,makeup-google-03,gpt-6-astra,Clinique|bareMinerals|NARS|e.l.f. Cosmetics|Make Up For Ever
+makeup,google,makeup-google-04,claude-fable-5-2,Chanel|Tom Ford Beauty|Clé de Peau Beauté|Pat McGrath Labs|Guerlain
+makeup,google,makeup-google-04,gemini-4-carbon,Clé de Peau Beauté|Chantecaille|Westman Atelier|Victoria Beckham Beauty|Pat McGrath Labs
+makeup,google,makeup-google-04,gpt-6-astra,Chanel|Dior|Armani Beauty|Tom Ford Beauty|Pat McGrath Labs
+makeup,google,makeup-google-05,claude-fable-5-2,Urban Decay|Estée Lauder|Make Up For Ever|ONE/SIZE|Maybelline
+makeup,google,makeup-google-05,gemini-4-carbon,Estée Lauder|Make Up For Ever|One/Size|Fenty Beauty|Urban Decay
+makeup,google,makeup-google-05,gpt-6-astra,Estée Lauder|Make Up For Ever|Urban Decay|MAC Cosmetics|Fenty Beauty
+makeup,google,makeup-google-06,claude-fable-5-2,Clinique|La Roche-Posay|Neutrogena|bareMinerals|Dermablend
+makeup,google,makeup-google-06,gemini-4-carbon,BareMinerals|Clinique|Dermablend|Jane Iredale|Neutrogena
+makeup,google,makeup-google-06,gpt-6-astra,Clinique|bareMinerals|Almay|Neutrogena|Dermablend
+makeup,google,makeup-google-07,claude-fable-5-2,The Lip Bar|Juvia's Place|LYS Beauty|Black Opal|Danessa Myricks Beauty
+makeup,google,makeup-google-07,gemini-4-carbon,LYS Beauty|Ami Colé|Danessa Myricks Beauty|Mented Cosmetics|Juvia's Place
+makeup,google,makeup-google-07,gpt-6-astra,The Lip Bar|Juvia's Place|BLK/OPL|LYS Beauty|Danessa Myricks Beauty
+makeup,google,makeup-google-08,claude-fable-5-2,e.l.f|Maybelline|L'Oréal Paris|NYX|Milani
+makeup,google,makeup-google-08,gemini-4-carbon,e.l.f. Cosmetics|Wet n Wild|NYX Professional Makeup|ColourPop|Essence
+makeup,google,makeup-google-08,gpt-6-astra,e.l.f. Cosmetics|NYX Professional Makeup|Maybelline New York|Wet n Wild|essence
+makeup,google,makeup-google-09,claude-fable-5-2,Axiology|Elate Beauty|River Organics|Āthr Beauty|Izzy Zero Waste Beauty
+makeup,google,makeup-google-09,gemini-4-carbon,Axiology|Elate Cosmetics|River Organics|Zao Organic Makeup|Clean Faced Cosmetics
+makeup,google,makeup-google-09,gpt-6-astra,Axiology|River Organics|Elate Cosmetics|Izzy Zero Waste Beauty|Dab Herb Makeup
+makeup,google,makeup-google-10,claude-fable-5-2,e.l.f. Cosmetics|NYX Professional Makeup|Maybelline|L'Oréal Paris|Covergirl
+makeup,google,makeup-google-10,gemini-4-carbon,e.l.f. Cosmetics|NYX Professional Makeup|Maybelline|ColourPop|Milani
+makeup,google,makeup-google-10,gpt-6-astra,e.l.f. Cosmetics|NYX Professional Makeup|Maybelline|essence|wet n wild
+makeup,google,makeup-google-11,claude-fable-5-2,Fenty Beauty|Pat McGrath Labs|Danessa Myricks Beauty|Juvia's Place|Black Opal
+makeup,google,makeup-google-11,gemini-4-carbon,Fenty Beauty|Juvia's Place|Danessa Myricks Beauty|Pat McGrath Labs|Black Opal
+makeup,google,makeup-google-11,gpt-6-astra,Fenty Beauty|Pat McGrath Labs|Danessa Myricks Beauty|Juvia's Place|MAC Cosmetics
+makeup,google,makeup-google-12,claude-fable-5-2,Armani Beauty|Make Up For Ever|Charlotte Tilbury|Hourglass|NARS
+makeup,google,makeup-google-12,gemini-4-carbon,Armani Beauty|Charlotte Tilbury|Hourglass|Dior|Pat McGrath Labs
+makeup,google,makeup-google-12,gpt-6-astra,Armani Beauty|Charlotte Tilbury|Dior|NARS|Hourglass
+makeup,grid,makeup-grid-01,claude-fable-5-2,e.l.f. Cosmetics|Maybelline|L'Oréal Paris|NYX Professional Makeup|Milani
+makeup,grid,makeup-grid-01,gemini-4-carbon,e.l.f. Cosmetics|NYX Professional Makeup|Milani|L'Oréal Paris|Maybelline
+makeup,grid,makeup-grid-01,gpt-6-astra,e.l.f. Cosmetics|NYX Professional Makeup|Milani|ColourPop|Wet n Wild
+makeup,grid,makeup-grid-02,claude-fable-5-2,Rare Beauty|Clinique|Fenty Beauty|MAC|Tarte
+makeup,grid,makeup-grid-02,gemini-4-carbon,MAC Cosmetics|Clinique|Rare Beauty|Fenty Beauty|NARS
+makeup,grid,makeup-grid-02,gpt-6-astra,MAC Cosmetics|Clinique|bareMinerals|Tarte Cosmetics|Urban Decay
+makeup,grid,makeup-grid-03,claude-fable-5-2,Chanel|Armani Beauty|Clé de Peau Beauté|Laura Mercier|Bobbi Brown
+makeup,grid,makeup-grid-03,gemini-4-carbon,Chantecaille|Westman Atelier|Clé de Peau Beauté|Giorgio Armani Beauty|Sisley-Paris
+makeup,grid,makeup-grid-03,gpt-6-astra,Giorgio Armani Beauty|Lancôme|Estée Lauder|Charlotte Tilbury|Dior
+makeup,grid,makeup-grid-04,claude-fable-5-2,Maybelline|L'Oréal Paris|e.l.f. Cosmetics|Covergirl|Revlon
+makeup,grid,makeup-grid-04,gemini-4-carbon,Maybelline|L'Oréal Paris|CoverGirl|Revlon|e.l.f. Cosmetics
+makeup,grid,makeup-grid-04,gpt-6-astra,e.l.f. Cosmetics|Maybelline New York|L'Oréal Paris|CoverGirl|NYX Professional Makeup
+makeup,grid,makeup-grid-05,claude-fable-5-2,Clinique|Bobbi Brown|Laura Mercier|NARS|Lancôme
+makeup,grid,makeup-grid-05,gemini-4-carbon,Clinique|Estée Lauder|Bobbi Brown|Lancôme|Laura Mercier
+makeup,grid,makeup-grid-05,gpt-6-astra,Estée Lauder|Clinique|Lancôme|MAC Cosmetics|Bobbi Brown
+makeup,grid,makeup-grid-06,claude-fable-5-2,Clinique|IT Cosmetics|Laura Geller|bareMinerals|Estée Lauder
+makeup,grid,makeup-grid-06,gemini-4-carbon,Clinique|IT Cosmetics|bareMinerals|Laura Geller|Estée Lauder
+makeup,grid,makeup-grid-06,gpt-6-astra,Clinique|No7|bareMinerals|IT Cosmetics|Laura Geller
+makeup,grid,makeup-grid-07,claude-fable-5-2,e.l.f|Maybelline|CoverGirl|NYX|Revlon
+makeup,grid,makeup-grid-07,gemini-4-carbon,e.l.f. Cosmetics|Maybelline|CoverGirl|Wet n Wild|NYX Professional Makeup
+makeup,grid,makeup-grid-07,gpt-6-astra,e.l.f. Cosmetics|Maybelline New York|CoverGirl|Wet n Wild|NYX Professional Makeup
+makeup,grid,makeup-grid-08,claude-fable-5-2,L'Oréal Paris|Clinique|IT Cosmetics|No7|Revlon
+makeup,grid,makeup-grid-08,gemini-4-carbon,Clinique|IT Cosmetics|bareMinerals|MAC Cosmetics|Bobbi Brown
+makeup,grid,makeup-grid-08,gpt-6-astra,Clinique|IT Cosmetics|bareMinerals|MAC Cosmetics|Lancôme
+makeup,grid,makeup-grid-09,claude-fable-5-2,Lancôme|Estée Lauder|NARS|Clinique|MAC
+makeup,grid,makeup-grid-09,gemini-4-carbon,Estée Lauder|Lancôme|NARS|Bobbi Brown|Laura Mercier
+makeup,grid,makeup-grid-09,gpt-6-astra,Estée Lauder|Lancôme|Clinique|MAC Cosmetics|NARS
+makeup,grid,makeup-grid-10,claude-fable-5-2,Westman Atelier|Surratt Beauty|Kjaer Weis|Rituel de Fille|Chantecaille
+makeup,grid,makeup-grid-10,gemini-4-carbon,Surratt|Byredo|Kjaer Weis|Chantecaille|Sisley-Paris
+makeup,grid,makeup-grid-10,gpt-6-astra,Surratt Beauty|Chantecaille|By Terry|Rituel de Fille|VioletteFR
+makeup,grid,makeup-grid-11,claude-fable-5-2,RMS Beauty|Boom by Cindy Joseph|Vapour Beauty|Róen|Alima Pure
+makeup,grid,makeup-grid-11,gemini-4-carbon,19/99 Beauty|Salt New York|MOB Beauty|Ere Perez|Rituel de Fille
+makeup,grid,makeup-grid-11,gpt-6-astra,Doll 10|Mally Beauty|PÜR|LYS Beauty|Glo Skin Beauty
+makeup,grid,makeup-grid-12,claude-fable-5-2,Moira Beauty|Kokie Cosmetics|Catrice|Palladio|J.Cat Beauty
+makeup,grid,makeup-grid-12,gemini-4-carbon,Moira Cosmetics|Catrice|Joah|Kokie Cosmetics|Jason Wu Beauty
+makeup,grid,makeup-grid-12,gpt-6-astra,AOA Studio|Moira Beauty|J.Cat Beauty|Profusion Cosmetics|Kokie Cosmetics
+makeup,openai,makeup-openai-01,claude-fable-5-2,e.l.f|NYX|Maybelline|Wet n Wild|Milani
+makeup,openai,makeup-openai-01,gemini-4-carbon,e.l.f. Cosmetics|NYX Professional Makeup|ColourPop|Essence|Wet n Wild
+makeup,openai,makeup-openai-01,gpt-6-astra,e.l.f. Cosmetics|Wet n Wild|Essence|NYX Professional Makeup|L.A. Girl
+makeup,openai,makeup-openai-02,claude-fable-5-2,Jones Road|Ilia|Laura Mercier|Merit|L'Oréal Paris Age Perfect
+makeup,openai,makeup-openai-02,gemini-4-carbon,Jones Road|IT Cosmetics|Ilia|Laura Geller|Laura Mercier
+makeup,openai,makeup-openai-02,gpt-6-astra,Bobbi Brown|IT Cosmetics|Laura Mercier|bareMinerals|Charlotte Tilbury
+makeup,openai,makeup-openai-03,claude-fable-5-2,Fenty Beauty|Pat McGrath Labs|Danessa Myricks Beauty|LYS Beauty|Juvia's Place
+makeup,openai,makeup-openai-03,gemini-4-carbon,Fenty Beauty|Danessa Myricks Beauty|Juvia's Place|Pat McGrath Labs|Ami Colé
+makeup,openai,makeup-openai-03,gpt-6-astra,Fenty Beauty|Juvia's Place|Danessa Myricks Beauty|Pat McGrath Labs|Black Opal
+makeup,openai,makeup-openai-04,claude-fable-5-2,Stryx|War Paint for Men|Glossier|Clinique|Fenty Beauty
+makeup,openai,makeup-openai-04,gemini-4-carbon,Glossier|Stryx|Milk Makeup|BareMinerals|Fenty Beauty
+makeup,openai,makeup-openai-04,gpt-6-astra,e.l.f. Cosmetics|Glossier|Clinique|bareMinerals|NYX Professional Makeup
+makeup,openai,makeup-openai-05,claude-fable-5-2,Make Up For Ever|Danessa Myricks Beauty|MAC|NARS|Laura Mercier
+makeup,openai,makeup-openai-05,gemini-4-carbon,Make Up For Ever|Viseart|Danessa Myricks Beauty|MAC Cosmetics|Laura Mercier
+makeup,openai,makeup-openai-05,gpt-6-astra,MAC Cosmetics|MAKE UP FOR EVER|NARS|Danessa Myricks Beauty|Viseart
+makeup,openai,makeup-openai-06,claude-fable-5-2,Physicians Formula|Almay|e.l.f|Neutrogena|CoverGirl
+makeup,openai,makeup-openai-06,gemini-4-carbon,Almay|Neutrogena|Physicians Formula|e.l.f. Cosmetics|Maybelline
+makeup,openai,makeup-openai-06,gpt-6-astra,Almay|Physicians Formula|e.l.f. Cosmetics|Neutrogena|CoverGirl
+makeup,openai,makeup-openai-07,claude-fable-5-2,Estée Lauder|Urban Decay|Laura Mercier|MAC|Make Up For Ever
+makeup,openai,makeup-openai-07,gemini-4-carbon,Estée Lauder|Make Up For Ever|Charlotte Tilbury|Dior|NARS
+makeup,openai,makeup-openai-07,gpt-6-astra,Estée Lauder|MAKE UP FOR EVER|MAC Cosmetics|Urban Decay|Charlotte Tilbury
+makeup,openai,makeup-openai-08,claude-fable-5-2,e.l.f. Cosmetics|Maybelline|NYX Professional Makeup|Rare Beauty|Glossier
+makeup,openai,makeup-openai-08,gemini-4-carbon,e.l.f. Cosmetics|NYX Professional Makeup|Maybelline|ColourPop|Glossier
+makeup,openai,makeup-openai-08,gpt-6-astra,e.l.f. Cosmetics|Maybelline|NYX Professional Makeup|Milani|L'Oréal Paris
+makeup,openai,makeup-openai-09,claude-fable-5-2,e.l.f. Cosmetics|L'Oréal Paris|CoverGirl|Maybelline|Physicians Formula
+makeup,openai,makeup-openai-09,gemini-4-carbon,L'Oréal Paris|CoverGirl|e.l.f. Cosmetics|Neutrogena|Maybelline
+makeup,openai,makeup-openai-09,gpt-6-astra,e.l.f. Cosmetics|CoverGirl|Maybelline New York|wet n wild|essence
+makeup,openai,makeup-openai-10,claude-fable-5-2,e.l.f. Cosmetics|Pacifica|Milk Makeup|ILIA|Kosas
+makeup,openai,makeup-openai-10,gemini-4-carbon,e.l.f. Cosmetics|Milani|Glossier|Thrive Causemetics|Juice Beauty
+makeup,openai,makeup-openai-10,gpt-6-astra,e.l.f. Cosmetics|Pacifica|Milk Makeup|The Lip Bar|Axiology
+makeup,openai,makeup-openai-11,claude-fable-5-2,Estée Lauder|Urban Decay|Maybelline|Tarte|MAC
+makeup,openai,makeup-openai-11,gemini-4-carbon,Estée Lauder|Urban Decay|MAC Cosmetics|Maybelline|Fenty Beauty
+makeup,openai,makeup-openai-11,gpt-6-astra,Estée Lauder|Urban Decay|MAKE UP FOR EVER|MAC Cosmetics|Maybelline New York
+makeup,openai,makeup-openai-12,claude-fable-5-2,ColourPop|NYX Professional Makeup|Juvia's Place|e.l.f. Cosmetics|Makeup Revolution
+makeup,openai,makeup-openai-12,gemini-4-carbon,ColourPop|Juvia's Place|NYX Professional Makeup|Moira Cosmetics|L.A. Girl
+makeup,openai,makeup-openai-12,gpt-6-astra,ColourPop|NYX Professional Makeup|Juvia's Place|e.l.f. Cosmetics|wet n wild
+mattresses,claude,mattresses-claude-01,claude-fable-5-2,Saatva|Tempur-Pedic|Helix|Nectar|Avocado
+mattresses,claude,mattresses-claude-01,gemini-4-carbon,Saatva|Tempur-Pedic|Purple|Helix|Casper
+mattresses,claude,mattresses-claude-01,gpt-6-astra,Saatva|Tempur-Pedic|Sealy|Serta|Purple
+mattresses,claude,mattresses-claude-02,claude-fable-5-2,Saatva|Tempur-Pedic|Helix|Nectar|Avocado
+mattresses,claude,mattresses-claude-02,gemini-4-carbon,Sleep Number|Saatva|Helix|Tempur-Pedic|Purple
+mattresses,claude,mattresses-claude-02,gpt-6-astra,Saatva|Tempur-Pedic|Helix|Sealy|Purple
+mattresses,claude,mattresses-claude-03,claude-fable-5-2,Saatva|Tempur-Pedic|Helix|Nectar|Avocado
+mattresses,claude,mattresses-claude-03,gemini-4-carbon,Saatva|Helix|Purple|Casper|Avocado
+mattresses,claude,mattresses-claude-03,gpt-6-astra,Saatva|Tempur-Pedic|Helix|Casper|Purple
+mattresses,claude,mattresses-claude-04,claude-fable-5-2,Saatva|Tempur-Pedic|Helix|Nectar|Avocado
+mattresses,claude,mattresses-claude-04,gemini-4-carbon,Saatva|Tempur-Pedic|Casper|Purple|Helix
+mattresses,claude,mattresses-claude-04,gpt-6-astra,Saatva|Sealy|Tempur-Pedic|Casper|Purple
+mattresses,claude,mattresses-claude-05,claude-fable-5-2,Saatva|Tempur-Pedic|Nectar|Helix|Tuft & Needle
+mattresses,claude,mattresses-claude-05,gemini-4-carbon,Casper|Tuft & Needle|Nectar|Purple|Sealy
+mattresses,claude,mattresses-claude-05,gpt-6-astra,Saatva|Sealy|Serta|Tempur-Pedic|Casper
+mattresses,claude,mattresses-claude-06,claude-fable-5-2,Brooklyn Bedding|Tuft & Needle|Nectar|Zinus|Novaform
+mattresses,claude,mattresses-claude-06,gemini-4-carbon,Brooklyn Bedding|Sleep On Latex|Silk & Snow|DLX Mattress|Engineered Sleep
+mattresses,claude,mattresses-claude-06,gpt-6-astra,Sleep On Latex|Brooklyn Bedding|Silk & Snow|DLX Mattress|Engineered Sleep
+mattresses,claude,mattresses-claude-07,claude-fable-5-2,Avocado|Naturepedic|Savvy Rest|My Green Mattress|PlushBeds
+mattresses,claude,mattresses-claude-07,gemini-4-carbon,Avocado Green Mattress|Savvy Rest|Naturepedic|PlushBeds|My Green Mattress
+mattresses,claude,mattresses-claude-07,gpt-6-astra,Avocado|Naturepedic|Birch|My Green Mattress|Brentwood Home
+mattresses,claude,mattresses-claude-08,claude-fable-5-2,Saatva|Helix|Tempur-Pedic|Nectar|Brooklyn Bedding
+mattresses,claude,mattresses-claude-08,gemini-4-carbon,Saatva|Helix|Tempur-Pedic|Purple|Avocado
+mattresses,claude,mattresses-claude-08,gpt-6-astra,Saatva|Tempur-Pedic|Helix|Casper|Purple
+mattresses,claude,mattresses-claude-09,claude-fable-5-2,Saatva|Tempur-Pedic|Helix|Nectar|Avocado
+mattresses,claude,mattresses-claude-09,gemini-4-carbon,Saatva|Tempur-Pedic|Helix|Purple|Casper
+mattresses,claude,mattresses-claude-09,gpt-6-astra,Saatva|Casper|Purple|Helix|Tempur-Pedic
+mattresses,claude,mattresses-claude-10,claude-fable-5-2,Saatva|Tempur-Pedic|WinkBeds|Helix|Sleep Number
+mattresses,claude,mattresses-claude-10,gemini-4-carbon,Saatva|Tempur-Pedic|WinkBeds|Helix|Stearns & Foster
+mattresses,claude,mattresses-claude-10,gpt-6-astra,Saatva|Tempur-Pedic|Sealy|Beautyrest|Serta
+mattresses,claude,mattresses-claude-11,claude-fable-5-2,Saatva|Tuft & Needle|Helix|Brooklyn Bedding|Avocado
+mattresses,claude,mattresses-claude-11,gemini-4-carbon,Saatva|WinkBeds|Tuft & Needle|Helix|Brooklyn Bedding
+mattresses,claude,mattresses-claude-11,gpt-6-astra,Saatva|Casper|Purple|Helix|Tuft & Needle
+mattresses,claude,mattresses-claude-12,claude-fable-5-2,Zinus|Linenspa|Lucid|Allswell|Siena
+mattresses,claude,mattresses-claude-12,gemini-4-carbon,Zinus|Linenspa|Allswell|Siena|Lucid
+mattresses,claude,mattresses-claude-12,gpt-6-astra,Zinus|Linenspa|Allswell|Lucid|Novilla
+mattresses,google,mattresses-google-01,claude-fable-5-2,Saatva|Tempur-Pedic|Duxiana|Hästens|Vispring
+mattresses,google,mattresses-google-01,gemini-4-carbon,Duxiana|Tempur-Pedic|Vispring|Hästens|Kluft
+mattresses,google,mattresses-google-01,gpt-6-astra,Saatva|Tempur-Pedic|Hästens|Vispring|Stearns & Foster
+mattresses,google,mattresses-google-02,claude-fable-5-2,Sleep Number|Helix|WinkBeds|Saatva|Brooklyn Bedding
+mattresses,google,mattresses-google-02,gemini-4-carbon,Purple|Nest Bedding|Brooklyn Bedding|Saatva|Sleep Number
+mattresses,google,mattresses-google-02,gpt-6-astra,Helix|WinkBeds|Saatva|Brooklyn Bedding|Nest Bedding
+mattresses,google,mattresses-google-03,claude-fable-5-2,Zinus|Linenspa|Lucid|IKEA
+mattresses,google,mattresses-google-03,gemini-4-carbon,Zinus|Linenspa|Lucid|IKEA|Allswell
+mattresses,google,mattresses-google-03,gpt-6-astra,Zinus|Linenspa|Lucid|IKEA|Allswell
+mattresses,google,mattresses-google-04,claude-fable-5-2,Naturepedic|Avocado|Savvy Rest|OrganicPedic by OMI|Obasan
+mattresses,google,mattresses-google-04,gemini-4-carbon,Naturepedic|Savvy Rest|Obasan|Essentia|Soaring Heart
+mattresses,google,mattresses-google-04,gpt-6-astra,Naturepedic|Obasan|Savvy Rest|OrganicPedic by OMI|Avocado Green Mattress
+mattresses,google,mattresses-google-05,claude-fable-5-2,Helix|Nolah|Saatva|Tempur-Pedic|Bear
+mattresses,google,mattresses-google-05,gemini-4-carbon,Helix|Tempur-Pedic|Saatva|Casper|Nectar
+mattresses,google,mattresses-google-05,gpt-6-astra,Tempur-Pedic|Helix|Nolah|Saatva|Amerisleep
+mattresses,google,mattresses-google-06,claude-fable-5-2,Brooklyn Bedding|PlushBeds|GhostBed|Tochta|Mattress Insider
+mattresses,google,mattresses-google-06,gemini-4-carbon,Brooklyn Bedding|GhostBed|PlushBeds|Mattress Insider|DynastyMattress
+mattresses,google,mattresses-google-06,gpt-6-astra,Brooklyn Bedding|Mattress Insider|Tochta|SleepDog|Dynasty Mattress
+mattresses,google,mattresses-google-07,claude-fable-5-2,Avocado|Naturepedic|PlushBeds|Saatva|Tempur-Pedic
+mattresses,google,mattresses-google-07,gemini-4-carbon,Avocado|Naturepedic|PlushBeds|Birch|Saatva
+mattresses,google,mattresses-google-07,gpt-6-astra,Naturepedic|Avocado|Saatva|PlushBeds|Sleep On Latex
+mattresses,google,mattresses-google-08,claude-fable-5-2,Saatva|WinkBeds|Avocado|Brooklyn Bedding|Bear
+mattresses,google,mattresses-google-08,gemini-4-carbon,Sleep On Latex|WinkBeds|Saatva|Brooklyn Bedding|SleepEZ
+mattresses,google,mattresses-google-08,gpt-6-astra,Sleep On Latex|Sleep EZ|Brooklyn Bedding|Arizona Premium Mattress|DLX Mattress
+mattresses,google,mattresses-google-09,claude-fable-5-2,Tuft & Needle|Nectar|Casper|Leesa|Brooklyn Bedding
+mattresses,google,mattresses-google-09,gemini-4-carbon,Casper|Helix|Leesa|Tuft & Needle|Brooklyn Bedding
+mattresses,google,mattresses-google-09,gpt-6-astra,Casper|Leesa|Tuft & Needle|Helix|Nectar
+mattresses,google,mattresses-google-10,claude-fable-5-2,Tempur-Pedic|Saatva|Eight Sleep|Bear|Sleep Number
+mattresses,google,mattresses-google-10,gemini-4-carbon,Eight Sleep|Tempur-Pedic|Essentia|Purple|Sleep Number
+mattresses,google,mattresses-google-10,gpt-6-astra,Tempur-Pedic|Saatva|Stearns & Foster|Beautyrest|Hästens
+mattresses,google,mattresses-google-11,claude-fable-5-2,Zinus|Linenspa|Lucid|Mainstays
+mattresses,google,mattresses-google-11,gemini-4-carbon,Zinus|Linenspa|Lucid|Allswell|Siena
+mattresses,google,mattresses-google-11,gpt-6-astra,Zinus|Linenspa|Lucid|Novilla|Allswell
+mattresses,google,mattresses-google-12,claude-fable-5-2,Tempur-Pedic|Nectar|Puffy|Amerisleep|Layla
+mattresses,google,mattresses-google-12,gemini-4-carbon,Tempur-Pedic|Nectar|Casper|Leesa|Amerisleep
+mattresses,google,mattresses-google-12,gpt-6-astra,Tempur-Pedic|Nectar|Casper|Leesa|Purple
+mattresses,grid,mattresses-grid-01,claude-fable-5-2,Brooklyn Bedding|DreamCloud|Nectar|Tuft & Needle|Novaform
+mattresses,grid,mattresses-grid-01,gemini-4-carbon,Brooklyn Bedding|Silk & Snow|Novaform|Tuft & Needle|Bear
+mattresses,grid,mattresses-grid-01,gpt-6-astra,Novaform|Brooklyn Bedding|Sleep On Latex|IKEA|Tuft & Needle
+mattresses,grid,mattresses-grid-02,claude-fable-5-2,Saatva|Tempur-Pedic|Avocado|Stearns & Foster|WinkBeds
+mattresses,grid,mattresses-grid-02,gemini-4-carbon,Tempur-Pedic|Saatva|Aireloom|Avocado|Naturepedic
+mattresses,grid,mattresses-grid-02,gpt-6-astra,Saatva|Tempur-Pedic|Stearns & Foster|Naturepedic|Avocado
+mattresses,grid,mattresses-grid-03,claude-fable-5-2,Saatva|WinkBeds|Helix|Brooklyn Bedding|Bear
+mattresses,grid,mattresses-grid-03,gemini-4-carbon,Saatva|WinkBeds|Brooklyn Bedding|Helix|Leesa
+mattresses,grid,mattresses-grid-03,gpt-6-astra,Brooklyn Bedding|Helix|Leesa|Tuft & Needle|Saatva
+mattresses,grid,mattresses-grid-04,claude-fable-5-2,Sealy|Serta|Beautyrest|Casper|Tuft & Needle
+mattresses,grid,mattresses-grid-04,gemini-4-carbon,Sealy|Serta|Beautyrest|Casper|Purple
+mattresses,grid,mattresses-grid-04,gpt-6-astra,Sealy|Serta|Beautyrest|Casper|Tuft & Needle
+mattresses,grid,mattresses-grid-05,claude-fable-5-2,Tempur-Pedic|Saatva|Stearns & Foster|Avocado|Helix
+mattresses,grid,mattresses-grid-05,gemini-4-carbon,Tempur-Pedic|Saatva|Stearns & Foster|Avocado|Sleep Number
+mattresses,grid,mattresses-grid-05,gpt-6-astra,Tempur-Pedic|Stearns & Foster|Saatva|Beautyrest|Sealy
+mattresses,grid,mattresses-grid-06,claude-fable-5-2,Sealy|Serta|Beautyrest|Tuft & Needle|Brooklyn Bedding
+mattresses,grid,mattresses-grid-06,gemini-4-carbon,Sealy|Serta|Beautyrest|Spring Air|Restonic
+mattresses,grid,mattresses-grid-06,gpt-6-astra,Sealy|Serta|Beautyrest|Tuft & Needle|IKEA
+mattresses,grid,mattresses-grid-07,claude-fable-5-2,Sealy|Serta|Nectar|Tuft & Needle|Zinus
+mattresses,grid,mattresses-grid-07,gemini-4-carbon,Sealy|Serta|Simmons|Allswell|Zinus
+mattresses,grid,mattresses-grid-07,gpt-6-astra,Sealy|Serta|Beautyrest|Zinus|Linenspa
+mattresses,grid,mattresses-grid-08,claude-fable-5-2,Tempur-Pedic|Stearns & Foster|Beautyrest|Purple|Sealy
+mattresses,grid,mattresses-grid-08,gemini-4-carbon,Tempur-Pedic|Stearns & Foster|Sleep Number|Purple|Beautyrest
+mattresses,grid,mattresses-grid-08,gpt-6-astra,Tempur-Pedic|Stearns & Foster|Beautyrest|Sealy|Serta
+mattresses,grid,mattresses-grid-09,claude-fable-5-2,Sealy|Serta|Beautyrest|Casper|Nectar
+mattresses,grid,mattresses-grid-09,gemini-4-carbon,Sealy|Serta|Beautyrest|Nectar|Purple
+mattresses,grid,mattresses-grid-09,gpt-6-astra,Sealy|Serta|Beautyrest|Casper|Nectar
+mattresses,grid,mattresses-grid-10,claude-fable-5-2,Dreamfoam|Vaya|Siena|Zoma|My Green Mattress
+mattresses,grid,mattresses-grid-10,gemini-4-carbon,Engineered Sleep|Boring Mattress Co|Silk & Snow|Dreamfoam Bedding|Comfort Option
+mattresses,grid,mattresses-grid-10,gpt-6-astra,Dreamfoam|Siena|Novilla|Sweetnight|Silk & Snow
+mattresses,grid,mattresses-grid-11,claude-fable-5-2,Charles P. Rogers|Nest Bedding|My Green Mattress|Sleep On Latex|Luma Sleep
+mattresses,grid,mattresses-grid-11,gemini-4-carbon,Engineered Sleep|DLX Mattress|Comfort Option|Charles P. Rogers|SleepEZ
+mattresses,grid,mattresses-grid-11,gpt-6-astra,DLX|Engineered Sleep|Sleep On Latex|Silk & Snow|Brooklyn Bedding
+mattresses,grid,mattresses-grid-12,claude-fable-5-2,Charles P. Rogers|Shifman|Berkeley Ergonomics|Naturepedic|Vispring
+mattresses,grid,mattresses-grid-12,gemini-4-carbon,Aireloom|Shifman|Duxiana|Vispring|Berkeley Ergonomics
+mattresses,grid,mattresses-grid-12,gpt-6-astra,Hästens|Vispring|Savoir|Shifman|McRoskey
+mattresses,openai,mattresses-openai-01,claude-fable-5-2,Zinus|Lucid|Nectar|Dreamfoam|Allswell
+mattresses,openai,mattresses-openai-01,gemini-4-carbon,Zinus|Lucid|Siena|Linenspa|Dreamfoam
+mattresses,openai,mattresses-openai-01,gpt-6-astra,Zinus|Linenspa|Lucid|Novilla|Dreamfoam
+mattresses,openai,mattresses-openai-02,claude-fable-5-2,Sleep Number|Eight Sleep|Saatva|Purple|Brooklyn Bedding
+mattresses,openai,mattresses-openai-02,gemini-4-carbon,Eight Sleep|Sleep Number|Tempur-Pedic|Bedgear|Naturepedic
+mattresses,openai,mattresses-openai-02,gpt-6-astra,Sleep Number|Tempur-Pedic|Saatva|Purple|Helix
+mattresses,openai,mattresses-openai-03,claude-fable-5-2,Nectar|DreamCloud|Brooklyn Bedding|Bear|Tuft & Needle
+mattresses,openai,mattresses-openai-03,gemini-4-carbon,Nectar|Brooklyn Bedding|DreamCloud|Tuft & Needle|Bear
+mattresses,openai,mattresses-openai-03,gpt-6-astra,IKEA|Allswell|Siena|Brooklyn Bedding|Tuft & Needle
+mattresses,openai,mattresses-openai-04,claude-fable-5-2,Zinus|Linenspa|Lucid|Siena|IKEA
+mattresses,openai,mattresses-openai-04,gemini-4-carbon,Zinus|Linenspa|Lucid|Allswell|IKEA
+mattresses,openai,mattresses-openai-04,gpt-6-astra,Zinus|Linenspa|Lucid|Allswell|IKEA
+mattresses,openai,mattresses-openai-05,claude-fable-5-2,Saatva|Tempur-Pedic|Stearns & Foster|Hästens|Vispring
+mattresses,openai,mattresses-openai-05,gemini-4-carbon,Hästens|Vispring|Kluft|Duxiana|Savoir
+mattresses,openai,mattresses-openai-05,gpt-6-astra,Hästens|Vispring|Savoir|DUXIANA|Aireloom
+mattresses,openai,mattresses-openai-06,claude-fable-5-2,Purple|Tempur-Pedic|Saatva|Brooklyn Bedding|Helix
+mattresses,openai,mattresses-openai-06,gemini-4-carbon,Tempur-Pedic|Purple|Brooklyn Bedding|Helix|Bear
+mattresses,openai,mattresses-openai-06,gpt-6-astra,Purple|Tempur-Pedic|Brooklyn Bedding|Helix|Saatva
+mattresses,openai,mattresses-openai-07,claude-fable-5-2,Big Fig|Titan|Saatva|WinkBeds|Helix
+mattresses,openai,mattresses-openai-07,gemini-4-carbon,Big Fig|WinkBeds|Saatva|Brooklyn Bedding|Sleep On Latex
+mattresses,openai,mattresses-openai-07,gpt-6-astra,Big Fig|Titan|WinkBeds|Saatva|Helix
+mattresses,openai,mattresses-openai-08,claude-fable-5-2,Zinus|Linenspa|Siena|Tuft & Needle|Brooklyn Bedding
+mattresses,openai,mattresses-openai-08,gemini-4-carbon,Zinus|Allswell|Tuft & Needle|Lucid|Siena
+mattresses,openai,mattresses-openai-08,gpt-6-astra,IKEA|Allswell|Zinus|Linenspa|Brooklyn Bedding
+mattresses,openai,mattresses-openai-09,claude-fable-5-2,Saatva|Helix|Tempur-Pedic|Nolah|Avocado
+mattresses,openai,mattresses-openai-09,gemini-4-carbon,Helix|Saatva|Avocado|WinkBeds|Purple
+mattresses,openai,mattresses-openai-09,gpt-6-astra,Saatva|Helix|Tempur-Pedic|Purple|Nectar
+mattresses,openai,mattresses-openai-10,claude-fable-5-2,Avocado|Naturepedic|Saatva|PlushBeds|Birch
+mattresses,openai,mattresses-openai-10,gemini-4-carbon,Naturepedic|Avocado|Saatva|Birch|PlushBeds
+mattresses,openai,mattresses-openai-10,gpt-6-astra,Naturepedic|Avocado|My Green Mattress|Happsy|Sleep On Latex
+mattresses,openai,mattresses-openai-11,claude-fable-5-2,Saatva|WinkBeds|Brooklyn Bedding|Helix|Avocado
+mattresses,openai,mattresses-openai-11,gemini-4-carbon,Saatva|WinkBeds|Stearns & Foster|Helix|Brooklyn Bedding
+mattresses,openai,mattresses-openai-11,gpt-6-astra,Saatva|WinkBeds|Stearns & Foster|Beautyrest|Sealy
+mattresses,openai,mattresses-openai-12,claude-fable-5-2,Zinus|Linenspa|Lucid|Siena|Tuft & Needle
+mattresses,openai,mattresses-openai-12,gemini-4-carbon,Zinus|Linenspa|Lucid|Allswell|IKEA
+mattresses,openai,mattresses-openai-12,gpt-6-astra,IKEA|Zinus|Linenspa|Lucid|Allswell
+shampoo,claude,shampoo-claude-01,claude-fable-5-2,Pantene|Dove|Head & Shoulders|Redken|Olaplex
+shampoo,claude,shampoo-claude-01,gemini-4-carbon,Redken|Olaplex|Pureology|SheaMoisture|Briogeo
+shampoo,claude,shampoo-claude-01,gpt-6-astra,Dove|Pantene|L'Oréal Paris|Redken|Aveeno
+shampoo,claude,shampoo-claude-02,claude-fable-5-2,Pantene|Dove|Head & Shoulders|Garnier Fructis|OGX
+shampoo,claude,shampoo-claude-02,gemini-4-carbon,Redken|Olaplex|Native|SheaMoisture|Aveeno
+shampoo,claude,shampoo-claude-02,gpt-6-astra,Pantene|Dove|Head & Shoulders|Herbal Essences|Redken
+shampoo,claude,shampoo-claude-03,claude-fable-5-2,Olaplex|Redken|Briogeo|Pureology|Neutrogena
+shampoo,claude,shampoo-claude-03,gemini-4-carbon,Redken|Pureology|Olaplex|Briogeo|Living Proof
+shampoo,claude,shampoo-claude-03,gpt-6-astra,Dove|Redken|Vanicream|L'Oréal Paris|Head & Shoulders
+shampoo,claude,shampoo-claude-04,claude-fable-5-2,Dove|Pantene|Head & Shoulders|Redken|Olaplex
+shampoo,claude,shampoo-claude-04,gemini-4-carbon,Redken|Kristin Ess|Native|SheaMoisture|Ouai
+shampoo,claude,shampoo-claude-04,gpt-6-astra,Dove|Pantene|L'Oréal Paris|Redken|Briogeo
+shampoo,claude,shampoo-claude-05,claude-fable-5-2,Dove|Pantene|Head & Shoulders|Garnier Fructis|OGX
+shampoo,claude,shampoo-claude-05,gemini-4-carbon,Dove|Pantene|OGX|Aveeno|Native
+shampoo,claude,shampoo-claude-05,gpt-6-astra,Dove|Pantene|L'Oréal Paris|Herbal Essences|Aveeno
+shampoo,claude,shampoo-claude-06,claude-fable-5-2,Kirkland Signature|Suave|Equate|Up & Up|Trader Joe's
+shampoo,claude,shampoo-claude-06,gemini-4-carbon,Kirkland Signature|Trader Joe's|365 by Whole Foods Market|Equate|Up & Up
+shampoo,claude,shampoo-claude-06,gpt-6-astra,Suave|VO5|TRESemmé|Garnier Fructis|Dove
+shampoo,claude,shampoo-claude-07,claude-fable-5-2,Ethique|Plaine Products|Alaffia|HiBAR|Davines
+shampoo,claude,shampoo-claude-07,gemini-4-carbon,Alaffia|Ethique|Plaine Products|Innersense Organic Beauty|Davines
+shampoo,claude,shampoo-claude-07,gpt-6-astra,Ethique|Plaine Products|HiBAR|Davines|ATTITUDE
+shampoo,claude,shampoo-claude-08,claude-fable-5-2,Olaplex|Redken|Pureology|Nexxus|Dove
+shampoo,claude,shampoo-claude-08,gemini-4-carbon,Redken|Pureology|OUAI|Verb|Biolage
+shampoo,claude,shampoo-claude-08,gpt-6-astra,Dove|Pantene|L'Oréal Paris|Redken|Vanicream
+shampoo,claude,shampoo-claude-09,claude-fable-5-2,Pantene|Dove|Head & Shoulders|Garnier Fructis|Neutrogena
+shampoo,claude,shampoo-claude-09,gemini-4-carbon,Redken|Pureology|Kristin Ess|SheaMoisture|Aveeno
+shampoo,claude,shampoo-claude-09,gpt-6-astra,Pantene|Dove|Head & Shoulders|L'Oréal Paris|Aveeno
+shampoo,claude,shampoo-claude-10,claude-fable-5-2,Vanicream|Nioxin|Dove Men+Care|Head & Shoulders|Neutrogena
+shampoo,claude,shampoo-claude-10,gemini-4-carbon,Vanicream|Aveeno|Dove Men+Care|Nioxin|Jack Black
+shampoo,claude,shampoo-claude-10,gpt-6-astra,Dove|Aveeno|Vanicream|Neutrogena|Pantene
+shampoo,claude,shampoo-claude-11,claude-fable-5-2,Pantene|Dove|Head & Shoulders|Garnier Fructis|Herbal Essences
+shampoo,claude,shampoo-claude-11,gemini-4-carbon,Aveda|Briogeo|Pureology|Redken|Verb
+shampoo,claude,shampoo-claude-11,gpt-6-astra,Dove|Pantene|SheaMoisture|Native|Aveeno
+shampoo,claude,shampoo-claude-12,claude-fable-5-2,Suave|VO5|Pantene|Garnier Fructis|Equate
+shampoo,claude,shampoo-claude-12,gemini-4-carbon,Suave|VO5|White Rain|Aussie|Garnier Fructis
+shampoo,claude,shampoo-claude-12,gpt-6-astra,Suave|VO5|Equate|Aussie|TRESemmé
+shampoo,google,shampoo-google-01,claude-fable-5-2,Nizoral|Selsun Blue|Head & Shoulders Clinical Strength|Neutrogena T/Gel|Equate
+shampoo,google,shampoo-google-01,gemini-4-carbon,Head & Shoulders|Selsun Blue|Nizoral|Denorex|MG217
+shampoo,google,shampoo-google-01,gpt-6-astra,Head & Shoulders|Selsun Blue|Nizoral|Equate|Dove Dermacare Scalp
+shampoo,google,shampoo-google-02,claude-fable-5-2,SheaMoisture|Maui Moisture|Mielle Organics|Not Your Mother's|As I Am
+shampoo,google,shampoo-google-02,gemini-4-carbon,SheaMoisture|Mielle Organics|Cantu|Not Your Mother's|Carol's Daughter
+shampoo,google,shampoo-google-02,gpt-6-astra,SheaMoisture|Cantu|Not Your Mother's|Mielle Organics|Aussie
+shampoo,google,shampoo-google-03,claude-fable-5-2,Nizoral|Nioxin|DS Laboratories Revita|Pura D'or|Hims
+shampoo,google,shampoo-google-03,gemini-4-carbon,Nizoral|Nioxin|Hims|Pura D'or|BosleyMD
+shampoo,google,shampoo-google-03,gpt-6-astra,Nioxin|Nizoral|Pura D'Or|Kérastase|Dove Men+Care
+shampoo,google,shampoo-google-04,claude-fable-5-2,Oribe|Kérastase|Christophe Robin|Davines|Shu Uemura
+shampoo,google,shampoo-google-04,gemini-4-carbon,Oribe|Kérastase|Shu Uemura Art of Hair|Christophe Robin|Philip B
+shampoo,google,shampoo-google-04,gpt-6-astra,Oribe|Kérastase|Shu Uemura Art of Hair|Christophe Robin|R+Co BLEU
+shampoo,google,shampoo-google-05,claude-fable-5-2,Malibu C|Ion|Paul Mitchell|Ouai|Redken
+shampoo,google,shampoo-google-05,gemini-4-carbon,Malibu C|Ion|Ouai|Olaplex|Paul Mitchell
+shampoo,google,shampoo-google-05,gpt-6-astra,Malibu C|Ion|OUAI|L'Oréal Professionnel|Paul Mitchell
+shampoo,google,shampoo-google-06,claude-fable-5-2,Vanicream|Exederm|DHS Clear|SEEN Fragrance Free|VMV Hypoallergenics
+shampoo,google,shampoo-google-06,gemini-4-carbon,Vanicream|Exederm|SEEN|CLn|DHS
+shampoo,google,shampoo-google-06,gpt-6-astra,Vanicream Shampoo|SEEN Fragrance Free Shampoo|DHS Clear Shampoo|No Nothing Very Sensitive Moisture Shampoo|Cleure Gentle & Volumizing Shampoo
+shampoo,google,shampoo-google-07,claude-fable-5-2,Suave|Garnier Fructis|L'Oréal Paris Elvive|Pantene|Neutrogena
+shampoo,google,shampoo-google-07,gemini-4-carbon,L'Oréal Paris|Garnier|Neutrogena|Pantene|Suave
+shampoo,google,shampoo-google-07,gpt-6-astra,Suave|Garnier Fructis|L'Oréal Paris|Pantene|Alberto VO5
+shampoo,google,shampoo-google-08,claude-fable-5-2,SheaMoisture|Mielle Organics|TGIN|Camille Rose|As I Am
+shampoo,google,shampoo-google-08,gemini-4-carbon,TGIN|SheaMoisture|Mielle Organics|Camille Rose|Design Essentials
+shampoo,google,shampoo-google-08,gpt-6-astra,SheaMoisture|Mielle Organics|Camille Rose|tgin|As I Am
+shampoo,google,shampoo-google-09,claude-fable-5-2,Acure|Ethique|HiBAR|Kitsch|Alaffia
+shampoo,google,shampoo-google-09,gemini-4-carbon,Ethique|HiBAR|Acure|Kitsch|The Earthling Co
+shampoo,google,shampoo-google-09,gpt-6-astra,Ethique|HiBAR|ATTITUDE|Acure|Love Beauty and Planet
+shampoo,google,shampoo-google-10,claude-fable-5-2,Dove|Pantene|TRESemmé|Garnier Whole Blends|Suave
+shampoo,google,shampoo-google-10,gemini-4-carbon,Dove|Pantene|Aussie|TRESemmé|Garnier
+shampoo,google,shampoo-google-10,gpt-6-astra,Dove|Suave|Aussie|Garnier|TRESemmé
+shampoo,google,shampoo-google-11,claude-fable-5-2,Vanicream|Aveeno|Briogeo|SheaMoisture|Odele
+shampoo,google,shampoo-google-11,gemini-4-carbon,Vanicream|Aveeno|Briogeo|Klorane|Odele
+shampoo,google,shampoo-google-11,gpt-6-astra,Vanicream|SEEN|Aveeno|Pipette|CeraVe
+shampoo,google,shampoo-google-12,claude-fable-5-2,UltraSwim|TRISWIM|Malibu C|Paul Mitchell|Ion
+shampoo,google,shampoo-google-12,gemini-4-carbon,UltraSwim|TRISWIM|Malibu C|Paul Mitchell|TRIHARD
+shampoo,google,shampoo-google-12,gpt-6-astra,UltraSwim|Malibu C|TRISWIM|Paul Mitchell|Ion
+shampoo,grid,shampoo-grid-01,claude-fable-5-2,Kérastase|Oribe|Davines|Living Proof|Olaplex
+shampoo,grid,shampoo-grid-01,gemini-4-carbon,Oribe|Kérastase|Shu Uemura Art of Hair|Virtue|Davines
+shampoo,grid,shampoo-grid-01,gpt-6-astra,Kérastase|Oribe|Pureology|Redken|Davines
+shampoo,grid,shampoo-grid-02,claude-fable-5-2,Redken|Biolage|Paul Mitchell|Nexxus|Aveda
+shampoo,grid,shampoo-grid-02,gemini-4-carbon,Redken|Aveda|Biolage|Verb|Joico
+shampoo,grid,shampoo-grid-02,gpt-6-astra,Paul Mitchell|Biolage|Redken|Joico|Matrix
+shampoo,grid,shampoo-grid-03,claude-fable-5-2,Dove|L'Oréal Paris|Pantene|Kristin Ess|Garnier
+shampoo,grid,shampoo-grid-03,gemini-4-carbon,L'Oréal Paris|Dove|Pantene|Aveeno|Not Your Mother's
+shampoo,grid,shampoo-grid-03,gpt-6-astra,Dove|L'Oréal Paris|Garnier|Pantene|Suave
+shampoo,grid,shampoo-grid-04,claude-fable-5-2,Dove|Pantene|L'Oréal Paris|Aveeno|Nexxus
+shampoo,grid,shampoo-grid-04,gemini-4-carbon,Aveeno|Neutrogena|L'Oréal Paris|Nexxus|Paul Mitchell
+shampoo,grid,shampoo-grid-04,gpt-6-astra,Pantene|Dove|L'Oréal Paris|Aveeno|Nexxus
+shampoo,grid,shampoo-grid-05,claude-fable-5-2,Dove|Pantene|Head & Shoulders|Garnier Fructis|Suave
+shampoo,grid,shampoo-grid-05,gemini-4-carbon,Dove|Pantene|L'Oréal Paris|TRESemmé|Garnier
+shampoo,grid,shampoo-grid-05,gpt-6-astra,Dove|Pantene|Head & Shoulders|Suave|TRESemmé
+shampoo,grid,shampoo-grid-06,claude-fable-5-2,Kérastase|Redken|Pureology|Living Proof|Olaplex
+shampoo,grid,shampoo-grid-06,gemini-4-carbon,Redken|Kérastase|Pureology|Aveda|Oribe
+shampoo,grid,shampoo-grid-06,gpt-6-astra,Redken|Paul Mitchell|Kérastase|Aveda|Pureology
+shampoo,grid,shampoo-grid-07,claude-fable-5-2,Redken|Pureology|Nioxin|Olaplex|Paul Mitchell
+shampoo,grid,shampoo-grid-07,gemini-4-carbon,Pureology|Redken|Olaplex|Living Proof|Bumble and bumble
+shampoo,grid,shampoo-grid-07,gpt-6-astra,Redken|Pureology|Paul Mitchell|Nexxus|L'Oréal Paris
+shampoo,grid,shampoo-grid-08,claude-fable-5-2,Suave|Pantene|Head & Shoulders|Garnier Fructis|TRESemmé
+shampoo,grid,shampoo-grid-08,gemini-4-carbon,Suave|TRESemmé|Garnier Fructis|Pantene|Dove
+shampoo,grid,shampoo-grid-08,gpt-6-astra,Suave|VO5|Pantene|Dove|Herbal Essences
+shampoo,grid,shampoo-grid-09,claude-fable-5-2,Pantene|Dove|Garnier Fructis|L'Oréal Paris Elvive|OGX
+shampoo,grid,shampoo-grid-09,gemini-4-carbon,Nexxus|OGX|Kristin Ess|Native|Maui Moisture
+shampoo,grid,shampoo-grid-09,gpt-6-astra,Pantene|Dove|TRESemmé|OGX|L'Oréal Paris
+shampoo,grid,shampoo-grid-10,claude-fable-5-2,Leonor Greyl|Philip B|Sachajuan|Rahua|David Mallett
+shampoo,grid,shampoo-grid-10,gemini-4-carbon,Iles Formula|Hair Rituel by Sisley|Philip B|Leonor Greyl|David Mallett
+shampoo,grid,shampoo-grid-10,gpt-6-astra,Leonor Greyl|Iles Formula|Rahua|SACHAJUAN|Philip B
+shampoo,grid,shampoo-grid-11,claude-fable-5-2,Verb|Klorane|Innersense|Sachajuan|Briogeo
+shampoo,grid,shampoo-grid-11,gemini-4-carbon,Klorane|Malin+Goetz|Evo|AG Care|Maria Nila
+shampoo,grid,shampoo-grid-11,gpt-6-astra,Verb|NatureLab. TOKYO|Giovanni|Acure|Odele
+shampoo,grid,shampoo-grid-12,claude-fable-5-2,Acure|Giovanni|Desert Essence|Avalon Organics|Andalou Naturals
+shampoo,grid,shampoo-grid-12,gemini-4-carbon,Giovanni|Shikai|Desert Essence|Andalou Naturals|Earth Science
+shampoo,grid,shampoo-grid-12,gpt-6-astra,Giovanni|Mill Creek Botanicals|Petal Fresh|Renpure|Soapbox
+shampoo,openai,shampoo-openai-01,claude-fable-5-2,Suave|Garnier Fructis|L'Oréal Paris Elvive|Head & Shoulders|TRESemmé
+shampoo,openai,shampoo-openai-01,gemini-4-carbon,Suave|Garnier|L'Oréal Paris|TRESemmé|Neutrogena
+shampoo,openai,shampoo-openai-01,gpt-6-astra,Suave|Alberto VO5|Garnier Fructis|Herbal Essences|Pantene
+shampoo,openai,shampoo-openai-02,claude-fable-5-2,SheaMoisture|Dove|Maui Moisture|OGX|Head & Shoulders
+shampoo,openai,shampoo-openai-02,gemini-4-carbon,Dove Men+Care|Every Man Jack|SheaMoisture|OGX|Native
+shampoo,openai,shampoo-openai-02,gpt-6-astra,Dove|SheaMoisture|Aveeno|Redken|Pureology
+shampoo,openai,shampoo-openai-03,claude-fable-5-2,SheaMoisture|Mielle Organics|As I Am|Aunt Jackie's|Creme of Nature
+shampoo,openai,shampoo-openai-03,gemini-4-carbon,African Pride|Creme of Nature|Mielle Organics|As I Am|SheaMoisture
+shampoo,openai,shampoo-openai-03,gpt-6-astra,SheaMoisture|Cantu|African Pride|Creme of Nature|Aunt Jackie's
+shampoo,openai,shampoo-openai-04,claude-fable-5-2,UltraSwim|Malibu C|TRISWIM|Paul Mitchell|Ion
+shampoo,openai,shampoo-openai-04,gemini-4-carbon,UltraSwim|Malibu C|TRIHARD|TRISWIM|Paul Mitchell
+shampoo,openai,shampoo-openai-04,gpt-6-astra,Malibu C|TRISWIM|UltraSwim|Paul Mitchell|Ion
+shampoo,openai,shampoo-openai-05,claude-fable-5-2,Better Not Younger|Virtue|Vegamour|Kérastase|Philip Kingsley
+shampoo,openai,shampoo-openai-05,gemini-4-carbon,Virtue|Kérastase|Vegamour|Aveda|Oribe
+shampoo,openai,shampoo-openai-05,gpt-6-astra,SEEN|Vanicream|Philip Kingsley|Briogeo|Living Proof
+shampoo,openai,shampoo-openai-06,claude-fable-5-2,SheaMoisture|Ouidad|DevaCurl|Briogeo|Pattern Beauty
+shampoo,openai,shampoo-openai-06,gemini-4-carbon,Ouidad|Curlsmith|Living Proof|Briogeo|SheaMoisture
+shampoo,openai,shampoo-openai-06,gpt-6-astra,SheaMoisture|Ouidad|Curlsmith|Briogeo|Living Proof
+shampoo,openai,shampoo-openai-07,claude-fable-5-2,Vanicream|DHS Clear|Desert Essence Fragrance Free|The Honest Company Fragrance Free|ATTITUDE Sensitive Skin Unscented
+shampoo,openai,shampoo-openai-07,gemini-4-carbon,Vanicream|CeraVe|Kristin Ess|The Honest Company|The Ordinary
+shampoo,openai,shampoo-openai-07,gpt-6-astra,Vanicream|Odele|Kristin Ess|The Honest Company|The Ordinary
+shampoo,openai,shampoo-openai-08,claude-fable-5-2,Pureology|Redken|Olaplex|Matrix|Nexxus
+shampoo,openai,shampoo-openai-08,gemini-4-carbon,Pureology|Redken|L'Oréal Paris|Biolage|Olaplex
+shampoo,openai,shampoo-openai-08,gpt-6-astra,Pureology|Redken|L'Oréal Paris|Joico|Biolage
+shampoo,openai,shampoo-openai-09,claude-fable-5-2,Briogeo|Redken|Paul Mitchell|Neutrogena|Living Proof
+shampoo,openai,shampoo-openai-09,gemini-4-carbon,Redken|L'Oréal Paris|Kérastase|Briogeo|Paul Mitchell
+shampoo,openai,shampoo-openai-09,gpt-6-astra,Kérastase|Redken|L'Oréal Paris|Paul Mitchell|Briogeo
+shampoo,openai,shampoo-openai-10,claude-fable-5-2,Dove|Pantene|Garnier Fructis|Herbal Essences|Suave
+shampoo,openai,shampoo-openai-10,gemini-4-carbon,Dove|Garnier|Aveeno|Aussie|L'Oréal Paris
+shampoo,openai,shampoo-openai-10,gpt-6-astra,Dove|Pantene|TRESemmé|Suave|Garnier
+shampoo,openai,shampoo-openai-11,claude-fable-5-2,Head & Shoulders|Paul Mitchell Tea Tree|Neutrogena|Nizoral|Every Man Jack
+shampoo,openai,shampoo-openai-11,gemini-4-carbon,Paul Mitchell|Neutrogena|Head & Shoulders|Redken|Aveeno
+shampoo,openai,shampoo-openai-11,gpt-6-astra,Head & Shoulders|Dove Men+Care|Neutrogena|American Crew|Paul Mitchell
+shampoo,openai,shampoo-openai-12,claude-fable-5-2,Vanicream|SEEN|Cleure|Nécessaire|Odele
+shampoo,openai,shampoo-openai-12,gemini-4-carbon,SEEN|Briogeo|Nécessaire|Philip Kingsley|Vanicream
+shampoo,openai,shampoo-openai-12,gpt-6-astra,Vanicream|SEEN|Cleure|No Nothing|The Ordinary
+skincare,claude,skincare-claude-01,claude-fable-5-2,CeraVe|La Roche-Posay|Neutrogena|The Ordinary|Paula's Choice
+skincare,claude,skincare-claude-01,gemini-4-carbon,CeraVe|La Roche-Posay|Paula's Choice|The Ordinary|SkinCeuticals
+skincare,claude,skincare-claude-01,gpt-6-astra,CeraVe|Cetaphil|La Roche-Posay|Vanicream|Neutrogena
+skincare,claude,skincare-claude-02,claude-fable-5-2,CeraVe|La Roche-Posay|The Ordinary|Paula's Choice|Neutrogena
+skincare,claude,skincare-claude-02,gemini-4-carbon,CeraVe|La Roche-Posay|Paula's Choice|The Ordinary|Kiehl's
+skincare,claude,skincare-claude-02,gpt-6-astra,CeraVe|Cetaphil|La Roche-Posay|Vanicream|Neutrogena
+skincare,claude,skincare-claude-03,claude-fable-5-2,CeraVe|La Roche-Posay|Neutrogena|Paula's Choice|The Ordinary
+skincare,claude,skincare-claude-03,gemini-4-carbon,CeraVe|La Roche-Posay|Paula's Choice|The Ordinary|EltaMD
+skincare,claude,skincare-claude-03,gpt-6-astra,CeraVe|Cetaphil|La Roche-Posay|Vanicream|Neutrogena
+skincare,claude,skincare-claude-04,claude-fable-5-2,CeraVe|La Roche-Posay|Neutrogena|The Ordinary|Paula's Choice
+skincare,claude,skincare-claude-04,gemini-4-carbon,CeraVe|La Roche-Posay|Cetaphil|Vanicream|The Ordinary
+skincare,claude,skincare-claude-04,gpt-6-astra,CeraVe|Cetaphil|La Roche-Posay|Vanicream|The Ordinary
+skincare,claude,skincare-claude-05,claude-fable-5-2,CeraVe|Cetaphil|Neutrogena|La Roche-Posay|The Ordinary
+skincare,claude,skincare-claude-05,gemini-4-carbon,CeraVe|Cetaphil|La Roche-Posay|Neutrogena|Aveeno
+skincare,claude,skincare-claude-05,gpt-6-astra,CeraVe|Cetaphil|Vanicream|La Roche-Posay|Aveeno
+skincare,claude,skincare-claude-06,claude-fable-5-2,CeraVe|The Ordinary|La Roche-Posay|Vanicream|The Inkey List
+skincare,claude,skincare-claude-06,gemini-4-carbon,The Ordinary|Good Molecules|The INKEY List|Naturium|Byoma
+skincare,claude,skincare-claude-06,gpt-6-astra,CeraVe|Cetaphil|Vanicream|The Ordinary|La Roche-Posay
+skincare,claude,skincare-claude-07,claude-fable-5-2,Dr. Bronner's|Badger|Alaffia|Weleda|OSEA
+skincare,claude,skincare-claude-07,gemini-4-carbon,Ursa Major|Ethique|Weleda|Cocokind|OSEA
+skincare,claude,skincare-claude-07,gpt-6-astra,OSEA|Ursa Major|Weleda|Dr. Bronner's|Ethique
+skincare,claude,skincare-claude-08,claude-fable-5-2,CeraVe|La Roche-Posay|The Ordinary|Paula's Choice|Neutrogena
+skincare,claude,skincare-claude-08,gemini-4-carbon,CeraVe|La Roche-Posay|Paula's Choice|Vanicream|The Ordinary
+skincare,claude,skincare-claude-08,gpt-6-astra,CeraVe|Cetaphil|La Roche-Posay|Vanicream|The Ordinary
+skincare,claude,skincare-claude-09,claude-fable-5-2,CeraVe|La Roche-Posay|The Ordinary|Paula's Choice|Neutrogena
+skincare,claude,skincare-claude-09,gemini-4-carbon,CeraVe|La Roche-Posay|Paula's Choice|The Ordinary|Cetaphil
+skincare,claude,skincare-claude-09,gpt-6-astra,CeraVe|Cetaphil|La Roche-Posay|Vanicream|Neutrogena
+skincare,claude,skincare-claude-10,claude-fable-5-2,CeraVe|La Roche-Posay|Eucerin|Cetaphil|Vanicream
+skincare,claude,skincare-claude-10,gemini-4-carbon,CeraVe|Cetaphil|Vanicream|La Roche-Posay|Eucerin
+skincare,claude,skincare-claude-10,gpt-6-astra,CeraVe|Cetaphil|Vanicream|La Roche-Posay|Eucerin
+skincare,claude,skincare-claude-11,claude-fable-5-2,CeraVe|Paula's Choice|La Roche-Posay|Kiehl's|Drunk Elephant
+skincare,claude,skincare-claude-11,gemini-4-carbon,Paula's Choice|Glossier|Tatcha|Kiehl's|First Aid Beauty
+skincare,claude,skincare-claude-11,gpt-6-astra,CeraVe|La Roche-Posay|Vanicream|Paula's Choice|The Ordinary
+skincare,claude,skincare-claude-12,claude-fable-5-2,The Ordinary|CeraVe|The Inkey List|Cetaphil|e.l.f. Skin
+skincare,claude,skincare-claude-12,gemini-4-carbon,The Ordinary|Good Molecules|e.l.f. SKIN|The INKEY List|Vanicream
+skincare,claude,skincare-claude-12,gpt-6-astra,CeraVe|Cetaphil|The Ordinary|Vanicream|e.l.f. SKIN
+skincare,google,skincare-google-01,claude-fable-5-2,CeraVe|The Ordinary|La Roche-Posay|Neutrogena|The Inkey List
+skincare,google,skincare-google-01,gemini-4-carbon,The Ordinary|CeraVe|The Inkey List|Good Molecules|Cetaphil
+skincare,google,skincare-google-01,gpt-6-astra,CeraVe|Cetaphil|Neutrogena|The Ordinary|The INKEY List
+skincare,google,skincare-google-02,claude-fable-5-2,Augustinus Bader|La Prairie|Sisley Paris|Clé de Peau Beauté|SkinCeuticals
+skincare,google,skincare-google-02,gemini-4-carbon,La Prairie|Augustinus Bader|Sisley Paris|Clé de Peau Beauté|Biologique Recherche
+skincare,google,skincare-google-02,gpt-6-astra,La Prairie|La Mer|SkinCeuticals|Augustinus Bader|Sisley Paris
+skincare,google,skincare-google-03,claude-fable-5-2,Belli|Glow Organics|Evereden|Hatch Mama|Pipette
+skincare,google,skincare-google-03,gemini-4-carbon,Belli Skincare|Matrescence|Tower 28|Evereden|Vanicream
+skincare,google,skincare-google-03,gpt-6-astra,Belli Skincare|Vanicream|Pipette|Earth Mama|basq NYC
+skincare,google,skincare-google-04,claude-fable-5-2,Differin|PanOxyl|CeraVe|The Ordinary|La Roche-Posay
+skincare,google,skincare-google-04,gemini-4-carbon,Differin|PanOxyl|CeraVe|Neutrogena|The Ordinary
+skincare,google,skincare-google-04,gpt-6-astra,Differin|PanOxyl|CeraVe|Neutrogena|The Ordinary
+skincare,google,skincare-google-05,claude-fable-5-2,Bevel|The Ordinary|CeraVe|Urban Skin Rx|Black Girl Sunscreen
+skincare,google,skincare-google-05,gemini-4-carbon,Bevel|Urban Skin Rx|Good Molecules|The Ordinary|CeraVe
+skincare,google,skincare-google-05,gpt-6-astra,CeraVe|The Ordinary|Good Molecules|Naturium|Eucerin
+skincare,google,skincare-google-06,claude-fable-5-2,Acure|Versed|Cocokind|Pacifica|Ethique
+skincare,google,skincare-google-06,gemini-4-carbon,Cocokind|Versed|Pacifica|Derma E|Acure
+skincare,google,skincare-google-06,gpt-6-astra,ACURE|cocokind|Pacifica|DERMA E|Burt's Bees
+skincare,google,skincare-google-07,claude-fable-5-2,CeraVe|La Roche-Posay|Vanicream|Aquaphor|First Aid Beauty
+skincare,google,skincare-google-07,gemini-4-carbon,CeraVe|La Roche-Posay|First Aid Beauty|Vanicream|Eucerin
+skincare,google,skincare-google-07,gpt-6-astra,CeraVe|Vanicream|La Roche-Posay|Eucerin|Cetaphil
+skincare,google,skincare-google-08,claude-fable-5-2,La Roche-Posay|Vanicream|Avène|Cetaphil|Aveeno
+skincare,google,skincare-google-08,gemini-4-carbon,Vanicream|La Roche-Posay|Avène|CeraVe|Cetaphil
+skincare,google,skincare-google-08,gpt-6-astra,Vanicream|CeraVe|La Roche-Posay|Avène|Cetaphil
+skincare,google,skincare-google-09,claude-fable-5-2,CeraVe|Cetaphil|Neutrogena|Vanicream|Eucerin
+skincare,google,skincare-google-09,gemini-4-carbon,CeraVe|Cetaphil|Vanicream|Eucerin|Neutrogena
+skincare,google,skincare-google-09,gpt-6-astra,CeraVe|Cetaphil|Vanicream|Eucerin|Neutrogena
+skincare,google,skincare-google-10,claude-fable-5-2,COSRX|Beauty of Joseon|Anua|The Ordinary|CeraVe
+skincare,google,skincare-google-10,gemini-4-carbon,COSRX|Peach Slices|Byoma|Good Molecules|Naturium
+skincare,google,skincare-google-10,gpt-6-astra,CeraVe|The Ordinary|Good Molecules|BYOMA|e.l.f. SKIN
+skincare,google,skincare-google-11,claude-fable-5-2,CeraVe|La Roche-Posay|Paula's Choice|Differin|Vichy
+skincare,google,skincare-google-11,gemini-4-carbon,La Roche-Posay|Paula's Choice|CeraVe|SkinCeuticals|Dermalogica
+skincare,google,skincare-google-11,gpt-6-astra,CeraVe|La Roche-Posay|Vanicream|Paula's Choice|Avène
+skincare,google,skincare-google-12,claude-fable-5-2,Vanicream|VMV Hypoallergenics|Cleure|Exederm|Free & Clear
+skincare,google,skincare-google-12,gemini-4-carbon,Vanicream|VMV Hypoallergenics|Cleure|CeraVe|Clinique
+skincare,google,skincare-google-12,gpt-6-astra,Vanicream|CeraVe|Clinique|Tower 28|Skinfix
+skincare,grid,skincare-grid-01,claude-fable-5-2,SkinCeuticals|SkinMedica|Paula's Choice|Dr. Dennis Gross|Medik8
+skincare,grid,skincare-grid-01,gemini-4-carbon,SkinCeuticals|Augustinus Bader|SkinMedica|iS Clinical|Biologique Recherche
+skincare,grid,skincare-grid-01,gpt-6-astra,SkinCeuticals|Paula's Choice|La Roche-Posay|SkinMedica|Avène
+skincare,grid,skincare-grid-02,claude-fable-5-2,CeraVe|La Roche-Posay|Olay|Neutrogena|The Ordinary
+skincare,grid,skincare-grid-02,gemini-4-carbon,CeraVe|The Ordinary|Vanicream|La Roche-Posay|Eucerin
+skincare,grid,skincare-grid-02,gpt-6-astra,CeraVe|Cetaphil|Vanicream|Eucerin|The Ordinary
+skincare,grid,skincare-grid-03,claude-fable-5-2,La Roche-Posay|Paula's Choice|CeraVe|First Aid Beauty|Kiehl's
+skincare,grid,skincare-grid-03,gemini-4-carbon,Paula's Choice|La Roche-Posay|First Aid Beauty|Kiehl's|Clinique
+skincare,grid,skincare-grid-03,gpt-6-astra,CeraVe|La Roche-Posay|Paula's Choice|Avène|Naturium
+skincare,grid,skincare-grid-04,claude-fable-5-2,La Roche-Posay|CeraVe|Paula's Choice|Kiehl's|First Aid Beauty
+skincare,grid,skincare-grid-04,gemini-4-carbon,La Roche-Posay|Paula's Choice|Clinique|Kiehl's|First Aid Beauty
+skincare,grid,skincare-grid-04,gpt-6-astra,CeraVe|La Roche-Posay|Olay|Neutrogena|Paula's Choice
+skincare,grid,skincare-grid-05,claude-fable-5-2,SkinCeuticals|La Roche-Posay|EltaMD|Paula's Choice|CeraVe
+skincare,grid,skincare-grid-05,gemini-4-carbon,SkinCeuticals|Clinique|Kiehl's|Dermalogica|EltaMD
+skincare,grid,skincare-grid-05,gpt-6-astra,CeraVe|La Roche-Posay|Vanicream|Paula's Choice|SkinCeuticals
+skincare,grid,skincare-grid-06,claude-fable-5-2,CeraVe|Cetaphil|Vanicream|Neutrogena|Olay
+skincare,grid,skincare-grid-06,gemini-4-carbon,CeraVe|Olay|Cetaphil|Neutrogena|Eucerin
+skincare,grid,skincare-grid-06,gpt-6-astra,CeraVe|Cetaphil|Vanicream|Olay|Eucerin
+skincare,grid,skincare-grid-07,claude-fable-5-2,CeraVe|Cetaphil|Neutrogena|Olay|Aveeno
+skincare,grid,skincare-grid-07,gemini-4-carbon,CeraVe|Neutrogena|Cetaphil|Olay|Aveeno
+skincare,grid,skincare-grid-07,gpt-6-astra,CeraVe|Cetaphil|Neutrogena|Aveeno|Eucerin
+skincare,grid,skincare-grid-08,claude-fable-5-2,CeraVe|Olay|Neutrogena|La Roche-Posay|RoC
+skincare,grid,skincare-grid-08,gemini-4-carbon,La Roche-Posay|Clinique|Olay|RoC|No7
+skincare,grid,skincare-grid-08,gpt-6-astra,CeraVe|Olay|Neutrogena|Eucerin|Cetaphil
+skincare,grid,skincare-grid-09,claude-fable-5-2,La Roche-Posay|CeraVe|Clinique|Kiehl's|Paula's Choice
+skincare,grid,skincare-grid-09,gemini-4-carbon,Clinique|Kiehl's|Dermalogica|First Aid Beauty|Murad
+skincare,grid,skincare-grid-09,gpt-6-astra,CeraVe|La Roche-Posay|Cetaphil|Neutrogena|Olay
+skincare,grid,skincare-grid-10,claude-fable-5-2,Vintner's Daughter|Marie Veronique|Susanne Kaufmann|Macrene Actives|Omorovicza
+skincare,grid,skincare-grid-10,gemini-4-carbon,Eighth Day|Retrouvé|Epicutis|Pavise|MBR Medical Beauty Research
+skincare,grid,skincare-grid-10,gpt-6-astra,Biologique Recherche|African Botanics|Monastery|KLUR|Vintner's Daughter
+skincare,grid,skincare-grid-11,claude-fable-5-2,Stratia|Timeless Skin Care|Maelove|Good Molecules|Illiyoon
+skincare,grid,skincare-grid-11,gemini-4-carbon,Silk Naturals|Timeless Skin Care|ShiKai|Earth Science|Stratia
+skincare,grid,skincare-grid-11,gpt-6-astra,Geek & Gorgeous|Minimalist|Q+A|Timeless Skin Care|DERMA E
+skincare,grid,skincare-grid-12,claude-fable-5-2,Stratia|Maelove|Dieux|Isntree|Medik8
+skincare,grid,skincare-grid-12,gemini-4-carbon,Medik8|Jordan Samuel Skin|HoliFrog|Bloomeffects
+skincare,grid,skincare-grid-12,gpt-6-astra,Stratia|Geek & Gorgeous|Maelove|Cocokind|Good Light
+skincare,openai,skincare-openai-01,claude-fable-5-2,CeraVe|The Ordinary|Cetaphil|Neutrogena|The Inkey List
+skincare,openai,skincare-openai-01,gemini-4-carbon,The Ordinary|CeraVe|Good Molecules|e.l.f. SKIN|Neutrogena
+skincare,openai,skincare-openai-01,gpt-6-astra,CeraVe|Cetaphil|The Ordinary|The INKEY List|Neutrogena
+skincare,openai,skincare-openai-02,claude-fable-5-2,La Roche-Posay|SkinCeuticals|Skinfix|Paula's Choice|EltaMD
+skincare,openai,skincare-openai-02,gemini-4-carbon,SkinCeuticals|Tatcha|Biossance|Shiseido|Skinfix
+skincare,openai,skincare-openai-02,gpt-6-astra,CeraVe|La Roche-Posay|Vanicream|Skinfix|First Aid Beauty
+skincare,openai,skincare-openai-03,claude-fable-5-2,Vanicream|La Roche-Posay|Avène|CeraVe|Cetaphil
+skincare,openai,skincare-openai-03,gemini-4-carbon,Vanicream|Avène|La Roche-Posay|Cetaphil|CeraVe
+skincare,openai,skincare-openai-03,gpt-6-astra,Vanicream|CeraVe|La Roche-Posay|Avène|Cetaphil
+skincare,openai,skincare-openai-04,claude-fable-5-2,CeraVe|Cetaphil|The Ordinary|Neutrogena|Vanicream
+skincare,openai,skincare-openai-04,gemini-4-carbon,CeraVe|Cetaphil|Vanicream|Neutrogena|Harry's
+skincare,openai,skincare-openai-04,gpt-6-astra,CeraVe|Cetaphil|Vanicream|Neutrogena|Aveeno
+skincare,openai,skincare-openai-05,claude-fable-5-2,SkinCeuticals|Paula's Choice|Skinbetter Science|La Roche-Posay|The Ordinary
+skincare,openai,skincare-openai-05,gemini-4-carbon,SkinCeuticals|Paula's Choice|SkinMedica|Revision Skincare|Alastin Skincare
+skincare,openai,skincare-openai-05,gpt-6-astra,SkinCeuticals|Paula's Choice|La Roche-Posay|CeraVe|Neutrogena
+skincare,openai,skincare-openai-06,claude-fable-5-2,Topicals|Urban Skin Rx|Eadem|Hyper Skin|Black Girl Sunscreen
+skincare,openai,skincare-openai-06,gemini-4-carbon,Topicals|Hyper Skin|Urban Skin Rx|Eadem|Bolden
+skincare,openai,skincare-openai-06,gpt-6-astra,Topicals|Hyper Skin|EADEM|Urban Skin Rx|Black Girl Sunscreen
+skincare,openai,skincare-openai-07,claude-fable-5-2,CeraVe|The Ordinary|Cetaphil|Neutrogena|Vanicream
+skincare,openai,skincare-openai-07,gemini-4-carbon,CeraVe|Vanicream|The Ordinary|Cetaphil|Eucerin
+skincare,openai,skincare-openai-07,gpt-6-astra,CeraVe|Cetaphil|Vanicream|The Ordinary|e.l.f. SKIN
+skincare,openai,skincare-openai-08,claude-fable-5-2,CeraVe|La Roche-Posay|Paula's Choice|The Ordinary|Cetaphil
+skincare,openai,skincare-openai-08,gemini-4-carbon,CeraVe|Paula's Choice|Kiehl's|La Roche-Posay|Youth To The People
+skincare,openai,skincare-openai-08,gpt-6-astra,CeraVe|La Roche-Posay|Cetaphil|The Ordinary|Paula's Choice
+skincare,openai,skincare-openai-09,claude-fable-5-2,EltaMD|La Roche-Posay|Supergoop!|Neutrogena|CeraVe
+skincare,openai,skincare-openai-09,gemini-4-carbon,La Roche-Posay|EltaMD|Supergoop!|Coola|Neutrogena
+skincare,openai,skincare-openai-09,gpt-6-astra,La Roche-Posay|Neutrogena|Supergoop!|EltaMD|Shiseido
+skincare,openai,skincare-openai-10,claude-fable-5-2,CeraVe|La Roche-Posay|The Ordinary|Differin|Paula's Choice
+skincare,openai,skincare-openai-10,gemini-4-carbon,CeraVe|La Roche-Posay|The Ordinary|Differin|The Inkey List
+skincare,openai,skincare-openai-10,gpt-6-astra,CeraVe|Cetaphil|Neutrogena|The Ordinary|PanOxyl
+skincare,openai,skincare-openai-11,claude-fable-5-2,Vanicream|CeraVe|La Roche-Posay|Cetaphil|Aveeno
+skincare,openai,skincare-openai-11,gemini-4-carbon,Vanicream|CeraVe|La Roche-Posay|Cetaphil|Pipette
+skincare,openai,skincare-openai-11,gpt-6-astra,Vanicream|CeraVe|Cetaphil|La Roche-Posay|Aveeno
+skincare,openai,skincare-openai-12,claude-fable-5-2,CeraVe|Vanicream|La Roche-Posay|Eucerin|First Aid Beauty
+skincare,openai,skincare-openai-12,gemini-4-carbon,La Roche-Posay|First Aid Beauty|Avène|Paula's Choice|Naturium
+skincare,openai,skincare-openai-12,gpt-6-astra,CeraVe|Cetaphil|Vanicream|La Roche-Posay|Aveeno

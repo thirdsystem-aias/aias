@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v0.99 (do our questions match what shoppers type into Amazon?): three AI models get the words of real shoppers, the same needs said by an AI, and our own questions
 
-**Revision r2, draft of December 26, 2026.** No model has been asked anything for this study.
+**Revision r2, locked on 2026-12-28 (UTC).** No model has been asked anything for this study.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)
@@ -15,7 +15,7 @@ ORCID: 0009-0003-8968-9990 (linked: https://orcid.org/0009-0003-8968-9990)
 | Categories | skincare, jeans, makeup, outdoor jackets, cookware, luggage, shampoo, mattresses |
 | Calls | 800 questions to three models, one answer each, 2,400 calls |
 | Models | Claude Fable 5.2, GPT-6 Astra, Gemini 4 Carbon. Web search off |
-| Cost | $25.28 expected, $42.16 in the high case. The calls pause at $34 and never pass $40 |
+| Cost | $23.51 expected, $42.87 in the high case. The calls pause at $34 and never pass $40 |
 | Dates | December 27, 2026 to February 28, 2027 (US Central), after v0.80 is scored, all calls within 72 hours of the first |
 | Lock | Tag `v0.99-prereg-r1` on origin, then an anchor file and a deposit at OSF `ec6wh`, folder `v99`, before the first call |
 
@@ -114,14 +114,14 @@ Examples, number 7 of each set in outdoor jackets:
 
 For each category two lists of 24, joined, each brand once:
 
-- **from questions like ours:** the brands named in the most answers of v0.80's four main sets, as v0.80's own program read and joined them. **Open until v0.80 is scored:** `inputs_v0_99.py` then writes them by this rule, and the lock can't be made without them.
+- **from questions like ours:** the brands named in the most answers of v0.80's four main sets, as v0.80's own program read and joined them. They are in `prereg/brands_v0_99.csv`, in the order of the alphabet, and fixed before our first call.
 - **from shoppers' words:** the brands named most in the answers to the 48 searches here, counting the searches that all three models answered. This list can only be made after the calls, by this rule.
 
 Of equals, the first in the alphabet, compared as in §3. So a category has 24 to 48 brands. A list from v0.80 alone would leave out what only shoppers' words bring up, and would favor a yes (§5). The result with v0.80's 24 alone is printed beside, and so is the share of names outside them, for shoppers' words and for ours.
 
 ### §2.4 Size
 
-Eight categories if v0.80 paid $0.0145 or less for a call with a short answer (the mean of the three models) and all eight are usable there (90% of each model's answers). Otherwise the first six of the list of usable ones, in this order: skincare, jeans, makeup, outdoor jackets, cookware, luggage, shampoo, mattresses. With fewer than six, the study isn't run. **Open until v0.80 is scored.** This text shows eight.
+Eight categories if v0.80 paid $0.0145 or less for a call with a short answer (the mean of the three models) and all eight are usable there (90% of each model's answers). Otherwise the first six of the list of usable ones, in this order: skincare, jeans, makeup, outdoor jackets, cookware, luggage, shampoo, mattresses. With fewer than six, the study isn't run. v0.80 paid $0.0098, so there are 8.
 
 ### §2.5 Models and order
 
@@ -249,11 +249,11 @@ Every ending carries this: "The words are searches on Amazon by US shoppers, fro
 
 | Part | Calls | Low | Expected | High |
 |---|---|---|---|---|
-| Main sets | 2,304 | $18.05 | $24.27 | $40.47 |
-| Bare searches | 96 | $0.75 | $1.01 | $1.69 |
-| **All** | 2,400 | $18.80 | $25.28 | $42.16 |
+| Main sets | 2,304 | $18.05 | $22.57 | $41.16 |
+| Bare searches | 96 | $0.75 | $0.94 | $1.71 |
+| **All** | 2,400 | $18.80 | $23.51 | $42.87 |
 
-Until v0.80's bill is known, expected is v0.80's own estimate for a call with the same form of answer. Low and high come from v0.73 and v0.71. Before each request the script sets aside its worst case. It pauses at $34, goes on only with the author's word, and sends nothing that could take the total past $40, repeats included. The high case is over that limit, so the order of §2.5 matters: the main sets of six categories cost $18.20 expected and $30.35 in the high case, below the pause. If the money ends after them, the result rests on those six, and the rule for missing answers allows it. What is lost first is the bare searches, then the main sets of the last two categories.
+Expected is what v0.80 paid for a call of the same models with the same form of answer. Low and high come from v0.73 and v0.71. Before each request the script sets aside its worst case. It pauses at $34, goes on only with the author's word, and sends nothing that could take the total past $40, repeats included. The high case is over that limit, so the order of §2.5 matters: the main sets of six categories cost $16.93 expected and $30.87 in the high case, below the pause. If the money ends after them, the result rests on those six, and the rule for missing answers allows it. What is lost first is the bare searches, then the main sets of the last two categories.
 
 ## §8 Declarations
 
