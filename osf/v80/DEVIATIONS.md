@@ -352,3 +352,25 @@ The file of all brands that the website offers has a column on ties with the cor
 ```
 
 **Effect on the verdicts, the shares and the marks:** none.
+
+## Entry 16 (after the release, December 28, 2026): one line at the top of the page
+
+**What changes.** The page /brands-ai-names-most/ gets one line under its title, before "What we asked". It says what the result means for a brand:
+
+> Are you first in a list like this? Don’t build a campaign on it yet.
+
+The study's own page gets a line of the same kind above its short summary:
+
+> First place in one list? Don’t build a campaign on it. Somebody else’s questions often change it.
+
+Both lines were written after the result. They go on the site with the release in January 2027. When this entry was made they weren't on the site yet.
+
+**What stays.** The title, the three opening parts, every figure, the lists of brands, the margins, the labels and the limits. The report, the images and the data files are unchanged.
+
+**SHA-256 of the changed file.** It takes the place of its sum in Entry 12.
+
+```
+8b749b4dfafb08cfc58a5024fbec739495c0c1c310ac349c6d7adcfeb77fe973  site:boards/MostNamed.dc.html
+```
+
+**Effect on the verdicts, the shares and the marks:** none.
