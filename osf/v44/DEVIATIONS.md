@@ -63,3 +63,17 @@ Appended after the collection; Entries 0–2 are unchanged. Both events were sto
 - **(b) Re-run pass start, ~02:07 CT, 2026-11-24.** The first start of the re-run pass (§4.4; 3 Gemini 4 Argon calls that had ended with ConnectTimeout errors in the main pass) stopped before any network call because the providers' API keys were not set in the non-login shell it was launched from. Nothing was sent; this start left no log file. It was restarted in a login shell (`zsh -ic`); that start is the one recorded in `data/collect_v0_44_rerun.log` and answered 3 of 3.
 
 **Effect.** None. Only the keep-awake wrapper and the shell used to launch the script differed from the pre-registered command; the script, its guards, the probes, call settings, panel, sample, budget rules, coding and analysis are unchanged, no request was sent by either refused start, and no recorded answer or cost is affected. The paper discloses both events (§3.1).
+
+## Entry 4 (after publication, December 28, 2026): newer models on the day of the collection
+
+**The rule.** The registration says about a newer flagship (section 4.3): "a newer flagship released before the collection is not substituted (comparability with t₄) and is reported." The paper doesn't mention one. This entry does.
+
+**What was newer.** This study asked GPT-6 Astra on November 24, 2026. OpenAI had released GPT-6.2 Astra on November 17, 2026 (OpenAI's changelog, https://developers.openai.com/api/docs/changelog). It also asked Gemini 4 Argon. Google had released Gemini 4 Carbon to paying developers on November 10, 2026 (Google's announcement, https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/). By the rule neither was used here.
+
+**The note on the page.** The study's page on thirdsystem.ai gets this note with the site's release in January 2027. When this entry was made it wasn't on the site yet.
+
+> Note, 4 January 2027: “newest” in the paper’s title isn’t exact. We asked GPT-6 Astra on 24 November 2026, and OpenAI had released GPT-6.2 Astra on 17 November. We also asked Gemini 4 Argon, and Google had released Gemini 4 Carbon to paying developers on 10 November. The report and the paper keep the word. No figure changes. See OpenAI’s changelog and Google’s announcement.
+
+**What stays.** The paper, the data, the questions and the models are unchanged.
+
+**Effect on the figures and the verdicts:** none.
