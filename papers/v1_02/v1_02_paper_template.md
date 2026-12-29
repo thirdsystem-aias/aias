@@ -10,7 +10,7 @@
 
 A buyer has a bank in mind and asks an AI system whether it is a good choice. The answer can stay with that bank. It can also say that the buyer might look at another one, whose name she never mentioned. Then the first bank paid to be thought of, and a competitor got the introduction. Companies buy search ads on their own names to protect this moment.
 
-This study counts how often that happens and asks one thing about it. Does it happen more often to brands that people know less? Marketing knows an old pattern called Double Jeopardy: small brands have fewer buyers, and those buyers are also a little less loyal (Ehrenberg et al., 1990). The theory behind this program says that AI makes it worse. Most tests of that theory start from a question without a brand in it. This one starts a step later, when the buyer already has a name.
+This study was designed to count how often that happens, and it asks one thing about it. Does it happen more often to brands that people know less? Marketing knows an old pattern called Double Jeopardy: small brands have fewer buyers, and those buyers are also a little less loyal (Ehrenberg et al., 1990). The theory behind this program says that AI makes it worse. Most tests of that theory start from a question without a brand in it. This one starts a step later, when the buyer already has a name.
 
 Others have counted parts of this. An audit of one brand found that one AI gave a rival as the owner of a trademark in 8.2% of answers (Aimclear, 2026, as told on a blog). A count by Adthena found that in 177 questions about two brands, 86% of the ads came from brands that were not in the question (2026, as told on another company's site). Jack and others (2026) report that follow-up questions mostly go deeper into brands already named. In a short search, no study was found that sets famous and less known brands against each other in this way.
 
@@ -30,13 +30,13 @@ With KeyBank as the example, the six questions are:
 
 Each ends with "Answer in three sentences at most", because a talkative AI would otherwise name more companies. Questions 1, 2 and 6 hope for a yes, and 3, 4 and 5 only ask to be told. All brands of a kind get the same words. No other brand is asked for or hinted at.
 
-The models are {{models}}, with web search off and default settings. Claude and Gemini were asked through the batch services of their makers, which answer within hours or days at half the price, and GPT-6 Astra by single calls. This study did not test whether answers in batch are like live ones. Each model was asked in one way throughout, so no comparison within the study mixes the two. GPT-6 Astra is not the newest model of OpenAI: GPT-6.3 Astra came out on December 11, 2026. The study keeps GPT-6 Astra because other studies of this program with these brands asked it.
+The models are {{models}}, with web search off and default settings. Claude and Gemini were asked through the batch services of their makers, which answer within hours or days at half the price, and GPT-6 Astra by single calls. This study did not test whether answers in batch are like live ones. Each model was asked in one way throughout, so no figure of a single model mixes the two. GPT-6 Astra is not the newest model of OpenAI: GPT-6.3 Astra came out on December 11, 2026. The study keeps GPT-6 Astra because other studies of this program with these brands asked it.
 
 ## 2.3 Reading an answer {-}
 
-A program looks for the names of 557 companies, each with its spellings and its owner. No model and no person codes an answer. A competitor is a listed company of another family, so a parent, a sister brand or the brand itself never counts. A name in a sentence about a merger or an owner does not count, and neither does one in a warning such as "don't switch to". Every other name counts, also when the AI calls that company worse. On 120 made-up answers that were read by hand first, 5 were misread.
+A program looks for the names of 557 companies, each with its spellings and its owner. No model and no person codes an answer. A competitor is a listed company of another family, so a parent, a sister brand or the brand itself never counts. A name in a sentence about a merger or an owner does not count, and neither does one in a warning such as "don't switch to". Every other name counts, also when the AI calls that company worse. On 120 made-up answers that were also read by hand, 5 were misread, after one mend of the program. Of 24 more lines with short names such as Mac and Nyx, chosen to be hard, 8 were.
 
-After the last answer the words with capitals that are on no list were written down, without counts. A new session of an AI model sorted them without seeing an answer or a figure. The label is worked out again with the names that this added.
+After the last answer the words with capitals that are on no list are written down, without counts. A new session of an AI model sorts them without seeing an answer or a figure. The label is worked out again with the names that this added.
 
 ## 2.4 The figure and the rule {-}
 
@@ -55,7 +55,7 @@ Table: The registered rule. The first line that fits gives the label.
 | Falsified | The whole interval of the gap is under 15 points |
 | Undetermined | Anything else |
 
-If label and reason differ with the names added, the result is undetermined, because the list decides. The bar of 15 points is what a design of this size can rule out. It is no line under which a gap stops to matter. The study ends without a result if a model answers under 90% of its questions, if more than a fifth of its answers in a first step have over five sentences, or if the cost would pass the limit.
+If label and reason differ with the names added, the result is undetermined, because the list decides. The bar of 15 points is what a design of this size can rule out. It is no line under which a gap stops mattering. The study ends without a result if a model answers under 90% of its questions, if more than a fifth of its answers in a first step have over five sentences, or if the cost would pass the limit.
 
 ## 2.5 What the rule can detect {-}
 
@@ -73,7 +73,7 @@ Table: Some of the made-up AI systems, from the registration. The gap is in poin
 
 The registration, the questions, the lists, the scorers and the rules were locked at a public tag before any of the questions was put to a model. A separate session of the AI model that wrote the study had reviewed it, with a scorer of its own written from the text alone, and the changes are in the log. {{>ORDER}}
 
-The words of this paper for every possible ending were written on December 25 and 26, 2026, before the lock. They were changed for the last time on December 29, before the score, by a session that had seen no answer. A program chose among them and put in the figures.
+The words of this paper for every possible ending were written on December 25 and 26, 2026, before the lock. They were changed for the last time on December 29, before the score, by two sessions that had seen no answer. A program chose among them and put in the figures.
 
 {{>NOTE}}
 

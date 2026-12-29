@@ -57,6 +57,7 @@ def one(name, d):
     if r.key in X.STOPS:
         check("No result" in t["site"] and "stays open" in t["report"] and "stays open" in t["paper"] and "figs/" not in t["paper"], f"{name}: a stop has no result and no chart")
         check(not re.search(r"competitor came up in \d", " ".join(t.values())), f"{name}: a stop gives a figure")
+        check("were written down" not in t["paper"] and "We left out mentions" not in t["report"], f"{name}: tells a step that never came")
         if r.early:
             check("We set out to ask" in t["report"] and "294 questions to" not in t["report"], f"{name}: says that all was asked")
         return
@@ -79,9 +80,9 @@ def one(name, d):
         check("don't use the gap" in t["report"].lower() and "should not be used" in t["paper"], f"{name}: the gap is put forward")
         lab = r.locked[0].lower()
         check(lab in t["paper"], f"{name}: the label by the locked list")
-    if r.gap[2] <= 0:
+    if r.reversed:
         check("could still be" not in t["report"].split("## The numbers")[0] and "smaller one is still possible" not in t["report"], f"{name}: room for a gap that is ruled out")
-    if r.key == "falsified" and r.gap[2] > 0:
+    if r.key == "falsified" and not r.reversed:
         check("A smaller" in t["report"].split("## The numbers")[0], f"{name}: page 1 hides that a smaller gap is possible")
 
 
