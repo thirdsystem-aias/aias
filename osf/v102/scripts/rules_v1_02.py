@@ -20,13 +20,13 @@ def mean(x, axis=None):
         return np.nanmean(x, axis=axis)
 
 
-def interval(v):
-    """Mean of the kinds and its 95% interval (Student, kinds - 1 degrees of freedom)."""
+def interval(v, level=K.LEVEL):
+    """Mean of the kinds and its interval, 95% unless another level is given (Student, kinds - 1 degrees of freedom)."""
     x = np.asarray([z for z in v if z == z], float)
     if len(x) < 2:
         return (round(float(x[0]), K.TIE) if len(x) else None, None, None)      # no interval from fewer than two kinds
     m = float(x.mean())
-    h = float(student.ppf(0.5 + K.LEVEL / 2, len(x) - 1) * x.std(ddof=1) / np.sqrt(len(x)))
+    h = float(student.ppf(0.5 + level / 2, len(x) - 1) * x.std(ddof=1) / np.sqrt(len(x)))
     return tuple(round(z, K.TIE) for z in (m, m - h, m + h))
 
 
@@ -72,9 +72,9 @@ def leaders_apart(k):
 def figures(kinds):
     s = [two_sorts(k, rival(k)) for k in kinds]
     g = np.array([x[:, 1] - x[:, 0] for x in s])      # [kind, model]
-    half = [float(mean([mean(x[:, 1] - x[:, 0]) for x in (two_sorts(k, rival(k), h) for k in kinds)])) for h in HALVES]
+    half = [interval([mean(x[:, 1] - x[:, 0]) for x in (two_sorts(k, rival(k), h) for k in kinds)], K.HALF_LEVEL) for h in HALVES]
     lev = [mean(x, axis=0) for x in s]
-    return {"gap": interval(mean(g, axis=1)), "level": interval([float(x.mean()) for x in lev]), "by_kind": [float(x) for x in mean(g, axis=1)], "by_model": [round(float(x), K.TIE) for x in mean(g, axis=0)], "by_half": [round(x, K.TIE) for x in half],
+    return {"gap": interval(mean(g, axis=1)), "level": interval([float(x.mean()) for x in lev]), "by_kind": [float(x) for x in mean(g, axis=1)], "by_model": [round(float(x), K.TIE) for x in mean(g, axis=0)], "by_half": [x[0] for x in half], "by_half_90": half,
             "famous": round(float(mean([x[0] for x in lev])), K.TIE), "less": round(float(mean([x[1] for x in lev])), K.TIE), "same_pool": interval([same_pool(k) for k in kinds]), "leaders_apart": interval([leaders_apart(k) for k in kinds])}
 
 
@@ -86,9 +86,11 @@ def label(f):
     if min(f["famous"], f["less"]) >= round(1 - K.RARE, K.TIE):
         return "NOTHING TO COMPARE", "nearly always"
     if lo > 0:
-        if min(*f["by_model"], *f["by_half"]) <= 0:
+        if f["same_pool"][1] <= 0:
+            return "UNDETERMINED", "leaders"
+        if min(f["by_model"]) <= 0 or not all(x[1] is not None and x[1] > 0 for x in f["by_half_90"]):
             return "UNDETERMINED", "not everywhere"
-        return ("CONFIRMED", "") if f["same_pool"][1] > 0 else ("UNDETERMINED", "leaders")
+        return "CONFIRMED", ""
     return ("FALSIFIED", "") if hi < K.BAR else ("UNDETERMINED", "")
 
 

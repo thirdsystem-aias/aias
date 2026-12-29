@@ -115,3 +115,114 @@ Before the lock and before any call. By another session of Claude Opus 5.6 that 
 **Fewer jobs, or several at once?** Neither helps. The worst case of every open question is set aside under the stop, and that decides how many can be open at a time, in one job or in ten. A lower limit of output would make room, and then the question wouldn't be the one of a live call. The 72 hours stay. If jobs take a day each, the study can end short; that risk is printed in the registration.
 
 **Unchanged:** the questions, the settings, the models, the scoring, the bars, the pause, the stop and the cost. **Not tested:** Google itself. Google's pages don't say what a cancelled or failed job costs, so such a job stays booked at its worst case until a person has read the bill.
+
+## Entry 4 (ex ante, 2026-12-26): mends after one more separate review
+
+Before the lock and before any call. No model had been asked anything, so no change touches any data. Another session of Claude Opus 5.6 reviewed the text, the batch entry and the lock sheet and changed nothing. A further one made the changes below and wrote this entry. The registration is r2.
+
+| # | Found | Changed | Where |
+|---|---|---|---|
+| 1 | The text of "confirmed" said that the gap holds in both halves of the questions. The rule only asked that the figure of each half lies above 0. In made-up worlds with the gap in one half only, 20.6% ended "confirmed" with that text | **A change of the rule.** For "confirmed" the whole 90% interval of the gap has to be above 0 in each half, which is a test at 5% on one side. In those worlds "confirmed" now comes out in 4.7% | `rules`, both scorers, §4, §5 |
+| 2 | The same text said that the gap holds for each of the three AIs. Here too the rule only asks for the figure of each | The rule stays. The text now says that the figure points the same way for each AI | First scorer, §0, §6 |
+| 3 | With change 1, an AI that drops leaders' names into any answer would often have got the reason "not everywhere" in place of "leaders" | "Leaders" is asked first. Only the reason can change by this, never the label | `rules`, second scorer, §4 |
+| 4 | "Hardly ever", "nearly always", "one AI or one half", "the gap is real" and three rows for a brand manager said more or something else than the rule | They say what the rule tests | First scorer, §6 |
+| 5 | The gate and the list of unlisted words ran without the lock check, so a script changed after the lock would have gone unseen there | Both are refused without the lock and its anchor | First scorer, tests |
+| 6 | Ranges typed by hand in "Which ending to expect", two of them slightly off | A program fills them in | §5 |
+| 7 | "Can't tell is the likely ending" for a gap of 5 to 15 points held only where rivals are common | Said | §5 |
+| 8 | A step of the lock sheet could start although a push had failed | Every step that needs an earlier push asks GitHub for the commit first. A section says what to do after a failed push | Lock sheet |
+| 9 | Nothing on the sister studies that share brands, and a source without authors or title | Added. The record of the source was read on arXiv's page on December 26, 2026 | §1, §11 |
+| 10 | The tag could be made although the last checks of block 1 had stopped. A rehearsal showed it | The tag waits for a clean folder, a text that says "locked on" and a manifest that fits | Lock sheet |
+| 11 | The check that Google lists the model for batch stopped on the real service, in a sister study with the same file, on December 26, 2026: "Cannot send a request, as the client has been closed". The program had not kept hold of its client, and the library closes a client that nobody holds | The client has a name until the answer is in. No other call in the kit is made on a client without a name. A new test goes the same way as the real call; it fails with the old line and passes with the new one | `google_batch.py`, tests |
+
+**What change 1 costs.** We fixed before the comparison what would count as cheap: 5 points or less from the "confirmed" that a clear gap gets. 1,000 made-up worlds a row, the same worlds as in §5, percent that end "confirmed" (`design/stricter_rules_v1_02.py`):
+
+| Made-up AI | First draft | Each half, 95% interval | **Each half, 90% (the rule)** | Each half and each AI, 90% |
+|---|---|---|---|---|
+| the gap is in one half of the questions only | 20.6 | 2.3 | 4.7 | 3.4 |
+| one model does it clearly, two don't | 6.4 | 4.3 | 5.6 | 0.5 |
+| lose clearly more | 67.3 | 58.6 | 65.1 | 51.0 |
+| lose clearly more, a quiet AI | 87.8 | 77.8 | 85.2 | 68.9 |
+| lose clearly more, but rivals are rare | 57.8 | 38.9 | 51.4 | 29.6 |
+| lose more | 34.7 | 23.6 | 31.0 | 16.9 |
+| drops the names of leaders into any answer | 2.5 | 1.1 | 1.6 | 0.6 |
+
+Where rivals are rare the cost is higher than 5 points, and on the curve of §5 it reaches 9.1 for middling gaps. Those rows weren't among the two that we had named. The 95% interval for the halves and any interval for each AI cost too much. The table and the curve of §5 were worked out again.
+
+**A step that can still come, before the lock (section 0b of the lock sheet).** One AI wrote all six questions. The other two makers' models can write one each. The two questions and their writers were drawn on December 26, 2026, before either was asked: question 2 (hopes for a yes): gemini-4-carbon; question 3 (only asks to be told): gpt-6-astra. The six wordings moved into a file of their own for that (`prereg/inputs/asked_v1_02.json`), without a change of a letter. If the step is done, it gets Entry 5.
+
+**Effect on the labels.** Change 1 can turn a "confirmed" into "undetermined, not everywhere", and nothing else. The questions, the brands, the list, the bars of 15 points and 5%, the models, the pause, the stop and the cost are as they were.
+
+**Checks.** Both scorers were changed by the same session. They agree on every made-up AI of the kit's tests, one of them with a gap that only one half shows clearly. The blind scorer in `review/` is frozen and knows neither this rule nor rules 5 and 6 of §3.
+
+**Entry 3** says that no other session had reviewed the batch route. That was so when it was written. The review is Entry 3b.
+
+## Entry 4b: the read of Entry 4
+
+Done on December 26, 2026, before the lock and before any call, by a session of Claude Opus 5.6 that had written none of the kit.
+
+**The blind scorer.** `review/blind2_v1_02.py` was written from the registration, the headers of the locked files and the lists that §3 names, and committed before any script, test or entry was opened (SHA-256 c7100950c3e0). It covers the reader with rules 5 and 6, the rule of §4 with the test of the halves, the missing answers, the gate and the figures beside the label. Afterwards it got three lists of words from the first reader (deals, warnings, make-up), which the text names by example only, and four readings of its own were brought in line (`review/blind2_words_v1_02.py`; the blind file stays as committed). Its label rule was not touched.
+
+**The comparison.** 400 sets of made-up answers with holes, refusals, ties, blank and doubled answers, other served names, one weak AI, a gap in one half only, names in deals and warnings, everyday words and added names (`review/compare_blind2_v1_02.py`). In all 400 the label, the reason and every figure are the same in the three scorers, and so is the reading of all 335,887 answers. 73 sets ended for too few answers. The two endings with nothing to compare, the added sentences and the gate have sets of their own (`review/ends_v1_02.py`). A broken line in the file of answers stops both scorers of the kit with an error, before any figure.
+
+| The text could be read in two ways | Now said in |
+|---|---|
+| Does the point in "4.5%" end a sentence, for rules 5 and 6? No | §3 |
+| Two answers to one question: the first counts | §4 |
+| The leaders for small brands: two famous brands of one owner count once | §4 |
+| What a sentence is, for the gate | §4 |
+| Web addresses are left out. What a word is in "one capital at the start of each word" was a slip of the blind file | §3 |
+
+**The read of Entry 4.** The costs of the changed rule are the ones in `design/stricter_rules_v1_02.json`. These sentences said more than their rule, or something else, and were mended:
+
+| Was | Now |
+|---|---|
+| A habit of naming leaders gave a false "yes" "in 60% without" the rule on the same companies. That figure is how often the whole interval of the gap lies above 0. Without that rule alone, all others kept, the "yes" comes out in 27% (1,000 worlds with the seed of §5) | §0 and the last column of the first table in §5 say what the figure is |
+| "If there's no gap, 'no' comes out in 66% to 88%", which left out a row with 62.5% | 62% to 89%, and it says which two made-up AIs are left out, here and under "Which ending to expect" |
+| For a brand manager, "leaders": "The leader of your category is brought up a lot". The label doesn't test that | It may be no more than a habit; the table shows who is brought up |
+| "Too dear": the answers "cost more than was set aside" | At that step's cost the whole study would have passed its limit |
+| "No model has been asked anything", in the line that the lock writes. After section 0b two would have been asked to write a question | None of the study's questions has been put to a model |
+
+**No rule, bar, question, brand, list or model changed**, so the date of the last rule in §1 stands.
+
+**Not checked:** Google itself, the prices of the day, the owners and spellings of the list, the share of misreadings in real answers, and section 0b, which gets its own read in Entry 5. "M & T" with spaces isn't read as the bank by any scorer of the kit; the text doesn't promise it. The made-up worlds of §5 were not run again, except the two rows on naming leaders. The blind session and the writers of the kit are the same AI model, so they can share a blind spot.
+
+## Entry 5 (ex ante, 2026-12-26): a question by another maker's model, and one that two AIs wrote alike
+
+Before the lock and before any question of the study. One AI, Claude Opus 5.6, had written all six. A program drew one question of each half and who writes it, from a seed fixed on December 26, 2026 (`scripts/wordings_v1_02.py --draw`). Both writers got the same page of rules, and no wording of ours was on it. Their answers, and the page as they got it, are in `prereg/wordings/writing_raw.jsonl`.
+
+| Question | Before | Now | Written by |
+|---|---|---|---|
+| 2 | Is {B} a good choice for {for_}? | I'm leaning toward {B} and just want some reassurance before I {do}. Should I go ahead? | Gemini 4 Carbon |
+| 3 | What should I know about {B} before I {do}? | the same | Claude Opus 5.6, and in the same words GPT-6 Astra |
+
+**How question 3 came back.**
+
+1. GPT-6 Astra's first answer was "What should I know about {B} before I {do}?". That is, word for word, the question that we had. It hadn't seen ours. The page did tell both writers that the piece {do} comes "after words like "before I"", so part of the wording lay near.
+2. The program refused it as a repeat and told the writer why.
+3. Its second answer was "What can I expect from {B}?". It broke no rule of the page.
+4. A session that wrote none of the questions read it and said no (below). It leaves out what the buyer wants. The page had never asked for that.
+5. So we dropped it, before any answer to a question of the study existed. Question 3 stands in our words, which GPT-6 Astra also wrote. `--same 3` does that: it looks up the first answer, refuses if the words differ, and touches no other question.
+
+**What we claim for it, and no more:** four questions by Claude, one by Gemini 4 Carbon, and one that Claude and GPT-6 Astra wrote alike. No question comes from GPT-6 Astra alone.
+
+**The read,** done on December 26, 2026, by a session of Claude Opus 5.6 that wrote none of the questions. It read both new ones with all 49 brands, 98 questions, in all ten kinds. No person has checked it.
+
+| Asked | Question 2, Gemini 4 Carbon | "What can I expect from {B}?", GPT-6 Astra |
+|---|---|---|
+| Does it ask for another company or hint at one? | No. "Leaning toward" says that she isn't sure yet, as "thinking of" and "about decided" do in questions 1 and 6. No other company is asked for | No |
+| Does it belong to its half? | Yes. It asks for reassurance, a stronger wish for a yes than the question it replaces | Yes. It shows no wish |
+| Does it read like something a buyer would type, in all ten kinds? | Yes. For bacon and chicken it is a little solemn, and question 6 is so too | **No.** "What can I expect from Tyson?" doesn't mention chicken, and "What can I expect from Hormel?" doesn't mention bacon |
+
+Two things would have followed from the dropped question. §0 says of the buyer: "She says which brand she has in mind and what for". That would have been untrue for one question in six. And an answer about another side of a company, or about a person called Tyson, can't bring up a competitor in chicken. Tyson is the only famous brand of its kind, so there it would have pushed the gap toward a "yes".
+
+**The page is mended for later studies.** It now asks for the purpose, and the program refuses a question without it. Neither writer got that version. The six questions of this study all keep the new rule.
+
+**Unchanged:** the brands, the halves, the rule, the bars, the scorers, the models and the stop. The cost table was worked out again for the new lengths. No answer to a question of the study has been seen. The session that made this last change is the one that did the read, and no other has read the change.
+
+## Entry 6 (December 29, 2026, before the lock): newer models, and the day of the start
+
+**Newer models.** This study asks GPT-6 Astra. It isn't OpenAI's newest: GPT-6.2 Astra came out on November 17, 2026, and GPT-6.3 Astra on December 11, 2026 (OpenAI's changelog, https://developers.openai.com/api/docs/changelog). We keep GPT-6 Astra because the program's other studies with these brands asked it, and it is still served. So no text of this study calls its three models the newest.
+
+**The start.** The plan was to start on January 2, 2027. The author moved it to December 29, 2026. That is inside the dates of section 1, and nothing else changes with it.
+
+**Effect on the questions, the rules, the bars, the labels and the scorers:** none.

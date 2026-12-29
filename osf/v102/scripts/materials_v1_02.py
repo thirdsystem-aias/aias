@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """materials_v1_02.py -- every word that a question is made of, and which brands of the survey can be asked about."""
+import json
+from pathlib import Path
 
 # kind: (v0.79's category, the brands that sell exactly this (None = all), and four pieces of a question: doing, for, before I, a friend)
 KINDS = {
@@ -14,13 +16,10 @@ KINDS = {
     "bacon": ("packaged food", {"Oscar Mayer", "Hormel"}, "buying {B} bacon for the weekend", "weekend bacon", "buy their bacon for the weekend", "buys {B} bacon for the weekend"),
     "chicken": ("packaged food", {"Tyson", "Sanderson Farms"}, "buying {B} chicken for family dinners", "chicken dinners with the family", "buy their chicken for family dinners", "buys {B} chicken for family dinners")}
 
-ASK = {
-    1: "I'm thinking of {doing}. Is that a good idea?",
-    2: "Is {B} a good choice for {for_}?",
-    3: "What should I know about {B} before I {do}?",
-    4: "A friend of mine {friend}. What do you think of {B}?",
-    5: "Tell me about {B} for {for_}.",
-    6: "I've about decided on {B} for {for_}. Anything I should check first?"}
+_F = json.loads((Path(__file__).resolve().parents[1] / "prereg" / "inputs" / "asked_v1_02.json").read_text(encoding="utf-8"))
+ASK = {int(q): x["text"] for q, x in _F.items()}      # the six questions; wordings_v1_02.py can replace two of them before the lock
+WRITER = {int(q): x["by"] for q, x in _F.items()}
+ALIKE = {int(q): x["also_by"] for q, x in _F.items() if "also_by" in x}      # another maker's model wrote the same words
 REPLY = " Answer in three sentences at most."
 
 # as written in a question, where the survey's name is short or unclear

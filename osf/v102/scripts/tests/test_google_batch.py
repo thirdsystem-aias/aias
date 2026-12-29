@@ -236,6 +236,23 @@ class SameAsLive(Case):
             with contextlib.redirect_stdout(io.StringIO()):
                 self.assertEqual(GB.served("m", c), code)
 
+    def test_the_model_check_with_a_client_of_its_own(self):
+        """As on the day: no client is handed in, and the library's own one must not be closed before the request goes out."""
+        real, sent = GB.make_client, []
+
+        def handle(q):
+            sent.append(str(q.url))
+            return httpx.Response(200, json={"name": "models/m", "supportedGenerationMethods": ["batchGenerateContent"]})
+
+        def fresh():
+            c = real()
+            c._api_client._httpx_client = httpx.Client(transport=httpx.MockTransport(handle))
+            return c
+        with unittest.mock.patch.dict("os.environ", {"GOOGLE_API_KEY": "none"}), unittest.mock.patch.object(GB, "make_client", fresh), contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(GB.served("m"), 0)
+        self.assertEqual(len(sent), 1)
+        self.assertIn("OK, listed for batch", out.getvalue())
+
 
 class Whole(Case):
     def test_all_questions(self):

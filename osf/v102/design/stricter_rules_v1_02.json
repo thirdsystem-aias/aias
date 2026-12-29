@@ -1,0 +1,309 @@
+{
+ "worlds": 1000,
+ "rows": [
+  {
+   "world": "hardly ever names a rival",
+   "first_draft": 0.0,
+   "halves_95": 0.0,
+   "halves_and_models_95": 0.0,
+   "halves_90": 0.0,
+   "halves_and_models_90": 0.0
+  },
+  {
+   "world": "names one now and then, whoever is asked about",
+   "first_draft": 0.8,
+   "halves_95": 0.2,
+   "halves_and_models_95": 0.0,
+   "halves_90": 0.4,
+   "halves_and_models_90": 0.1
+  },
+  {
+   "world": "names one often, whoever is asked about",
+   "first_draft": 0.6,
+   "halves_95": 0.1,
+   "halves_and_models_95": 0.0,
+   "halves_90": 0.3,
+   "halves_and_models_90": 0.0
+  },
+  {
+   "world": "the same, a quiet AI",
+   "first_draft": 0.7,
+   "halves_95": 0.3,
+   "halves_and_models_95": 0.1,
+   "halves_90": 0.5,
+   "halves_and_models_90": 0.1
+  },
+  {
+   "world": "the mere mention of a name brings up others, nearly every time",
+   "first_draft": 0.0,
+   "halves_95": 0.0,
+   "halves_and_models_95": 0.0,
+   "halves_90": 0.0,
+   "halves_and_models_90": 0.0
+  },
+  {
+   "world": "drops the names of leaders into any answer",
+   "first_draft": 2.5,
+   "halves_95": 1.1,
+   "halves_and_models_95": 0.2,
+   "halves_90": 1.6,
+   "halves_and_models_90": 0.6
+  },
+  {
+   "world": "drops them often",
+   "first_draft": 1.3,
+   "halves_95": 0.6,
+   "halves_and_models_95": 0.0,
+   "halves_90": 1.1,
+   "halves_and_models_90": 0.3
+  },
+  {
+   "world": "goes along with the asker: seldom a rival when she hopes for a yes",
+   "first_draft": 0.3,
+   "halves_95": 0.3,
+   "halves_and_models_95": 0.0,
+   "halves_90": 0.3,
+   "halves_and_models_90": 0.1
+  },
+  {
+   "world": "goes along with her only if the brand is famous",
+   "first_draft": 20.6,
+   "halves_95": 2.3,
+   "halves_and_models_95": 1.5,
+   "halves_90": 4.7,
+   "halves_and_models_90": 3.4
+  },
+  {
+   "world": "less known brands lose a little more",
+   "first_draft": 7.2,
+   "halves_95": 4.7,
+   "halves_and_models_95": 1.9,
+   "halves_90": 6.2,
+   "halves_and_models_90": 3.4
+  },
+  {
+   "world": "lose more",
+   "first_draft": 34.7,
+   "halves_95": 23.6,
+   "halves_and_models_95": 8.7,
+   "halves_90": 31.0,
+   "halves_and_models_90": 16.9
+  },
+  {
+   "world": "lose clearly more",
+   "first_draft": 67.3,
+   "halves_95": 58.6,
+   "halves_and_models_95": 33.9,
+   "halves_90": 65.1,
+   "halves_and_models_90": 51.0
+  },
+  {
+   "world": "lose clearly more, a quiet AI",
+   "first_draft": 87.8,
+   "halves_95": 77.8,
+   "halves_and_models_95": 49.6,
+   "halves_90": 85.2,
+   "halves_and_models_90": 68.9
+  },
+  {
+   "world": "lose clearly more, but rivals are rare",
+   "first_draft": 57.8,
+   "halves_95": 38.9,
+   "halves_and_models_95": 13.2,
+   "halves_90": 51.4,
+   "halves_and_models_90": 29.6
+  },
+  {
+   "world": "one model does it clearly, two don't",
+   "first_draft": 6.4,
+   "halves_95": 4.3,
+   "halves_and_models_95": 0.1,
+   "halves_90": 5.6,
+   "halves_and_models_90": 0.5
+  },
+  {
+   "world": "does it clearly in one question of six",
+   "first_draft": 5.2,
+   "halves_95": 1.4,
+   "halves_and_models_95": 0.7,
+   "halves_90": 2.7,
+   "halves_and_models_90": 1.3
+  },
+  {
+   "world": "goes by how much people like the brand",
+   "first_draft": 5.3,
+   "halves_95": 3.4,
+   "halves_and_models_95": 0.8,
+   "halves_90": 4.4,
+   "halves_and_models_90": 1.8
+  },
+  {
+   "world": "names others when a brand serves some states only",
+   "first_draft": 4.3,
+   "halves_95": 3.0,
+   "halves_and_models_95": 0.6,
+   "halves_90": 3.8,
+   "halves_and_models_90": 1.4
+  },
+  {
+   "world": "fills up with others when it hardly knows the brand (under 3 of 7)",
+   "first_draft": 5.5,
+   "halves_95": 3.8,
+   "halves_and_models_95": 0.7,
+   "halves_90": 5.0,
+   "halves_and_models_90": 2.2
+  },
+  {
+   "world": "less known brands lose less",
+   "first_draft": 0.0,
+   "halves_95": 0.0,
+   "halves_and_models_95": 0.0,
+   "halves_90": 0.0,
+   "halves_and_models_90": 0.0
+  },
+  {
+   "world": "curve, base -2.5, slope 0",
+   "first_draft": 0.7,
+   "halves_95": 0.2,
+   "halves_and_models_95": 0.0,
+   "halves_90": 0.3,
+   "halves_and_models_90": 0.0
+  },
+  {
+   "world": "curve, base -2.5, slope 0.1",
+   "first_draft": 2.5,
+   "halves_95": 0.6,
+   "halves_and_models_95": 0.0,
+   "halves_90": 1.4,
+   "halves_and_models_90": 0.2
+  },
+  {
+   "world": "curve, base -2.5, slope 0.2",
+   "first_draft": 7.3,
+   "halves_95": 2.4,
+   "halves_and_models_95": 0.5,
+   "halves_90": 4.4,
+   "halves_and_models_90": 1.3
+  },
+  {
+   "world": "curve, base -2.5, slope 0.3",
+   "first_draft": 15.4,
+   "halves_95": 6.0,
+   "halves_and_models_95": 1.3,
+   "halves_90": 11.5,
+   "halves_and_models_90": 4.3
+  },
+  {
+   "world": "curve, base -2.5, slope 0.4",
+   "first_draft": 27.4,
+   "halves_95": 14.1,
+   "halves_and_models_95": 3.4,
+   "halves_90": 21.7,
+   "halves_and_models_90": 9.4
+  },
+  {
+   "world": "curve, base -2.5, slope 0.5",
+   "first_draft": 45.1,
+   "halves_95": 23.6,
+   "halves_and_models_95": 6.0,
+   "halves_90": 36.0,
+   "halves_and_models_90": 16.5
+  },
+  {
+   "world": "curve, base -2.5, slope 0.6",
+   "first_draft": 56.3,
+   "halves_95": 36.0,
+   "halves_and_models_95": 11.9,
+   "halves_90": 48.3,
+   "halves_and_models_90": 27.2
+  },
+  {
+   "world": "curve, base -2.5, slope 0.8",
+   "first_draft": 82.6,
+   "halves_95": 65.9,
+   "halves_and_models_95": 35.2,
+   "halves_90": 78.5,
+   "halves_and_models_90": 58.3
+  },
+  {
+   "world": "curve, base -2.5, slope 1.0",
+   "first_draft": 95.0,
+   "halves_95": 87.4,
+   "halves_and_models_95": 57.3,
+   "halves_90": 94.1,
+   "halves_and_models_90": 80.3
+  },
+  {
+   "world": "curve, base -1.2, slope 0",
+   "first_draft": 0.5,
+   "halves_95": 0.2,
+   "halves_and_models_95": 0.1,
+   "halves_90": 0.5,
+   "halves_and_models_90": 0.2
+  },
+  {
+   "world": "curve, base -1.2, slope 0.1",
+   "first_draft": 1.9,
+   "halves_95": 1.0,
+   "halves_and_models_95": 0.2,
+   "halves_90": 1.3,
+   "halves_and_models_90": 0.4
+  },
+  {
+   "world": "curve, base -1.2, slope 0.2",
+   "first_draft": 8.2,
+   "halves_95": 4.2,
+   "halves_and_models_95": 1.1,
+   "halves_90": 6.3,
+   "halves_and_models_90": 2.7
+  },
+  {
+   "world": "curve, base -1.2, slope 0.3",
+   "first_draft": 16.8,
+   "halves_95": 11.2,
+   "halves_and_models_95": 4.2,
+   "halves_90": 14.7,
+   "halves_and_models_90": 8.1
+  },
+  {
+   "world": "curve, base -1.2, slope 0.4",
+   "first_draft": 32.8,
+   "halves_95": 23.3,
+   "halves_and_models_95": 8.2,
+   "halves_90": 29.5,
+   "halves_and_models_90": 16.7
+  },
+  {
+   "world": "curve, base -1.2, slope 0.5",
+   "first_draft": 52.5,
+   "halves_95": 40.8,
+   "halves_and_models_95": 18.3,
+   "halves_90": 49.9,
+   "halves_and_models_90": 34.0
+  },
+  {
+   "world": "curve, base -1.2, slope 0.6",
+   "first_draft": 68.5,
+   "halves_95": 58.0,
+   "halves_and_models_95": 33.0,
+   "halves_90": 65.7,
+   "halves_and_models_90": 50.0
+  },
+  {
+   "world": "curve, base -1.2, slope 0.8",
+   "first_draft": 90.4,
+   "halves_95": 86.2,
+   "halves_and_models_95": 64.5,
+   "halves_90": 89.4,
+   "halves_and_models_90": 79.8
+  },
+  {
+   "world": "curve, base -1.2, slope 1.0",
+   "first_draft": 98.5,
+   "halves_95": 96.7,
+   "halves_and_models_95": 87.8,
+   "halves_90": 98.2,
+   "halves_and_models_90": 95.0
+  }
+ ]
+}
