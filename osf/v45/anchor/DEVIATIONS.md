@@ -46,3 +46,17 @@ Every change after the lock gets an entry: id, date, ex ante or ex post, what, w
 **Relaunch.** At 2026-12-03T06:07:36Z the runner ran step 10's command line, copied unchanged into `_runner_tmp/t5_relaunch_step10.sh` and run as `zsh <file>` (the launching process command line then names the file, not the collection command). The guard passed (`prereg guard passed: v0.45-prereg-r1 -> c21c212d…; no other paid collection running`); window: no new request after 2026-12-06T06:07:37Z; `876 specs, 0 already done`, budget starting at the $2.50 judge reserve. First request started 2026-12-03T06:07:37Z (first batch created 06:07:38Z, 30 lines ok, served `claude-fable-5-2`, $0.0264 per answer); last answer finished 2026-12-03T08:36:23Z. Result: `result: done`, 876 of 876 calls answered, 876 raw lines (876 distinct call ids), 7 batches created and none open, 0 MC_Served mismatches, actual call cost $72.9024, recorded spend $75.4024 with the $2.50 judge reserve; no pause, no approval, no re-run pass.
 
 **Effect on inference.** None. The locked command, window rule, budget rules and data are as pre-registered; the 72-hour window runs from the relaunch and ends 2026-12-06T06:07:37Z. The arm kit's status file still records attempt 1 as `halted`; the data lock reads a relaunch record instead (see the acquisition commit).
+
+## Entry 4 (after publication, December 28, 2026): newer models on the day of the collection
+
+**The rule.** The registration says about a newer flagship (section 4.3, rule 6): "A newer flagship released before t₅ while the t₄ models stay available is not added […] It is recorded in the paper." The paper doesn't mention one. This entry does.
+
+**What was newer.** This study asked GPT-6 Astra on December 3, 2026. OpenAI had released GPT-6.2 Astra on November 17, 2026 (OpenAI's changelog, https://developers.openai.com/api/docs/changelog). It also asked Gemini 4 Argon. Google had released Gemini 4 Carbon to paying developers on November 10, 2026 (Google's announcement, https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/). The registration knew of Gemini 4 Carbon and left it out: on November 10 and 11, 2026 it found no Google page that showed it generally available, and on November 12 it noted that Google Cloud had it for verified enterprise customers. By the rule neither was used here.
+
+**The note on the page.** The study's page on thirdsystem.ai gets this note with the site's release in January 2027. When this entry was made it wasn't on the site yet.
+
+> Note, 4 January 2027: “newest” in the paper’s title isn’t exact. We asked GPT-6 Astra on 3 December 2026, and OpenAI had released GPT-6.2 Astra on 17 November. We also asked Gemini 4 Argon, and Google had released Gemini 4 Carbon to paying developers on 10 November. The paper keeps the word. No figure changes. See OpenAI’s changelog and Google’s announcement.
+
+**What stays.** The paper, the data, the questions and the models are unchanged.
+
+**Effect on the figures and the verdicts:** none.
