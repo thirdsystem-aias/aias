@@ -55,7 +55,7 @@ def kinds(res):
 def paper(res, final=False, day="[to be filled: date]", note=""):
     commit, on = lock_facts()
     b = {"paper_date": day, "lock_commit": commit, "lock_date": on, "status": f"Working paper, {day}" if final else ("MADE-UP TEST. NOTHING HERE IS A RESULT. " if res.madeup else "") + "DRAFT. Text not yet approved by the author.",
-         "ABSTRACT": T.p_abstract(res), "RESULTS": T.p_results(res), "DISCUSSION": T.p_discussion(res), "FUTURE": T.p_future(res), "WORLDS": worlds(res), "MIXED": table(V.mixed()), "WHO": who_wrote(), "KINDS": kinds(res), "TEXT_NOTE": (" " + note.strip()) if note else "",
+         "ABSTRACT": T.p_abstract(res), "RESULTS": T.p_results(res), "DISCUSSION": T.p_discussion(res), "FUTURE": T.p_future(res), "WORLDS": worlds(res), "MIXED": table(V.mixed()), "WHO": who_wrote(), "KINDS": kinds(res), **{k: x if res.after else "" for k, x in T.AFTER_PAPER.items()}, "TEXT_NOTE": (" " + note.strip()) if note else "",
          "COI": locked("Conflict of interest."), "MAKERS": locked("The makers of the models.") + " The group has also invested in, or works with, makers of these models.", "AMAZON": locked("Amazon."), "FIN": locked("Financial interests."), "NOEARLY": locked("No early use.")}
     t = (HERE / "v0_99_paper_template.md").read_text(encoding="utf-8")
     for k, x in b.items():

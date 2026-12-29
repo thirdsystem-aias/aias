@@ -96,7 +96,7 @@ class Result:
         a.update(models=words(AI[m] for m in K.MODELS), n_asked=NUMBER[n], n_asked_num=str(n), asked_names=words(low(c) for c in self.asked), n_people=f"{n * K.N_PEOPLE}", n_found=f"{len(found):,}", n_usable=str(sum(r["decision"] == "usable" for r in found)),
                  n_searches=str(sum(r["category"] in self.asked for r in rows)), n_questions=str(n * (K.N_PEOPLE + K.N_TWINS + 3 * K.N_EACH + K.N_BARE)),
                  n_need=str(n - K.MISSING_CATEGORIES[n]), n_used=str(len(self.cats)))
-        self.kinds = {k: kinds.count(k) for k in sorted(set(kinds), key=lambda k: -kinds.count(k))}
+        self.kinds = {k: kinds.count(k) for k in sorted(set(kinds), key=lambda k: (-kinds.count(k), k))}
         a["n_calls"] = f"{int(a['n_questions']) * len(K.MODELS):,}"
         self.lost = [c for c in self.asked if c not in self.cats]
         w = {r["made_up_ai"]: r["yes"] for r in json.loads((STUDY / "design/made_up_ais_v0_99.json").read_text(encoding="utf-8"))["rows" if n == 8 else "rows_with_six_categories"]}
@@ -105,7 +105,7 @@ class Result:
         a["range_held"] = re.search(r"held for \d+ of \d+ brands \((\d+)%\) in eight other categories", REG)[1]
         a["lost_names"] = words(low(c) for c in self.lost) if self.lost else ""
         if v["fault"]:
-            self.key = "few"
+            self.key, self.after = "few", None
             return
         a["used_names"] = words(low(c) for c in self.cats)
         self.key = {"YES": "yes", "NO": "no", "CAN'T TELL": "cant"}[v["label"]]
@@ -125,6 +125,12 @@ class Result:
         what = [f"without {AI[k]}" for k in b["without_a_model"]] + ["without the three most named brands", "without the brands that only the Amazon searches brought in"]
         self.odd = [w for w, (_, x) in zip(what, self.others[1:]) if x["label"] != v["label"]]
         a["odd"] = words(self.odd, "or") if self.odd else ""
+        a.update(n_listed=str(len(v["brands"])), n_added=str(sum(b["brands_added"].values())), added_share=pct(sum(b["brands_added"].values()) / len(v["brands"])))
+        after = read("chance_after_the_score.json")      # worked out after the score (recount_v0_99.py), only for the real answers
+        self.after = after
+        if after:
+            assert after["order at or under ours"] == 0 and after["move at or over ours"] == 0 and not after["labels"].get("YES") and b["chance_alone"]["order"] < K.ORDER
+            a["deals"] = f"{after['deals']:,}"
         a["bare"] = "" if b["same_names_with_and_without_our_question"] is None else pct(b["same_names_with_and_without_our_question"])
         m = b["move_by_kind_and_by_repeat"]
         a.update(kind_move=pct(m["twins_against_ours"]), repeat_move=pct(m["ours_asked_again"]))

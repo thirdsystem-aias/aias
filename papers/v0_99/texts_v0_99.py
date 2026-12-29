@@ -29,6 +29,16 @@ FOUND = {      # at most 160 characters
     "few": "Too few categories had enough answers, so we can't say whether our questions stand in for the words shoppers typed into Amazon."}
 
 
+# ---- written after the score (Entry 6)
+AFTER_REPORT = "A yes was almost out of reach: it needed 0.70, and even chance stays under that. Still, the gap is bigger than chance. After the result we mixed the two lists {{deals}} times, and no mix came out this far apart."
+AFTER_LIMIT = ("\n11. **The bar for a yes.** Chance alone leaves these two lists at an order of {{chance_order}}, under the 0.70 that a yes needed, so a yes was hardly reachable. "
+               "The no is still beyond chance: in {{deals}} deals of the mixed questions, worked out after the result and without a label, no order was as low as {{order}} and no typical move as large as {{move}} points.")
+
+AFTER_PAPER = {"REAL_CHANCE": " In the real answers they reach {{chance_order}} (section 3.1).", "LISTED": " Of the {{n_listed}} brands on the joined lists, {{n_added}} ({{added_share}}%) are there only because of it.",
+               "LISTED_7": ", and {{n_added}} of the {{n_listed}} brands stand on it only for that reason", "CORRECTED": " After the score a few sentences were corrected or added, and Entry 6 of the log quotes each one, old and new.",
+               "CORRECTED_AI": " Another corrected a few of them after the score (Entry 6 of the log).", "BAR": AFTER_LIMIT}
+
+
 def k_of(res):
     return res.key + (f"_{res.shade}" if res.shade else "")
 
@@ -40,7 +50,7 @@ def pick(d, res):
 LEFT = " Left out for lack of answers: {{lost_names}}."
 
 
-NO = "That doesn't show that either list is wrong. A search often names one item, and our questions ask about brands of the whole category."
+NO = "This result doesn't show that either list is wrong. A search often names one item, and our questions ask about brands of the whole category."
 YES = "So a yes means roughly, and never the same. It speaks of the categories on average, and one or two may differ a lot. In made-up tests with six categories that agree and two that differ as much as the lists in v0.75, the answer was still yes in {{mixed_yes}}% of studies. Other made-up lists with a small real gap (0.05) in all categories got a yes in up to {{yes_at_5}}% of studies, and with a smaller one (0.03) in {{yes_at_3}}%. In v0.75, lists of different kinds were about 0.15 apart."
 
 
@@ -100,7 +110,7 @@ def short(res):
     if res.odd:
         t += "The answer changes {{odd}}. "
     if res.key == "no":
-        t += "That doesn't show that either list is wrong. "
+        t += "This result doesn't show that either list is wrong. "
     return t + " ".join(res.beside()) + " " + LIMIT
 
 

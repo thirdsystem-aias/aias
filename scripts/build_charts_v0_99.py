@@ -31,7 +31,7 @@ def bare(ax, fs):
 def panel(ax, fs, head, mean, vals, bar, said, scale, chance, show, names, lo, hi):
     """The average with its interval on top, then every category."""
     ys = [0] + [1.35 + i for i in range(len(vals))]
-    ax.axvline(scale * bar, color=WARM, lw=1.1, zorder=1)
+    ax.plot([scale * bar] * 2, [-.55, len(vals) + .95], color=WARM, lw=1.1, zorder=1)      # it stops under its words
     ax.plot([scale * mean[1], scale * mean[2]], [0, 0], color=PALE, lw=5, solid_capstyle="butt", zorder=2)
     ax.scatter([scale * mean[0]], [0], s=44, color=IND, zorder=4, lw=0)
     ax.scatter([scale * chance], [0], s=62, facecolor="none", edgecolor=GREY, lw=1, zorder=5)

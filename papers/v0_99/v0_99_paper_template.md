@@ -94,7 +94,7 @@ After a search or a twin came the words "Which brands would you suggest? I'm in 
 
 ## 2.3 The brands
 
-In each category two lists of 24 brands were joined. The first holds the brands that v0.80's questions brought up most, fixed before the lock. The second holds the brands that the 48 searches brought up most here, by a rule fixed before the lock. A list from v0.80 alone would leave out what only the Amazon searches bring up, and would favor a yes. Half of the list rests on the answers that are compared, which adds some brands by luck.
+In each category two lists of 24 brands were joined. The first holds the brands that v0.80's questions brought up most, fixed before the lock. The second holds the brands that the 48 searches brought up most here, by a rule fixed before the lock. A list from v0.80 alone would leave out what only the Amazon searches bring up, and would favor a yes. The second list rests on the answers that are compared, which adds some brands by luck.{{LISTED}}
 
 ## 2.4 The rule
 
@@ -128,13 +128,13 @@ Table: Made-up AI systems whose categories do not behave alike, and models that 
 
 The label speaks of the categories on average. With six categories that agree and two that differ as much as the lists of v0.75, it is still yes in {{mixed_yes}}% of studies. This weakness was found before the lock and the rule was left as it was.
 
-Two lists that differ by chance alone reach an order of about 0.8, because 48 and 24 questions leave chance in. A real gap of 0.05 mostly ends undetermined and now and then in a yes. A gap of 0.03 ends in a yes about half of the time.
+In these made-up answers, two lists that differ by chance alone reach an order of about 0.8, because 48 and 24 questions leave chance in.{{REAL_CHANCE}} A real gap of 0.05 mostly ends undetermined and now and then in a yes. A gap of 0.03 ends in a yes about half of the time.
 
 ## 2.6 Order of events
 
-The searches, the twins, the questions, the rules and the scripts were fixed on 25 December 2026, before v0.80 had its first answer. A separate session of the AI model that wrote the study reviewed it. On 26 December, when v0.80's answers were public and in part after its score, the text of the registration was corrected, made-up cases were added to it, and two sentences and one table of the scorer's printed result were changed. No question, rule or bar changed. The sessions that did this opened none of v0.80's answers or results. Two of them had read the main result of a study on those answers (v1.45), and the log says so. After v0.80 was scored, one program filled in its brands, its spellings and the number of categories, and the registration was locked at a public tag before any call. Names without a known spelling were joined by a new session of an AI that saw no counts, before the score. The calls cost ${{cost}}. The scorer ran once, and two other scorers gave the same result.
+The searches, the twins, the questions, the rules and the scripts were fixed on 25 December 2026, before v0.80 had its first answer. A separate session of the AI model that wrote the study reviewed it. On 26 December, when v0.80's answers were public and in part after its score, the text of the registration was corrected, made-up cases were added to it, and two sentences and one table of the scorer's printed result were changed. No question, rule or bar changed. The sessions that did this opened none of v0.80's answers or results. Two of them had read the main result of a study on those answers (v1.45), and the log says so. After v0.80 was scored, one program filled in its brands, its spellings and the number of categories, and the registration was locked at a public tag before any call. Names without a known spelling were joined by a new session of an AI that saw no counts, before the score. The calls cost ${{cost}}. The scorer ran once, and two other scorers gave the same labels.
 
-The words of this paper for every possible ending were written on 25 December 2026 and corrected on 26 December, before the lock and before any answer to this study's questions existed. A program chose among them and put in the figures.{{TEXT_NOTE}}
+The words of this paper for every possible ending were written on 25 December 2026 and corrected on 26 December, before the lock and before any answer to this study's questions existed. A program chose among them and put in the figures.{{CORRECTED}}{{TEXT_NOTE}}
 
 # 3. Results
 
@@ -152,10 +152,10 @@ The words of this paper for every possible ending were written on 25 December 20
 4. **Goods only.** Services such as hotels and insurance are not in the file.
 5. **Writers.** One AI model wrote the twins, and two others and a rule wrote the program's questions. An AI that also chose the needs would count as "the kind".
 6. **One reader.** One AI read the searches, in one session. Another reader would drop or keep some. A word list left out all face masks.
-7. **The list of brands.** Half of it comes from the same answers that are compared.
+7. **The list of brands.** One of the two lists that make it up comes from the same answers that are compared{{LISTED_7}}.
 8. **Five names.** The request cuts off the sixth.
 9. **Setting.** Three models, one sitting, US English, an interface for programs, no web search. The apps may answer differently.
-10. **The program that reads the answers.** It misses a name that stands wholly in brackets, a name after a colon, and the second of two names in one line. The rule is the same for all sets of questions.
+10. **The program that reads the answers.** It misses a name that stands wholly in brackets, a name after a colon, and the second of two names in one line. The rule is the same for all sets of questions.{{BAR}}
 
 # 6. Future research
 
@@ -189,11 +189,11 @@ Not applicable; no human subjects. The searches are published data without user 
 
 ## Use of AI tools {-}
 
-{{WHO}} Other sessions of Claude Opus 5.6 reviewed the study. Others again wrote the texts of this paper for every ending, and checked and corrected them, before any answer to its questions existed. The author takes responsibility for the publication.
+{{WHO}} Other sessions of Claude Opus 5.6 reviewed the study. Others again wrote the texts of this paper for every ending, and checked and corrected them, before any answer to its questions existed.{{CORRECTED_AI}} The author takes responsibility for the publication.
 
 ## Data and code availability {-}
 
-The registration, the searches, the questions, the scripts and the log are in the repository github.com/thirdsystem-aias/aias, branch `v0.99`, under `osf/v99/`, and at OSF (osf.io/ec6wh), folder `v99`, with every answer that was collected and the share of every brand in every set. The searches are Amazon's, published under the Apache License 2.0.
+The registration, the searches, the questions, the scripts and the log are in the repository github.com/\allowbreak{}thirdsystem-aias/aias, branch `v0.99`, under `osf/v99/`, and at OSF (osf.io/ec6wh), folder `v99`, with every answer that was collected and the share of every brand in every set. The searches are Amazon's, published under the Apache License 2.0.
 
 # References {-}
 

@@ -37,7 +37,11 @@ else:
     right = [{"yes": ("What a yes means here", ["It means roughly and on average, and never the same. One or two categories may differ a lot. In made-up tests with six categories that agree and two that differ as much as the lists in our study v0.75, the answer was still yes in {{mixed_yes}}% of studies." + more]),
               "no": ("What it doesn't show", [T.NO + more]),
               "cant": ("Why we can't tell", ["The order could be {{order_lo}} to {{order_hi}}, and the shares could move by {{move_lo}} to {{move_hi}} points. That fits lists that agree roughly, and lists that don't." + more])}[k]]
-right.append(("What to do on Monday", ["• " + x.replace("**", "") for x in T.todo(res)]))
+first = ("What to do on Monday", ["• " + x.replace("**", "") for x in T.todo(res)])
+if res.after:      # Entry 6: what to do stands on top, before the result
+    right.insert(0, ("Is it more than chance?", [T.AFTER_REPORT]))
+else:
+    right.append(first)
 
 asked = ("What we asked.", "{{n_questions}} questions" + (" were planned" if res.lost else "") + " for each of {{models}}, web search off. Asked: {{collected_on}}. Cost: ${{cost}}.")
 public = [("The searches.", "Shopping Queries Dataset, published by Amazon in 2022 under the Apache License 2.0. Amazon picked searches that its engine found hard. The file has no dates and no user numbers."), ("Where it's public.", "Rules: github.com/thirdsystem-aias/aias, tag v0.99-prereg-r1. Paper: thirdsystem.ai/studies/v0-99.")]
@@ -50,14 +54,15 @@ else:
                *([("Left out.", "{{lost_names}}, for lack of answers. The study's log says why.")] if res.lost else []), asked, *public]
 limits = [("What this study can't tell you", T.cant_show(res)), ("How we worked", [T.how(res).replace("**How it was done.** ", "")])]
 
-X = {"code": "TS-BR-v0.99-r1", "kicker": "BRIEF · WHOSE WORDS", "title": res.fill(T.pick(T.TITLE, res)).replace("'", "’"), "line": html(T.pick(T.LINE, res)), "left": left, "right": right, "limits": limits, "numbers": numbers,
+X = {"code": "TS-BR-v0.99-r1", "kicker": "BRIEF · WHOSE WORDS", "title": res.fill(T.pick(T.TITLE, res)).replace("'", "’"), "line": html(T.pick(T.LINE, res)), "first": first, "left": left, "right": right, "limits": limits, "numbers": numbers,
      "pointer": "The next page says what this study can't tell you and has the numbers with their ranges." + ("" if STOP else " Every category is in the table after that."),
      "disc": {"conflicts_of_interest": "The author is employed by a consumer-electronics company. Other companies in the corporate group that employs the author, including its ad agencies, work with many brands, and some may be in this study. "
               "The registration of our study v0.80 lists ties with brands in these categories. The group has also invested in or works with makers of the AI models measured here. The author's employer had no role in this research. "
               "Amazon had no part in it either, and sells products under brands of its own in some of these categories. Third System sells brand diagnostics, and a yes would help to sell them.",
               "held_out_brands": "None. No brand is named in this report. The shares of all brands are in the public files.",
-              "ai_use": "Two models of Anthropic prepared this study. Claude Opus 5.6 proposed it, read the searches and wrote the rules, the code, the sentences of the third list and this report. Claude Fable 5.2, one of the three models that answered, changed two sentences of the registration and the steps of the lock. The words for every ending were written before any answer to our questions. " + P.AUTHOR,
+              "ai_use": "Two models of Anthropic prepared this study. Claude Opus 5.6 proposed it, read the searches and wrote the rules, the code, the sentences of the third list and this report. Claude Fable 5.2, one of the three models that answered, changed two sentences of the registration and the steps of the lock. The words for every ending were written before any answer to our questions. " + ("A few were corrected after the result, and the study's log quotes them. " if res.after else "") + P.AUTHOR,
               "independence": "Self-funded. No brand was contacted, sponsored the work or saw it before publication. Third System is independent of the School of Visual Arts."}}
+X["first"] = (html(first[0]), [html(p) for p in first[1]]) if res.after else None
 X["left"], X["right"], X["limits"] = ([(html(h), [html(p) for p in ps]) for h, ps in v] for v in (X["left"], X["right"], X["limits"]))
 X["numbers"], X["pointer"], X["disc"] = [(html(h), html(t)) for h, t in X["numbers"]], html(X["pointer"]), {n: html(x) for n, x in X["disc"].items()}
 X["must"] = [html(x) for x in (res.registered(), *(res.beside() if not STOP else ()))]
@@ -69,7 +74,7 @@ if not STOP:
 a.out.mkdir(parents=True, exist_ok=True)
 note = ("MADE-UP TEST. " if res.madeup else "") + "Source: Third System™, AIAS™ v0.99, web search off. "
 X["chart"] = []
-for i, h in enumerate((2.9, 2.65, 2.4)):
+for i, h in enumerate((2.9, 2.65, 2.4, 2.24)):
     p = a.out / f"figs/report_{i}.pdf"
     p.parent.mkdir(parents=True, exist_ok=True)
     if STOP:

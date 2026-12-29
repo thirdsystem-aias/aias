@@ -1,0 +1,24 @@
+{
+ "order": 0.5740840286865085,
+ "move": 0.06176605902777778,
+ "deals": 1000,
+ "labels": {
+  "NO": 105,
+  "CAN'T TELL": 895
+ },
+ "order at or under ours": 0.0,
+ "move at or over ours": 0.0,
+ "lowest order": 0.4564936885417059,
+ "largest move": 0.10329861111111112,
+ "with the shoppers' list picked again": {
+  "deals": 300,
+  "order": 0.6396959346967084,
+  "at or under ours": 0.0,
+  "labels": {
+   "CAN'T TELL": 289,
+   "NO": 3,
+   "YES": 8
+  }
+ },
+ "note": "worked out after the score; not registered, no label"
+}

@@ -43,7 +43,7 @@ RULE = ["The author takes responsibility for the publication.",
         "Self-funded. No brand was contacted, sponsored the work or saw it before publication. Third System is independent of the School of Visual Arts."]
 LIMITS = f(T.LIMIT)
 CAPTION = "“waterproof jackets for men. Which brands would you suggest? I’m in the US. Name five, one per line, names only.” The first four words are a search on Amazon."
-INTRO = "The searches, the questions, the rules and the scorer were public before the first question was asked. The words for every ending were written before that too."
+INTRO = "The searches, the questions, the rules and the scorer were public before the first question was asked. The words for every ending were written before that too. We corrected a few after the result, and the study’s log quotes them."
 # ---- from here on the same for both studies of this session
 ENTRY = {"note": ("MADE-UP TEST. NOTHING HERE IS A RESULT. " if res.madeup else "") + "DRAFT, not yet approved by the author. Copy into a site branch only after his yes. Every TO_FILL is open.",
          "plain.json": {STUDY: {"found": FOUND, "short": SHORT, "ind": INDUSTRIES}},

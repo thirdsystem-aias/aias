@@ -207,3 +207,67 @@ bf35aa1aab2e2a15d3cedf7aee1a943b4aae9840e7d74c57ed7ef966c4c30e1d  scripts/build_
 **What we do.** The locked scorer's figures stand, and it isn't run again. The blind scorer's file stays as it was at the lock.
 
 **Effect on the labels:** none. NO, KIND and CAN'T TELL are the same in all three programs.
+
+## Entry 6 (written December 28, 2026, after the score; entered December 29, 2026): corrected sentences in the paper, the report and the site entry, and what chance alone gives
+
+**When.** Written on December 28, 2026, and entered on December 29, 2026, after the author approved it. The paper comes out with this entry and is dated December 29, 2026. The report and the site entry come out with the site's release in January 2027.
+
+**What.** Entry 3 fixed the texts for every ending and allowed only changes of layout, grammar, dates and links after the score. On the real result four sentences of the paper weren't exact, and one of the report and the site was unclear. They were changed after the score, by a session of Claude Opus 5.6 that knew the result. This goes beyond what Entry 3 allows, so every old and new sentence stands here. The registered sentences, the title, the finding, the figures and the labels are the same.
+
+| Where | Old | New | Why |
+|---|---|---|---|
+| Paper, 2.3 | Half of the list rests on the answers that are compared, which adds some brands by luck. | The second list rests on the answers that are compared, which adds some brands by luck. Of the 269 brands on the joined lists, 77 (29%) are there only because of it. | It wasn't exact |
+| Paper, 2.5 | Two lists that differ by chance alone reach an order of about 0.8, because 48 and 24 questions leave chance in. | In these made-up answers, two lists that differ by chance alone reach an order of about 0.8, because 48 and 24 questions leave chance in. In the real answers they reach 0.57 (section 3.1). | True of the made-up answers only |
+| Paper, 2.6 | The scorer ran once, and two other scorers gave the same result. | The scorer ran once, and two other scorers gave the same labels. | Three figures of the blind scorer differ a little (Entry 5) |
+| Paper, 5, limit 7 | Half of it comes from the same answers that are compared. | One of the two lists that make it up comes from the same answers that are compared, and 77 of the 269 brands stand on it only for that reason. | It wasn't exact |
+| Report, page 1 | That doesn’t show that either list is wrong. | This result doesn’t show that either list is wrong. | “That” pointed at nothing |
+| Site entry, summary | That doesn’t show that either list is wrong. | This result doesn’t show that either list is wrong. | It could be read as meant for the sentence before it |
+
+**Sentences added after the score.**
+
+| Where | Text |
+|---|---|
+| Paper, 2.6 | After the score a few sentences were corrected or added, and Entry 6 of the log quotes each one, old and new. |
+| Paper, 2.6 | After the calls, as Entries 4 and 5 of the log tell, the session that joined the names read 1,080 names without a known spelling and wrote 293 rows: 25 join a spelling or a product line to a known brand, 265 gather the spellings of 108 new brands, and 3 mark a line that is no brand. After the score, the blind scorer had the same labels as the study's scorer, and three of its figures differed by 0.0002 or less. It counts a "the" in front of a name among the words of a line, and so it misses one brand in two of the 2,400 answers. With that one rule read as in the study's scorer, its figures are the same to six decimals. |
+| Paper, 5, limit 11 | **The bar for a yes.** Chance alone leaves these two lists at an order of 0.57, under the 0.70 that a yes needed, so a yes was hardly reachable. The no is still beyond chance: in 1,000 deals of the mixed questions, worked out after the result and without a label, no order was as low as 0.33 and no typical move as large as 11 points. |
+| Paper, use of AI | Another corrected a few of them after the score (Entry 6 of the log). |
+| Report, page 1, under “Is it more than chance?” | A yes was almost out of reach: it needed 0.70, and even chance stays under that. Still, the gap is bigger than chance. After the result we mixed the two lists 1,000 times, and no mix came out this far apart. |
+| Report, use of AI | A few were corrected after the result, and the study’s log quotes them. |
+| Site entry, above the tests | We corrected a few after the result, and the study’s log quotes them. |
+
+**What chance alone gives, worked out after the score.** This wasn't registered. It has no label and changes none. `papers/v0_99/recount_v0_99.py` mixes the people's and our questions of each category and deals them into sets of 48 and 24, as the scorer does, but 1,000 times.
+
+- With the brands held as they are, the order is 0.57 on average and never under 0.46. The study's is 0.33. The typical move is never over 10.3 points. The study's is 10.7.
+- Read by the registered rule, 10.5% of these deals give a no, 89.5% can't tell, and none gives a yes. So a yes was hardly reachable, and the label no by itself would come up now and then by chance. The distance of this study's figures from the deals is what puts them beyond chance.
+- With the 24 brands of the searches picked again in every deal (300 deals), the order is 0.64 on average, none is as low as 0.33, and the labels are 3 no, 8 yes and 289 can't tell.
+
+The registration's §5 expected 0.81 and a yes in 100% for lists that don't differ. Its made-up answers were steadier than the real ones.
+
+**Layout.** On page 1 of the report the box What to do on Monday stands on top, before the result, in the same words, and the chart is lower to make room. In the paper's chart the line of the bar stops under its words, and a web address can break at its slash. In section 2.1 two kinds with seven searches each stood in an order that changed from run to run; now it's the alphabet's.
+
+**On the study's web page, also for January 2027, written after the result.** The line for the reader's brand: "Do you pay for an AI score? Ask who wrote its questions, and what they ask for. With other questions, AI can put the brands in another order." And a chart with a table, made from `v99_verdicts.json`, with the note: "It could be anywhere from 0.07 to 0.59. A yes needed 0.70 or more, and chance alone would already leave two lists like these under that. Still, the gap is bigger than chance: we mixed the two lists 1,000 times, and no mix came out this far apart. We made this chart and that check after the result."
+
+**Recount.** The same program works out the figures of the texts again from the public files, without the study's rules or scorer. They agree with `v99_verdicts.json`.
+
+**SHA-256.** The first eight take the place of the sums of the same files in Entry 3. The other five files of Entry 3 are unchanged. The report and the site entry aren't out yet, so their files have no sums here.
+
+```
+b19ec83f6ae95768df00ad9ba3cb53eb19278c424ca49d76491a291622ca617a  papers/v0_99/values_v0_99.py
+6cb233fde07acb2c29554680129b776fa3cac9d9f2e2e6c81d3ec0d062d1ea6d  papers/v0_99/texts_v0_99.py
+e59ddc6da9498d1feb905a2694d4c2b879f712e326dfd6713dbf9e1389dbde32  papers/v0_99/fill_v0_99.py
+a0132e3951a76021d54cda8d0d1aa19943bf1459a1d8dee7e15ea8172a7a1850  papers/v0_99/v0_99_paper_template.md
+ca5dc15ed9798fa15d9ba923e85ff606227b9562cfe9a6e5d68c426b9c30f1be  reports/build_brief_v0_99.py
+0b0260a7ef360d5956171b2d5b0034689bab6c512625a28226215e60235cb5f7  scripts/build_charts_v0_99.py
+d685a6cd7bcfebd9727b21d9289cd4c5b6663b69c9388800664ea69dbf2a7315  scripts/site_v0_99.py
+26d3857dae8c46f15fcfcc7a2ffc8fc1fa0d40840eb1d05edc9967936d867712  reports/plain/plain_ending.py
+59449608e170fc7b534c5825f2f906329c2ed3cc05d0db89aad6a8282f3b11b4  papers/v0_99/recount_v0_99.py
+5ddd5c21faacdd67a64dc6a16f82b97755893bc2c90ebccf6828bbb02b39db4d  papers/v0_99/chance_after_the_score.json
+ddc8f07a31b362b5861155e1030db30802f09d454198cb32d6650b9a368100f3  papers/v0_99/order_of_events_note.txt
+1ed2f968b03a3a223f4676be351b81b5d12c6e402beed246466f3aa0f4d4220f  papers/v0_99/events_v0_99.json
+29833ed119a256c7c1657478720f6302f95cbe1c30302bded7ba7dea13b453cd  papers/v0_99/provenance.json
+3e917254a246cf0a1a5cd3dbdf84532bf545e4eeeb48b08abd097e9db1add809  papers/v0_99/figs/chart_01.pdf
+eae41c2dba03b4d2a092c572ce70d0762e7195a503a1a1f35c55e07c23a100b2  papers/v0_99/v0_99_paper.md
+081cf664ecaa0c944de8b188a4faedd1a239f4f5304e9d7f067a3a1d1a6c987f  papers/v0_99/v0_99_paper.pdf
+```
+
+**Effect on the questions, the rules, the labels and the scorers:** none.
