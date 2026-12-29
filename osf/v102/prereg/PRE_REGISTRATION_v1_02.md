@@ -1,6 +1,6 @@
 # AIAS™ Presence Measurement Protocol: Pre-Registration v1.02 (asked by name): does AI bring up a competitor more often when the brand is less known?
 
-**Revision r2, draft of December 26, 2026, not locked.** None of the study's questions has been put to a model.
+**Revision r2, locked on 2026-12-29 (UTC).** None of the study's questions has been put to a model.
 
 Pablo Ulpiano González Castro
 School of Visual Arts, MPS Branding Program, New York, NY (primary academic affiliation)

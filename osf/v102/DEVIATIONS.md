@@ -218,3 +218,11 @@ Two things would have followed from the dropped question. §0 says of the buyer:
 **The page is mended for later studies.** It now asks for the purpose, and the program refuses a question without it. Neither writer got that version. The six questions of this study all keep the new rule.
 
 **Unchanged:** the brands, the halves, the rule, the bars, the scorers, the models and the stop. The cost table was worked out again for the new lengths. No answer to a question of the study has been seen. The session that made this last change is the one that did the read, and no other has read the change.
+
+## Entry 6 (December 29, 2026, before the lock): newer models, and the day of the start
+
+**Newer models.** This study asks GPT-6 Astra. It isn't OpenAI's newest: GPT-6.2 Astra came out on November 17, 2026, and GPT-6.3 Astra on December 11, 2026 (OpenAI's changelog, https://developers.openai.com/api/docs/changelog). We keep GPT-6 Astra because the program's other studies with these brands asked it, and it is still served. So no text of this study calls its three models the newest.
+
+**The start.** The plan was to start on January 2, 2027. The author moved it to December 29, 2026. That is inside the dates of section 1, and nothing else changes with it.
+
+**Effect on the questions, the rules, the bars, the labels and the scorers:** none.
