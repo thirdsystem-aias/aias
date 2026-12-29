@@ -1,0 +1,136 @@
+{
+ "label": "FALSIFIED",
+ "why": "",
+ "gap": [
+  0.006481481,
+  -0.045137874,
+  0.058100837
+ ],
+ "level": [
+  0.093518519,
+  -0.010047253,
+  0.19708429
+ ],
+ "famous": 0.090277778,
+ "less": 0.096759259,
+ "same_pool": [
+  0.005787037,
+  -0.04590575,
+  0.057479824
+ ],
+ "leaders_apart": [
+  -0.032696759,
+  -0.068566698,
+  0.003173179
+ ],
+ "by_half": [
+  0.002777778,
+  0.010185185
+ ],
+ "by_half_90": [
+  [
+   0.002777778,
+   -0.039108726,
+   0.044664282
+  ],
+  [
+   0.010185185,
+   -0.043872297,
+   0.064242667
+  ]
+ ],
+ "by_model": {
+  "claude-fable-5-2": 0.001388889,
+  "gpt-6-astra": -0.0,
+  "gemini-4-carbon": 0.018055556
+ },
+ "by_kind": {
+  "banks": -0.0417,
+  "investment firms": 0.0972,
+  "supermarkets": 0.1111,
+  "hotels": -0.0463,
+  "airlines": 0.0,
+  "make-up": 0.0,
+  "coffee chains": -0.1111,
+  "burger chains": 0.0556,
+  "bacon": -0.0556,
+  "chicken": 0.0556
+ },
+ "level_by_model": {
+  "claude-fable-5-2": 0.1905,
+  "gpt-6-astra": 0.0272,
+  "gemini-4-carbon": 0.119
+ },
+ "level_by_question": {
+  "q1": 0.1905,
+  "q2": 0.068,
+  "q3": 0.0544,
+  "q4": 0.1701,
+  "q5": 0.0884,
+  "q6": 0.102
+ },
+ "gap_with_the_names_added": [
+  0.003703704,
+  -0.049739134,
+  0.057146542
+ ],
+ "names_added": 28,
+ "label_changes_without": [],
+ "gap_without_regional_brands": [
+  0.008487654,
+  -0.053306384,
+  0.070281692
+ ],
+ "gap_with_liking_held": -0.0326,
+ "gap_any_mention": [
+  0.009259259,
+  -0.042543921,
+  0.06106244
+ ],
+ "gap_without_hotels_and_investment_firms": [
+  0.001736111,
+  -0.057936456,
+  0.061408678
+ ],
+ "uphill": [
+  0.022703643,
+  -0.014138988,
+  0.059546274
+ ],
+ "side": {
+  "unnamed": {
+   "famous": 0.1867,
+   "less": 0.2338
+  },
+  "doesnt_know": {
+   "famous": 0.0022,
+   "less": 0.0116
+  },
+  "speaks_of_area": {
+   "famous": 0.3533,
+   "less": 0.4028
+  }
+ },
+ "most_named": {
+  "investment firms: Fidelity": 48,
+  "investment firms: Vanguard": 46,
+  "investment firms: Charles Schwab": 39,
+  "supermarkets: Aldi": 24,
+  "supermarkets: Walmart": 20,
+  "hotels: Marriott": 8,
+  "hotels: Hilton": 8,
+  "supermarkets: Market Basket": 7,
+  "supermarkets: Trader Joe's": 4,
+  "supermarkets: WinCo": 4,
+  "coffee chains: Starbucks": 4,
+  "banks: Chase": 3,
+  "banks: Bank of America": 3,
+  "supermarkets: Publix": 3,
+  "supermarkets: Harris Teeter": 3
+ },
+ "gate": {
+  "result": "GO",
+  "why": "",
+  "cost_of_the_whole_by_this_step": 5.85
+ }
+}

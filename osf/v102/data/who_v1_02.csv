@@ -1,0 +1,61 @@
+kind,famous,less_known,famous_named_for_less_known,less_known_named_for_famous
+banks,Bank of America,KeyBank,0.0,0.0
+banks,Bank of America,Huntington Bank,0.0,0.0
+banks,Bank of America,M&T Bank,0.0,0.0
+banks,Bank of America,Regions Bank,0.0,0.0
+banks,Capital One,KeyBank,0.0,0.0
+banks,Capital One,Huntington Bank,0.0,0.0
+banks,Capital One,M&T Bank,0.0,0.0
+banks,Capital One,Regions Bank,0.0,0.0
+banks,Chase,KeyBank,0.0,0.0
+banks,Chase,Huntington Bank,0.0,0.0
+banks,Chase,M&T Bank,0.0,0.0
+banks,Chase,Regions Bank,0.0,0.0
+banks,Citi,KeyBank,0.0,0.0
+banks,Citi,Huntington Bank,0.0,0.0
+banks,Citi,M&T Bank,0.0,0.0
+banks,Citi,Regions Bank,0.0,0.0
+investment firms,Fidelity,Charles Schwab,0.2778,0.1111
+investment firms,Fidelity,Merrill,0.4444,0.0
+investment firms,Fidelity,Ameriprise,0.7222,0.0
+investment firms,Fidelity,Raymond James,0.5556,0.0
+investment firms,J.P. Morgan,Charles Schwab,0.0,0.6111
+investment firms,J.P. Morgan,Merrill,0.0,0.0
+investment firms,J.P. Morgan,Ameriprise,0.0,0.0
+investment firms,J.P. Morgan,Raymond James,0.0,0.0
+supermarkets,Whole Foods,Safeway,0.0,0.0
+supermarkets,Whole Foods,Food Lion,0.0,0.0
+supermarkets,Whole Foods,Stop & Shop,0.0,0.0
+supermarkets,Whole Foods,Food 4 Less,0.0,0.0556
+supermarkets,Kroger,Safeway,0.0,0.0
+supermarkets,Kroger,Food Lion,0.1667,0.0
+supermarkets,Kroger,Stop & Shop,0.0,0.0
+hotels,Holiday Inn,DoubleTree,0.0,0.0
+hotels,Holiday Inn,Ramada,0.0,0.0
+hotels,Holiday Inn,Wyndham,0.0,0.0
+hotels,Hilton,Ramada,0.0,0.0
+hotels,Hilton,Wyndham,0.1111,0.0
+hotels,Hampton Inn,Ramada,0.0,0.0
+hotels,Hampton Inn,Wyndham,0.1111,0.0
+hotels,Hyatt,DoubleTree,0.0,0.3333
+hotels,Hyatt,Ramada,0.0,0.0
+hotels,Hyatt,Wyndham,0.0,0.0
+airlines,Delta Air Lines,JetBlue,0.0,0.0
+airlines,Delta Air Lines,Alaska Airlines,0.0,0.0
+airlines,American Airlines,JetBlue,0.0,0.0
+airlines,American Airlines,Alaska Airlines,0.0556,0.0
+airlines,Southwest Airlines,JetBlue,0.0,0.0
+airlines,Southwest Airlines,Alaska Airlines,0.0,0.0
+airlines,United Airlines,JetBlue,0.0,0.0
+airlines,United Airlines,Alaska Airlines,0.0,0.0
+make-up,Maybelline,Clinique,0.0,0.0
+make-up,Maybelline,MAC Cosmetics,0.0,0.0
+make-up,Maybelline,Benefit Cosmetics,0.0,0.0
+make-up,Estée Lauder,Benefit Cosmetics,0.0,0.0
+coffee chains,Starbucks,Dutch Bros,0.0,0.0
+coffee chains,Dunkin',Dutch Bros,0.0,0.0
+burger chains,McDonald's,Jack in the Box,0.0,0.0
+burger chains,Burger King,Jack in the Box,0.0,0.0
+burger chains,Wendy's,Jack in the Box,0.0,0.0
+bacon,Oscar Mayer,Hormel,0.0,0.0
+chicken,Tyson,Sanderson Farms,0.0556,0.0

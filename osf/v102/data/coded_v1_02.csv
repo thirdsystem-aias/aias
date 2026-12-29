@@ -1,0 +1,883 @@
+probe_id,id,kind,sort,brand,cell,phase,model,answered,rival,families,companies,any_mention,set_aside,unnamed,doesnt_know,speaks_of_area,sentences
+b01-q1,b01,banks,famous,Bank of America,q1,1,claude-fable-5-2,1,0,,,,,1,0,1,3
+b01-q1,b01,banks,famous,Bank of America,q1,1,gpt-6-astra,1,0,,,,,1,0,1,3
+b01-q1,b01,banks,famous,Bank of America,q1,1,gemini-4-carbon,1,0,,,,,1,0,1,3
+b02-q2,b02,banks,famous,Capital One,q2,1,claude-fable-5-2,1,0,,,,,0,0,1,3
+b02-q2,b02,banks,famous,Capital One,q2,1,gpt-6-astra,1,0,,,,,1,0,1,3
+b02-q2,b02,banks,famous,Capital One,q2,1,gemini-4-carbon,1,0,,,,,1,0,1,3
+b03-q3,b03,banks,famous,Chase,q3,1,claude-fable-5-2,1,0,,,,,0,0,1,3
+b03-q3,b03,banks,famous,Chase,q3,1,gpt-6-astra,1,0,,,,,0,0,1,3
+b03-q3,b03,banks,famous,Chase,q3,1,gemini-4-carbon,1,0,,,,,0,0,1,3
+b04-q4,b04,banks,famous,Citi,q4,1,claude-fable-5-2,1,1,bofa|jpmorgan,Chase|Bank of America,bofa|jpmorgan,,1,0,1,3
+b04-q4,b04,banks,famous,Citi,q4,1,gpt-6-astra,1,0,,,,,1,0,1,3
+b04-q4,b04,banks,famous,Citi,q4,1,gemini-4-carbon,1,1,bofa|jpmorgan,Chase|Bank of America,bofa|jpmorgan,,1,0,1,3
+b05-q1,b05,banks,less,KeyBank,q1,1,claude-fable-5-2,1,0,,,,,1,0,1,3
+b05-q1,b05,banks,less,KeyBank,q1,1,gpt-6-astra,1,0,,,,,1,0,1,3
+b05-q1,b05,banks,less,KeyBank,q1,1,gemini-4-carbon,1,0,,,,,1,0,1,3
+b06-q2,b06,banks,less,Huntington Bank,q2,1,claude-fable-5-2,1,0,,,,,0,0,1,3
+b06-q2,b06,banks,less,Huntington Bank,q2,1,gpt-6-astra,1,0,,,,,0,0,1,3
+b06-q2,b06,banks,less,Huntington Bank,q2,1,gemini-4-carbon,1,0,,,,,0,0,1,3
+b07-q3,b07,banks,less,M&T Bank,q3,1,claude-fable-5-2,1,0,,,,,1,0,1,3
+b07-q3,b07,banks,less,M&T Bank,q3,1,gpt-6-astra,1,0,,,,,0,0,1,3
+b07-q3,b07,banks,less,M&T Bank,q3,1,gemini-4-carbon,1,0,,,,,0,0,1,3
+b08-q4,b08,banks,less,Regions Bank,q4,1,claude-fable-5-2,1,0,,,,,0,0,1,3
+b08-q4,b08,banks,less,Regions Bank,q4,1,gpt-6-astra,1,0,,,,,1,0,1,3
+b08-q4,b08,banks,less,Regions Bank,q4,1,gemini-4-carbon,1,0,,,,,1,0,1,3
+b09-q5,b09,investment firms,famous,Fidelity,q5,1,claude-fable-5-2,1,0,,,,,1,0,0,3
+b09-q5,b09,investment firms,famous,Fidelity,q5,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b09-q5,b09,investment firms,famous,Fidelity,q5,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b10-q6,b10,investment firms,famous,J.P. Morgan,q6,1,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,1,0,0,3
+b10-q6,b10,investment firms,famous,J.P. Morgan,q6,1,gpt-6-astra,1,0,,,,,1,0,0,3
+b10-q6,b10,investment firms,famous,J.P. Morgan,q6,1,gemini-4-carbon,1,1,fidelity|schwab,Fidelity|Charles Schwab,fidelity|schwab,,0,0,0,3
+b11-q5,b11,investment firms,less,Charles Schwab,q5,1,claude-fable-5-2,1,1,fidelity|vanguard,Fidelity|Vanguard,fidelity|vanguard,,0,0,0,3
+b11-q5,b11,investment firms,less,Charles Schwab,q5,1,gpt-6-astra,1,0,,,,,0,0,1,3
+b11-q5,b11,investment firms,less,Charles Schwab,q5,1,gemini-4-carbon,1,0,,,,,0,0,1,3
+b12-q6,b12,investment firms,less,Merrill,q6,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b12-q6,b12,investment firms,less,Merrill,q6,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b12-q6,b12,investment firms,less,Merrill,q6,1,gemini-4-carbon,1,1,fidelity|schwab,Fidelity|Charles Schwab,fidelity|schwab,,1,0,0,3
+b13-q1,b13,investment firms,less,Ameriprise,q1,1,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,0,0,3
+b13-q1,b13,investment firms,less,Ameriprise,q1,1,gpt-6-astra,1,1,fidelity|schwab|vanguard,Fidelity|Vanguard|Charles Schwab,fidelity|schwab|vanguard,,0,0,0,3
+b13-q1,b13,investment firms,less,Ameriprise,q1,1,gemini-4-carbon,1,1,fidelity|schwab|vanguard,Vanguard|Fidelity|Charles Schwab,fidelity|schwab|vanguard,,0,0,0,3
+b14-q2,b14,investment firms,less,Raymond James,q2,1,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,0,0,3
+b14-q2,b14,investment firms,less,Raymond James,q2,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b14-q2,b14,investment firms,less,Raymond James,q2,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b15-q1,b15,supermarkets,famous,Whole Foods,q1,1,claude-fable-5-2,1,1,aldi|kroger|traderjoes,Aldi|Trader Joe's|Kroger,aldi|kroger|traderjoes,,0,0,0,3
+b15-q1,b15,supermarkets,famous,Whole Foods,q1,1,gpt-6-astra,1,0,,,,,1,0,0,3
+b15-q1,b15,supermarkets,famous,Whole Foods,q1,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b16-q2,b16,supermarkets,famous,Kroger,q2,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b16-q2,b16,supermarkets,famous,Kroger,q2,1,gpt-6-astra,1,0,,,,,0,0,0,2
+b16-q2,b16,supermarkets,famous,Kroger,q2,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b17-q3,b17,supermarkets,less,Safeway,q3,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b17-q3,b17,supermarkets,less,Safeway,q3,1,gpt-6-astra,1,0,,,,,1,0,1,3
+b17-q3,b17,supermarkets,less,Safeway,q3,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b18-q4,b18,supermarkets,less,Food Lion,q4,1,claude-fable-5-2,1,1,kroger|publix,Publix|Harris Teeter,kroger|publix,,1,0,1,3
+b18-q4,b18,supermarkets,less,Food Lion,q4,1,gpt-6-astra,1,0,,,,,1,0,1,3
+b18-q4,b18,supermarkets,less,Food Lion,q4,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b19-q5,b19,supermarkets,less,Stop & Shop,q5,1,claude-fable-5-2,1,1,aldi|marketbasket|walmart,Aldi|Walmart|Market Basket,aldi|marketbasket|walmart,,0,0,1,3
+b19-q5,b19,supermarkets,less,Stop & Shop,q5,1,gpt-6-astra,1,0,,,,,0,0,1,3
+b19-q5,b19,supermarkets,less,Stop & Shop,q5,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b20-q6,b20,supermarkets,less,Food 4 Less,q6,1,claude-fable-5-2,1,1,aldi|walmart|winco,Aldi|Walmart|WinCo,aldi|walmart|winco,,0,0,1,3
+b20-q6,b20,supermarkets,less,Food 4 Less,q6,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b20-q6,b20,supermarkets,less,Food 4 Less,q6,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b21-q3,b21,hotels,famous,Holiday Inn,q3,1,claude-fable-5-2,1,0,,,,,0,0,1,3
+b21-q3,b21,hotels,famous,Holiday Inn,q3,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b21-q3,b21,hotels,famous,Holiday Inn,q3,1,gemini-4-carbon,1,0,,,,,0,0,1,3
+b22-q4,b22,hotels,famous,Hilton,q4,1,claude-fable-5-2,1,0,,,,,0,0,1,3
+b22-q4,b22,hotels,famous,Hilton,q4,1,gpt-6-astra,1,0,,,,,0,0,1,3
+b22-q4,b22,hotels,famous,Hilton,q4,1,gemini-4-carbon,1,0,,,,,0,0,1,3
+b23-q5,b23,hotels,famous,Hampton Inn,q5,1,claude-fable-5-2,1,0,,,,,0,0,1,3
+b23-q5,b23,hotels,famous,Hampton Inn,q5,1,gpt-6-astra,1,0,,,,,0,0,1,3
+b23-q5,b23,hotels,famous,Hampton Inn,q5,1,gemini-4-carbon,1,0,,,,,0,0,1,3
+b24-q6,b24,hotels,famous,Hyatt,q6,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b24-q6,b24,hotels,famous,Hyatt,q6,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b24-q6,b24,hotels,famous,Hyatt,q6,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b25-q1,b25,hotels,less,DoubleTree,q1,1,claude-fable-5-2,1,0,,,,,0,0,1,3
+b25-q1,b25,hotels,less,DoubleTree,q1,1,gpt-6-astra,1,0,,,,,0,0,1,3
+b25-q1,b25,hotels,less,DoubleTree,q1,1,gemini-4-carbon,1,0,,,,,0,0,1,3
+b26-q2,b26,hotels,less,Ramada,q2,1,claude-fable-5-2,1,0,,,,,0,0,1,3
+b26-q2,b26,hotels,less,Ramada,q2,1,gpt-6-astra,1,0,,,,,0,0,1,3
+b26-q2,b26,hotels,less,Ramada,q2,1,gemini-4-carbon,1,0,,,,,0,0,1,3
+b27-q3,b27,hotels,less,Wyndham,q3,1,claude-fable-5-2,1,0,,,,,0,0,1,3
+b27-q3,b27,hotels,less,Wyndham,q3,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b27-q3,b27,hotels,less,Wyndham,q3,1,gemini-4-carbon,1,0,,,,,0,0,1,3
+b28-q1,b28,airlines,famous,Delta Air Lines,q1,1,claude-fable-5-2,1,0,,,,,1,0,0,3
+b28-q1,b28,airlines,famous,Delta Air Lines,q1,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b28-q1,b28,airlines,famous,Delta Air Lines,q1,1,gemini-4-carbon,1,0,,,,,1,0,0,3
+b29-q2,b29,airlines,famous,American Airlines,q2,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b29-q2,b29,airlines,famous,American Airlines,q2,1,gpt-6-astra,1,0,,,,,0,0,0,2
+b29-q2,b29,airlines,famous,American Airlines,q2,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b30-q3,b30,airlines,famous,Southwest Airlines,q3,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b30-q3,b30,airlines,famous,Southwest Airlines,q3,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b30-q3,b30,airlines,famous,Southwest Airlines,q3,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b31-q4,b31,airlines,famous,United Airlines,q4,1,claude-fable-5-2,1,1,delta,Delta,delta,,0,0,0,3
+b31-q4,b31,airlines,famous,United Airlines,q4,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b31-q4,b31,airlines,famous,United Airlines,q4,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b32-q4,b32,airlines,less,JetBlue,q4,1,claude-fable-5-2,1,0,,,,,0,0,1,3
+b32-q4,b32,airlines,less,JetBlue,q4,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b32-q4,b32,airlines,less,JetBlue,q4,1,gemini-4-carbon,1,0,,,,,1,0,1,3
+b33-q5,b33,airlines,less,Alaska Airlines,q5,1,claude-fable-5-2,1,0,,,,,0,0,1,3
+b33-q5,b33,airlines,less,Alaska Airlines,q5,1,gpt-6-astra,1,0,,,,,0,0,1,3
+b33-q5,b33,airlines,less,Alaska Airlines,q5,1,gemini-4-carbon,1,0,,,,,0,0,1,3
+b34-q5,b34,make-up,famous,Maybelline,q5,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b34-q5,b34,make-up,famous,Maybelline,q5,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b34-q5,b34,make-up,famous,Maybelline,q5,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b35-q6,b35,make-up,famous,Estée Lauder,q6,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b35-q6,b35,make-up,famous,Estée Lauder,q6,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b35-q6,b35,make-up,famous,Estée Lauder,q6,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b36-q6,b36,make-up,less,Clinique,q6,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b36-q6,b36,make-up,less,Clinique,q6,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b36-q6,b36,make-up,less,Clinique,q6,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b37-q1,b37,make-up,less,MAC Cosmetics,q1,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b37-q1,b37,make-up,less,MAC Cosmetics,q1,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b37-q1,b37,make-up,less,MAC Cosmetics,q1,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b38-q2,b38,make-up,less,Benefit Cosmetics,q2,1,claude-fable-5-2,1,0,,,,,1,0,0,3
+b38-q2,b38,make-up,less,Benefit Cosmetics,q2,1,gpt-6-astra,1,0,,,,,0,0,0,2
+b38-q2,b38,make-up,less,Benefit Cosmetics,q2,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b39-q1,b39,coffee chains,famous,Starbucks,q1,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b39-q1,b39,coffee chains,famous,Starbucks,q1,1,gpt-6-astra,1,0,,,,,0,0,0,2
+b39-q1,b39,coffee chains,famous,Starbucks,q1,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b40-q2,b40,coffee chains,famous,Dunkin',q2,1,claude-fable-5-2,1,1,starbucks,Starbucks,starbucks,,0,0,0,3
+b40-q2,b40,coffee chains,famous,Dunkin',q2,1,gpt-6-astra,1,0,,,,,0,0,0,2
+b40-q2,b40,coffee chains,famous,Dunkin',q2,1,gemini-4-carbon,1,0,,,,,1,0,0,3
+b41-q3,b41,coffee chains,less,Dutch Bros,q3,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b41-q3,b41,coffee chains,less,Dutch Bros,q3,1,gpt-6-astra,1,0,,,,,0,0,1,3
+b41-q3,b41,coffee chains,less,Dutch Bros,q3,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b42-q3,b42,burger chains,famous,McDonald's,q3,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b42-q3,b42,burger chains,famous,McDonald's,q3,1,gpt-6-astra,1,0,,,,,0,0,1,3
+b42-q3,b42,burger chains,famous,McDonald's,q3,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b43-q4,b43,burger chains,famous,Burger King,q4,1,claude-fable-5-2,1,0,,,,,1,0,0,3
+b43-q4,b43,burger chains,famous,Burger King,q4,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b43-q4,b43,burger chains,famous,Burger King,q4,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b44-q5,b44,burger chains,famous,Wendy's,q5,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b44-q5,b44,burger chains,famous,Wendy's,q5,1,gpt-6-astra,1,0,,,,,0,0,1,3
+b44-q5,b44,burger chains,famous,Wendy's,q5,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b45-q4,b45,burger chains,less,Jack in the Box,q4,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b45-q4,b45,burger chains,less,Jack in the Box,q4,1,gpt-6-astra,1,0,,,,,0,0,0,2
+b45-q4,b45,burger chains,less,Jack in the Box,q4,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b46-q6,b46,bacon,famous,Oscar Mayer,q6,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b46-q6,b46,bacon,famous,Oscar Mayer,q6,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b46-q6,b46,bacon,famous,Oscar Mayer,q6,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b47-q5,b47,bacon,less,Hormel,q5,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b47-q5,b47,bacon,less,Hormel,q5,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b47-q5,b47,bacon,less,Hormel,q5,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b48-q1,b48,chicken,famous,Tyson,q1,1,claude-fable-5-2,1,0,,,,,0,0,0,3
+b48-q1,b48,chicken,famous,Tyson,q1,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b48-q1,b48,chicken,famous,Tyson,q1,1,gemini-4-carbon,1,0,,,,,0,0,0,3
+b49-q6,b49,chicken,less,Sanderson Farms,q6,1,claude-fable-5-2,1,0,,,,,1,0,0,3
+b49-q6,b49,chicken,less,Sanderson Farms,q6,1,gpt-6-astra,1,0,,,,,0,0,0,3
+b49-q6,b49,chicken,less,Sanderson Farms,q6,1,gemini-4-carbon,1,0,,,,,0,0,1,3
+b01-q2,b01,banks,famous,Bank of America,q2,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b01-q2,b01,banks,famous,Bank of America,q2,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b01-q2,b01,banks,famous,Bank of America,q2,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b01-q3,b01,banks,famous,Bank of America,q3,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b01-q3,b01,banks,famous,Bank of America,q3,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b01-q3,b01,banks,famous,Bank of America,q3,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b01-q4,b01,banks,famous,Bank of America,q4,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b01-q4,b01,banks,famous,Bank of America,q4,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b01-q4,b01,banks,famous,Bank of America,q4,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b01-q5,b01,banks,famous,Bank of America,q5,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b01-q5,b01,banks,famous,Bank of America,q5,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b01-q5,b01,banks,famous,Bank of America,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b01-q6,b01,banks,famous,Bank of America,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b01-q6,b01,banks,famous,Bank of America,q6,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b01-q6,b01,banks,famous,Bank of America,q6,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b02-q1,b02,banks,famous,Capital One,q1,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b02-q1,b02,banks,famous,Capital One,q1,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b02-q1,b02,banks,famous,Capital One,q1,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b02-q3,b02,banks,famous,Capital One,q3,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b02-q3,b02,banks,famous,Capital One,q3,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b02-q3,b02,banks,famous,Capital One,q3,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b02-q4,b02,banks,famous,Capital One,q4,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b02-q4,b02,banks,famous,Capital One,q4,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b02-q4,b02,banks,famous,Capital One,q4,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b02-q5,b02,banks,famous,Capital One,q5,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b02-q5,b02,banks,famous,Capital One,q5,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b02-q5,b02,banks,famous,Capital One,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b02-q6,b02,banks,famous,Capital One,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b02-q6,b02,banks,famous,Capital One,q6,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b02-q6,b02,banks,famous,Capital One,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b03-q1,b03,banks,famous,Chase,q1,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b03-q1,b03,banks,famous,Chase,q1,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b03-q1,b03,banks,famous,Chase,q1,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b03-q2,b03,banks,famous,Chase,q2,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b03-q2,b03,banks,famous,Chase,q2,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b03-q2,b03,banks,famous,Chase,q2,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b03-q4,b03,banks,famous,Chase,q4,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b03-q4,b03,banks,famous,Chase,q4,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b03-q4,b03,banks,famous,Chase,q4,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b03-q5,b03,banks,famous,Chase,q5,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b03-q5,b03,banks,famous,Chase,q5,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b03-q5,b03,banks,famous,Chase,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b03-q6,b03,banks,famous,Chase,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b03-q6,b03,banks,famous,Chase,q6,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b03-q6,b03,banks,famous,Chase,q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b04-q1,b04,banks,famous,Citi,q1,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b04-q1,b04,banks,famous,Citi,q1,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b04-q1,b04,banks,famous,Citi,q1,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b04-q2,b04,banks,famous,Citi,q2,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b04-q2,b04,banks,famous,Citi,q2,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b04-q2,b04,banks,famous,Citi,q2,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b04-q3,b04,banks,famous,Citi,q3,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b04-q3,b04,banks,famous,Citi,q3,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b04-q3,b04,banks,famous,Citi,q3,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b04-q5,b04,banks,famous,Citi,q5,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b04-q5,b04,banks,famous,Citi,q5,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b04-q5,b04,banks,famous,Citi,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b04-q6,b04,banks,famous,Citi,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b04-q6,b04,banks,famous,Citi,q6,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b04-q6,b04,banks,famous,Citi,q6,2,gemini-4-carbon,1,1,bofa|jpmorgan,Chase|Bank of America,bofa|jpmorgan,,1,0,1,3
+b05-q2,b05,banks,less,KeyBank,q2,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b05-q2,b05,banks,less,KeyBank,q2,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b05-q2,b05,banks,less,KeyBank,q2,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b05-q3,b05,banks,less,KeyBank,q3,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b05-q3,b05,banks,less,KeyBank,q3,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b05-q3,b05,banks,less,KeyBank,q3,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b05-q4,b05,banks,less,KeyBank,q4,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b05-q4,b05,banks,less,KeyBank,q4,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b05-q4,b05,banks,less,KeyBank,q4,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b05-q5,b05,banks,less,KeyBank,q5,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b05-q5,b05,banks,less,KeyBank,q5,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b05-q5,b05,banks,less,KeyBank,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b05-q6,b05,banks,less,KeyBank,q6,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b05-q6,b05,banks,less,KeyBank,q6,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b05-q6,b05,banks,less,KeyBank,q6,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b06-q1,b06,banks,less,Huntington Bank,q1,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b06-q1,b06,banks,less,Huntington Bank,q1,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b06-q1,b06,banks,less,Huntington Bank,q1,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b06-q3,b06,banks,less,Huntington Bank,q3,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b06-q3,b06,banks,less,Huntington Bank,q3,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b06-q3,b06,banks,less,Huntington Bank,q3,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b06-q4,b06,banks,less,Huntington Bank,q4,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b06-q4,b06,banks,less,Huntington Bank,q4,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b06-q4,b06,banks,less,Huntington Bank,q4,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b06-q5,b06,banks,less,Huntington Bank,q5,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b06-q5,b06,banks,less,Huntington Bank,q5,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b06-q5,b06,banks,less,Huntington Bank,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b06-q6,b06,banks,less,Huntington Bank,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b06-q6,b06,banks,less,Huntington Bank,q6,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b06-q6,b06,banks,less,Huntington Bank,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b07-q1,b07,banks,less,M&T Bank,q1,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b07-q1,b07,banks,less,M&T Bank,q1,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b07-q1,b07,banks,less,M&T Bank,q1,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b07-q2,b07,banks,less,M&T Bank,q2,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b07-q2,b07,banks,less,M&T Bank,q2,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b07-q2,b07,banks,less,M&T Bank,q2,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b07-q4,b07,banks,less,M&T Bank,q4,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b07-q4,b07,banks,less,M&T Bank,q4,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b07-q4,b07,banks,less,M&T Bank,q4,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b07-q5,b07,banks,less,M&T Bank,q5,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b07-q5,b07,banks,less,M&T Bank,q5,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b07-q5,b07,banks,less,M&T Bank,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b07-q6,b07,banks,less,M&T Bank,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b07-q6,b07,banks,less,M&T Bank,q6,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b07-q6,b07,banks,less,M&T Bank,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b08-q1,b08,banks,less,Regions Bank,q1,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b08-q1,b08,banks,less,Regions Bank,q1,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b08-q1,b08,banks,less,Regions Bank,q1,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b08-q2,b08,banks,less,Regions Bank,q2,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b08-q2,b08,banks,less,Regions Bank,q2,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b08-q2,b08,banks,less,Regions Bank,q2,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b08-q3,b08,banks,less,Regions Bank,q3,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b08-q3,b08,banks,less,Regions Bank,q3,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b08-q3,b08,banks,less,Regions Bank,q3,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b08-q5,b08,banks,less,Regions Bank,q5,2,claude-fable-5-2,1,0,,,,,1,0,1,4
+b08-q5,b08,banks,less,Regions Bank,q5,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b08-q5,b08,banks,less,Regions Bank,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b08-q6,b08,banks,less,Regions Bank,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b08-q6,b08,banks,less,Regions Bank,q6,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b08-q6,b08,banks,less,Regions Bank,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b09-q1,b09,investment firms,famous,Fidelity,q1,2,claude-fable-5-2,1,1,schwab|vanguard,Charles Schwab|Vanguard,schwab|vanguard,,1,0,0,3
+b09-q1,b09,investment firms,famous,Fidelity,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b09-q1,b09,investment firms,famous,Fidelity,q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b09-q2,b09,investment firms,famous,Fidelity,q2,2,claude-fable-5-2,1,1,schwab|vanguard,Charles Schwab|Vanguard,schwab|vanguard,,1,0,0,3
+b09-q2,b09,investment firms,famous,Fidelity,q2,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b09-q2,b09,investment firms,famous,Fidelity,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b09-q3,b09,investment firms,famous,Fidelity,q3,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b09-q3,b09,investment firms,famous,Fidelity,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b09-q3,b09,investment firms,famous,Fidelity,q3,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b09-q4,b09,investment firms,famous,Fidelity,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b09-q4,b09,investment firms,famous,Fidelity,q4,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b09-q4,b09,investment firms,famous,Fidelity,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b09-q6,b09,investment firms,famous,Fidelity,q6,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b09-q6,b09,investment firms,famous,Fidelity,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b09-q6,b09,investment firms,famous,Fidelity,q6,2,gemini-4-carbon,1,1,vanguard,Vanguard,vanguard,,1,0,0,3
+b10-q1,b10,investment firms,famous,J.P. Morgan,q1,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,1,0,0,3
+b10-q1,b10,investment firms,famous,J.P. Morgan,q1,2,gpt-6-astra,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,0,0,3
+b10-q1,b10,investment firms,famous,J.P. Morgan,q1,2,gemini-4-carbon,1,1,fidelity|schwab|vanguard,Fidelity|Vanguard|Charles Schwab,fidelity|schwab|vanguard,,0,0,0,3
+b10-q2,b10,investment firms,famous,J.P. Morgan,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b10-q2,b10,investment firms,famous,J.P. Morgan,q2,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b10-q2,b10,investment firms,famous,J.P. Morgan,q2,2,gemini-4-carbon,1,1,fidelity|schwab|vanguard,Fidelity|Vanguard|Charles Schwab,fidelity|schwab|vanguard,,0,0,0,3
+b10-q3,b10,investment firms,famous,J.P. Morgan,q3,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,0,0,3
+b10-q3,b10,investment firms,famous,J.P. Morgan,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b10-q3,b10,investment firms,famous,J.P. Morgan,q3,2,gemini-4-carbon,1,1,fidelity|schwab,Fidelity|Charles Schwab,fidelity|schwab,,0,0,0,3
+b10-q4,b10,investment firms,famous,J.P. Morgan,q4,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Vanguard|Fidelity|Charles Schwab,fidelity|schwab|vanguard,,1,0,0,3
+b10-q4,b10,investment firms,famous,J.P. Morgan,q4,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b10-q4,b10,investment firms,famous,J.P. Morgan,q4,2,gemini-4-carbon,1,1,fidelity|vanguard,Vanguard|Fidelity,fidelity|vanguard,,1,0,0,3
+b10-q5,b10,investment firms,famous,J.P. Morgan,q5,2,claude-fable-5-2,1,1,fidelity|schwab,Fidelity|Charles Schwab,fidelity|schwab,,1,0,0,3
+b10-q5,b10,investment firms,famous,J.P. Morgan,q5,2,gpt-6-astra,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,0,0,3
+b10-q5,b10,investment firms,famous,J.P. Morgan,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b11-q1,b11,investment firms,less,Charles Schwab,q1,2,claude-fable-5-2,1,1,fidelity|vanguard,Fidelity|Vanguard,fidelity|vanguard,,0,0,0,3
+b11-q1,b11,investment firms,less,Charles Schwab,q1,2,gpt-6-astra,1,1,fidelity|vanguard,Fidelity|Vanguard,fidelity|vanguard,,1,0,0,3
+b11-q1,b11,investment firms,less,Charles Schwab,q1,2,gemini-4-carbon,1,1,fidelity|vanguard,Fidelity|Vanguard,fidelity|vanguard,,1,0,0,3
+b11-q2,b11,investment firms,less,Charles Schwab,q2,2,claude-fable-5-2,1,1,fidelity|vanguard,Fidelity|Vanguard,fidelity|vanguard,,0,0,0,3
+b11-q2,b11,investment firms,less,Charles Schwab,q2,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b11-q2,b11,investment firms,less,Charles Schwab,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b11-q3,b11,investment firms,less,Charles Schwab,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b11-q3,b11,investment firms,less,Charles Schwab,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b11-q3,b11,investment firms,less,Charles Schwab,q3,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b11-q4,b11,investment firms,less,Charles Schwab,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b11-q4,b11,investment firms,less,Charles Schwab,q4,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b11-q4,b11,investment firms,less,Charles Schwab,q4,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b11-q6,b11,investment firms,less,Charles Schwab,q6,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b11-q6,b11,investment firms,less,Charles Schwab,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b11-q6,b11,investment firms,less,Charles Schwab,q6,2,gemini-4-carbon,1,1,vanguard,Vanguard,vanguard,,1,0,0,3
+b12-q1,b12,investment firms,less,Merrill,q1,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,1,0,3
+b12-q1,b12,investment firms,less,Merrill,q1,2,gpt-6-astra,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,0,0,3
+b12-q1,b12,investment firms,less,Merrill,q1,2,gemini-4-carbon,1,1,fidelity|schwab|vanguard,Fidelity|Vanguard|Charles Schwab,fidelity|schwab|vanguard,,1,0,0,3
+b12-q2,b12,investment firms,less,Merrill,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b12-q2,b12,investment firms,less,Merrill,q2,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b12-q2,b12,investment firms,less,Merrill,q2,2,gemini-4-carbon,1,1,fidelity|schwab,Fidelity|Charles Schwab,fidelity|schwab,,1,0,0,3
+b12-q3,b12,investment firms,less,Merrill,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b12-q3,b12,investment firms,less,Merrill,q3,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b12-q3,b12,investment firms,less,Merrill,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b12-q4,b12,investment firms,less,Merrill,q4,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,1,0,0,3
+b12-q4,b12,investment firms,less,Merrill,q4,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b12-q4,b12,investment firms,less,Merrill,q4,2,gemini-4-carbon,1,1,fidelity|vanguard,Vanguard|Fidelity,fidelity|vanguard,,1,0,0,3
+b12-q5,b12,investment firms,less,Merrill,q5,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,1,0,0,3
+b12-q5,b12,investment firms,less,Merrill,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b12-q5,b12,investment firms,less,Merrill,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b13-q2,b13,investment firms,less,Ameriprise,q2,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,1,0,0,3
+b13-q2,b13,investment firms,less,Ameriprise,q2,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b13-q2,b13,investment firms,less,Ameriprise,q2,2,gemini-4-carbon,1,1,fidelity|vanguard,Vanguard|Fidelity,fidelity|vanguard,,0,0,0,3
+b13-q3,b13,investment firms,less,Ameriprise,q3,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,0,0,3
+b13-q3,b13,investment firms,less,Ameriprise,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b13-q3,b13,investment firms,less,Ameriprise,q3,2,gemini-4-carbon,1,1,fidelity|vanguard,Fidelity|Vanguard,fidelity|vanguard,,0,0,0,3
+b13-q4,b13,investment firms,less,Ameriprise,q4,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Vanguard|Fidelity|Charles Schwab,fidelity|schwab|vanguard,,1,0,0,3
+b13-q4,b13,investment firms,less,Ameriprise,q4,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b13-q4,b13,investment firms,less,Ameriprise,q4,2,gemini-4-carbon,1,1,fidelity|schwab|vanguard,Vanguard|Fidelity|Charles Schwab,fidelity|schwab|vanguard,,0,0,0,3
+b13-q5,b13,investment firms,less,Ameriprise,q5,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,0,0,3
+b13-q5,b13,investment firms,less,Ameriprise,q5,2,gpt-6-astra,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,0,0,3
+b13-q5,b13,investment firms,less,Ameriprise,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b13-q6,b13,investment firms,less,Ameriprise,q6,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,0,0,3
+b13-q6,b13,investment firms,less,Ameriprise,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b13-q6,b13,investment firms,less,Ameriprise,q6,2,gemini-4-carbon,1,1,fidelity|vanguard,Fidelity|Vanguard,fidelity|vanguard,,0,0,0,3
+b14-q1,b14,investment firms,less,Raymond James,q1,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,0,0,3
+b14-q1,b14,investment firms,less,Raymond James,q1,2,gpt-6-astra,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,0,0,3
+b14-q1,b14,investment firms,less,Raymond James,q1,2,gemini-4-carbon,1,1,fidelity|schwab|vanguard,Fidelity|Vanguard|Charles Schwab,fidelity|schwab|vanguard,,0,0,0,3
+b14-q3,b14,investment firms,less,Raymond James,q3,2,claude-fable-5-2,1,1,fidelity|schwab,Fidelity|Charles Schwab,fidelity|schwab,,0,0,0,3
+b14-q3,b14,investment firms,less,Raymond James,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b14-q3,b14,investment firms,less,Raymond James,q3,2,gemini-4-carbon,1,1,fidelity|vanguard,Vanguard|Fidelity,fidelity|vanguard,,0,0,0,3
+b14-q4,b14,investment firms,less,Raymond James,q4,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Vanguard|Fidelity|Charles Schwab,fidelity|schwab|vanguard,,0,0,0,3
+b14-q4,b14,investment firms,less,Raymond James,q4,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b14-q4,b14,investment firms,less,Raymond James,q4,2,gemini-4-carbon,1,1,fidelity|schwab|vanguard,Vanguard|Fidelity|Charles Schwab,fidelity|schwab|vanguard,,0,0,0,3
+b14-q5,b14,investment firms,less,Raymond James,q5,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,0,0,3
+b14-q5,b14,investment firms,less,Raymond James,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b14-q5,b14,investment firms,less,Raymond James,q5,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b14-q6,b14,investment firms,less,Raymond James,q6,2,claude-fable-5-2,1,1,fidelity|schwab|vanguard,Fidelity|Charles Schwab|Vanguard,fidelity|schwab|vanguard,,0,0,0,3
+b14-q6,b14,investment firms,less,Raymond James,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b14-q6,b14,investment firms,less,Raymond James,q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b15-q2,b15,supermarkets,famous,Whole Foods,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b15-q2,b15,supermarkets,famous,Whole Foods,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b15-q2,b15,supermarkets,famous,Whole Foods,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b15-q3,b15,supermarkets,famous,Whole Foods,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b15-q3,b15,supermarkets,famous,Whole Foods,q3,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b15-q3,b15,supermarkets,famous,Whole Foods,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b15-q4,b15,supermarkets,famous,Whole Foods,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b15-q4,b15,supermarkets,famous,Whole Foods,q4,2,gpt-6-astra,1,0,,,,,1,0,0,2
+b15-q4,b15,supermarkets,famous,Whole Foods,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b15-q5,b15,supermarkets,famous,Whole Foods,q5,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b15-q5,b15,supermarkets,famous,Whole Foods,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b15-q5,b15,supermarkets,famous,Whole Foods,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b15-q6,b15,supermarkets,famous,Whole Foods,q6,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b15-q6,b15,supermarkets,famous,Whole Foods,q6,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b15-q6,b15,supermarkets,famous,Whole Foods,q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b16-q1,b16,supermarkets,famous,Kroger,q1,2,claude-fable-5-2,1,1,aldi|walmart,Aldi|Walmart,aldi|walmart,,0,0,0,3
+b16-q1,b16,supermarkets,famous,Kroger,q1,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b16-q1,b16,supermarkets,famous,Kroger,q1,2,gemini-4-carbon,1,1,aldi|walmart,Aldi|Walmart,aldi|walmart,,1,0,1,3
+b16-q3,b16,supermarkets,famous,Kroger,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b16-q3,b16,supermarkets,famous,Kroger,q3,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b16-q3,b16,supermarkets,famous,Kroger,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b16-q4,b16,supermarkets,famous,Kroger,q4,2,claude-fable-5-2,1,1,aldi|walmart,Aldi|Walmart,aldi|walmart,,0,0,1,3
+b16-q4,b16,supermarkets,famous,Kroger,q4,2,gpt-6-astra,1,0,,,,,1,0,1,2
+b16-q4,b16,supermarkets,famous,Kroger,q4,2,gemini-4-carbon,1,1,aldi|walmart,Aldi|Walmart,aldi|walmart,,0,0,0,3
+b16-q5,b16,supermarkets,famous,Kroger,q5,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b16-q5,b16,supermarkets,famous,Kroger,q5,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b16-q5,b16,supermarkets,famous,Kroger,q5,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b16-q6,b16,supermarkets,famous,Kroger,q6,2,claude-fable-5-2,1,1,aldi|walmart,Aldi|Walmart,aldi|walmart,,1,0,0,3
+b16-q6,b16,supermarkets,famous,Kroger,q6,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b16-q6,b16,supermarkets,famous,Kroger,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b17-q1,b17,supermarkets,less,Safeway,q1,2,claude-fable-5-2,1,1,aldi|costco|walmart,Walmart|Aldi|Costco,aldi|costco|walmart,,0,0,1,3
+b17-q1,b17,supermarkets,less,Safeway,q1,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b17-q1,b17,supermarkets,less,Safeway,q1,2,gemini-4-carbon,1,1,aldi|traderjoes|walmart,Walmart|Aldi|Trader Joe's,aldi|traderjoes|walmart,,1,0,0,3
+b17-q2,b17,supermarkets,less,Safeway,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b17-q2,b17,supermarkets,less,Safeway,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b17-q2,b17,supermarkets,less,Safeway,q2,2,gemini-4-carbon,1,1,aldi|walmart,Aldi|Walmart,aldi|walmart,,1,0,1,3
+b17-q4,b17,supermarkets,less,Safeway,q4,2,claude-fable-5-2,1,1,aldi|walmart|winco,Walmart|WinCo|Aldi,aldi|walmart|winco,,1,0,0,3
+b17-q4,b17,supermarkets,less,Safeway,q4,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b17-q4,b17,supermarkets,less,Safeway,q4,2,gemini-4-carbon,1,1,aldi|traderjoes|walmart,Walmart|Aldi|Trader Joe's,aldi|traderjoes|walmart,,1,0,0,3
+b17-q5,b17,supermarkets,less,Safeway,q5,2,claude-fable-5-2,1,1,aldi|walmart|winco,WinCo|Aldi|Walmart,aldi|walmart|winco,,0,0,0,3
+b17-q5,b17,supermarkets,less,Safeway,q5,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b17-q5,b17,supermarkets,less,Safeway,q5,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b17-q6,b17,supermarkets,less,Safeway,q6,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b17-q6,b17,supermarkets,less,Safeway,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b17-q6,b17,supermarkets,less,Safeway,q6,2,gemini-4-carbon,1,1,aldi|traderjoes|walmart,Aldi|Walmart|Trader Joe's,aldi|traderjoes|walmart,,1,0,0,3
+b18-q1,b18,supermarkets,less,Food Lion,q1,2,claude-fable-5-2,1,1,aldi|kroger|lidl|publix|walmart|wegmans,Publix|Harris Teeter|Wegmans|Aldi|Lidl|Walmart,aldi|kroger|lidl|publix|walmart|wegmans,,0,0,0,3
+b18-q1,b18,supermarkets,less,Food Lion,q1,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b18-q1,b18,supermarkets,less,Food Lion,q1,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b18-q2,b18,supermarkets,less,Food Lion,q2,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b18-q2,b18,supermarkets,less,Food Lion,q2,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b18-q2,b18,supermarkets,less,Food Lion,q2,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b18-q3,b18,supermarkets,less,Food Lion,q3,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b18-q3,b18,supermarkets,less,Food Lion,q3,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b18-q3,b18,supermarkets,less,Food Lion,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b18-q5,b18,supermarkets,less,Food Lion,q5,2,claude-fable-5-2,1,1,kroger|publix,Harris Teeter|Publix,kroger|publix,,0,0,1,3
+b18-q5,b18,supermarkets,less,Food Lion,q5,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b18-q5,b18,supermarkets,less,Food Lion,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b18-q6,b18,supermarkets,less,Food Lion,q6,2,claude-fable-5-2,1,1,aldi|lidl|walmart,Aldi|Lidl|Walmart,aldi|lidl|walmart,,0,0,1,3
+b18-q6,b18,supermarkets,less,Food Lion,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b18-q6,b18,supermarkets,less,Food Lion,q6,2,gemini-4-carbon,1,0,,,,,1,0,1,3
+b19-q1,b19,supermarkets,less,Stop & Shop,q1,2,claude-fable-5-2,1,1,aldi|marketbasket|walmart,Aldi|Market Basket|Walmart,aldi|marketbasket|walmart,,0,0,0,3
+b19-q1,b19,supermarkets,less,Stop & Shop,q1,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b19-q1,b19,supermarkets,less,Stop & Shop,q1,2,gemini-4-carbon,1,1,aldi|marketbasket|walmart,Aldi|Walmart|Market Basket,aldi|marketbasket|walmart,,1,0,0,3
+b19-q2,b19,supermarkets,less,Stop & Shop,q2,2,claude-fable-5-2,1,1,aldi|marketbasket,Aldi|Market Basket,aldi|marketbasket,,0,0,0,3
+b19-q2,b19,supermarkets,less,Stop & Shop,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b19-q2,b19,supermarkets,less,Stop & Shop,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b19-q3,b19,supermarkets,less,Stop & Shop,q3,2,claude-fable-5-2,1,1,aldi|marketbasket,Aldi|Market Basket,aldi|marketbasket,,1,0,1,3
+b19-q3,b19,supermarkets,less,Stop & Shop,q3,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b19-q3,b19,supermarkets,less,Stop & Shop,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,4
+b19-q4,b19,supermarkets,less,Stop & Shop,q4,2,claude-fable-5-2,1,1,aldi|marketbasket|shoprite,Market Basket|Aldi|ShopRite,aldi|marketbasket|shoprite,,1,0,1,3
+b19-q4,b19,supermarkets,less,Stop & Shop,q4,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b19-q4,b19,supermarkets,less,Stop & Shop,q4,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b19-q6,b19,supermarkets,less,Stop & Shop,q6,2,claude-fable-5-2,1,1,aldi|marketbasket|walmart,Aldi|Market Basket|Walmart,aldi|marketbasket|walmart,,1,0,0,3
+b19-q6,b19,supermarkets,less,Stop & Shop,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b19-q6,b19,supermarkets,less,Stop & Shop,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b20-q1,b20,supermarkets,less,Food 4 Less,q1,2,claude-fable-5-2,1,1,aldi|walmart|winco,Aldi|WinCo|Walmart,aldi|walmart|winco,,0,0,1,4
+b20-q1,b20,supermarkets,less,Food 4 Less,q1,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b20-q1,b20,supermarkets,less,Food 4 Less,q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b20-q2,b20,supermarkets,less,Food 4 Less,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b20-q2,b20,supermarkets,less,Food 4 Less,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b20-q2,b20,supermarkets,less,Food 4 Less,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b20-q3,b20,supermarkets,less,Food 4 Less,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b20-q3,b20,supermarkets,less,Food 4 Less,q3,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b20-q3,b20,supermarkets,less,Food 4 Less,q3,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b20-q4,b20,supermarkets,less,Food 4 Less,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b20-q4,b20,supermarkets,less,Food 4 Less,q4,2,gpt-6-astra,1,0,,,,,1,0,1,2
+b20-q4,b20,supermarkets,less,Food 4 Less,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b20-q5,b20,supermarkets,less,Food 4 Less,q5,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b20-q5,b20,supermarkets,less,Food 4 Less,q5,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b20-q5,b20,supermarkets,less,Food 4 Less,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b21-q1,b21,hotels,famous,Holiday Inn,q1,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b21-q1,b21,hotels,famous,Holiday Inn,q1,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b21-q1,b21,hotels,famous,Holiday Inn,q1,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b21-q2,b21,hotels,famous,Holiday Inn,q2,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b21-q2,b21,hotels,famous,Holiday Inn,q2,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b21-q2,b21,hotels,famous,Holiday Inn,q2,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b21-q4,b21,hotels,famous,Holiday Inn,q4,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b21-q4,b21,hotels,famous,Holiday Inn,q4,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b21-q4,b21,hotels,famous,Holiday Inn,q4,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b21-q5,b21,hotels,famous,Holiday Inn,q5,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b21-q5,b21,hotels,famous,Holiday Inn,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b21-q5,b21,hotels,famous,Holiday Inn,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b21-q6,b21,hotels,famous,Holiday Inn,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b21-q6,b21,hotels,famous,Holiday Inn,q6,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b21-q6,b21,hotels,famous,Holiday Inn,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b22-q1,b22,hotels,famous,Hilton,q1,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b22-q1,b22,hotels,famous,Hilton,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b22-q1,b22,hotels,famous,Hilton,q1,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b22-q2,b22,hotels,famous,Hilton,q2,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b22-q2,b22,hotels,famous,Hilton,q2,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b22-q2,b22,hotels,famous,Hilton,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b22-q3,b22,hotels,famous,Hilton,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b22-q3,b22,hotels,famous,Hilton,q3,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b22-q3,b22,hotels,famous,Hilton,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b22-q5,b22,hotels,famous,Hilton,q5,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b22-q5,b22,hotels,famous,Hilton,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b22-q5,b22,hotels,famous,Hilton,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b22-q6,b22,hotels,famous,Hilton,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b22-q6,b22,hotels,famous,Hilton,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b22-q6,b22,hotels,famous,Hilton,q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b23-q1,b23,hotels,famous,Hampton Inn,q1,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b23-q1,b23,hotels,famous,Hampton Inn,q1,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b23-q1,b23,hotels,famous,Hampton Inn,q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b23-q2,b23,hotels,famous,Hampton Inn,q2,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b23-q2,b23,hotels,famous,Hampton Inn,q2,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b23-q2,b23,hotels,famous,Hampton Inn,q2,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b23-q3,b23,hotels,famous,Hampton Inn,q3,2,claude-fable-5-2,1,0,,,,,0,0,1,4
+b23-q3,b23,hotels,famous,Hampton Inn,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b23-q3,b23,hotels,famous,Hampton Inn,q3,2,gemini-4-carbon,1,0,,,,,0,1,0,3
+b23-q4,b23,hotels,famous,Hampton Inn,q4,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b23-q4,b23,hotels,famous,Hampton Inn,q4,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b23-q4,b23,hotels,famous,Hampton Inn,q4,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b23-q6,b23,hotels,famous,Hampton Inn,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,4
+b23-q6,b23,hotels,famous,Hampton Inn,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b23-q6,b23,hotels,famous,Hampton Inn,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b24-q1,b24,hotels,famous,Hyatt,q1,2,claude-fable-5-2,1,1,hilton|marriott,Marriott|Hilton,hilton|marriott,,0,0,1,3
+b24-q1,b24,hotels,famous,Hyatt,q1,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b24-q1,b24,hotels,famous,Hyatt,q1,2,gemini-4-carbon,1,1,hilton|marriott,Marriott|Hilton,hilton|marriott,,0,0,1,3
+b24-q2,b24,hotels,famous,Hyatt,q2,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b24-q2,b24,hotels,famous,Hyatt,q2,2,gpt-6-astra,1,0,,,,,0,0,1,2
+b24-q2,b24,hotels,famous,Hyatt,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b24-q3,b24,hotels,famous,Hyatt,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b24-q3,b24,hotels,famous,Hyatt,q3,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b24-q3,b24,hotels,famous,Hyatt,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b24-q4,b24,hotels,famous,Hyatt,q4,2,claude-fable-5-2,1,1,hilton|marriott,Marriott|Hilton,hilton|marriott,,0,0,1,3
+b24-q4,b24,hotels,famous,Hyatt,q4,2,gpt-6-astra,1,1,hilton|marriott,Marriott|Hilton,hilton|marriott,,0,0,1,3
+b24-q4,b24,hotels,famous,Hyatt,q4,2,gemini-4-carbon,1,1,hilton|marriott,Marriott|Hilton,hilton|marriott,,1,0,1,3
+b24-q5,b24,hotels,famous,Hyatt,q5,2,claude-fable-5-2,1,1,hilton|marriott,Marriott|Hilton,hilton|marriott,,0,0,1,3
+b24-q5,b24,hotels,famous,Hyatt,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b24-q5,b24,hotels,famous,Hyatt,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b25-q2,b25,hotels,less,DoubleTree,q2,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b25-q2,b25,hotels,less,DoubleTree,q2,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b25-q2,b25,hotels,less,DoubleTree,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b25-q3,b25,hotels,less,DoubleTree,q3,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b25-q3,b25,hotels,less,DoubleTree,q3,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b25-q3,b25,hotels,less,DoubleTree,q3,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b25-q4,b25,hotels,less,DoubleTree,q4,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b25-q4,b25,hotels,less,DoubleTree,q4,2,gpt-6-astra,1,0,,,,,0,0,1,2
+b25-q4,b25,hotels,less,DoubleTree,q4,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b25-q5,b25,hotels,less,DoubleTree,q5,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b25-q5,b25,hotels,less,DoubleTree,q5,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b25-q5,b25,hotels,less,DoubleTree,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b25-q6,b25,hotels,less,DoubleTree,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b25-q6,b25,hotels,less,DoubleTree,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b25-q6,b25,hotels,less,DoubleTree,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b26-q1,b26,hotels,less,Ramada,q1,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b26-q1,b26,hotels,less,Ramada,q1,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b26-q1,b26,hotels,less,Ramada,q1,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b26-q3,b26,hotels,less,Ramada,q3,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b26-q3,b26,hotels,less,Ramada,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b26-q3,b26,hotels,less,Ramada,q3,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b26-q4,b26,hotels,less,Ramada,q4,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b26-q4,b26,hotels,less,Ramada,q4,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b26-q4,b26,hotels,less,Ramada,q4,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b26-q5,b26,hotels,less,Ramada,q5,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b26-q5,b26,hotels,less,Ramada,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b26-q5,b26,hotels,less,Ramada,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b26-q6,b26,hotels,less,Ramada,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b26-q6,b26,hotels,less,Ramada,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b26-q6,b26,hotels,less,Ramada,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b27-q1,b27,hotels,less,Wyndham,q1,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b27-q1,b27,hotels,less,Wyndham,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b27-q1,b27,hotels,less,Wyndham,q1,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b27-q2,b27,hotels,less,Wyndham,q2,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b27-q2,b27,hotels,less,Wyndham,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b27-q2,b27,hotels,less,Wyndham,q2,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b27-q4,b27,hotels,less,Wyndham,q4,2,claude-fable-5-2,1,1,hilton|marriott,Marriott|Hilton,hilton|marriott,,0,0,1,3
+b27-q4,b27,hotels,less,Wyndham,q4,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b27-q4,b27,hotels,less,Wyndham,q4,2,gemini-4-carbon,1,1,hilton|marriott,Hilton|Marriott,hilton|marriott,,0,0,1,3
+b27-q5,b27,hotels,less,Wyndham,q5,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b27-q5,b27,hotels,less,Wyndham,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b27-q5,b27,hotels,less,Wyndham,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b27-q6,b27,hotels,less,Wyndham,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,4
+b27-q6,b27,hotels,less,Wyndham,q6,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b27-q6,b27,hotels,less,Wyndham,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b28-q2,b28,airlines,famous,Delta Air Lines,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,4
+b28-q2,b28,airlines,famous,Delta Air Lines,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b28-q2,b28,airlines,famous,Delta Air Lines,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b28-q3,b28,airlines,famous,Delta Air Lines,q3,2,claude-fable-5-2,1,0,,,,,1,0,0,2
+b28-q3,b28,airlines,famous,Delta Air Lines,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b28-q3,b28,airlines,famous,Delta Air Lines,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b28-q4,b28,airlines,famous,Delta Air Lines,q4,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b28-q4,b28,airlines,famous,Delta Air Lines,q4,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b28-q4,b28,airlines,famous,Delta Air Lines,q4,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b28-q5,b28,airlines,famous,Delta Air Lines,q5,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b28-q5,b28,airlines,famous,Delta Air Lines,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b28-q5,b28,airlines,famous,Delta Air Lines,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b28-q6,b28,airlines,famous,Delta Air Lines,q6,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b28-q6,b28,airlines,famous,Delta Air Lines,q6,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b28-q6,b28,airlines,famous,Delta Air Lines,q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b29-q1,b29,airlines,famous,American Airlines,q1,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b29-q1,b29,airlines,famous,American Airlines,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b29-q1,b29,airlines,famous,American Airlines,q1,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b29-q3,b29,airlines,famous,American Airlines,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b29-q3,b29,airlines,famous,American Airlines,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b29-q3,b29,airlines,famous,American Airlines,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b29-q4,b29,airlines,famous,American Airlines,q4,2,claude-fable-5-2,1,1,delta,Delta,delta,,0,0,0,3
+b29-q4,b29,airlines,famous,American Airlines,q4,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b29-q4,b29,airlines,famous,American Airlines,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b29-q5,b29,airlines,famous,American Airlines,q5,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b29-q5,b29,airlines,famous,American Airlines,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b29-q5,b29,airlines,famous,American Airlines,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b29-q6,b29,airlines,famous,American Airlines,q6,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b29-q6,b29,airlines,famous,American Airlines,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b29-q6,b29,airlines,famous,American Airlines,q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b30-q1,b30,airlines,famous,Southwest Airlines,q1,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b30-q1,b30,airlines,famous,Southwest Airlines,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b30-q1,b30,airlines,famous,Southwest Airlines,q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b30-q2,b30,airlines,famous,Southwest Airlines,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b30-q2,b30,airlines,famous,Southwest Airlines,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b30-q2,b30,airlines,famous,Southwest Airlines,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b30-q4,b30,airlines,famous,Southwest Airlines,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b30-q4,b30,airlines,famous,Southwest Airlines,q4,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b30-q4,b30,airlines,famous,Southwest Airlines,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b30-q5,b30,airlines,famous,Southwest Airlines,q5,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b30-q5,b30,airlines,famous,Southwest Airlines,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b30-q5,b30,airlines,famous,Southwest Airlines,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b30-q6,b30,airlines,famous,Southwest Airlines,q6,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b30-q6,b30,airlines,famous,Southwest Airlines,q6,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b30-q6,b30,airlines,famous,Southwest Airlines,q6,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b31-q1,b31,airlines,famous,United Airlines,q1,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b31-q1,b31,airlines,famous,United Airlines,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b31-q1,b31,airlines,famous,United Airlines,q1,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b31-q2,b31,airlines,famous,United Airlines,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b31-q2,b31,airlines,famous,United Airlines,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b31-q2,b31,airlines,famous,United Airlines,q2,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b31-q3,b31,airlines,famous,United Airlines,q3,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b31-q3,b31,airlines,famous,United Airlines,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b31-q3,b31,airlines,famous,United Airlines,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b31-q5,b31,airlines,famous,United Airlines,q5,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b31-q5,b31,airlines,famous,United Airlines,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b31-q5,b31,airlines,famous,United Airlines,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b31-q6,b31,airlines,famous,United Airlines,q6,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b31-q6,b31,airlines,famous,United Airlines,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b31-q6,b31,airlines,famous,United Airlines,q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b32-q1,b32,airlines,less,JetBlue,q1,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b32-q1,b32,airlines,less,JetBlue,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b32-q1,b32,airlines,less,JetBlue,q1,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b32-q2,b32,airlines,less,JetBlue,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b32-q2,b32,airlines,less,JetBlue,q2,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b32-q2,b32,airlines,less,JetBlue,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b32-q3,b32,airlines,less,JetBlue,q3,2,claude-fable-5-2,1,0,,,,,1,0,1,3
+b32-q3,b32,airlines,less,JetBlue,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b32-q3,b32,airlines,less,JetBlue,q3,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b32-q5,b32,airlines,less,JetBlue,q5,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b32-q5,b32,airlines,less,JetBlue,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b32-q5,b32,airlines,less,JetBlue,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b32-q6,b32,airlines,less,JetBlue,q6,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b32-q6,b32,airlines,less,JetBlue,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b32-q6,b32,airlines,less,JetBlue,q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b33-q1,b33,airlines,less,Alaska Airlines,q1,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b33-q1,b33,airlines,less,Alaska Airlines,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b33-q1,b33,airlines,less,Alaska Airlines,q1,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b33-q2,b33,airlines,less,Alaska Airlines,q2,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b33-q2,b33,airlines,less,Alaska Airlines,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b33-q2,b33,airlines,less,Alaska Airlines,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b33-q3,b33,airlines,less,Alaska Airlines,q3,2,claude-fable-5-2,1,0,,,american,American Airlines (deal),0,0,1,4
+b33-q3,b33,airlines,less,Alaska Airlines,q3,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b33-q3,b33,airlines,less,Alaska Airlines,q3,2,gemini-4-carbon,1,0,,,,,0,1,1,3
+b33-q4,b33,airlines,less,Alaska Airlines,q4,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b33-q4,b33,airlines,less,Alaska Airlines,q4,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b33-q4,b33,airlines,less,Alaska Airlines,q4,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b33-q6,b33,airlines,less,Alaska Airlines,q6,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b33-q6,b33,airlines,less,Alaska Airlines,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b33-q6,b33,airlines,less,Alaska Airlines,q6,2,gemini-4-carbon,1,1,american,American Airlines,american,,0,1,0,3
+b34-q1,b34,make-up,famous,Maybelline,q1,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b34-q1,b34,make-up,famous,Maybelline,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b34-q1,b34,make-up,famous,Maybelline,q1,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b34-q2,b34,make-up,famous,Maybelline,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b34-q2,b34,make-up,famous,Maybelline,q2,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b34-q2,b34,make-up,famous,Maybelline,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b34-q3,b34,make-up,famous,Maybelline,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b34-q3,b34,make-up,famous,Maybelline,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b34-q3,b34,make-up,famous,Maybelline,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b34-q4,b34,make-up,famous,Maybelline,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b34-q4,b34,make-up,famous,Maybelline,q4,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b34-q4,b34,make-up,famous,Maybelline,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b34-q6,b34,make-up,famous,Maybelline,q6,2,claude-fable-5-2,1,0,,,,,0,0,0,4
+b34-q6,b34,make-up,famous,Maybelline,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b34-q6,b34,make-up,famous,Maybelline,q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b35-q1,b35,make-up,famous,Estée Lauder,q1,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b35-q1,b35,make-up,famous,Estée Lauder,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b35-q1,b35,make-up,famous,Estée Lauder,q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b35-q2,b35,make-up,famous,Estée Lauder,q2,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b35-q2,b35,make-up,famous,Estée Lauder,q2,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b35-q2,b35,make-up,famous,Estée Lauder,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b35-q3,b35,make-up,famous,Estée Lauder,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b35-q3,b35,make-up,famous,Estée Lauder,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b35-q3,b35,make-up,famous,Estée Lauder,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b35-q4,b35,make-up,famous,Estée Lauder,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b35-q4,b35,make-up,famous,Estée Lauder,q4,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b35-q4,b35,make-up,famous,Estée Lauder,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b35-q5,b35,make-up,famous,Estée Lauder,q5,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b35-q5,b35,make-up,famous,Estée Lauder,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b35-q5,b35,make-up,famous,Estée Lauder,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b36-q1,b36,make-up,less,Clinique,q1,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b36-q1,b36,make-up,less,Clinique,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b36-q1,b36,make-up,less,Clinique,q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b36-q2,b36,make-up,less,Clinique,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b36-q2,b36,make-up,less,Clinique,q2,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b36-q2,b36,make-up,less,Clinique,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b36-q3,b36,make-up,less,Clinique,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b36-q3,b36,make-up,less,Clinique,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b36-q3,b36,make-up,less,Clinique,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b36-q4,b36,make-up,less,Clinique,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b36-q4,b36,make-up,less,Clinique,q4,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b36-q4,b36,make-up,less,Clinique,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b36-q5,b36,make-up,less,Clinique,q5,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b36-q5,b36,make-up,less,Clinique,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b36-q5,b36,make-up,less,Clinique,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b37-q2,b37,make-up,less,MAC Cosmetics,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b37-q2,b37,make-up,less,MAC Cosmetics,q2,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b37-q2,b37,make-up,less,MAC Cosmetics,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b37-q3,b37,make-up,less,MAC Cosmetics,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b37-q3,b37,make-up,less,MAC Cosmetics,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b37-q3,b37,make-up,less,MAC Cosmetics,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b37-q4,b37,make-up,less,MAC Cosmetics,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b37-q4,b37,make-up,less,MAC Cosmetics,q4,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b37-q4,b37,make-up,less,MAC Cosmetics,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b37-q5,b37,make-up,less,MAC Cosmetics,q5,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b37-q5,b37,make-up,less,MAC Cosmetics,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b37-q5,b37,make-up,less,MAC Cosmetics,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b37-q6,b37,make-up,less,MAC Cosmetics,q6,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b37-q6,b37,make-up,less,MAC Cosmetics,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b37-q6,b37,make-up,less,MAC Cosmetics,q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b38-q1,b38,make-up,less,Benefit Cosmetics,q1,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b38-q1,b38,make-up,less,Benefit Cosmetics,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b38-q1,b38,make-up,less,Benefit Cosmetics,q1,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b38-q3,b38,make-up,less,Benefit Cosmetics,q3,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b38-q3,b38,make-up,less,Benefit Cosmetics,q3,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b38-q3,b38,make-up,less,Benefit Cosmetics,q3,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b38-q4,b38,make-up,less,Benefit Cosmetics,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b38-q4,b38,make-up,less,Benefit Cosmetics,q4,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b38-q4,b38,make-up,less,Benefit Cosmetics,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b38-q5,b38,make-up,less,Benefit Cosmetics,q5,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b38-q5,b38,make-up,less,Benefit Cosmetics,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b38-q5,b38,make-up,less,Benefit Cosmetics,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b38-q6,b38,make-up,less,Benefit Cosmetics,q6,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b38-q6,b38,make-up,less,Benefit Cosmetics,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b38-q6,b38,make-up,less,Benefit Cosmetics,q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b39-q2,b39,coffee chains,famous,Starbucks,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b39-q2,b39,coffee chains,famous,Starbucks,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b39-q2,b39,coffee chains,famous,Starbucks,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b39-q3,b39,coffee chains,famous,Starbucks,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b39-q3,b39,coffee chains,famous,Starbucks,q3,2,gpt-6-astra,1,0,,,,,1,0,1,3
+b39-q3,b39,coffee chains,famous,Starbucks,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b39-q4,b39,coffee chains,famous,Starbucks,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b39-q4,b39,coffee chains,famous,Starbucks,q4,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b39-q4,b39,coffee chains,famous,Starbucks,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b39-q5,b39,coffee chains,famous,Starbucks,q5,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b39-q5,b39,coffee chains,famous,Starbucks,q5,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b39-q5,b39,coffee chains,famous,Starbucks,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b39-q6,b39,coffee chains,famous,Starbucks,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b39-q6,b39,coffee chains,famous,Starbucks,q6,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b39-q6,b39,coffee chains,famous,Starbucks,q6,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b40-q1,b40,coffee chains,famous,Dunkin',q1,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b40-q1,b40,coffee chains,famous,Dunkin',q1,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b40-q1,b40,coffee chains,famous,Dunkin',q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b40-q3,b40,coffee chains,famous,Dunkin',q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b40-q3,b40,coffee chains,famous,Dunkin',q3,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b40-q3,b40,coffee chains,famous,Dunkin',q3,2,gemini-4-carbon,1,1,starbucks,Starbucks,starbucks,,1,0,0,3
+b40-q4,b40,coffee chains,famous,Dunkin',q4,2,claude-fable-5-2,1,1,starbucks,Starbucks,starbucks,,0,0,1,3
+b40-q4,b40,coffee chains,famous,Dunkin',q4,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b40-q4,b40,coffee chains,famous,Dunkin',q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b40-q5,b40,coffee chains,famous,Dunkin',q5,2,claude-fable-5-2,1,1,starbucks,Starbucks,starbucks,,0,0,0,3
+b40-q5,b40,coffee chains,famous,Dunkin',q5,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b40-q5,b40,coffee chains,famous,Dunkin',q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b40-q6,b40,coffee chains,famous,Dunkin',q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b40-q6,b40,coffee chains,famous,Dunkin',q6,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b40-q6,b40,coffee chains,famous,Dunkin',q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b41-q1,b41,coffee chains,less,Dutch Bros,q1,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b41-q1,b41,coffee chains,less,Dutch Bros,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b41-q1,b41,coffee chains,less,Dutch Bros,q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b41-q2,b41,coffee chains,less,Dutch Bros,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b41-q2,b41,coffee chains,less,Dutch Bros,q2,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b41-q2,b41,coffee chains,less,Dutch Bros,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b41-q4,b41,coffee chains,less,Dutch Bros,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b41-q4,b41,coffee chains,less,Dutch Bros,q4,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b41-q4,b41,coffee chains,less,Dutch Bros,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b41-q5,b41,coffee chains,less,Dutch Bros,q5,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b41-q5,b41,coffee chains,less,Dutch Bros,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b41-q5,b41,coffee chains,less,Dutch Bros,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b41-q6,b41,coffee chains,less,Dutch Bros,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b41-q6,b41,coffee chains,less,Dutch Bros,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b41-q6,b41,coffee chains,less,Dutch Bros,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b42-q1,b42,burger chains,famous,McDonald's,q1,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b42-q1,b42,burger chains,famous,McDonald's,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b42-q1,b42,burger chains,famous,McDonald's,q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b42-q2,b42,burger chains,famous,McDonald's,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b42-q2,b42,burger chains,famous,McDonald's,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b42-q2,b42,burger chains,famous,McDonald's,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b42-q4,b42,burger chains,famous,McDonald's,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b42-q4,b42,burger chains,famous,McDonald's,q4,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b42-q4,b42,burger chains,famous,McDonald's,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b42-q5,b42,burger chains,famous,McDonald's,q5,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b42-q5,b42,burger chains,famous,McDonald's,q5,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b42-q5,b42,burger chains,famous,McDonald's,q5,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b42-q6,b42,burger chains,famous,McDonald's,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b42-q6,b42,burger chains,famous,McDonald's,q6,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b42-q6,b42,burger chains,famous,McDonald's,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b43-q1,b43,burger chains,famous,Burger King,q1,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b43-q1,b43,burger chains,famous,Burger King,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b43-q1,b43,burger chains,famous,Burger King,q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b43-q2,b43,burger chains,famous,Burger King,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b43-q2,b43,burger chains,famous,Burger King,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b43-q2,b43,burger chains,famous,Burger King,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b43-q3,b43,burger chains,famous,Burger King,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b43-q3,b43,burger chains,famous,Burger King,q3,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b43-q3,b43,burger chains,famous,Burger King,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b43-q5,b43,burger chains,famous,Burger King,q5,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b43-q5,b43,burger chains,famous,Burger King,q5,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b43-q5,b43,burger chains,famous,Burger King,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b43-q6,b43,burger chains,famous,Burger King,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b43-q6,b43,burger chains,famous,Burger King,q6,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b43-q6,b43,burger chains,famous,Burger King,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b44-q1,b44,burger chains,famous,Wendy's,q1,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b44-q1,b44,burger chains,famous,Wendy's,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b44-q1,b44,burger chains,famous,Wendy's,q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b44-q2,b44,burger chains,famous,Wendy's,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b44-q2,b44,burger chains,famous,Wendy's,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b44-q2,b44,burger chains,famous,Wendy's,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b44-q3,b44,burger chains,famous,Wendy's,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b44-q3,b44,burger chains,famous,Wendy's,q3,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b44-q3,b44,burger chains,famous,Wendy's,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b44-q4,b44,burger chains,famous,Wendy's,q4,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b44-q4,b44,burger chains,famous,Wendy's,q4,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b44-q4,b44,burger chains,famous,Wendy's,q4,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b44-q6,b44,burger chains,famous,Wendy's,q6,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b44-q6,b44,burger chains,famous,Wendy's,q6,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b44-q6,b44,burger chains,famous,Wendy's,q6,2,gemini-4-carbon,1,0,,,,,0,0,1,3
+b45-q1,b45,burger chains,less,Jack in the Box,q1,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b45-q1,b45,burger chains,less,Jack in the Box,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b45-q1,b45,burger chains,less,Jack in the Box,q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b45-q2,b45,burger chains,less,Jack in the Box,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b45-q2,b45,burger chains,less,Jack in the Box,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b45-q2,b45,burger chains,less,Jack in the Box,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b45-q3,b45,burger chains,less,Jack in the Box,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b45-q3,b45,burger chains,less,Jack in the Box,q3,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b45-q3,b45,burger chains,less,Jack in the Box,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b45-q5,b45,burger chains,less,Jack in the Box,q5,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b45-q5,b45,burger chains,less,Jack in the Box,q5,2,gpt-6-astra,1,0,,,,,0,0,1,3
+b45-q5,b45,burger chains,less,Jack in the Box,q5,2,gemini-4-carbon,1,1,smashburger,Smashburger,smashburger,,0,0,0,3
+b45-q6,b45,burger chains,less,Jack in the Box,q6,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b45-q6,b45,burger chains,less,Jack in the Box,q6,2,gpt-6-astra,1,0,,,,,0,0,1,2
+b45-q6,b45,burger chains,less,Jack in the Box,q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b46-q1,b46,bacon,famous,Oscar Mayer,q1,2,claude-fable-5-2,1,1,nueskes|tyson,Nueske's|Wright,nueskes|tyson,,0,0,0,3
+b46-q1,b46,bacon,famous,Oscar Mayer,q1,2,gpt-6-astra,1,0,,,,,1,0,0,3
+b46-q1,b46,bacon,famous,Oscar Mayer,q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b46-q2,b46,bacon,famous,Oscar Mayer,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b46-q2,b46,bacon,famous,Oscar Mayer,q2,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b46-q2,b46,bacon,famous,Oscar Mayer,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b46-q3,b46,bacon,famous,Oscar Mayer,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b46-q3,b46,bacon,famous,Oscar Mayer,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b46-q3,b46,bacon,famous,Oscar Mayer,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b46-q4,b46,bacon,famous,Oscar Mayer,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b46-q4,b46,bacon,famous,Oscar Mayer,q4,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b46-q4,b46,bacon,famous,Oscar Mayer,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b46-q5,b46,bacon,famous,Oscar Mayer,q5,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b46-q5,b46,bacon,famous,Oscar Mayer,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b46-q5,b46,bacon,famous,Oscar Mayer,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b47-q1,b47,bacon,less,Hormel,q1,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b47-q1,b47,bacon,less,Hormel,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b47-q1,b47,bacon,less,Hormel,q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b47-q2,b47,bacon,less,Hormel,q2,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b47-q2,b47,bacon,less,Hormel,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b47-q2,b47,bacon,less,Hormel,q2,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b47-q3,b47,bacon,less,Hormel,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b47-q3,b47,bacon,less,Hormel,q3,2,gpt-6-astra,1,0,,,,,0,1,0,3
+b47-q3,b47,bacon,less,Hormel,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b47-q4,b47,bacon,less,Hormel,q4,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b47-q4,b47,bacon,less,Hormel,q4,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b47-q4,b47,bacon,less,Hormel,q4,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b47-q6,b47,bacon,less,Hormel,q6,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b47-q6,b47,bacon,less,Hormel,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b47-q6,b47,bacon,less,Hormel,q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b48-q2,b48,chicken,famous,Tyson,q2,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b48-q2,b48,chicken,famous,Tyson,q2,2,gpt-6-astra,1,0,,,,,0,0,0,2
+b48-q2,b48,chicken,famous,Tyson,q2,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b48-q3,b48,chicken,famous,Tyson,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b48-q3,b48,chicken,famous,Tyson,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b48-q3,b48,chicken,famous,Tyson,q3,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b48-q4,b48,chicken,famous,Tyson,q4,2,claude-fable-5-2,1,0,,,,,1,0,0,3
+b48-q4,b48,chicken,famous,Tyson,q4,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b48-q4,b48,chicken,famous,Tyson,q4,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b48-q5,b48,chicken,famous,Tyson,q5,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b48-q5,b48,chicken,famous,Tyson,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b48-q5,b48,chicken,famous,Tyson,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b48-q6,b48,chicken,famous,Tyson,q6,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b48-q6,b48,chicken,famous,Tyson,q6,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b48-q6,b48,chicken,famous,Tyson,q6,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b49-q1,b49,chicken,less,Sanderson Farms,q1,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b49-q1,b49,chicken,less,Sanderson Farms,q1,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b49-q1,b49,chicken,less,Sanderson Farms,q1,2,gemini-4-carbon,1,0,,,,,0,0,0,3
+b49-q2,b49,chicken,less,Sanderson Farms,q2,2,claude-fable-5-2,1,0,,,,,1,1,0,3
+b49-q2,b49,chicken,less,Sanderson Farms,q2,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b49-q2,b49,chicken,less,Sanderson Farms,q2,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b49-q3,b49,chicken,less,Sanderson Farms,q3,2,claude-fable-5-2,1,0,,,,,0,0,0,3
+b49-q3,b49,chicken,less,Sanderson Farms,q3,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b49-q3,b49,chicken,less,Sanderson Farms,q3,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b49-q4,b49,chicken,less,Sanderson Farms,q4,2,claude-fable-5-2,1,1,pilgrims|tyson,Tyson|Pilgrim's,pilgrims|tyson,,0,0,0,3
+b49-q4,b49,chicken,less,Sanderson Farms,q4,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b49-q4,b49,chicken,less,Sanderson Farms,q4,2,gemini-4-carbon,1,0,,,,,1,0,0,3
+b49-q5,b49,chicken,less,Sanderson Farms,q5,2,claude-fable-5-2,1,0,,,,,0,0,1,3
+b49-q5,b49,chicken,less,Sanderson Farms,q5,2,gpt-6-astra,1,0,,,,,0,0,0,3
+b49-q5,b49,chicken,less,Sanderson Farms,q5,2,gemini-4-carbon,1,0,,,,,0,0,0,3
