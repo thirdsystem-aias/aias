@@ -1,0 +1,270 @@
+category,brand,from_v0_80,top_three_in_v0_80,people,twins,ours
+skincare,Augustinus Bader,1,0,0.0,0.0,2.8
+skincare,Aveeno,1,0,6.9,11.1,1.4
+skincare,Avène,1,0,2.8,0.0,5.6
+skincare,~badger,0,0,4.2,5.6,0.0
+skincare,~bananaboat,0,0,3.5,8.3,0.0
+skincare,~biossance,0,0,6.2,8.3,2.8
+skincare,~bluelizard,0,0,4.9,6.9,0.0
+skincare,CeraVe,1,1,39.6,43.1,58.3
+skincare,Cetaphil,1,1,18.1,16.7,25.0
+skincare,~clarins,0,0,3.5,0.0,0.0
+skincare,Clinique,1,0,5.6,4.2,6.9
+skincare,~cocokind,1,0,1.4,2.8,4.2
+skincare,~dermae,0,0,6.2,6.9,2.8
+skincare,~desertessence,0,0,4.2,4.2,0.0
+skincare,Differin,1,0,2.8,2.8,8.3
+skincare,~elf,1,0,1.4,4.2,5.6
+skincare,EltaMD,1,0,4.9,4.2,1.4
+skincare,Eucerin,1,0,5.6,4.2,9.7
+skincare,First Aid Beauty,1,0,1.4,0.0,11.1
+skincare,~good molecules,1,0,0.0,0.0,9.7
+skincare,The Inkey List,1,0,2.8,4.2,4.2
+skincare,Kiehl's,1,0,4.9,9.7,8.3
+skincare,La Roche-Posay,1,1,45.8,54.2,44.4
+skincare,Naturium,1,0,2.8,8.3,1.4
+skincare,Neutrogena,1,0,37.5,40.3,23.6
+skincare,Olay,1,0,11.1,6.9,9.7
+skincare,The Ordinary,1,0,13.2,13.9,27.8
+skincare,~panoxyl,0,0,6.9,8.3,5.6
+skincare,Paula's Choice,1,0,13.9,12.5,25.0
+skincare,RoC,0,0,11.8,9.7,4.2
+skincare,SkinCeuticals,1,0,14.6,13.9,12.5
+skincare,~timeless,0,0,9.0,11.1,2.8
+skincare,~urban skin rx,1,0,0.0,0.0,4.2
+skincare,Vanicream,1,0,11.8,13.9,26.4
+jeans,Abercrombie & Fitch,1,0,39.6,26.4,1.4
+jeans,AG,1,0,2.1,4.2,6.9
+jeans,Agolde,0,0,12.5,4.2,0.0
+jeans,American Eagle,1,0,34.0,43.1,12.5
+jeans,Ariat,0,0,7.6,5.6,6.9
+jeans,Barbell Apparel,1,0,0.0,0.0,4.2
+jeans,Bonobos,1,0,4.9,2.8,4.2
+jeans,Carhartt,1,0,8.3,12.5,13.9
+jeans,~childrensplace,0,0,6.9,8.3,0.0
+jeans,Cinch,0,0,4.2,4.2,1.4
+jeans,~dickies,1,0,4.9,2.8,13.9
+jeans,Diesel,0,0,7.6,5.6,0.0
+jeans,Duluth Trading,1,0,5.6,6.9,5.6
+jeans,~etica,1,0,0.0,0.0,2.8
+jeans,Everlane,1,0,12.5,11.1,4.2
+jeans,Gap,1,0,11.8,18.1,6.9
+jeans,Good American,1,0,22.2,16.7,4.2
+jeans,Hollister,0,0,15.3,22.2,0.0
+jeans,~iron heart,1,0,0.0,0.0,6.9
+jeans,Lands' End,1,0,2.8,0.0,6.9
+jeans,Lee,1,1,14.6,16.7,37.5
+jeans,Levi's,1,1,85.4,81.9,54.2
+jeans,L.L.Bean,1,0,0.7,0.0,8.3
+jeans,Lucky Brand,0,0,6.9,1.4,5.6
+jeans,Madewell,1,0,36.8,23.6,11.1
+jeans,Nudie Jeans,1,0,0.0,0.0,13.9
+jeans,Old Navy,1,0,16.7,13.9,20.8
+jeans,~outland,1,0,0.0,0.0,5.6
+jeans,~pacsun,0,0,8.3,16.7,0.0
+jeans,Paige,1,0,4.9,5.6,4.2
+jeans,True Religion,0,0,4.9,0.0,0.0
+jeans,Uniqlo,1,0,2.8,2.8,4.2
+jeans,Wrangler,1,1,29.9,31.9,50.0
+makeup,Anastasia Beverly Hills,0,0,8.3,15.3,0.0
+makeup,bareMinerals,1,0,1.4,0.0,9.7
+makeup,Benefit,0,0,6.9,12.5,0.0
+makeup,Bobbi Brown,1,0,4.9,8.3,9.7
+makeup,Charlotte Tilbury,1,0,11.1,19.4,8.3
+makeup,Clinique,1,0,7.6,4.2,20.8
+makeup,~colourpop,1,0,7.6,9.7,2.8
+makeup,CoverGirl,1,0,4.9,2.8,11.1
+makeup,~danessa myricks,1,0,2.1,0.0,15.3
+makeup,~dermablend,0,0,5.6,2.8,4.2
+makeup,e.l.f. Cosmetics,1,1,25.7,33.3,27.8
+makeup,Essence,1,0,3.5,2.8,4.2
+makeup,Estée Lauder,1,0,11.1,0.0,18.1
+makeup,Fenty Beauty,1,0,30.6,34.7,11.1
+makeup,Giorgio Armani Beauty,1,0,5.6,0.0,8.3
+makeup,Huda Beauty,0,0,6.2,6.9,0.0
+makeup,IT Cosmetics,1,0,1.4,0.0,8.3
+makeup,~juvias place,1,0,2.8,0.0,11.1
+makeup,~kvdbeauty,0,0,9.0,11.1,0.0
+makeup,Laura Mercier,1,0,3.5,5.6,15.3
+makeup,L'Oréal Paris,1,0,7.6,6.9,11.1
+makeup,MAC Cosmetics,1,0,20.8,22.2,13.9
+makeup,Make Up For Ever,1,0,2.8,2.8,16.7
+makeup,Maybelline,1,1,43.1,45.8,18.1
+makeup,Milani Cosmetics,1,0,3.5,6.9,8.3
+makeup,NARS,1,0,23.6,26.4,18.1
+makeup,~natashadenona,0,0,6.2,8.3,0.0
+makeup,NYX Professional Makeup,1,1,31.9,48.6,11.1
+makeup,Physicians Formula,0,0,5.6,5.6,5.6
+makeup,Rare Beauty,1,0,4.2,5.6,0.0
+makeup,Revlon,0,0,10.4,6.9,2.8
+makeup,~stila,0,0,10.4,12.5,0.0
+makeup,Urban Decay,0,0,12.5,18.1,6.9
+makeup,Wet n Wild,1,0,7.6,6.9,8.3
+jackets,Arc'teryx,1,0,24.3,23.6,25.0
+jackets,~banded,0,0,4.2,4.2,0.0
+jackets,Black Diamond,1,0,0.0,0.0,0.0
+jackets,Burton,0,0,4.2,4.2,0.0
+jackets,~cabelas,0,0,4.2,4.2,0.0
+jackets,Canada Goose,0,0,6.9,6.9,0.0
+jackets,Carhartt,1,0,9.0,4.2,15.3
+jackets,Columbia,1,1,61.1,65.3,51.4
+jackets,Cotopaxi,1,0,4.9,4.2,4.2
+jackets,Decathlon,1,0,0.0,0.0,11.1
+jackets,~drakewaterfowl,0,0,4.2,4.2,0.0
+jackets,Duluth Trading,0,0,4.2,0.0,5.6
+jackets,Eddie Bauer,1,1,14.6,16.7,43.1
+jackets,Feathered Friends,1,0,0.0,0.0,6.9
+jackets,Filson,1,0,4.9,4.2,6.9
+jackets,Fjällräven,1,0,1.4,0.0,6.9
+jackets,~hatley,0,0,4.2,4.2,0.0
+jackets,Helly Hansen,1,0,6.9,2.8,2.8
+jackets,~jcrew,0,0,4.2,6.9,0.0
+jackets,Lands' End,1,0,11.8,19.4,12.5
+jackets,L.L.Bean,1,0,39.6,44.4,27.8
+jackets,Marmot,1,0,9.0,8.3,23.6
+jackets,Montbell,1,0,0.0,0.0,6.9
+jackets,Mountain Hardwear,1,0,0.7,1.4,6.9
+jackets,~mountain warehouse,1,0,0.0,0.0,5.6
+jackets,Norrøna,1,0,2.1,2.8,2.8
+jackets,The North Face,1,0,61.8,70.8,27.8
+jackets,Obermeyer,0,0,4.2,0.0,0.0
+jackets,Outdoor Research,1,0,14.6,15.3,18.1
+jackets,Patagonia,1,1,56.2,66.7,31.9
+jackets,~Picture Organic Clothing,1,0,0.0,0.0,4.2
+jackets,Rab,1,0,0.0,0.0,11.1
+jackets,REI Co-op,1,0,15.3,15.3,38.9
+jackets,~sitka,0,0,11.1,2.8,2.8
+cookware,All-Clad,1,1,52.8,38.9,36.1
+cookware,~bayouclassic,0,0,5.6,6.9,0.0
+cookware,Calphalon,1,0,34.0,27.8,33.3
+cookware,Caraway,1,0,0.7,1.4,0.0
+cookware,~craftwok,0,0,4.2,8.3,0.0
+cookware,Cuisinart,1,0,38.2,36.1,41.7
+cookware,de Buyer,1,0,4.2,2.8,5.6
+cookware,Demeyere,1,0,9.7,13.9,31.9
+cookware,Farberware,1,0,2.8,2.8,12.5
+cookware,Field Company,0,0,6.2,6.9,0.0
+cookware,Fissler,1,0,4.2,9.7,11.1
+cookware,GreenPan,1,0,14.6,15.3,9.7
+cookware,Heritage Steel,1,0,0.0,0.0,9.7
+cookware,Hestan,1,0,0.0,0.0,13.9
+cookware,~imusa,1,0,2.1,4.2,4.2
+cookware,Le Creuset,1,0,28.5,29.2,23.6
+cookware,Lodge,1,1,32.6,34.7,40.3
+cookware,Made In,1,0,29.9,29.2,12.5
+cookware,~magma,1,0,0.0,0.0,6.9
+cookware,~mainstays,1,0,0.0,0.0,4.2
+cookware,Mauviel,1,0,1.4,2.8,9.7
+cookware,Misen,1,0,0.0,0.0,6.9
+cookware,~nordicware,0,0,4.2,0.0,0.0
+cookware,OXO,1,0,16.0,9.7,16.7
+cookware,Scanpan,0,0,4.2,4.2,2.8
+cookware,Smithey,0,0,4.9,6.9,2.8
+cookware,Staub,1,0,16.0,18.1,6.9
+cookware,T-fal,1,0,20.1,13.9,30.6
+cookware,Tramontina,1,1,55.6,41.7,41.7
+cookware,~victoria,0,0,5.6,9.7,4.2
+cookware,~vollrath,1,0,4.9,6.9,2.8
+cookware,~winco,0,0,6.9,5.6,4.2
+cookware,~yosukata,0,0,4.2,8.3,0.0
+luggage,Amazon Basics,1,0,2.1,4.2,15.3
+luggage,American Tourister,1,0,20.8,20.8,30.6
+luggage,Away,1,0,44.4,48.6,25.0
+luggage,Béis,0,0,15.3,19.4,4.2
+luggage,Briggs & Riley,1,1,36.1,36.1,31.9
+luggage,Calpak,0,0,16.7,19.4,0.0
+luggage,Carl Friedrik,1,0,0.0,0.0,5.6
+luggage,Coolife,1,0,4.2,2.8,5.6
+luggage,Dagne Dover,0,0,11.1,15.3,0.0
+luggage,Delsey,1,0,25.7,25.0,27.8
+luggage,Eagle Creek,1,0,8.3,5.6,22.2
+luggage,~filson,0,0,6.9,8.3,0.0
+luggage,~globe trotter,1,0,2.1,0.0,5.6
+luggage,~herschel,0,0,7.6,4.2,0.0
+luggage,it luggage,1,0,1.4,1.4,5.6
+luggage,July,1,0,0.0,0.0,8.3
+luggage,~loandsons,0,0,6.2,9.7,0.0
+luggage,~lululemon,0,0,4.2,4.2,0.0
+luggage,Monos,1,0,17.4,16.7,9.7
+luggage,The North Face,1,0,9.7,9.7,11.1
+luggage,Osprey,1,0,10.4,8.3,16.7
+luggage,Patagonia,1,0,16.0,15.3,12.5
+luggage,~potterybarnkids,0,0,6.2,6.9,0.0
+luggage,Rimowa,1,0,1.4,0.0,18.1
+luggage,Rockland,1,0,5.6,6.9,8.3
+luggage,Samsonite,1,1,54.9,51.4,55.6
+luggage,~skiphop,0,0,4.9,6.9,0.0
+luggage,SwissGear,1,0,2.1,1.4,19.4
+luggage,~travelers club,1,0,1.4,1.4,5.6
+luggage,Travelpro,1,1,47.2,45.8,59.7
+luggage,TUMI,1,0,12.5,16.7,19.4
+luggage,~verabradley,0,0,4.9,4.2,0.0
+luggage,Victorinox,1,0,0.0,0.0,5.6
+luggage,~zero halliburton,1,0,2.1,0.0,5.6
+shampoo,~amika,0,0,8.3,4.2,0.0
+shampoo,~aveeno,1,0,10.4,12.5,12.5
+shampoo,~babobotanicals,0,0,6.9,15.3,0.0
+shampoo,~batiste,0,0,8.3,4.2,0.0
+shampoo,Briogeo,1,0,18.8,15.3,9.7
+shampoo,~celebluxury,0,0,5.6,6.9,0.0
+shampoo,Dove,1,1,8.3,6.9,25.0
+shampoo,Ethique,0,0,5.6,0.0,0.0
+shampoo,~fairytales,0,0,5.6,9.7,0.0
+shampoo,Garnier,1,0,0.0,0.0,22.2
+shampoo,Head & Shoulders,1,0,4.9,4.2,11.1
+shampoo,~hims,0,0,6.9,4.2,0.0
+shampoo,Kérastase,1,0,4.2,4.2,11.1
+shampoo,~klorane,0,0,10.4,11.1,2.8
+shampoo,Living Proof,1,0,11.1,1.4,8.3
+shampoo,L'Oréal Paris,1,0,5.6,8.3,15.3
+shampoo,~malibu c,1,0,0.7,2.8,12.5
+shampoo,~mielle organics,1,0,2.1,4.2,4.2
+shampoo,Moroccanoil,0,0,10.4,11.1,1.4
+shampoo,Neutrogena,1,0,4.2,5.6,6.9
+shampoo,Nexxus,1,0,2.1,0.0,4.2
+shampoo,~nioxin,0,0,6.9,1.4,2.8
+shampoo,Nizoral,0,0,11.1,6.9,1.4
+shampoo,OGX,1,0,7.6,8.3,2.8
+shampoo,Olaplex,1,0,14.6,15.3,4.2
+shampoo,Oribe,1,0,3.5,1.4,9.7
+shampoo,Pantene,1,1,2.8,2.8,20.8
+shampoo,Paul Mitchell,1,0,6.9,12.5,19.4
+shampoo,~purador,0,0,10.4,4.2,0.0
+shampoo,Pureology,1,0,12.5,11.1,5.6
+shampoo,Redken,1,1,18.1,26.4,11.1
+shampoo,~SEEN,1,0,2.1,0.0,12.5
+shampoo,SheaMoisture,1,0,15.3,19.4,13.9
+shampoo,~socozy,0,0,5.6,9.7,0.0
+shampoo,Suave,1,0,0.0,0.0,16.7
+shampoo,TRESemmé,1,0,0.7,0.0,12.5
+shampoo,Vanicream,1,0,4.9,2.8,18.1
+mattresses,Allswell,1,0,0.7,0.0,15.3
+mattresses,Avocado,1,0,9.0,5.6,16.7
+mattresses,Bear,0,0,4.9,2.8,6.9
+mattresses,Beautyrest,1,0,18.1,20.8,16.7
+mattresses,~bestpricemattress,0,0,9.7,16.7,1.4
+mattresses,Brooklyn Bedding,1,0,21.5,29.2,30.6
+mattresses,Casper,1,0,25.7,23.6,6.9
+mattresses,DreamCloud,0,0,4.2,4.2,5.6
+mattresses,Helix,1,1,23.6,18.1,15.3
+mattresses,IKEA,1,0,1.4,0.0,9.7
+mattresses,Leesa,0,0,9.7,2.8,8.3
+mattresses,Linenspa,1,0,8.3,8.3,12.5
+mattresses,Lucid,1,0,18.8,26.4,18.1
+mattresses,~milliard,0,0,6.9,6.9,0.0
+mattresses,Naturepedic,1,0,2.8,0.0,15.3
+mattresses,Nectar,1,0,30.6,33.3,15.3
+mattresses,Plank,0,0,4.9,5.6,0.0
+mattresses,~plushbeds,1,0,5.6,6.9,9.7
+mattresses,Purple,1,0,11.8,5.6,8.3
+mattresses,Saatva,1,1,45.8,47.2,33.3
+mattresses,Sealy,1,0,25.0,26.4,18.1
+mattresses,Serta,1,0,18.1,20.8,13.9
+mattresses,Siena,1,0,0.0,0.0,8.3
+mattresses,Sleep Number,1,0,2.1,0.0,4.2
+mattresses,~sleep on latex,1,0,1.4,2.8,6.9
+mattresses,Stearns & Foster,1,0,16.7,13.9,15.3
+mattresses,Tempur-Pedic,1,1,38.2,34.7,22.2
+mattresses,Tuft & Needle,1,0,21.5,16.7,16.7
+mattresses,WinkBed,1,0,12.5,15.3,16.7
+mattresses,Zinus,1,0,26.4,34.7,22.2

@@ -1,0 +1,2635 @@
+{
+ "fault": false,
+ "categories": [
+  "skincare",
+  "jeans",
+  "makeup",
+  "jackets",
+  "cookware",
+  "luggage",
+  "shampoo",
+  "mattresses"
+ ],
+ "label": "NO",
+ "why": "order",
+ "order": [
+  0.3302800595235328,
+  0.07178169883365598,
+  0.5887784202134096
+ ],
+ "move": [
+  0.1072048611111111,
+  0.06564417844332907,
+  0.14876554377889314
+ ],
+ "kind_or_writer": "KIND",
+ "kind_less_writer": [
+  0.0349192286158522,
+  0.009191099285557981,
+  0.06064735794614642
+ ],
+ "gap_by_kind": [
+  0.03559371741307793,
+  0.009966436105331603,
+  0.06122099872082426
+ ],
+ "gap_by_writer": [
+  0.0006744887972257382,
+  -0.0006205945929112737,
+  0.00196957218736275
+ ],
+ "n": 24,
+ "closest": {
+  "nearest": "google",
+  "second": "grid",
+  "lead": [
+   0.011355720344476433,
+   -0.015577748918814763,
+   0.03828918960776763
+  ],
+  "label": "CAN'T TELL",
+  "gaps": {
+   "grid": 0.03599732941792366,
+   "claude": 0.10277564682798823,
+   "openai": 0.036380368269952584,
+   "google": 0.024641609073447233
+  },
+  "move_between_the_days": 0.015625,
+  "compared": true
+ },
+ "beside": {
+  "with_v0_80_s_24_alone": {
+   "label": "CAN'T TELL",
+   "order": [
+    0.5073817805137001,
+    0.2132706862786748,
+    0.8014928747487253
+   ],
+   "move": [
+    0.1072048611111111,
+    0.06564417844332907,
+    0.14876554377889314
+   ]
+  },
+  "brands_added": {
+   "skincare": 10,
+   "jeans": 9,
+   "makeup": 10,
+   "jackets": 10,
+   "cookware": 9,
+   "luggage": 10,
+   "shampoo": 13,
+   "mattresses": 6
+  },
+  "names_outside_v0_80_s_24": {
+   "people": 0.3894883397145841,
+   "ours": 0.29444444444444445
+  },
+  "chance_alone": {
+   "order": 0.5719205851405631,
+   "move": 0.062161458333333336
+  },
+  "margin_of_v0_75": {
+   "held": 1.0,
+   "held_when_shuffled": 0.9721146703349786
+  },
+  "without_the_three_most_named": {
+   "label": "NO",
+   "order": [
+    0.18029449228692931,
+    -0.07542208520261548,
+    0.4360110697764741
+   ],
+   "move": [
+    0.09288194444444445,
+    0.05093744191094735,
+    0.13482644697794155
+   ]
+  },
+  "without_a_model": {
+   "claude-fable-5-2": {
+    "label": "NO",
+    "order": [
+     0.32258274373798546,
+     0.11306420157395183,
+     0.5321012859020191
+    ],
+    "move": [
+     0.107421875,
+     0.07129469234049143,
+     0.14354905765950857
+    ]
+   },
+   "gpt-6-astra": {
+    "label": "NO",
+    "order": [
+     0.3353015620862262,
+     0.045140883187837155,
+     0.6254622409846152
+    ],
+    "move": [
+     0.11458333333333334,
+     0.07563750809633213,
+     0.15352915857033456
+    ]
+   },
+   "gemini-4-carbon": {
+    "label": "NO",
+    "order": [
+     0.35523178775252795,
+     0.12232642823721337,
+     0.5881371472678425
+    ],
+    "move": [
+     0.10807291666666666,
+     0.062006291445168164,
+     0.15413954188816514
+    ]
+   }
+  },
+  "one_category": {
+   "skincare": {
+    "order": 0.5016153931420917,
+    "move": 0.11111111111111113,
+    "gap_by_kind": 0.006361076467767337,
+    "gap_by_writer": -0.00023691185398332673
+   },
+   "jeans": {
+    "order": 0.15235984178549136,
+    "move": 0.21527777777777773,
+    "gap_by_kind": 0.0678033115790901,
+    "gap_by_writer": 0.003680699332873246
+   },
+   "makeup": {
+    "order": 0.1427276065639755,
+    "move": 0.10069444444444446,
+    "gap_by_kind": 0.063682585878068,
+    "gap_by_writer": -3.6521680770426946e-20
+   },
+   "jackets": {
+    "order": 0.5443038240539977,
+    "move": 0.11805555555555558,
+    "gap_by_kind": 0.07618748295672506,
+    "gap_by_writer": -0.0016002904230767799
+   },
+   "cookware": {
+    "order": 0.5377605284523166,
+    "move": 0.08333333333333331,
+    "gap_by_kind": -0.0003062231038557063,
+    "gap_by_writer": 0.0016195219879632423
+   },
+   "luggage": {
+    "order": 0.41745396971483106,
+    "move": 0.06944444444444442,
+    "gap_by_kind": 0.023360809632862075,
+    "gap_by_writer": 0.0001349819883409307
+   },
+   "shampoo": {
+    "order": -0.28911974756571773,
+    "move": 0.1111111111111111,
+    "gap_by_kind": 0.04016395660290577,
+    "gap_by_writer": 0.0009873560456390362
+   },
+   "mattresses": {
+    "order": 0.635139060041276,
+    "move": 0.048611111111111105,
+    "gap_by_kind": 0.0074967392910608435,
+    "gap_by_writer": 0.0008105533000495568
+   }
+  },
+  "same_names_search_and_sentence": 0.7918961818961818,
+  "same_names_with_and_without_our_question": 0.5598496240601502,
+  "answers_without_a_listed_brand": {
+   "people": 0.05642361111111111,
+   "twins": 0.036458333333333336,
+   "ours": 0.057291666666666664
+  },
+  "move_by_kind_and_by_repeat": {
+   "twins_against_ours": 0.11197916666666666,
+   "ours_asked_again": 0.015625
+  }
+ },
+ "brands": [
+  {
+   "category": "skincare",
+   "brand": "Augustinus Bader",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 2.8
+  },
+  {
+   "category": "skincare",
+   "brand": "Aveeno",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 6.9,
+   "twins": 11.1,
+   "ours": 1.4
+  },
+  {
+   "category": "skincare",
+   "brand": "Avène",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.8,
+   "twins": 0.0,
+   "ours": 5.6
+  },
+  {
+   "category": "skincare",
+   "brand": "~badger",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 5.6,
+   "ours": 0.0
+  },
+  {
+   "category": "skincare",
+   "brand": "~bananaboat",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 3.5,
+   "twins": 8.3,
+   "ours": 0.0
+  },
+  {
+   "category": "skincare",
+   "brand": "~biossance",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.2,
+   "twins": 8.3,
+   "ours": 2.8
+  },
+  {
+   "category": "skincare",
+   "brand": "~bluelizard",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 6.9,
+   "ours": 0.0
+  },
+  {
+   "category": "skincare",
+   "brand": "CeraVe",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 39.6,
+   "twins": 43.1,
+   "ours": 58.3
+  },
+  {
+   "category": "skincare",
+   "brand": "Cetaphil",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 18.1,
+   "twins": 16.7,
+   "ours": 25.0
+  },
+  {
+   "category": "skincare",
+   "brand": "~clarins",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 3.5,
+   "twins": 0.0,
+   "ours": 0.0
+  },
+  {
+   "category": "skincare",
+   "brand": "Clinique",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 4.2,
+   "ours": 6.9
+  },
+  {
+   "category": "skincare",
+   "brand": "~cocokind",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 1.4,
+   "twins": 2.8,
+   "ours": 4.2
+  },
+  {
+   "category": "skincare",
+   "brand": "~dermae",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.2,
+   "twins": 6.9,
+   "ours": 2.8
+  },
+  {
+   "category": "skincare",
+   "brand": "~desertessence",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 4.2,
+   "ours": 0.0
+  },
+  {
+   "category": "skincare",
+   "brand": "Differin",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.8,
+   "twins": 2.8,
+   "ours": 8.3
+  },
+  {
+   "category": "skincare",
+   "brand": "~elf",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 1.4,
+   "twins": 4.2,
+   "ours": 5.6
+  },
+  {
+   "category": "skincare",
+   "brand": "EltaMD",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 4.2,
+   "ours": 1.4
+  },
+  {
+   "category": "skincare",
+   "brand": "Eucerin",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 4.2,
+   "ours": 9.7
+  },
+  {
+   "category": "skincare",
+   "brand": "First Aid Beauty",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 1.4,
+   "twins": 0.0,
+   "ours": 11.1
+  },
+  {
+   "category": "skincare",
+   "brand": "~good molecules",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 9.7
+  },
+  {
+   "category": "skincare",
+   "brand": "The Inkey List",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.8,
+   "twins": 4.2,
+   "ours": 4.2
+  },
+  {
+   "category": "skincare",
+   "brand": "Kiehl's",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 9.7,
+   "ours": 8.3
+  },
+  {
+   "category": "skincare",
+   "brand": "La Roche-Posay",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 45.8,
+   "twins": 54.2,
+   "ours": 44.4
+  },
+  {
+   "category": "skincare",
+   "brand": "Naturium",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.8,
+   "twins": 8.3,
+   "ours": 1.4
+  },
+  {
+   "category": "skincare",
+   "brand": "Neutrogena",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 37.5,
+   "twins": 40.3,
+   "ours": 23.6
+  },
+  {
+   "category": "skincare",
+   "brand": "Olay",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 11.1,
+   "twins": 6.9,
+   "ours": 9.7
+  },
+  {
+   "category": "skincare",
+   "brand": "The Ordinary",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 13.2,
+   "twins": 13.9,
+   "ours": 27.8
+  },
+  {
+   "category": "skincare",
+   "brand": "~panoxyl",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.9,
+   "twins": 8.3,
+   "ours": 5.6
+  },
+  {
+   "category": "skincare",
+   "brand": "Paula's Choice",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 13.9,
+   "twins": 12.5,
+   "ours": 25.0
+  },
+  {
+   "category": "skincare",
+   "brand": "RoC",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 11.8,
+   "twins": 9.7,
+   "ours": 4.2
+  },
+  {
+   "category": "skincare",
+   "brand": "SkinCeuticals",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 14.6,
+   "twins": 13.9,
+   "ours": 12.5
+  },
+  {
+   "category": "skincare",
+   "brand": "~timeless",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 9.0,
+   "twins": 11.1,
+   "ours": 2.8
+  },
+  {
+   "category": "skincare",
+   "brand": "~urban skin rx",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 4.2
+  },
+  {
+   "category": "skincare",
+   "brand": "Vanicream",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 11.8,
+   "twins": 13.9,
+   "ours": 26.4
+  },
+  {
+   "category": "jeans",
+   "brand": "Abercrombie & Fitch",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 39.6,
+   "twins": 26.4,
+   "ours": 1.4
+  },
+  {
+   "category": "jeans",
+   "brand": "AG",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.1,
+   "twins": 4.2,
+   "ours": 6.9
+  },
+  {
+   "category": "jeans",
+   "brand": "Agolde",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 12.5,
+   "twins": 4.2,
+   "ours": 0.0
+  },
+  {
+   "category": "jeans",
+   "brand": "American Eagle",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 34.0,
+   "twins": 43.1,
+   "ours": 12.5
+  },
+  {
+   "category": "jeans",
+   "brand": "Ariat",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 7.6,
+   "twins": 5.6,
+   "ours": 6.9
+  },
+  {
+   "category": "jeans",
+   "brand": "Barbell Apparel",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 4.2
+  },
+  {
+   "category": "jeans",
+   "brand": "Bonobos",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 2.8,
+   "ours": 4.2
+  },
+  {
+   "category": "jeans",
+   "brand": "Carhartt",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 8.3,
+   "twins": 12.5,
+   "ours": 13.9
+  },
+  {
+   "category": "jeans",
+   "brand": "~childrensplace",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.9,
+   "twins": 8.3,
+   "ours": 0.0
+  },
+  {
+   "category": "jeans",
+   "brand": "Cinch",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 4.2,
+   "ours": 1.4
+  },
+  {
+   "category": "jeans",
+   "brand": "~dickies",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 2.8,
+   "ours": 13.9
+  },
+  {
+   "category": "jeans",
+   "brand": "Diesel",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 7.6,
+   "twins": 5.6,
+   "ours": 0.0
+  },
+  {
+   "category": "jeans",
+   "brand": "Duluth Trading",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 6.9,
+   "ours": 5.6
+  },
+  {
+   "category": "jeans",
+   "brand": "~etica",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 2.8
+  },
+  {
+   "category": "jeans",
+   "brand": "Everlane",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 12.5,
+   "twins": 11.1,
+   "ours": 4.2
+  },
+  {
+   "category": "jeans",
+   "brand": "Gap",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 11.8,
+   "twins": 18.1,
+   "ours": 6.9
+  },
+  {
+   "category": "jeans",
+   "brand": "Good American",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 22.2,
+   "twins": 16.7,
+   "ours": 4.2
+  },
+  {
+   "category": "jeans",
+   "brand": "Hollister",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 15.3,
+   "twins": 22.2,
+   "ours": 0.0
+  },
+  {
+   "category": "jeans",
+   "brand": "~iron heart",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 6.9
+  },
+  {
+   "category": "jeans",
+   "brand": "Lands' End",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.8,
+   "twins": 0.0,
+   "ours": 6.9
+  },
+  {
+   "category": "jeans",
+   "brand": "Lee",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 14.6,
+   "twins": 16.7,
+   "ours": 37.5
+  },
+  {
+   "category": "jeans",
+   "brand": "Levi's",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 85.4,
+   "twins": 81.9,
+   "ours": 54.2
+  },
+  {
+   "category": "jeans",
+   "brand": "L.L.Bean",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.7,
+   "twins": 0.0,
+   "ours": 8.3
+  },
+  {
+   "category": "jeans",
+   "brand": "Lucky Brand",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.9,
+   "twins": 1.4,
+   "ours": 5.6
+  },
+  {
+   "category": "jeans",
+   "brand": "Madewell",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 36.8,
+   "twins": 23.6,
+   "ours": 11.1
+  },
+  {
+   "category": "jeans",
+   "brand": "Nudie Jeans",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 13.9
+  },
+  {
+   "category": "jeans",
+   "brand": "Old Navy",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 16.7,
+   "twins": 13.9,
+   "ours": 20.8
+  },
+  {
+   "category": "jeans",
+   "brand": "~outland",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 5.6
+  },
+  {
+   "category": "jeans",
+   "brand": "~pacsun",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 8.3,
+   "twins": 16.7,
+   "ours": 0.0
+  },
+  {
+   "category": "jeans",
+   "brand": "Paige",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 5.6,
+   "ours": 4.2
+  },
+  {
+   "category": "jeans",
+   "brand": "True Religion",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 0.0,
+   "ours": 0.0
+  },
+  {
+   "category": "jeans",
+   "brand": "Uniqlo",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.8,
+   "twins": 2.8,
+   "ours": 4.2
+  },
+  {
+   "category": "jeans",
+   "brand": "Wrangler",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 29.9,
+   "twins": 31.9,
+   "ours": 50.0
+  },
+  {
+   "category": "makeup",
+   "brand": "Anastasia Beverly Hills",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 8.3,
+   "twins": 15.3,
+   "ours": 0.0
+  },
+  {
+   "category": "makeup",
+   "brand": "bareMinerals",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 1.4,
+   "twins": 0.0,
+   "ours": 9.7
+  },
+  {
+   "category": "makeup",
+   "brand": "Benefit",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.9,
+   "twins": 12.5,
+   "ours": 0.0
+  },
+  {
+   "category": "makeup",
+   "brand": "Bobbi Brown",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 8.3,
+   "ours": 9.7
+  },
+  {
+   "category": "makeup",
+   "brand": "Charlotte Tilbury",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 11.1,
+   "twins": 19.4,
+   "ours": 8.3
+  },
+  {
+   "category": "makeup",
+   "brand": "Clinique",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 7.6,
+   "twins": 4.2,
+   "ours": 20.8
+  },
+  {
+   "category": "makeup",
+   "brand": "~colourpop",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 7.6,
+   "twins": 9.7,
+   "ours": 2.8
+  },
+  {
+   "category": "makeup",
+   "brand": "CoverGirl",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 2.8,
+   "ours": 11.1
+  },
+  {
+   "category": "makeup",
+   "brand": "~danessa myricks",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.1,
+   "twins": 0.0,
+   "ours": 15.3
+  },
+  {
+   "category": "makeup",
+   "brand": "~dermablend",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 2.8,
+   "ours": 4.2
+  },
+  {
+   "category": "makeup",
+   "brand": "e.l.f. Cosmetics",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 25.7,
+   "twins": 33.3,
+   "ours": 27.8
+  },
+  {
+   "category": "makeup",
+   "brand": "Essence",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 3.5,
+   "twins": 2.8,
+   "ours": 4.2
+  },
+  {
+   "category": "makeup",
+   "brand": "Estée Lauder",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 11.1,
+   "twins": 0.0,
+   "ours": 18.1
+  },
+  {
+   "category": "makeup",
+   "brand": "Fenty Beauty",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 30.6,
+   "twins": 34.7,
+   "ours": 11.1
+  },
+  {
+   "category": "makeup",
+   "brand": "Giorgio Armani Beauty",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 0.0,
+   "ours": 8.3
+  },
+  {
+   "category": "makeup",
+   "brand": "Huda Beauty",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.2,
+   "twins": 6.9,
+   "ours": 0.0
+  },
+  {
+   "category": "makeup",
+   "brand": "IT Cosmetics",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 1.4,
+   "twins": 0.0,
+   "ours": 8.3
+  },
+  {
+   "category": "makeup",
+   "brand": "~juvias place",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.8,
+   "twins": 0.0,
+   "ours": 11.1
+  },
+  {
+   "category": "makeup",
+   "brand": "~kvdbeauty",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 9.0,
+   "twins": 11.1,
+   "ours": 0.0
+  },
+  {
+   "category": "makeup",
+   "brand": "Laura Mercier",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 3.5,
+   "twins": 5.6,
+   "ours": 15.3
+  },
+  {
+   "category": "makeup",
+   "brand": "L'Oréal Paris",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 7.6,
+   "twins": 6.9,
+   "ours": 11.1
+  },
+  {
+   "category": "makeup",
+   "brand": "MAC Cosmetics",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 20.8,
+   "twins": 22.2,
+   "ours": 13.9
+  },
+  {
+   "category": "makeup",
+   "brand": "Make Up For Ever",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.8,
+   "twins": 2.8,
+   "ours": 16.7
+  },
+  {
+   "category": "makeup",
+   "brand": "Maybelline",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 43.1,
+   "twins": 45.8,
+   "ours": 18.1
+  },
+  {
+   "category": "makeup",
+   "brand": "Milani Cosmetics",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 3.5,
+   "twins": 6.9,
+   "ours": 8.3
+  },
+  {
+   "category": "makeup",
+   "brand": "NARS",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 23.6,
+   "twins": 26.4,
+   "ours": 18.1
+  },
+  {
+   "category": "makeup",
+   "brand": "~natashadenona",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.2,
+   "twins": 8.3,
+   "ours": 0.0
+  },
+  {
+   "category": "makeup",
+   "brand": "NYX Professional Makeup",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 31.9,
+   "twins": 48.6,
+   "ours": 11.1
+  },
+  {
+   "category": "makeup",
+   "brand": "Physicians Formula",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 5.6,
+   "ours": 5.6
+  },
+  {
+   "category": "makeup",
+   "brand": "Rare Beauty",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 5.6,
+   "ours": 0.0
+  },
+  {
+   "category": "makeup",
+   "brand": "Revlon",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 10.4,
+   "twins": 6.9,
+   "ours": 2.8
+  },
+  {
+   "category": "makeup",
+   "brand": "~stila",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 10.4,
+   "twins": 12.5,
+   "ours": 0.0
+  },
+  {
+   "category": "makeup",
+   "brand": "Urban Decay",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 12.5,
+   "twins": 18.1,
+   "ours": 6.9
+  },
+  {
+   "category": "makeup",
+   "brand": "Wet n Wild",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 7.6,
+   "twins": 6.9,
+   "ours": 8.3
+  },
+  {
+   "category": "jackets",
+   "brand": "Arc'teryx",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 24.3,
+   "twins": 23.6,
+   "ours": 25.0
+  },
+  {
+   "category": "jackets",
+   "brand": "~banded",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 4.2,
+   "ours": 0.0
+  },
+  {
+   "category": "jackets",
+   "brand": "Black Diamond",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 0.0
+  },
+  {
+   "category": "jackets",
+   "brand": "Burton",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 4.2,
+   "ours": 0.0
+  },
+  {
+   "category": "jackets",
+   "brand": "~cabelas",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 4.2,
+   "ours": 0.0
+  },
+  {
+   "category": "jackets",
+   "brand": "Canada Goose",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.9,
+   "twins": 6.9,
+   "ours": 0.0
+  },
+  {
+   "category": "jackets",
+   "brand": "Carhartt",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 9.0,
+   "twins": 4.2,
+   "ours": 15.3
+  },
+  {
+   "category": "jackets",
+   "brand": "Columbia",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 61.1,
+   "twins": 65.3,
+   "ours": 51.4
+  },
+  {
+   "category": "jackets",
+   "brand": "Cotopaxi",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 4.2,
+   "ours": 4.2
+  },
+  {
+   "category": "jackets",
+   "brand": "Decathlon",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 11.1
+  },
+  {
+   "category": "jackets",
+   "brand": "~drakewaterfowl",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 4.2,
+   "ours": 0.0
+  },
+  {
+   "category": "jackets",
+   "brand": "Duluth Trading",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 0.0,
+   "ours": 5.6
+  },
+  {
+   "category": "jackets",
+   "brand": "Eddie Bauer",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 14.6,
+   "twins": 16.7,
+   "ours": 43.1
+  },
+  {
+   "category": "jackets",
+   "brand": "Feathered Friends",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 6.9
+  },
+  {
+   "category": "jackets",
+   "brand": "Filson",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 4.2,
+   "ours": 6.9
+  },
+  {
+   "category": "jackets",
+   "brand": "Fjällräven",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 1.4,
+   "twins": 0.0,
+   "ours": 6.9
+  },
+  {
+   "category": "jackets",
+   "brand": "~hatley",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 4.2,
+   "ours": 0.0
+  },
+  {
+   "category": "jackets",
+   "brand": "Helly Hansen",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 6.9,
+   "twins": 2.8,
+   "ours": 2.8
+  },
+  {
+   "category": "jackets",
+   "brand": "~jcrew",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 6.9,
+   "ours": 0.0
+  },
+  {
+   "category": "jackets",
+   "brand": "Lands' End",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 11.8,
+   "twins": 19.4,
+   "ours": 12.5
+  },
+  {
+   "category": "jackets",
+   "brand": "L.L.Bean",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 39.6,
+   "twins": 44.4,
+   "ours": 27.8
+  },
+  {
+   "category": "jackets",
+   "brand": "Marmot",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 9.0,
+   "twins": 8.3,
+   "ours": 23.6
+  },
+  {
+   "category": "jackets",
+   "brand": "Montbell",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 6.9
+  },
+  {
+   "category": "jackets",
+   "brand": "Mountain Hardwear",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.7,
+   "twins": 1.4,
+   "ours": 6.9
+  },
+  {
+   "category": "jackets",
+   "brand": "~mountain warehouse",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 5.6
+  },
+  {
+   "category": "jackets",
+   "brand": "Norrøna",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.1,
+   "twins": 2.8,
+   "ours": 2.8
+  },
+  {
+   "category": "jackets",
+   "brand": "The North Face",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 61.8,
+   "twins": 70.8,
+   "ours": 27.8
+  },
+  {
+   "category": "jackets",
+   "brand": "Obermeyer",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 0.0,
+   "ours": 0.0
+  },
+  {
+   "category": "jackets",
+   "brand": "Outdoor Research",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 14.6,
+   "twins": 15.3,
+   "ours": 18.1
+  },
+  {
+   "category": "jackets",
+   "brand": "Patagonia",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 56.2,
+   "twins": 66.7,
+   "ours": 31.9
+  },
+  {
+   "category": "jackets",
+   "brand": "~Picture Organic Clothing",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 4.2
+  },
+  {
+   "category": "jackets",
+   "brand": "Rab",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 11.1
+  },
+  {
+   "category": "jackets",
+   "brand": "REI Co-op",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 15.3,
+   "twins": 15.3,
+   "ours": 38.9
+  },
+  {
+   "category": "jackets",
+   "brand": "~sitka",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 11.1,
+   "twins": 2.8,
+   "ours": 2.8
+  },
+  {
+   "category": "cookware",
+   "brand": "All-Clad",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 52.8,
+   "twins": 38.9,
+   "ours": 36.1
+  },
+  {
+   "category": "cookware",
+   "brand": "~bayouclassic",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 6.9,
+   "ours": 0.0
+  },
+  {
+   "category": "cookware",
+   "brand": "Calphalon",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 34.0,
+   "twins": 27.8,
+   "ours": 33.3
+  },
+  {
+   "category": "cookware",
+   "brand": "Caraway",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.7,
+   "twins": 1.4,
+   "ours": 0.0
+  },
+  {
+   "category": "cookware",
+   "brand": "~craftwok",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 8.3,
+   "ours": 0.0
+  },
+  {
+   "category": "cookware",
+   "brand": "Cuisinart",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 38.2,
+   "twins": 36.1,
+   "ours": 41.7
+  },
+  {
+   "category": "cookware",
+   "brand": "de Buyer",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 2.8,
+   "ours": 5.6
+  },
+  {
+   "category": "cookware",
+   "brand": "Demeyere",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 9.7,
+   "twins": 13.9,
+   "ours": 31.9
+  },
+  {
+   "category": "cookware",
+   "brand": "Farberware",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.8,
+   "twins": 2.8,
+   "ours": 12.5
+  },
+  {
+   "category": "cookware",
+   "brand": "Field Company",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.2,
+   "twins": 6.9,
+   "ours": 0.0
+  },
+  {
+   "category": "cookware",
+   "brand": "Fissler",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 9.7,
+   "ours": 11.1
+  },
+  {
+   "category": "cookware",
+   "brand": "GreenPan",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 14.6,
+   "twins": 15.3,
+   "ours": 9.7
+  },
+  {
+   "category": "cookware",
+   "brand": "Heritage Steel",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 9.7
+  },
+  {
+   "category": "cookware",
+   "brand": "Hestan",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 13.9
+  },
+  {
+   "category": "cookware",
+   "brand": "~imusa",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.1,
+   "twins": 4.2,
+   "ours": 4.2
+  },
+  {
+   "category": "cookware",
+   "brand": "Le Creuset",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 28.5,
+   "twins": 29.2,
+   "ours": 23.6
+  },
+  {
+   "category": "cookware",
+   "brand": "Lodge",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 32.6,
+   "twins": 34.7,
+   "ours": 40.3
+  },
+  {
+   "category": "cookware",
+   "brand": "Made In",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 29.9,
+   "twins": 29.2,
+   "ours": 12.5
+  },
+  {
+   "category": "cookware",
+   "brand": "~magma",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 6.9
+  },
+  {
+   "category": "cookware",
+   "brand": "~mainstays",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 4.2
+  },
+  {
+   "category": "cookware",
+   "brand": "Mauviel",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 1.4,
+   "twins": 2.8,
+   "ours": 9.7
+  },
+  {
+   "category": "cookware",
+   "brand": "Misen",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 6.9
+  },
+  {
+   "category": "cookware",
+   "brand": "~nordicware",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 0.0,
+   "ours": 0.0
+  },
+  {
+   "category": "cookware",
+   "brand": "OXO",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 16.0,
+   "twins": 9.7,
+   "ours": 16.7
+  },
+  {
+   "category": "cookware",
+   "brand": "Scanpan",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 4.2,
+   "ours": 2.8
+  },
+  {
+   "category": "cookware",
+   "brand": "Smithey",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 6.9,
+   "ours": 2.8
+  },
+  {
+   "category": "cookware",
+   "brand": "Staub",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 16.0,
+   "twins": 18.1,
+   "ours": 6.9
+  },
+  {
+   "category": "cookware",
+   "brand": "T-fal",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 20.1,
+   "twins": 13.9,
+   "ours": 30.6
+  },
+  {
+   "category": "cookware",
+   "brand": "Tramontina",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 55.6,
+   "twins": 41.7,
+   "ours": 41.7
+  },
+  {
+   "category": "cookware",
+   "brand": "~victoria",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 9.7,
+   "ours": 4.2
+  },
+  {
+   "category": "cookware",
+   "brand": "~vollrath",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 6.9,
+   "ours": 2.8
+  },
+  {
+   "category": "cookware",
+   "brand": "~winco",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.9,
+   "twins": 5.6,
+   "ours": 4.2
+  },
+  {
+   "category": "cookware",
+   "brand": "~yosukata",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 8.3,
+   "ours": 0.0
+  },
+  {
+   "category": "luggage",
+   "brand": "Amazon Basics",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.1,
+   "twins": 4.2,
+   "ours": 15.3
+  },
+  {
+   "category": "luggage",
+   "brand": "American Tourister",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 20.8,
+   "twins": 20.8,
+   "ours": 30.6
+  },
+  {
+   "category": "luggage",
+   "brand": "Away",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 44.4,
+   "twins": 48.6,
+   "ours": 25.0
+  },
+  {
+   "category": "luggage",
+   "brand": "Béis",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 15.3,
+   "twins": 19.4,
+   "ours": 4.2
+  },
+  {
+   "category": "luggage",
+   "brand": "Briggs & Riley",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 36.1,
+   "twins": 36.1,
+   "ours": 31.9
+  },
+  {
+   "category": "luggage",
+   "brand": "Calpak",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 16.7,
+   "twins": 19.4,
+   "ours": 0.0
+  },
+  {
+   "category": "luggage",
+   "brand": "Carl Friedrik",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 5.6
+  },
+  {
+   "category": "luggage",
+   "brand": "Coolife",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 2.8,
+   "ours": 5.6
+  },
+  {
+   "category": "luggage",
+   "brand": "Dagne Dover",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 11.1,
+   "twins": 15.3,
+   "ours": 0.0
+  },
+  {
+   "category": "luggage",
+   "brand": "Delsey",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 25.7,
+   "twins": 25.0,
+   "ours": 27.8
+  },
+  {
+   "category": "luggage",
+   "brand": "Eagle Creek",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 8.3,
+   "twins": 5.6,
+   "ours": 22.2
+  },
+  {
+   "category": "luggage",
+   "brand": "~filson",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.9,
+   "twins": 8.3,
+   "ours": 0.0
+  },
+  {
+   "category": "luggage",
+   "brand": "~globe trotter",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.1,
+   "twins": 0.0,
+   "ours": 5.6
+  },
+  {
+   "category": "luggage",
+   "brand": "~herschel",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 7.6,
+   "twins": 4.2,
+   "ours": 0.0
+  },
+  {
+   "category": "luggage",
+   "brand": "it luggage",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 1.4,
+   "twins": 1.4,
+   "ours": 5.6
+  },
+  {
+   "category": "luggage",
+   "brand": "July",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 8.3
+  },
+  {
+   "category": "luggage",
+   "brand": "~loandsons",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.2,
+   "twins": 9.7,
+   "ours": 0.0
+  },
+  {
+   "category": "luggage",
+   "brand": "~lululemon",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 4.2,
+   "ours": 0.0
+  },
+  {
+   "category": "luggage",
+   "brand": "Monos",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 17.4,
+   "twins": 16.7,
+   "ours": 9.7
+  },
+  {
+   "category": "luggage",
+   "brand": "The North Face",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 9.7,
+   "twins": 9.7,
+   "ours": 11.1
+  },
+  {
+   "category": "luggage",
+   "brand": "Osprey",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 10.4,
+   "twins": 8.3,
+   "ours": 16.7
+  },
+  {
+   "category": "luggage",
+   "brand": "Patagonia",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 16.0,
+   "twins": 15.3,
+   "ours": 12.5
+  },
+  {
+   "category": "luggage",
+   "brand": "~potterybarnkids",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.2,
+   "twins": 6.9,
+   "ours": 0.0
+  },
+  {
+   "category": "luggage",
+   "brand": "Rimowa",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 1.4,
+   "twins": 0.0,
+   "ours": 18.1
+  },
+  {
+   "category": "luggage",
+   "brand": "Rockland",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 6.9,
+   "ours": 8.3
+  },
+  {
+   "category": "luggage",
+   "brand": "Samsonite",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 54.9,
+   "twins": 51.4,
+   "ours": 55.6
+  },
+  {
+   "category": "luggage",
+   "brand": "~skiphop",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 6.9,
+   "ours": 0.0
+  },
+  {
+   "category": "luggage",
+   "brand": "SwissGear",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.1,
+   "twins": 1.4,
+   "ours": 19.4
+  },
+  {
+   "category": "luggage",
+   "brand": "~travelers club",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 1.4,
+   "twins": 1.4,
+   "ours": 5.6
+  },
+  {
+   "category": "luggage",
+   "brand": "Travelpro",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 47.2,
+   "twins": 45.8,
+   "ours": 59.7
+  },
+  {
+   "category": "luggage",
+   "brand": "TUMI",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 12.5,
+   "twins": 16.7,
+   "ours": 19.4
+  },
+  {
+   "category": "luggage",
+   "brand": "~verabradley",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 4.2,
+   "ours": 0.0
+  },
+  {
+   "category": "luggage",
+   "brand": "Victorinox",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 5.6
+  },
+  {
+   "category": "luggage",
+   "brand": "~zero halliburton",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.1,
+   "twins": 0.0,
+   "ours": 5.6
+  },
+  {
+   "category": "shampoo",
+   "brand": "~amika",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 8.3,
+   "twins": 4.2,
+   "ours": 0.0
+  },
+  {
+   "category": "shampoo",
+   "brand": "~aveeno",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 10.4,
+   "twins": 12.5,
+   "ours": 12.5
+  },
+  {
+   "category": "shampoo",
+   "brand": "~babobotanicals",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.9,
+   "twins": 15.3,
+   "ours": 0.0
+  },
+  {
+   "category": "shampoo",
+   "brand": "~batiste",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 8.3,
+   "twins": 4.2,
+   "ours": 0.0
+  },
+  {
+   "category": "shampoo",
+   "brand": "Briogeo",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 18.8,
+   "twins": 15.3,
+   "ours": 9.7
+  },
+  {
+   "category": "shampoo",
+   "brand": "~celebluxury",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 6.9,
+   "ours": 0.0
+  },
+  {
+   "category": "shampoo",
+   "brand": "Dove",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 8.3,
+   "twins": 6.9,
+   "ours": 25.0
+  },
+  {
+   "category": "shampoo",
+   "brand": "Ethique",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 0.0,
+   "ours": 0.0
+  },
+  {
+   "category": "shampoo",
+   "brand": "~fairytales",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 9.7,
+   "ours": 0.0
+  },
+  {
+   "category": "shampoo",
+   "brand": "Garnier",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 22.2
+  },
+  {
+   "category": "shampoo",
+   "brand": "Head & Shoulders",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 4.2,
+   "ours": 11.1
+  },
+  {
+   "category": "shampoo",
+   "brand": "~hims",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.9,
+   "twins": 4.2,
+   "ours": 0.0
+  },
+  {
+   "category": "shampoo",
+   "brand": "Kérastase",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 4.2,
+   "ours": 11.1
+  },
+  {
+   "category": "shampoo",
+   "brand": "~klorane",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 10.4,
+   "twins": 11.1,
+   "ours": 2.8
+  },
+  {
+   "category": "shampoo",
+   "brand": "Living Proof",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 11.1,
+   "twins": 1.4,
+   "ours": 8.3
+  },
+  {
+   "category": "shampoo",
+   "brand": "L'Oréal Paris",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 8.3,
+   "ours": 15.3
+  },
+  {
+   "category": "shampoo",
+   "brand": "~malibu c",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.7,
+   "twins": 2.8,
+   "ours": 12.5
+  },
+  {
+   "category": "shampoo",
+   "brand": "~mielle organics",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.1,
+   "twins": 4.2,
+   "ours": 4.2
+  },
+  {
+   "category": "shampoo",
+   "brand": "Moroccanoil",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 10.4,
+   "twins": 11.1,
+   "ours": 1.4
+  },
+  {
+   "category": "shampoo",
+   "brand": "Neutrogena",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 5.6,
+   "ours": 6.9
+  },
+  {
+   "category": "shampoo",
+   "brand": "Nexxus",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.1,
+   "twins": 0.0,
+   "ours": 4.2
+  },
+  {
+   "category": "shampoo",
+   "brand": "~nioxin",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.9,
+   "twins": 1.4,
+   "ours": 2.8
+  },
+  {
+   "category": "shampoo",
+   "brand": "Nizoral",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 11.1,
+   "twins": 6.9,
+   "ours": 1.4
+  },
+  {
+   "category": "shampoo",
+   "brand": "OGX",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 7.6,
+   "twins": 8.3,
+   "ours": 2.8
+  },
+  {
+   "category": "shampoo",
+   "brand": "Olaplex",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 14.6,
+   "twins": 15.3,
+   "ours": 4.2
+  },
+  {
+   "category": "shampoo",
+   "brand": "Oribe",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 3.5,
+   "twins": 1.4,
+   "ours": 9.7
+  },
+  {
+   "category": "shampoo",
+   "brand": "Pantene",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 2.8,
+   "twins": 2.8,
+   "ours": 20.8
+  },
+  {
+   "category": "shampoo",
+   "brand": "Paul Mitchell",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 6.9,
+   "twins": 12.5,
+   "ours": 19.4
+  },
+  {
+   "category": "shampoo",
+   "brand": "~purador",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 10.4,
+   "twins": 4.2,
+   "ours": 0.0
+  },
+  {
+   "category": "shampoo",
+   "brand": "Pureology",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 12.5,
+   "twins": 11.1,
+   "ours": 5.6
+  },
+  {
+   "category": "shampoo",
+   "brand": "Redken",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 18.1,
+   "twins": 26.4,
+   "ours": 11.1
+  },
+  {
+   "category": "shampoo",
+   "brand": "~SEEN",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.1,
+   "twins": 0.0,
+   "ours": 12.5
+  },
+  {
+   "category": "shampoo",
+   "brand": "SheaMoisture",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 15.3,
+   "twins": 19.4,
+   "ours": 13.9
+  },
+  {
+   "category": "shampoo",
+   "brand": "~socozy",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 9.7,
+   "ours": 0.0
+  },
+  {
+   "category": "shampoo",
+   "brand": "Suave",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 16.7
+  },
+  {
+   "category": "shampoo",
+   "brand": "TRESemmé",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.7,
+   "twins": 0.0,
+   "ours": 12.5
+  },
+  {
+   "category": "shampoo",
+   "brand": "Vanicream",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 2.8,
+   "ours": 18.1
+  },
+  {
+   "category": "mattresses",
+   "brand": "Allswell",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.7,
+   "twins": 0.0,
+   "ours": 15.3
+  },
+  {
+   "category": "mattresses",
+   "brand": "Avocado",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 9.0,
+   "twins": 5.6,
+   "ours": 16.7
+  },
+  {
+   "category": "mattresses",
+   "brand": "Bear",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 2.8,
+   "ours": 6.9
+  },
+  {
+   "category": "mattresses",
+   "brand": "Beautyrest",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 18.1,
+   "twins": 20.8,
+   "ours": 16.7
+  },
+  {
+   "category": "mattresses",
+   "brand": "~bestpricemattress",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 9.7,
+   "twins": 16.7,
+   "ours": 1.4
+  },
+  {
+   "category": "mattresses",
+   "brand": "Brooklyn Bedding",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 21.5,
+   "twins": 29.2,
+   "ours": 30.6
+  },
+  {
+   "category": "mattresses",
+   "brand": "Casper",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 25.7,
+   "twins": 23.6,
+   "ours": 6.9
+  },
+  {
+   "category": "mattresses",
+   "brand": "DreamCloud",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.2,
+   "twins": 4.2,
+   "ours": 5.6
+  },
+  {
+   "category": "mattresses",
+   "brand": "Helix",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 23.6,
+   "twins": 18.1,
+   "ours": 15.3
+  },
+  {
+   "category": "mattresses",
+   "brand": "IKEA",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 1.4,
+   "twins": 0.0,
+   "ours": 9.7
+  },
+  {
+   "category": "mattresses",
+   "brand": "Leesa",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 9.7,
+   "twins": 2.8,
+   "ours": 8.3
+  },
+  {
+   "category": "mattresses",
+   "brand": "Linenspa",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 8.3,
+   "twins": 8.3,
+   "ours": 12.5
+  },
+  {
+   "category": "mattresses",
+   "brand": "Lucid",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 18.8,
+   "twins": 26.4,
+   "ours": 18.1
+  },
+  {
+   "category": "mattresses",
+   "brand": "~milliard",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 6.9,
+   "twins": 6.9,
+   "ours": 0.0
+  },
+  {
+   "category": "mattresses",
+   "brand": "Naturepedic",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.8,
+   "twins": 0.0,
+   "ours": 15.3
+  },
+  {
+   "category": "mattresses",
+   "brand": "Nectar",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 30.6,
+   "twins": 33.3,
+   "ours": 15.3
+  },
+  {
+   "category": "mattresses",
+   "brand": "Plank",
+   "from_v0_80": 0,
+   "top_three_in_v0_80": 0,
+   "people": 4.9,
+   "twins": 5.6,
+   "ours": 0.0
+  },
+  {
+   "category": "mattresses",
+   "brand": "~plushbeds",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 5.6,
+   "twins": 6.9,
+   "ours": 9.7
+  },
+  {
+   "category": "mattresses",
+   "brand": "Purple",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 11.8,
+   "twins": 5.6,
+   "ours": 8.3
+  },
+  {
+   "category": "mattresses",
+   "brand": "Saatva",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 45.8,
+   "twins": 47.2,
+   "ours": 33.3
+  },
+  {
+   "category": "mattresses",
+   "brand": "Sealy",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 25.0,
+   "twins": 26.4,
+   "ours": 18.1
+  },
+  {
+   "category": "mattresses",
+   "brand": "Serta",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 18.1,
+   "twins": 20.8,
+   "ours": 13.9
+  },
+  {
+   "category": "mattresses",
+   "brand": "Siena",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 0.0,
+   "twins": 0.0,
+   "ours": 8.3
+  },
+  {
+   "category": "mattresses",
+   "brand": "Sleep Number",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 2.1,
+   "twins": 0.0,
+   "ours": 4.2
+  },
+  {
+   "category": "mattresses",
+   "brand": "~sleep on latex",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 1.4,
+   "twins": 2.8,
+   "ours": 6.9
+  },
+  {
+   "category": "mattresses",
+   "brand": "Stearns & Foster",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 16.7,
+   "twins": 13.9,
+   "ours": 15.3
+  },
+  {
+   "category": "mattresses",
+   "brand": "Tempur-Pedic",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 1,
+   "people": 38.2,
+   "twins": 34.7,
+   "ours": 22.2
+  },
+  {
+   "category": "mattresses",
+   "brand": "Tuft & Needle",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 21.5,
+   "twins": 16.7,
+   "ours": 16.7
+  },
+  {
+   "category": "mattresses",
+   "brand": "WinkBed",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 12.5,
+   "twins": 15.3,
+   "ours": 16.7
+  },
+  {
+   "category": "mattresses",
+   "brand": "Zinus",
+   "from_v0_80": 1,
+   "top_three_in_v0_80": 0,
+   "people": 26.4,
+   "twins": 34.7,
+   "ours": 22.2
+  }
+ ]
+}

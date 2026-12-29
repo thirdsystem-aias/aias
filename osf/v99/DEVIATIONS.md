@@ -189,3 +189,21 @@ bf35aa1aab2e2a15d3cedf7aee1a943b4aae9840e7d74c57ed7ef966c4c30e1d  scripts/build_
 **Cases in doubt.** Joined: Cat & Jack to Target, babyGap to Gap, Baby Dove to Dove, Loom & Leaf to Saatva, Signature Design by Ashley to Ashley, Watercolors to Tressa. Left apart: RRL and Ralph Lauren, Broadway and Broadway Cosmetics, LashLiner and Tori Belle, and one line that holds several names.
 
 **Effect on the questions, the rules, the labels and the scorers:** none. No score exists yet.
+
+## Entry 5 (December 28, 2026, after the score): the blind scorer reads two lines another way
+
+**What happened.** The study's scorer ran once. The second scorer gave the same labels and figures. The blind scorer gave the same labels, and three of its figures were a little different, so the block stopped before the commit, as planned, until the reason was known.
+
+| Figure | Study's scorer | Blind scorer |
+|---|---|---|
+| Kind less writer (95% interval) | 0.0349 (0.0092 to 0.0606) | 0.0350 (0.0094 to 0.0607) |
+| Gap by kind of question | 0.0356 (0.0100 to 0.0612) | 0.0357 (0.0102 to 0.0612) |
+| Lead of the closest set of v0.80 | 0.0114 (-0.0156 to 0.0383) | 0.0113 (-0.0158 to 0.0383) |
+
+**The reason.** Two of the 2,400 answers hold the line "The Ordinary Vitamin C Suspension 23% + HA Spheres 2%". Section 3 says that a line with more than eight words names nobody, and that names are compared without a "the" in front. It doesn't say whether that "the" is one of the eight words. The study's scorer leaves it out, counts eight and reads The Ordinary. The blind scorer counts nine and reads nobody.
+
+**The check.** With this one rule read the study's way, the blind scorer gives the same labels and the same figures to six decimals. No other answer, new or from v0.80, is read differently in a way that touches a listed brand.
+
+**What we do.** The locked scorer's figures stand, and it isn't run again. The blind scorer's file stays as it was at the lock.
+
+**Effect on the labels:** none. NO, KIND and CAN'T TELL are the same in all three programs.
