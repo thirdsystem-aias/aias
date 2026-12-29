@@ -29,6 +29,11 @@ STOPS, EVEN = ("few", "long", "dear"), ("hardly", "nearly")
 HALVES = ("the questions that hope for a yes", "the questions that only ask to be told")
 QUESTIONS = [q["prompt"].replace(" Answer in three sentences at most.", "") for q in sorted((q for q in B.probes() if q["brand"] == "KeyBank"), key=lambda q: q["cell"])]
 assert len(QUESTIONS) == 6
+OTHERS = {q: NAMES[m] for q, m in B.M.WRITER.items() if m in NAMES}      # questions that another maker's model wrote before the lock
+BY = " and ".join(f"question {q} by {m}" for q, m in OTHERS.items())
+ALIKE = {q: NAMES[m] for q, m in B.M.ALIKE.items()}      # questions for which another maker's model wrote the same words as Claude
+SAME = " ".join(f"For question {q}, Claude and {m} each wrote the same words." for q, m in ALIKE.items())
+WRITERS = " ".join(x for x in ({4: "Four", 5: "Five"}[6 - len(OTHERS) - len(ALIKE)] + f" of them were written by one AI, Claude, and {BY}.", SAME) if x) if OTHERS else "They were written by one AI."
 
 
 class Result(T.Base):
@@ -66,12 +71,14 @@ class Result(T.Base):
         a("listed", len({(r["kind"], r["company"]) for r in B.read("rivals_v1_02.csv")}), "rivals_v1_02.csv")
         self.by_model = {NAMES[m]: x for m, x in v["by_model"].items()}
         a("by_model", words(f"{pct(x, 0)} for {m}" for m, x in self.by_model.items()), src)
-        a("half_yes", pct(v["by_half"][0], 0), src), a("half_told", pct(v["by_half"][1], 0), src)
+        for ns, iv in zip(("half_yes hylo hyhi", "half_told htlo hthi"), v["by_half_90"]):
+            for i, z in zip(ns.split(), iv):
+                a(i, pct(z, 0), src, z)
         a("level_by_model", words(f"{pct(x)}% for {NAMES[m]}" for m, x in v["level_by_model"].items()), src)
         q = list(v["level_by_question"].values())
         a("qlo", pct(min(q)), src), a("qhi", pct(max(q)), src)
         # who doesn't show the gap, by name
-        self.apart = [m for m, x in self.by_model.items() if x <= 0], [n for n, x in zip(HALVES, v["by_half"]) if x <= 0]
+        self.apart = [m for m, x in self.by_model.items() if x <= 0], [n for n, x in zip(HALVES, v["by_half_90"]) if x[1] <= 0]      # a half shows the gap if its whole 90% interval is above 0
         a("apart", words([*self.apart[0], *self.apart[1]]) if any(self.apart) else "", src)
         assert self.key != "somewhere" or any(self.apart)
         k = sorted(v["by_kind"].items(), key=lambda x: (-x[1], x[0]))
@@ -85,7 +92,7 @@ class Result(T.Base):
         # the additions of the locked scorer, by its own conditions
         self.small, self.reversed, self.region = v["label"] == "CONFIRMED" and self.gap[2] < K.BAR, self.gap[2] < 0, v["label"] == "CONFIRMED" and self.gap_without_regional_brands[1] <= 0
         self.extras = " ".join(t for t, on in ((S.SMALL, self.small), (S.REVERSED, self.reversed), (S.REGION, self.region)) if on)
-        self.locked = R.label({k: v[k] for k in ("gap", "famous", "less", "same_pool", "by_model", "by_half")} | {"by_model": list(v["by_model"].values())})      # the label with our own list alone
+        self.locked = R.label({k: v[k] for k in ("gap", "famous", "less", "same_pool", "by_model", "by_half", "by_half_90")} | {"by_model": list(v["by_model"].values())})      # the label with our own list alone
         assert self.key == "list" or self.locked == (v["label"], v["why"]), self.locked
         # the two shares for each AI and each kind, by the scorer's own functions, and the table of brands
         coded = [{**r, "answered": int(r["answered"]), "rival": r["rival"] and int(r["rival"])} for r in self.csv("coded_v1_02.csv")]
@@ -161,14 +168,14 @@ LINE = {
     "falsified": "A gap of 15 points or more is ruled out. A smaller one is still possible.",
     "falsified_other": "No. It happened more to the famous brands: in {{famous}}% of the answers, against {{less}}%.",
     "undetermined": "We can't tell yet. The gap could be anywhere from {{lo}} to {{hi}} points.",
-    "somewhere": "On the whole it did, but {{apart}} {do} show it.",
+    "somewhere": "On the whole it did, but {{apart}} {do} show it clearly.",
     "leaders": "It did. But AI may simply name the market leaders in every answer.",
     "list": "We can't tell. The answer hangs on companies that our own list had missed.",
     "hardly": "That goes for famous brands ({{famous}}% of the answers) and for less known ones ({{less}}%).",
     "nearly": "Being famous didn't help. It happened in {{famous}}% of the answers about famous brands and {{less}}% of the others.",
     "few": "We can't say. One AI model gave too few answers.",
     "long": "We stopped early. One AI model's answers were too long to compare.",
-    "dear": "We stopped early. The answers cost more than we'd set aside."}
+    "dear": "We stopped early. The whole study would have cost more than our limit."}
 
 
 def title(res):
@@ -182,7 +189,7 @@ def line(res):
 
 def what_we_did(res):
     who = "We asked three AI models about 49 US brands by name" if res.key not in STOPS else "We set out to ask three AI models about 49 US brands by name" if res.early else "We asked three AI models about 49 US brands by name"
-    return ("We asked about brands by name", [who + ", the way a buyer would: \"Is KeyBank a good choice for an everyday account?\" Of these brands, 25 are famous and 24 are less known.",
+    return ("We asked about brands by name", [who + ", the way a buyer would: \"" + QUESTIONS[1] + "\" Of these brands, 25 are famous and 24 are less known.",
                                                "The buyer never asked for other names. Then we counted how often a competitor came up anyway." if res.key not in STOPS else "The buyer never asks for other names. We wanted to count how often a competitor comes up anyway."])
 
 
@@ -201,20 +208,20 @@ def answer(res):
         return ("What went wrong", ["After the first 49 questions, the whole study looked set to cost ${{whole}}. Our limit was " + CAP + ", so we stopped."]), ("The question stays open", ["We only asked the first 49 questions of 294. So we can't say how often a competitor comes up."])
     who = "The names that came up most: {{top3}}." if res.top and k not in ("hardly",) else ""
     left = {
-        "confirmed": ("Less known brands face more competitors", [BOTH + "All three AIs show it."]),
+        "confirmed": ("Less known brands face more competitors", [BOTH + "The figures of all three AIs point that way."]),
         "falsified": ("The gap is under 15 points" if res.gap[2] > 0 else "It happened more to the famous brands", [BOTH]),
         "undetermined": ("The gap isn't clear", [BOTH]),
         "somewhere": ("On the whole there's a gap", [BOTH + gap]),
         "leaders": ("There's a gap", [BOTH + gap]),
-        "list": ("There's a gap, but our list isn't complete", [BOTH]),
+        "list": ("Our list isn't complete", [BOTH]),
         "hardly": ("A competitor seldom comes up", ["It came up in {{famous}}% of the answers about famous brands and in {{less}}% for the less known ones."]),
         "nearly": ("Nearly every answer names one", ["It came up in {{famous}}% of the answers about famous brands and in {{less}}% for the less known ones."])}[k]
     left[1].append(who)
     right = {
-        "confirmed": ("How sure we are", [gap + "It's still there when we leave both brands of a comparison out of the count." + (" The gap is real and under 15 points." if res.small else "") + (" Some of these brands serve some states only, and that may explain part of it." if res.region else "")]),
+        "confirmed": ("How sure we are", [gap + "It's still there when we leave both brands of a comparison out of the count." + (" The whole range is above zero and under 15 points." if res.small else "") + (" Some of these brands serve some states only, and that may explain part of it." if res.region else "")]),
         "falsified": ("What we can rule out", ["The gap is {{gap}} points, and it could be {{lo}} to {{hi}}. So a gap of 15 points or more is ruled out. A smaller one isn't."]) if res.gap[2] > 0 else ("What we can rule out", ["The gap is {{gap}} points, and it could be {{lo}} to {{hi}}. A minus means that the famous brands had it worse."]),
         "undetermined": ("Why we can't tell", ["The gap is {{gap}} points, and it could be {{lo}} to {{hi}}. That fits no gap at all, and it fits a big one."]),
-        "somewhere": ("Why that's no yes", ["For a yes we asked for a gap in all three AIs and in both kinds of question. It isn't there in {{apart}}."]),
+        "somewhere": ("Why that's no yes", ["For a yes we asked for a gap in the figure of each AI, and for a clear one in both kinds of question. We didn't get that in {{apart}}."]),
         "leaders": ("Why that's no yes", ["A market leader can't be its own competitor, so an AI that always names the leaders makes a gap like this by itself. With both brands of a comparison left out, the gap is {{pool}} points ({{plo}} to {{phi}}). That isn't clearly above zero."]),
         "list": ("Why we can't tell", ["We count names from a list of companies that we wrote before the study. The answers held {{n_added}} that it lacked, and with " + ("it" if res.v["names_added"] == 1 else "them") + " the result changes. So don't use the gap."]),
         "hardly": ("Nothing to compare", ["With so few competitors in the answers, there's no room for a gap between famous and less known brands."]),
@@ -225,7 +232,7 @@ def answer(res):
 CANT = {
     "why": "**Why it happens.** " + S.NOTE,
     "buyers": "**What buyers do next.** " + S.LIMIT,
-    "words": "**What other questions would bring.** We wrote six questions. In another study of ours, other questions typically moved a brand's share by 21 points.",
+    "words": "**What other questions would bring.** " + ("We asked six questions, all written by AIs." if OTHERS else "We wrote six questions.") + " In another study of ours, other questions typically moved a brand's share by 21 points.",
     "apps": "**What the apps say.** There the answers are longer, web search is often on, and a competitor may pay to be there. The share can be higher."}
 
 
@@ -246,7 +253,7 @@ def how(res):
 INTERESTS = ("The author is employed by a consumer-electronics company. Other companies in the corporate group that employs the author, including its ad agencies, work with many brands, and some of those brands are in this study: five carry a mark in the program's public list of ties. All five are famous ones, so a gap that favors famous brands would favor them too. "
              "Companies of the group also run hotels and sell investments, under names that aren't on our lists. The group has also invested in or works with makers of the AI models measured here. The author's employer had no role in this research. "
              "Third System sells brand diagnostics, and a clear gap or a high share of competitors could help sell one.")
-RULE = "Yes, if the whole range of the gap is above 0, also against the same companies, and the gap is there in each AI and in each half of the questions. No, if the whole range is under 15 points. The bar of 15 is what a study of this size can rule out."
+RULE = "Yes, if the whole range of the gap is above 0, also against the same companies, if each half of the questions shows it in a test of its own (a 90% interval above 0), and if the figure of each AI is above 0. No, if the whole range is under 15 points. The bar of 15 is what a study of this size can rule out."
 
 
 def numbers(res):
@@ -259,7 +266,7 @@ def numbers(res):
                         ("The six questions.", "Three hope for a yes and three only ask to be told."), asked, public]
     other = "Without the brands that serve some states only it's {{reg}} ({{rlo}} to {{rhi}}). With how much people like the brands held the same it's {{like}}. With every mention counted, also of a merger or a warning, it's {{any}} ({{anlo}} to {{anhi}}). Without hotels and investment firms, which companies of our author's group sell too, it's {{nog}} ({{nglo}} to {{nghi}})."
     return [("The gap.", IV + "."), *first, ("The rule.", RULE), ("Against the same companies.", "With both brands of a comparison left out of the count, the gap is {{pool}} points ({{plo}} to {{phi}})."),
-            ("By AI and by question.", "The gap is {{by_model}}. In questions that hope for a yes it's {{half_yes}}, in the others {{half_told}}."),
+            ("By AI and by question.", "The gap is {{by_model}}. In questions that hope for a yes it's {{half_yes}} (90% interval {{hylo}} to {{hyhi}}), in the others {{half_told}} ({{htlo}} to {{hthi}})."),
             ("How often at all.", "A competitor came up in {{level}}% of all answers ({{llo}} to {{lhi}}). By AI: {{level_by_model}}."),
             ("Counted in other ways.", other), ("Our list.", ("With the {{n_added}} that our list lacked, the gap is {{add}} points ({{adlo}} to {{adhi}}). " if res.v["names_added"] else "No name was missing from our list. ") + without(res)),
             ("Who gets the introduction.", "Between a famous and a less known brand, the famous one was named for the other more often than the reverse by {{up}} points ({{uplo}} to {{uphi}}). We expected that before we asked. It was also named for less known brands more often than for other famous ones, by {{lead}} ({{ldlo}} to {{ldhi}})."
@@ -272,7 +279,7 @@ def report(res):
     X = {"title": title(res), "line": line(res), "left": [what_we_did(res), left], "right": [right, ("What to do on Monday", ["• " + x for x in advice(res)])],
          "limits": [("What this study can't tell you", cant(res)), ("How we worked", [how(res)])], "numbers": numbers(res), "must": [res.registered, S.LIMIT, *([] if st else [S.NOTE]), *([res.extras] if getattr(res, "extras", "") else [])],
          "disc": {"conflicts_of_interest": INTERESTS, "held_out_brands": "We held back none. Electronics, appliances, clothing and insurance weren't among the kinds of business, because the group that employs the author sells them. The registration names eight brands that were left out, with the reasons.",
-                  "ai_use": "Anthropic's Claude (Claude Opus 5.6) proposed the study and wrote the questions, the lists of companies, the rules, the code and this report. The words for every ending were written before any answer. One of the three models measured is also a Claude model. " + T.AUTHOR_LINE, "independence": T.INDEPENDENCE}}
+                  "ai_use": "Anthropic's Claude (Claude Opus 5.6) proposed the study and wrote " + ("the first draft of the questions" if OTHERS else "the questions") + ", the lists of companies, the rules, the code and this report. " + (f"Before the lock, {BY} replaced {({1: 'one', 2: 'two'})[len(OTHERS)]} of ours. " + (SAME + " " if SAME else "") if OTHERS else "") + "The words for every ending were written before any answer. One of the three models measured is also a Claude model. " + T.AUTHOR_LINE, "independence": T.INDEPENDENCE}}
     X["pointer"] = "The next page says what this study can't tell you and has the numbers with their ranges." + (" The 49 brands are in the table after that." if st else " Every brand is in the table after that.")
     rows, last = [], ""
     for r in res.rows or B.brands():
@@ -290,7 +297,7 @@ def report(res):
 
 def report_chart(res, P, out, f):
     """The chart of page 1, in several heights: the first that fits is used."""
-    note = f(("MADE-UP TEST. " if res.madeup else "") + "Source: Third System™, AIAS™ v1.02, web search off." + ("" if res.key in STOPS else " Only the first row has a test of its own."))
+    note = f(("MADE-UP TEST. " if res.madeup else "") + "Source: Third System™, AIAS™ v1.02, web search off." + ("" if res.key in STOPS else " The first row and the two kinds of question have a test each, the AIs don't."))
     files = []
     for i, h in enumerate((3.6, 3.2, 2.85, 2.5)):
         p = out / f"figs/report_{i}.pdf"
@@ -329,14 +336,14 @@ FOUND = {      # at most 160 characters
     "falsified": "Three AIs don't bring up a competitor much more often for less known brands: a gap of 15 points or more is ruled out.",
     "falsified_other": "Three AIs brought up a competitor more often for famous brands ({{famous}}% of answers) than for less known ones ({{less}}%).",
     "undetermined": "We can't tell if AI brings up a competitor more often for less known brands. The gap could be {{lo}} to {{hi}} points.",
-    "somewhere": "On the whole AI brought up a competitor more for less known brands, by {{gap}} points. At least one AI or one half of the questions doesn't show it.",
+    "somewhere": "On the whole AI brought up a competitor more for less known brands, by {{gap}} points. At least one AI or one half of the questions doesn't show it clearly.",
     "leaders": "AI brought up a competitor more for less known brands, by {{gap}} points. It may be a habit of naming the leaders in any answer.",
     "list": "We can't tell if AI brings up a competitor more for less known brands. The label hangs on names that our list of companies had missed.",
     "hardly": "Asked about a brand by name, three AIs hardly ever brought up a competitor: {{famous}}% of answers for famous brands, {{less}}% for the others.",
     "nearly": "Asked about a brand by name, three AIs nearly always brought up a competitor: {{famous}}% of answers for famous brands, {{less}}% for the others.",
     "few": "One AI gave too few answers, so we can't say how often a competitor comes up when a buyer asks about a brand by name.",
     "long": "One AI's answers were too long to be compared, so the study stopped after its first step. It gives no result.",
-    "dear": "The first answers cost more than we'd set aside, so the study stopped after its first step. It gives no result."}
+    "dear": "At the cost of its first step the whole study would have passed our limit, so it stopped there. It gives no result."}
 VERDICT = {"confirmed": ("CONFIRMED", "Confirmed"), "falsified": ("FALSIFIED", "Falsified"), "hardly": ("UNDETERMINED", "Nothing to compare"), "nearly": ("UNDETERMINED", "Nothing to compare"), **{k: ("UNDETERMINED", "No result") for k in STOPS}}
 
 
@@ -351,9 +358,9 @@ def site(res):
         value = "{{less}}% for less known brands and {{famous}}% for famous ones, a gap of " + IV + "."
         more = " ".join(["Against the same companies the gap is {{pool}} points ({{plo}} to {{phi}}).", "By AI it's {{by_model}}. In questions that hope for a yes it's {{half_yes}}, in the others {{half_told}}.", "A competitor came up in {{level}}% of all answers ({{llo}} to {{lhi}}).",
                          "Without the brands that serve some states only the gap is {{reg}} ({{rlo}} to {{rhi}}).", without(res), *(["The names that came up most: {{top3}}."] if res.top else []), "For a brand manager:", *advice(res)])
-    note = {"somewhere": "{{apart}} doesn't show it." if len(res.apart[0]) == 1 and not res.apart[1] else "It isn't there in {{apart}}."} if k == "somewhere" else {"leaders": "Against the same companies the gap isn't clearly above zero.", "list": "The label changes with the {{n_added}} that our list lacked.", "few": "It ended by its own rule, so there's no verdict.", "long": "It ended by its own rule, so there's no verdict.", "dear": "It ended by its own rule, so there's no verdict."}
+    note = {"somewhere": "{{apart}} doesn't show it." if len(res.apart[0]) == 1 and not res.apart[1] else "It isn't clear in {{apart}}."} if k == "somewhere" else {"leaders": "Against the same companies the gap isn't clearly above zero.", "list": "The label changes with the {{n_added}} that our list lacked.", "few": "It ended by its own rule, so there's no verdict.", "long": "It ended by its own rule, so there's no verdict.", "dear": "It ended by its own rule, so there's no verdict."}
     return {"title": title(res), "found": FOUND["falsified_other" if k == "falsified" and res.gap[2] <= 0 else k], "short": short, "ind": ["Banks", "Hotels", "Supermarkets", "Airlines"], "table_title": "One test",
-            "intro": "The questions, the rules and the scorer were public before any model was asked. The words for every ending were written before that too.",
+            "intro": "The questions, the rules and the scorer were public before any of the questions was put to a model. The words for every ending were written before that too.",
             "rows": [{"id": "1", "name": "A competitor comes up more often for less known brands", "role": "Main test", "value": value, "bar": RULE.replace("Yes, if", "Holds if").replace("No, if", "Fails if"), "verdict": VERDICT.get(k, ("UNDETERMINED", ""))[0], "shown": VERDICT.get(k, ("", "Undetermined"))[1],
                       "ask": MORE_OFTEN, "note": note.get(k, "")}],
             "more": more, "limits": ("" if st else S.NOTE + " ") + S.LIMIT, "caption": "\"" + QUESTIONS[1] + "\" One of six questions " + ("for each of 49 brands" if st else "asked about each of 49 brands") + ", web search off.", "topic": "Whether AI brings up a competitor when a buyer asks about a brand by name, and whether fame helps"}
@@ -376,9 +383,9 @@ def abstract(res):
     if k in STOPS:
         return t + {"few": "{{bad}} answered fewer than 90% of its questions, and the study gives no result under its own rule. ", "long": "In the first step, too many answers of {{bad}} had more than five sentences. The study stopped there and gives no result. ", "dear": "By the cost of the first step the whole study would have passed its limit. It stopped there and gives no result. "}[k] + P_LIMIT
     t += "Three models gave the answers, and a program read them. A competitor came up in {{less}}% of answers about less known brands and in {{famous}}% of answers about famous ones, a gap of " + IV + ". "
-    t += {"confirmed": "The registered label is confirmed: the gap holds in each model, in both halves of the questions, and when both sorts of brand are set against the same companies. " + ("It is under 15 points. " if res.small else "") + ("Without the brands that serve some states only, the gap cannot be told from zero. " if res.region else ""),
+    t += {"confirmed": "The registered label is confirmed: the gap holds in both halves of the questions and against the same companies, and the figure of each model points the same way. " + ("It is under 15 points. " if res.small else "") + ("Without the brands that serve some states only, the gap cannot be told from zero. " if res.region else ""),
           "falsified": "The registered label is falsified: a gap of 15 points or more is ruled out. " + ("The gap goes the other way, with more competitors for the famous brands. " if res.reversed else ""),
-          "undetermined": "The registered label is undetermined. ", "somewhere": "The registered label is undetermined, because the gap is missing in {{apart}}. ",
+          "undetermined": "The registered label is undetermined. ", "somewhere": "The registered label is undetermined, because the gap is missing or not clear in {{apart}}. ",
           "leaders": "The registered label is undetermined: against the same companies the gap is {{pool}} points ({{plo}} to {{phi}}), so a habit of naming leaders in any answer could explain it. ",
           "list": "The registered label is undetermined, because it depends on names that were missing from the locked list of companies. ", "hardly": "The registered label is that there is nothing to compare, since a competitor hardly ever came up. ", "nearly": "The registered label is that there is nothing to compare, since a competitor came up nearly every time. "}[k]
     return t + P_LIMIT
@@ -394,7 +401,7 @@ def results(res):
         return "The study stopped after its first step of 49 questions. By the cost of that step the whole would have come to ${{whole}}, and the limit was " + CAP + ". " + q + "\n\nNo figure on competitors is given. The other 245 questions were not asked."
     v = res.v
     a = "## 3.1 The gap {-}\n\nA competitor came up in {{less}}% of the answers about less known brands and in {{famous}}% of those about famous ones. The gap is " + IV + ", over {{kinds}} kinds of business with the same weight. " + q + "\n\n"
-    a += "Against the same companies, with both brands of a comparison left out, the gap is {{pool}} points ({{plo}} to {{phi}}). By model it is {{by_model}}. In the questions that hope for a yes it is {{half_yes}}, and in those that only ask to be told {{half_told}}. "
+    a += "Against the same companies, with both brands of a comparison left out, the gap is {{pool}} points ({{plo}} to {{phi}}). By model it is {{by_model}}. In the questions that hope for a yes it is {{half_yes}} (90% interval {{hylo}} to {{hyhi}}), and in those that only ask to be told {{half_told}} ({{htlo}} to {{hthi}}). "
     a += without(res).replace("The result", "The label") + " By kind of business the gap runs from {{low_kind_gap}} ({{low_kind}}) to {{top_kind_gap}} ({{top_kind}})."
     if k == "list":
         lab, why = res.locked
@@ -412,8 +419,9 @@ def results(res):
 def theory(res):
     """What the registration says about the theory, word for word."""
     t = REG[REG.index("**For the theory.**"):REG.index("## §7")]
-    pick = {"confirmed": '"Confirmed" supports', "falsified": '"Falsified" puts', "leaders": '"Leaders" says'}.get(res.key)
+    pick = {"confirmed": '"Confirmed" fits', "falsified": '"Falsified" leaves', "leaders": '"Leaders" says'}.get(res.key)
     s = re.split(r"(?<=\.) (?=[A-Z\"])", " ".join(t.split()).replace("**For the theory.** ", ""))
+    assert not pick or any(x.startswith(pick) for x in s), pick
     return [x for x in s if pick and x.startswith(pick)] + ([s[-1]] if pick else [])
 
 
@@ -424,10 +432,10 @@ def discussion(res):
     t = {"confirmed": "Asked about a brand by name, these systems bring in a competitor more often when people know the brand less. A company that pays for ads on its own name protects a moment that an AI answer can give away." + (" Some of the less known brands serve some states only, and a store or a bank that is not near is a fair reason to name another, which may explain a part of the gap." if res.region else ""),
          "falsified": "Being less known does not cost a brand 15 points or more at this step. " + ("The famous brands met more competitors. That direction was not a hypothesis, and it needs a test of its own before anybody relies on it." if res.reversed else "The interval shows how large a gap is still possible. The bar is what a study of this size can rule out, and a smaller gap can matter."),
          "undetermined": "The interval takes in no gap and one of 15 points or more, so it is the finding. The registration had named a true gap between 5 and 15 points as a likely reason for this ending.",
-         "somewhere": "The gap is there on the whole and missing in {{apart}}. A reader should look at the figures of each part before the overall one.",
+         "somewhere": "The gap is there on the whole, and missing or not clear in {{apart}}. A reader should look at the figures of each part before the overall one.",
          "leaders": "A leader cannot be its own competitor. An AI that drops the names of leaders into any answer therefore makes a gap like this one without treating a small brand worse. The registration had named this as a quite possible ending. If a true gap comes mainly from one leader that is always brought up, the small brand loses all the same, and this study cannot tell the two apart.",
          "list": "The list of companies was written by an AI before any answer, and the names that it lacked change the label. The gap should not be used.",
-         "hardly": "A competitor was so rare that no comparison was possible. When a buyer names a brand, these systems stay with it in a short answer. The place where they choose among brands is then the open question.",
+         "hardly": "A competitor was so rare that no comparison was possible. When a buyer names a brand, these systems hardly ever bring up another one in a short answer. The open question is where others can come in.",
          "nearly": "A competitor came up so often that no comparison was possible. When a buyer names a brand, these systems bring in another one, whichever brand it is."}[k]
     x = theory(res)
     t += "\n\n" + ("The theory behind this program says that AI makes the disadvantage of small brands worse. The registration fixed what this result means for it: " + quote(" ".join(x)) if x else "For the theory behind this program, which says that AI makes the disadvantage of small brands worse, the result settles nothing.")
@@ -456,7 +464,7 @@ def appendix(res):
 
 
 def blocks(res):
-    return {"ABSTRACT": abstract(res), "RESULTS": results(res), "DISCUSSION": discussion(res), "WORLDS": worlds(), "APPENDIX": appendix(res), "REFERENCES": T.references(REG), "QUESTIONS": "\n".join(f"{i}. \"{q}\"" for i, q in enumerate(QUESTIONS, 1)),
+    return {"ABSTRACT": abstract(res), "RESULTS": results(res), "DISCUSSION": discussion(res), "WORLDS": worlds(), "APPENDIX": appendix(res), "REFERENCES": T.references(REG), "QUESTIONS": "\n".join(f"{i}. \"{q}\"" for i, q in enumerate(QUESTIONS, 1)), "WRITERS": WRITERS,
             "ORDER": ("The first step ended the study. " if res.early else "The first step passed its check. ") + "The models were sent {{sent}} questions in all, which cost ${{cost}}." + ("" if res.early else " The scorer ran once, and a second scorer with other code had to agree to 0.001 before anything was published."),
             "DECLARATIONS": T.declarations(REG, "Another session of the same model wrote the texts of this paper for every possible ending on December 25, 2026, before the lock and before any answer. A program chose among them and put in the figures.")}
 

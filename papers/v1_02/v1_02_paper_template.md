@@ -49,9 +49,9 @@ Table: The registered rule. The first line that fits gives the label.
 | Label | Rule |
 |:----------------------------|:----------------------------------------------------------|
 | Nothing to compare | A competitor comes up in 5% of answers or less for both sorts of brand, or in 95% or more for both |
-| Undetermined, not everywhere | The whole interval of the gap is above 0, but the gap is not above 0 in each model and in each half of the questions |
-| Confirmed | The whole interval of the gap is above 0, and so is the whole interval against the same companies |
-| Undetermined, leaders | The whole interval of the gap is above 0, and the one against the same companies is not |
+| Undetermined, leaders | The whole interval of the gap is above 0. The interval against the same companies takes in 0 or less |
+| Undetermined, not everywhere | Both whole intervals are above 0, but the gap is not above 0 in each model, or its 90% interval is not above 0 in each half of the questions |
+| Confirmed | The whole interval of the gap is above 0, and so is the whole interval against the same companies. The gap is above 0 in each model, and its whole 90% interval in each half of the questions |
 | Falsified | The whole interval of the gap is under 15 points |
 | Undetermined | Anything else |
 
@@ -67,13 +67,13 @@ Table: Some of the made-up AI systems, from the registration. The gap is in poin
 |:------------------------------------------------------|---:|----:|----:|----:|----:|
 {{>WORLDS}}
 
-"Same" stands for "nothing to compare". A true gap of about 20 points is confirmed in 68% to 95% of worlds, and one between 5 and 15 points mostly ends as undetermined. An AI that only names the leaders in any answer would be confirmed in 60% of worlds without the rule on the same companies, and is in 2.5% with it.
+"Same" stands for "nothing to compare". A true gap of about 20 points is confirmed in 66% to 94% of worlds, and one between 5 and 15 points ends as undetermined in 41% to 74%. An AI that only names the leaders in any answer puts the whole interval of the gap above 0 in 60% of worlds, and is confirmed in 1.6%.
 
 ## 2.6 Order of events {-}
 
-The registration, the questions, the lists, the scorers and the rules were locked at a public tag before any model was asked. A separate session of the AI model that wrote the study had reviewed it, with a scorer of its own written from the text alone, and the changes are in the log. {{>ORDER}}
+The registration, the questions, the lists, the scorers and the rules were locked at a public tag before any of the questions was put to a model. A separate session of the AI model that wrote the study had reviewed it, with a scorer of its own written from the text alone, and the changes are in the log. {{>ORDER}}
 
-The words of this paper for every possible ending were written on December 25, 2026, before the lock and before any answer existed. A program chose among them and put in the figures.
+The words of this paper for every possible ending were written on December 25 and 26, 2026, before the lock and before any answer existed. A program chose among them and put in the figures.
 
 {{>NOTE}}
 
@@ -89,7 +89,7 @@ The words of this paper for every possible ending were written on December 25, 2
 
 1. **AI systems only.** Whether a buyer follows the hint was not tested.
 2. **Fame comes with other things.** Less known brands are smaller, serve fewer places and are liked a little less. The study compares brands as they are and cannot say which of these does it.
-3. **Six questions.** They were written by one AI. In this program, other questions have moved shares by about 21 points.
+3. **Six questions.** {{>WRITERS}} In this program, other questions have moved shares by about 21 points.
 4. **Reading by words.** A name counts also when the AI calls the competitor worse. Deals and warnings are found by words, so some are missed.
 5. **One AI's knowledge of owners.** The families and spellings come from one AI and were checked in part. Owners change.
 6. **Uneven kinds.** Four kinds have one brand on one side, and they weigh as much as banks.

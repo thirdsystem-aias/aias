@@ -64,7 +64,7 @@ def person(less=.3, famous=.3, by_kind=0.0, by_model=None, by_half=None, regiona
 part = lambda q, m, who, phase, share: m == who and phase in (None, q["phase"]) and zlib.crc32(q["probe_id"].encode()) % 100 < share      # noqa: E731
 WORLDS = {      # name: (ending, what else has to hold, how the answers are made, skipped calls, output tokens)
     "confirmed": ("confirmed", {}, dict(less=.55, famous=.2), None, 120),
-    "confirmed_small": ("confirmed", {"small": True}, dict(less=.13, famous=.03, seed=3), None, 120),
+    "confirmed_small": ("confirmed", {"small": True}, dict(less=.15, famous=.03, seed=3), None, 120),
     "confirmed_regional": ("confirmed", {"region": True}, dict(less=.24, famous=.2, regional=.9, seed=5), None, 120),
     "falsified": ("falsified", {"reversed": False}, dict(less=.24, famous=.2, aside=.1), None, 120),
     "falsified_other_way": ("falsified", {"reversed": True}, dict(less=.15, famous=.5), None, 120),
