@@ -1,0 +1,69 @@
+{
+ "facts": 117,
+ "rows": [
+  {
+   "model": "claude-fable-5-2",
+   "role": "answers",
+   "calls": 234,
+   "usd": {
+    "low": 0.75,
+    "expected": 1.75,
+    "high": 2.95
+   }
+  },
+  {
+   "model": "gpt-6-astra",
+   "role": "answers",
+   "calls": 234,
+   "usd": {
+    "low": 1.15,
+    "expected": 1.36,
+    "high": 2.46
+   }
+  },
+  {
+   "model": "gemini-4-carbon",
+   "role": "answers",
+   "calls": 234,
+   "usd": {
+    "low": 3.6,
+    "expected": 4.28,
+    "high": 6.93
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "role": "reader",
+   "calls": 976,
+   "usd": {
+    "low": 1.12,
+    "expected": 2.2,
+    "high": 4.88
+   }
+  },
+  {
+   "model": "gpt-4o",
+   "role": "reader",
+   "calls": 976,
+   "usd": {
+    "low": 2.73,
+    "expected": 2.83,
+    "high": 3.42
+   }
+  }
+ ],
+ "total": {
+  "low": 9.35,
+  "expected": 12.42,
+  "high": 20.64,
+  "central": 12.42
+ },
+ "google": {
+  "low": 3.6,
+  "expected": 4.28,
+  "high": 6.93
+ },
+ "pause_usd": 27.0,
+ "hard_stop_usd": 30.0,
+ "reader_reserve_usd": 11.0
+}
