@@ -179,3 +179,13 @@ bf35aa1aab2e2a15d3cedf7aee1a943b4aae9840e7d74c57ed7ef966c4c30e1d  scripts/build_
 ```
 
 **Effect on the questions, the rules, the labels and the scorers:** none.
+
+## Entry 4 (December 28, 2026, after the collection and before the score): the joins of spellings
+
+**What was done.** The collection ended with 2,400 of 2,400 answers, 800 from each AI, and each answer came from the model we asked for. The answers were committed, tagged and pushed first. Then the study's program printed the names that no spelling opens, 1,080 of them, in the order of the alphabet, without counts, questions or AIs. A new session of Claude Opus 5.6 that wrote no part of this study read that list and `prereg/spellings_v0_99.csv`, and nothing else of the study. It wrote `data/joins_v0_99.csv`.
+
+**What the file holds.** 293 rows: 25 join a spelling or a product line to a known brand, 265 gather the spellings of 108 new brands, and 3 mark a line that is no brand.
+
+**Cases in doubt.** Joined: Cat & Jack to Target, babyGap to Gap, Baby Dove to Dove, Loom & Leaf to Saatva, Signature Design by Ashley to Ashley, Watercolors to Tressa. Left apart: RRL and Ralph Lauren, Broadway and Broadway Cosmetics, LashLiner and Tori Belle, and one line that holds several names.
+
+**Effect on the questions, the rules, the labels and the scorers:** none. No score exists yet.
