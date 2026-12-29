@@ -1,4 +1,4 @@
-"""texts_kit.py -- fills and builds the paper, the plain report and the site entry of v1.01 and v1.02. The file is the same in both folders; it comes from the kit of v0.89.
+"""texts_kit.py -- fills and builds the paper, the plain report and the site entry of v1.01 and v1.02. It comes from the kit of v0.89. v1.02 has its own copy since December 29, 2026: the advice stands on top, and the site entry has the line for the reader's brand.
 Written on December 25, 2026, before either study was locked or any model was asked. It scores nothing. A study's own words, figures and conditions are in texts_v1_0N.py, which calls run(module).
 
   python3 texts_v1_0N.py --data DIR --out DIR [--layout KIT] [--final] [--date "January 4, 2027"] [--note FILE]
@@ -236,6 +236,7 @@ def report(M, res):
     f = lambda s: html(fill(s, res))      # noqa: E731
     two = lambda v: [(f(h), [f(p) for p in ps if p]) for h, ps in v]      # noqa: E731
     X["title"], X["line"] = curly(fill(X["title"], res)), f(X["line"])
+    X["first"] = two([X["first"]])[0]
     X["left"], X["right"], X["limits"] = two(X["left"]), two(X["right"]), two(X["limits"])
     X["numbers"] = [(f("**" + a + "**").replace("<b>", "").replace("</b>", ""), f(b)) for a, b in X["numbers"] if b]
     X["disc"] = {k: f(X["disc"][k]) for k in DISC_KEYS}
@@ -243,6 +244,8 @@ def report(M, res):
     if X.get("table"):
         T = X["table"]
         T["title"], T["lead"], T["head"] = f(T["title"]), [f(x) for x in T["lead"]], [f(x) for x in T["head"]]
+        if T.get("end"):
+            T["end"] = f(T["end"])
         T["rows"] = [(k, f(x) if k == "cat" else [f(y) for y in x]) for k, x in T["rows"]]
     X["code"], X["kicker"] = M.CODE, M.KICKER
     if X.get("pointer"):
@@ -321,12 +324,15 @@ def site(M, res):
                          {"label": "Paper, report and code on GitHub", "href": "TO_FILL", "note": "TO_FILL"}, {"label": "Data on OSF", "href": "https://osf.io/ec6wh/files/osfstorage", "note": f"Folder {M.FOLDER}"}],
              "models": list(M.NAMES.values()),
              "source": f"Source: Third System, AIAS\u2122 {ident}, pre-registration tag {ident}-prereg-r1, scored once. Registration, answers and results: osf.io/ec6wh, folder {M.FOLDER}. Report {M.CODE}, SHA-256 TO_FILL. Paper, SHA-256 TO_FILL."}},
+         "so-what.json": {ident: f(S["so_what"])}, "titles.json": {ident: {"title": f(S["title"]), "line": f(S["line"]), "was": f(S["title"]), "paper": f"{M.PAPER} {M.PAPER_SUB}"}}, "study-figures.json": {ident: S["figure"](f)} if S["figure"] else {},
          "Studies list": {"id": ident, "date": "TO_FILL", "type": "Validity", "title": f(S["title"]), "paperTitle": f"{M.PAPER} {M.PAPER_SUB}", "topic": f(S["topic"]), "paper": "TO_FILL", "paperPages": "TO_FILL", "report": "TO_FILL", "reportPages": 3, "found": f(S["found"])}}
     p = e["plain.json"][ident]
     s = re.split(r"(?<=[.?!])\s+(?=[A-Z])", p["short"])
     n = len(p["short"].split()), max(len(x.split()) for x in s)
     if not (60 < len(p["found"]) <= 160 and 2 <= len(s) <= 11 and n[0] <= 258 and n[1] <= 45):      # the site's own tests
         stop(f"the site's limits: found {len(p['found'])}, sentences {len(s)}, words {n[0]}, longest {n[1]}: {p['found']}")
+    if re.search(r"\d", e["so-what.json"][ident]):
+        stop("the line for the reader's brand holds a figure")
     if re.search("['\"]", p["found"] + p["short"]) or NOT_PUBLIC.search(json.dumps(e, ensure_ascii=False)):
         stop("a straight quote or an employer's name")
     return e
@@ -335,7 +341,7 @@ def site(M, res):
 def site_page(M, e):
     ident = M.ID
     r, l = e["study-results.json"][ident], e["Studies list"]
-    return "\n".join(["> " + e["note"], "", f"# {l['title']}", "", l["found"], "", f"AIAS\u2122 {ident}. The paper: {l['paperTitle']}", "", "## In short", "", e["plain.json"][ident]["short"], "", f"## {r['tableTitle']}", "", r["tableIntro"], "",
+    return "\n".join(["> " + e["note"], "", f"# {l['title']}", "", "**For your brand.** " + e["so-what.json"][ident], "", l["found"], "", f"AIAS\u2122 {ident}. The paper: {l['paperTitle']}", "", "## In short", "", e["plain.json"][ident]["short"], "", f"## {r['tableTitle']}", "", r["tableIntro"], "",
                       "| " + " | ".join(r["columns"]) + " |", "|---|---|", *(f"| **{x['name']}** ({x['role'].lower()}). {x['bar']} | {x['value']} **{x['shown']}.** {x['note']} |" for x in r["rows"]), "", r["tableCaption"], "", "**More on this result.** " + r["gate"], "",
                       "**What it can’t show.** " + r["limits"], "", f"## {r['ruleTitle']}", "", "\n\n".join(r["rule"]), "", r["source"]]) + "\n"
 

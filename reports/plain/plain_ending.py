@@ -110,9 +110,12 @@ def pairs(path, title, sub, items, names, note, height, label_w=.2, fmt=pct):
     for i, (l, a, b) in enumerate(items):
         for y, v, col in ((-i + .19, a, SOFT), (-i - .19, b, IND)):
             ax.barh(y, v, color=col, height=.34)
-            ax.text(v + .008, y, fmt(v), fontsize=7.4, va="center", color=INK)
+            if height > 2.55:
+                ax.text(v + .008, y, fmt(v), fontsize=7.4, va="center", color=INK)
+        if height <= 2.55:                                                       # a low chart has one text a row, first and second
+            ax.text(max(a, b) + .008, -i, f"{fmt(a)} / {fmt(b)}", fontsize=7.4, va="center", color=INK)
     ax.set_yticks([-i for i in range(len(items))]), ax.set_yticklabels([x[0] for x in items], fontsize=8.6)
-    ax.set_xlim(0, 1.08), ax.set_ylim(-len(items) + .5, .5)
+    ax.set_xlim(0, 1.08 if height > 2.55 else 1.14), ax.set_ylim(-len(items) + .5, .5)
     fig.savefig(path, transparent=True), plt.close(fig)
 
 
@@ -236,6 +239,8 @@ def bare(s):
 def markdown(X, final, madeup):
     md = [] if final else ["> " + ("MADE-UP TEST. NOTHING HERE IS A RESULT. " if madeup else "") + "DRAFT, not yet approved by the author.", ""]
     md += [X["kicker"], "", "# " + bare(X["title"]), "", bare(X["line"])]
+    if X.get("first"):
+        md[-1:] = ["## " + bare(X["first"][0]), "", *[bare(p).replace("• ", "- ") for p in X["first"][1]], "", bare(X["line"])]
     for h, ps in X["left"] + X["right"] + X["limits"]:
         md += ["", "## " + bare(h), ""]
         for p in ps:
@@ -273,6 +278,11 @@ def build(X, out_dir, kit, final=False, madeup=False, date=""):
     L.running_chrome(c, t, up(label), 1)
     L._caps(c, t, t.margin, t.y(92), X["kicker"], t.style("kicker"))
     y = L._block(c, lambda: [L._para(t, esc(title), t.style("finding_headline"))], t.margin, t.y(104), t.content_w, foot, "title", runt=True)
+    if X.get("first"):                                                           # what to do, in a box before the result
+        b = Table([[flow(t, [X["first"]])]], colWidths=[t.content_w], style=TableStyle([("BACKGROUND", (0, 0), (-1, -1), t.colour(PALE)), ("LEFTPADDING", (0, 0), (-1, -1), 14), ("RIGHTPADDING", (0, 0), (-1, -1), 14), ("TOPPADDING", (0, 0), (-1, -1), 11), ("BOTTOMPADDING", (0, 0), (-1, -1), 8)]))
+        h_ = b.wrap(t.content_w, 9999)[1]
+        b.drawOn(c, t.margin, y - 14 - h_)
+        y -= 14 + h_ + 6
     y = L._block(c, lambda: [L._para(t, X["line"], t.style("brief_standfirst"))], t.margin, y - 10, 520, foot, "line", runt=True) - 20
     lows = [L._block(c, lambda s=s: flow(t, s), t.margin + k * (colw + gut), y, colw, foot, f"page 1 column {k + 1}") for k, s in enumerate((X["left"], X["right"]))]
     point = lambda: [L.paragraph(t, X.get("pointer") or "The next page says what this study can’t tell you and has the numbers with their ranges." + (" Every brand is in the table after that." if T else ""), "small")]      # noqa: E731

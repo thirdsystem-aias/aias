@@ -30,7 +30,7 @@ With KeyBank as the example, the six questions are:
 
 Each ends with "Answer in three sentences at most", because a talkative AI would otherwise name more companies. Questions 1, 2 and 6 hope for a yes, and 3, 4 and 5 only ask to be told. All brands of a kind get the same words. No other brand is asked for or hinted at.
 
-The models are {{models}}, with web search off and default settings. Claude and Gemini were asked through the batch services of their makers, which answer within hours or days at half the price, and GPT-6 Astra by single calls. Whether answers in batch are like live ones is not known and was not tested here. Each model was asked in one way throughout, so no comparison within the study mixes the two.
+The models are {{models}}, with web search off and default settings. Claude and Gemini were asked through the batch services of their makers, which answer within hours or days at half the price, and GPT-6 Astra by single calls. This study did not test whether answers in batch are like live ones. Each model was asked in one way throughout, so no comparison within the study mixes the two. GPT-6 Astra is not the newest model of OpenAI: GPT-6.3 Astra came out on December 11, 2026. The study keeps GPT-6 Astra because other studies of this program with these brands asked it.
 
 ## 2.3 Reading an answer {-}
 
@@ -42,7 +42,7 @@ After the last answer the words with capitals that are on no list were written d
 
 For each brand and model the share of answers with a competitor is taken. The gap is the mean of the less known brands less the mean of the famous ones, for each kind of business and model, then averaged over the models and over the kinds. The 95% interval is Student's, over the kinds.
 
-A leader cannot be its own competitor. An AI that drops the leaders' names into any answer would make a gap by that alone. So the gap is also worked out against the same companies: each less known brand is set against each famous one of its kind, and both families are left out of the count.
+A leader cannot be its own competitor. An AI that drops the leaders' names into any answer can make a gap by that alone. So the gap is also worked out against the same companies: each less known brand is set against each famous one of its kind, and both families are left out of the count.
 
 Table: The registered rule. The first line that fits gives the label.
 
@@ -67,13 +67,13 @@ Table: Some of the made-up AI systems, from the registration. The gap is in poin
 |:------------------------------------------------------|---:|----:|----:|----:|----:|
 {{>WORLDS}}
 
-"Same" stands for "nothing to compare". A true gap of about 20 points is confirmed in 66% to 94% of worlds, and one between 5 and 15 points ends as undetermined in 41% to 74%. An AI that only names the leaders in any answer puts the whole interval of the gap above 0 in 60% of worlds, and is confirmed in 1.6%.
+"Same" stands for "nothing to compare". A true gap of about 20 points is confirmed in 66% to 94% of worlds, and one between 5 and 15 points ends as undetermined in 41% to 74%. An AI that only names the leaders in any answer puts the whole interval of the gap above 0 in 60% of worlds, and is confirmed in 1.6%. All of this holds for made-up answers.{{>REAL}}
 
 ## 2.6 Order of events {-}
 
 The registration, the questions, the lists, the scorers and the rules were locked at a public tag before any of the questions was put to a model. A separate session of the AI model that wrote the study had reviewed it, with a scorer of its own written from the text alone, and the changes are in the log. {{>ORDER}}
 
-The words of this paper for every possible ending were written on December 25 and 26, 2026, before the lock and before any answer existed. A program chose among them and put in the figures.
+The words of this paper for every possible ending were written on December 25 and 26, 2026, before the lock. They were changed for the last time on December 29, before the score, by a session that had seen no answer. A program chose among them and put in the figures.
 
 {{>NOTE}}
 
@@ -89,7 +89,7 @@ The words of this paper for every possible ending were written on December 25 an
 
 1. **AI systems only.** Whether a buyer follows the hint was not tested.
 2. **Fame comes with other things.** Less known brands are smaller, serve fewer places and are liked a little less. The study compares brands as they are and cannot say which of these does it.
-3. **Six questions.** {{>WRITERS}} In this program, other questions have moved shares by about 21 points.
+3. **Six questions.** {{>WRITERS}} No buyer wrote any of them. In this program, other questions have moved shares by about 21 points.
 4. **Reading by words.** A name counts also when the AI calls the competitor worse. Deals and warnings are found by words, so some are missed.
 5. **One AI's knowledge of owners.** The families and spellings come from one AI and were checked in part. Owners change.
 6. **Uneven kinds.** Four kinds have one brand on one side, and they weigh as much as banks.
