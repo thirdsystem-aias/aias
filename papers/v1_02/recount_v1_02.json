@@ -1,0 +1,104 @@
+{
+ "note": "Worked out after the score. Not registered, no label.",
+ "answers with a competitor": [
+  99,
+  882
+ ],
+ "less known": [
+  62,
+  432
+ ],
+ "famous": [
+  37,
+  450
+ ],
+ "by kind": {
+  "banks": [
+   3,
+   144
+  ],
+  "investment firms": [
+   52,
+   108
+  ],
+  "supermarkets": [
+   26,
+   108
+  ],
+  "hotels": [
+   8,
+   126
+  ],
+  "airlines": [
+   3,
+   108
+  ],
+  "make-up": [
+   0,
+   90
+  ],
+  "coffee chains": [
+   4,
+   54
+  ],
+  "burger chains": [
+   1,
+   72
+  ],
+  "bacon": [
+   1,
+   36
+  ],
+  "chicken": [
+   1,
+   36
+  ]
+ },
+ "two kinds with most": [
+  "investment firms",
+  "supermarkets"
+ ],
+ "in those two": [
+  78,
+  216
+ ],
+ "in the others": [
+  21,
+  666
+ ],
+ "gap in the others": -0.01794,
+ "gap in those two": {
+  "investment firms": 0.097222,
+  "supermarkets": 0.111111
+ },
+ "brands of those two": {
+  "famous": [
+   4,
+   25
+  ],
+  "less": [
+   8,
+   24
+  ]
+ },
+ "kinds with none or one": 4,
+ "luck, 20,000 deals": {
+  "mean": 0.024503,
+  "95%": 0.058796,
+  "as large as ours": 16825
+ },
+ "of those two, price or fees in the sentence": 67,
+ "gap without the one dish": [
+  0.000926,
+  -0.049199,
+  0.05105
+ ],
+ "names added": [
+  28,
+  1
+ ],
+ "neither named nor unnamed": 634,
+ "unnamed only": 149,
+ "groups recounted": 81,
+ "groups that differ": 0
+}

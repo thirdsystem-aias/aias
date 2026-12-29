@@ -73,7 +73,7 @@ Table: Some of the made-up AI systems, from the registration. The gap is in poin
 
 The registration, the questions, the lists, the scorers and the rules were locked at a public tag before any of the questions was put to a model. A separate session of the AI model that wrote the study had reviewed it, with a scorer of its own written from the text alone, and the changes are in the log. {{>ORDER}}
 
-The words of this paper for every possible ending were written on December 25 and 26, 2026, before the lock. They were changed for the last time on December 29, before the score, by two sessions that had seen no answer. A program chose among them and put in the figures.
+The words of this paper for every possible ending were written on December 25 and 26, 2026, before the lock. They were changed for the last time on December 29, before the score, by two sessions that had seen no answer. A program chose among them and put in the figures.{{>CORRECTED}}
 
 {{>NOTE}}
 
@@ -94,7 +94,7 @@ The words of this paper for every possible ending were written on December 25 an
 5. **One AI's knowledge of owners.** The families and spellings come from one AI and were checked in part. Owners change.
 6. **Uneven kinds.** Four kinds have one brand on one side, and they weigh as much as banks.
 7. **An older survey.** "Known" is what an online panel said in 2020 and 2024.
-8. **Setting.** Three models, a few days, US English, one short answer to each question, an interface for programs, with two of the models asked in batch. In the apps the answers are longer, search is often on, and a competitor may pay to be there. The share can be higher.
+8. **Setting.** Three models, {{>DAYS}}, US English, one short answer to each question, an interface for programs, with two of the models asked in batch. In the apps the answers are longer, search is often on, and a competitor may pay to be there. The share can be higher.{{>LIMIT9}}
 
 # 6. Future research
 

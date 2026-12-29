@@ -299,3 +299,71 @@ dca13811f824957e0a05ad35306b771036f5bc592c73191ff3c4c7b6ff20f35e  reports/plain/
 ```
 
 **Effect on the questions, the rules, the labels and the scorers:** none.
+
+## Entry 8 (December 29, 2026, after the score): corrected and added sentences in the paper, the report and the site entry, and what was counted after the result
+
+**When.** Written on December 29, 2026, after the score, and entered with the paper. The report and the site entry come out with the site's release in January 2027.
+
+**What.** Entry 7 fixed the texts for every ending and allowed only changes of layout, grammar, dates and links after the score. On the real result some sentences weren't exact, and the most useful finding for a reader wasn't in them. They were changed after the score, by a session of Claude Opus 5.6 that knew the result. It's the first of the two sessions that changed the texts on December 29 (Entry 7). This goes beyond what Entry 7 allows, so every old and new sentence stands here. The registered sentences, the title, the label and the figures of the scorer are the same.
+
+**The main reason.** The scorer's shares are averages over ten kinds of business with the same weight. Entry 7's texts called them shares "of the answers". Counted answer by answer, a competitor came up in 99 of 882 (11%), and not in 9%. For less known brands it's 62 of 432 (14%), and for famous ones 37 of 450 (8%). Most of that distance comes from the mix of brands: 8 of the 24 less known brands are investment firms or supermarkets, where competitors are common, and 4 of the 25 famous ones.
+
+| Where | Old | New | Why |
+|---|---|---|---|
+| Paper, abstract and 3.1; report, page 1; site, summary and test | A competitor came up in 10% of the answers about less known brands and in 9% ... | On average over ten kinds of business (or: over the kinds), a competitor came up in 10% ... | It's an average over kinds |
+| Paper, 3.1 | ... over 10 kinds of business with the same weight | ... with the same weight for each kind | Said just before |
+| Paper, 3.2 | Over all brands a competitor came up in 9% of the answers (0 to 20). By model the share is ... | On average over the ten kinds of business a competitor came up in 9% of the answers (95% interval 0 to 20, held inside 0 to 100). Counted answer by answer it is 99 of 882, or 11%. By model, answer by answer, the share is ... | The two were mixed. The scorer's lower end is −1 |
+| Report, The numbers; site, more on this result | A competitor came up in 9% of all answers (0 to 20). By AI: ... | On average over the ten kinds of business 9% (0 to 20). Answer by answer it's 99 of 882, or 11%, and by AI ... (site: On average over the kinds a competitor came up in 9% of the answers (0 to 20). Counted answer by answer it's 99 of 882, or 11%.) | The same |
+| Charts of the report and the site | Share of answers that name one, by AI model and by kind of question. Site: Share of the answers that name a competitor. | Both add: on average over ten kinds of business | The same |
+| Paper, 3.3; report, The numbers | 28 company names | 28 names and spellings. Paper: all but one of them of companies on the list or of what they sell | Only one is a new company |
+| Paper, 3.4 | Between a famous and a less known brand of a kind, the famous one was named for the other more often than the reverse by 2 points (−1 to 6). This was expected before any answer and has no label. | How much more often the famous brand of a pair was named for the less known one than the reverse: 2 points (−1 to 6). A figure above zero was expected before any answer, and the interval takes in zero. It has no label. | The interval takes in zero |
+| Report, Who gets the introduction | The two figures alone | We expected the first to be above zero, and we can't tell if it is. | The same |
+| Paper, 5, limit 8 | a few days | one day | All questions were asked on December 29, 2026 |
+| Report, What we can rule out | So a gap of 15 points or more is ruled out. A smaller one isn't. Below zero means more for the famous brands. | Below zero means more for the famous brands. So 15 points or more is ruled out, and a smaller gap isn't. | Shorter, for room |
+| Report, Who came up most | Fidelity (investment firms), Vanguard (investment firms) and Charles Schwab (investment firms). | Fidelity, Vanguard and Charles Schwab. Of the 99 answers with a competitor, 78 were about investment firms and supermarkets. In 67 of those, the sentence with the name spoke of prices or fees. | Three names of one kind say little |
+
+**Sentences added after the score.**
+
+| Where | Text |
+|---|---|
+| Report, first box | Are you an investment firm or a supermarket? Start now. A competitor came up in 48% and 24% of those answers, and in 3% of the others. |
+| Report, page 1 (it takes the place of "By luck alone, two groups of these brands would be about 2 points apart.") | Is there no difference, then? We can't say that. Competitors were rare, so even 6 points more would be a lot. But our gap is no bigger than luck alone gives, about 2 points. |
+| Report, The numbers | Answer by answer, not registered. A competitor came up in 62 of 432 answers about less known brands (14%) and 37 of 450 about famous ones (8%). That's mostly because more of the less known ones are investment firms and supermarkets. We counted this after the result. One of the 99 finds is a dish. |
+| Report, use of AI | A few were corrected or added after the result, and the study's log quotes them. |
+| Site, for your brand | Is your brand less known? Don't plan for a big penalty when a buyer asks AI about it by name. Do check who else comes up, above all if you're an investment firm or a supermarket. |
+| Site, summary | A difference is still possible: competitors were rare, so even 6 points more would be a lot. 78 of the 99 answers with a competitor were about investment firms and supermarkets. |
+| Site, beside the verdict | It rules out a gap of 15 points or more. It doesn't show that there's no gap. |
+| Site, above the test | We corrected and added a few after the result, and the study's log quotes them. |
+| Paper, abstract | A smaller difference is still possible, and it could matter, since competitors were rare. Of the 99 answers with one, 78 were about investment firms and supermarkets. |
+| Paper, 2.6 | After the score a few sentences were corrected or added, and Entry 8 of the log quotes each one, old and new. Section 3.5 and limit 9 are among them. |
+| Paper, 3.5 | The whole section, "Worked out after the result" |
+| Paper, 4 | This no is a statement about large gaps, and it leaves room for a real difference. Competitors were rare here, 9% on average, and nearly absent in most kinds. Against that, a gap at the top of the interval, 6 points, would be large. In the made-up worlds where competitors are rare, a true gap of 8 points still ended in a no in 30% of studies, and one of 6 points in 47%. The study's own gap of 1 point is no larger than what chance alone gives. |
+| Paper, 4 | Where competitors do come up, they come up for famous brands too, and mostly in two kinds of business. An investment firm or a supermarket, famous or not, has a reason to look at who else is named. |
+| Paper, 5, limit 9 | **Few competitors.** Four of the ten kinds have one answer with a competitor or none. In the made-up worlds, the 95% interval held the true gap in 90% to 98% of cases, and it was a little too narrow where competitors are rare for famous brands. |
+| Paper, use of AI | Another corrected and added a few after the score (Entry 8 of the log). |
+
+**Section 3.5 of the paper, in full.** Nothing in this section was registered or has a label. Two kinds of business hold most of what was found. Of the 99 answers with a competitor, 78 are about investment firms and supermarkets: 48% of the answers about the first and 24% of those about the second. In the other eight kinds together it is 21 of 666, or 3%. In 67 of the 78, the sentence that names the competitor speaks of prices, costs or fees. Counted answer by answer, a competitor came up in 62 of 432 answers about less known brands (14%) and in 37 of 450 about famous ones (8%). Most of that distance comes from the mix of brands: 8 of the 24 less known brands are investment firms or supermarkets, and 4 of the 25 famous ones. The registered gap compares brands of the same kind and gives each kind the same weight. In these two kinds it is 10 and 11 points, and on average over the other eight −2. No single kind has a test, and kinds picked after the result can stand out by luck. A session of Claude Opus 5.6 looked at the name and the words around it in all 99 answers. One does not name a competitor: "fast-food staples like Smashburgers" is a dish, and the program took it for the chain Smashburger. Without it the gap is 0.1 points (−5 to 5), and the label is the same.
+
+**The misread dish.** The answer is about Jack in the Box, from Gemini 4 Carbon. The locked files keep it as it was read. Names that the program missed weren't looked for again.
+
+**What luck alone gives.** Entry 7's check, with 2,000 deals: 2 points on average, 6 or less in 95% of them, and 1,668 deals with a gap at least as large as the study's. The recount, with 20,000 deals of its own: 2.5 points on average, 5.9 in 95%, and 16,825 deals.
+
+**Layout.** On page 1 of the report the names that came up most stand on the left and the result on the right, and the chart shows all brands and the three AIs. The two kinds of question are in the box The numbers.
+
+**Recount.** `papers/v1_02/recount_v1_02.py` works out 81 groups of figures again from the public files, without the study's rules or scorer. All agree with `v102_verdicts.json`. The blind reader of Entry 4b reads the 882 answers in the same way as the study's reader. Both of the other scorers give the same label and the same figures to six decimals.
+
+**SHA-256.** The first two take the place of the sums of the same files in Entry 7. The other five files of Entry 7 are unchanged. The program was run again on the 17 named and 40 random made-up results of Entry 7 after the changes: 1,357 checks, no fault. The report and the site entry aren't out yet, so their files have no sums here.
+
+```
+a1a0ddc4fd52a44e044218dbacd40ee01006486efbc2b8c68edc1af98d7817e7  papers/v1_02/texts_v1_02.py
+47696b559fe5b252647d052b2abae48b6542f2193c613507270524c24075230f  papers/v1_02/v1_02_paper_template.md
+0e61acdfb9c030cda224e3b473f488edcbdc40075a07fbd16c5de289dabcfc8c  papers/v1_02/recount_v1_02.py
+dba9bcdc9b873f26488e1a38067aef6f403d6d12c40a7660a24910cfa545e64e  papers/v1_02/recount_v1_02.json
+c035c91fc92957dd0cd1baeb417a09c51bee019955e383b347cd83a53b6c0427  papers/v1_02/provenance.json
+76b1aab7625b99d1c45bc8b1bd03144286c5f378b09829a140a02402b5c6f8c7  papers/v1_02/figs/chart_01.pdf
+768f7a81f016cc193fa91c30eeceff8887e91a5893938b21912d14007b97b0f9  papers/v1_02/figs/chart_02.pdf
+f51a5ff3b4ba58f237d0fbc58fb98cce3c01bae1957a3ced4ca8948f5425d2c7  papers/v1_02/v1_02_paper.md
+408caa62a51bbf228f3c79f43c33ca693e682bed4f5bce1948642a3f71c0399b  papers/v1_02/v1_02_paper.pdf
+```
+
+**Effect on the questions, the rules, the labels and the scorers:** none.

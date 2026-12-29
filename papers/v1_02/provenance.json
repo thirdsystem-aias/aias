@@ -1,0 +1,409 @@
+{
+ "made_up": false,
+ "ending": "falsified",
+ "values": {
+  "a_famous": {
+   "printed": "37",
+   "source": "recount_v1_02.json"
+  },
+  "a_famous_all": {
+   "printed": "450",
+   "source": "recount_v1_02.json"
+  },
+  "a_famous_pct": {
+   "printed": "8",
+   "source": "recount_v1_02.json"
+  },
+  "a_less": {
+   "printed": "62",
+   "source": "recount_v1_02.json"
+  },
+  "a_less_all": {
+   "printed": "432",
+   "source": "recount_v1_02.json"
+  },
+  "a_less_pct": {
+   "printed": "14",
+   "source": "recount_v1_02.json"
+  },
+  "a_rest": {
+   "printed": "21",
+   "source": "recount_v1_02.json"
+  },
+  "a_rest_all": {
+   "printed": "666",
+   "source": "recount_v1_02.json"
+  },
+  "a_rest_pct": {
+   "printed": "3",
+   "source": "recount_v1_02.json"
+  },
+  "a_two": {
+   "printed": "78",
+   "source": "recount_v1_02.json"
+  },
+  "a_two_all": {
+   "printed": "216",
+   "source": "recount_v1_02.json"
+  },
+  "a_two_pct": {
+   "printed": "36",
+   "source": "recount_v1_02.json"
+  },
+  "abs": {
+   "printed": "1",
+   "source": "v102_verdicts.json"
+  },
+  "add": {
+   "printed": "0.4",
+   "source": "v102_verdicts.json, gap_with_the_names_added",
+   "value": 0.003703704
+  },
+  "added": {
+   "printed": "28",
+   "source": "v102_verdicts.json"
+  },
+  "adhi": {
+   "printed": "6",
+   "source": "v102_verdicts.json, gap_with_the_names_added",
+   "value": 0.057146542
+  },
+  "adlo": {
+   "printed": "−5",
+   "source": "v102_verdicts.json, gap_with_the_names_added",
+   "value": -0.049739134
+  },
+  "anhi": {
+   "printed": "6",
+   "source": "v102_verdicts.json, gap_any_mention",
+   "value": 0.06106244
+  },
+  "anlo": {
+   "printed": "−4",
+   "source": "v102_verdicts.json, gap_any_mention",
+   "value": -0.042543921
+  },
+  "any": {
+   "printed": "1",
+   "source": "v102_verdicts.json, gap_any_mention",
+   "value": 0.009259259
+  },
+  "apart": {
+   "printed": "GPT-6 Astra, the questions that hope for a yes and the questions that only ask to be told",
+   "source": "v102_verdicts.json"
+  },
+  "as_big": {
+   "printed": "1,668",
+   "source": "coded_v1_02.csv, brands dealt by lot"
+  },
+  "by_model": {
+   "printed": "0.1 for Claude Fable 5.2, 0 for GPT-6 Astra and 2 for Gemini 4 Carbon",
+   "source": "v102_verdicts.json"
+  },
+  "chance": {
+   "printed": "2",
+   "source": "coded_v1_02.csv, brands dealt by lot",
+   "value": 0.024129861111111112
+  },
+  "chance_hi": {
+   "printed": "6",
+   "source": "coded_v1_02.csv, brands dealt by lot",
+   "value": 0.05833333333333335
+  },
+  "collected": {
+   "printed": "December 29, 2026",
+   "source": "v102_raw.jsonl"
+  },
+  "cost": {
+   "printed": "5.87",
+   "source": "v102_raw.jsonl"
+  },
+  "deals": {
+   "printed": "2,000",
+   "source": "coded_v1_02.csv, brands dealt by lot"
+  },
+  "dish": {
+   "printed": "0.1",
+   "source": "recount_v1_02.json"
+  },
+  "dishhi": {
+   "printed": "5",
+   "source": "recount_v1_02.json"
+  },
+  "dishlo": {
+   "printed": "−5",
+   "source": "recount_v1_02.json"
+  },
+  "doesnt_know_f": {
+   "printed": "0",
+   "source": "v102_verdicts.json"
+  },
+  "doesnt_know_l": {
+   "printed": "1",
+   "source": "v102_verdicts.json"
+  },
+  "famous": {
+   "printed": "9",
+   "source": "v102_verdicts.json"
+  },
+  "gap": {
+   "printed": "1",
+   "source": "v102_verdicts.json, gap",
+   "value": 0.006481481
+  },
+  "half_told": {
+   "printed": "1",
+   "source": "v102_verdicts.json",
+   "value": 0.010185185
+  },
+  "half_yes": {
+   "printed": "0.3",
+   "source": "v102_verdicts.json",
+   "value": 0.002777778
+  },
+  "hi": {
+   "printed": "6",
+   "source": "v102_verdicts.json, gap",
+   "value": 0.058100837
+  },
+  "hthi": {
+   "printed": "6",
+   "source": "v102_verdicts.json",
+   "value": 0.064242667
+  },
+  "htlo": {
+   "printed": "−4",
+   "source": "v102_verdicts.json",
+   "value": -0.043872297
+  },
+  "hyhi": {
+   "printed": "4",
+   "source": "v102_verdicts.json",
+   "value": 0.044664282
+  },
+  "hylo": {
+   "printed": "−4",
+   "source": "v102_verdicts.json",
+   "value": -0.039108726
+  },
+  "k1": {
+   "printed": "investment firms",
+   "source": "recount_v1_02.json"
+  },
+  "k1_gap": {
+   "printed": "10",
+   "source": "recount_v1_02.json"
+  },
+  "k1_pct": {
+   "printed": "48",
+   "source": "recount_v1_02.json"
+  },
+  "k2": {
+   "printed": "supermarkets",
+   "source": "recount_v1_02.json"
+  },
+  "k2_gap": {
+   "printed": "11",
+   "source": "recount_v1_02.json"
+  },
+  "k2_pct": {
+   "printed": "24",
+   "source": "recount_v1_02.json"
+  },
+  "kinds": {
+   "printed": "10",
+   "source": "v102_verdicts.json"
+  },
+  "ldhi": {
+   "printed": "0.3",
+   "source": "v102_verdicts.json, leaders_apart",
+   "value": 0.003173179
+  },
+  "ldlo": {
+   "printed": "−7",
+   "source": "v102_verdicts.json, leaders_apart",
+   "value": -0.068566698
+  },
+  "lead": {
+   "printed": "−3",
+   "source": "v102_verdicts.json, leaders_apart",
+   "value": -0.032696759
+  },
+  "less": {
+   "printed": "10",
+   "source": "v102_verdicts.json"
+  },
+  "level": {
+   "printed": "9",
+   "source": "v102_verdicts.json, level",
+   "value": 0.093518519
+  },
+  "level_by_model": {
+   "printed": "19% for Claude Fable 5.2, 3% for GPT-6 Astra and 12% for Gemini 4 Carbon",
+   "source": "v102_verdicts.json"
+  },
+  "lhi": {
+   "printed": "20",
+   "source": "v102_verdicts.json, level",
+   "value": 0.19708429
+  },
+  "like": {
+   "printed": "−3",
+   "source": "v102_verdicts.json"
+  },
+  "listed": {
+   "printed": "557",
+   "source": "rivals_v1_02.csv"
+  },
+  "llo": {
+   "printed": "0",
+   "source": "v102_verdicts.json, level",
+   "value": -0.010047253
+  },
+  "lo": {
+   "printed": "−5",
+   "source": "v102_verdicts.json, gap",
+   "value": -0.045137874
+  },
+  "low_kind": {
+   "printed": "coffee chains",
+   "source": "v102_verdicts.json"
+  },
+  "low_kind_gap": {
+   "printed": "−11",
+   "source": "v102_verdicts.json"
+  },
+  "models": {
+   "printed": "Claude Fable 5.2, GPT-6 Astra and Gemini 4 Carbon",
+   "source": "config_v1_02.py"
+  },
+  "n_added": {
+   "printed": "28 names and spellings",
+   "source": "v102_verdicts.json"
+  },
+  "n_kinds_up": {
+   "printed": "4",
+   "source": "v102_verdicts.json"
+  },
+  "nghi": {
+   "printed": "6",
+   "source": "v102_verdicts.json, gap_without_hotels_and_investment_firms",
+   "value": 0.061408678
+  },
+  "nglo": {
+   "printed": "−6",
+   "source": "v102_verdicts.json, gap_without_hotels_and_investment_firms",
+   "value": -0.057936456
+  },
+  "nog": {
+   "printed": "0.2",
+   "source": "v102_verdicts.json, gap_without_hotels_and_investment_firms",
+   "value": 0.001736111
+  },
+  "phi": {
+   "printed": "6",
+   "source": "v102_verdicts.json, same_pool",
+   "value": 0.057479824
+  },
+  "plo": {
+   "printed": "−5",
+   "source": "v102_verdicts.json, same_pool",
+   "value": -0.04590575
+  },
+  "pool": {
+   "printed": "1",
+   "source": "v102_verdicts.json, same_pool",
+   "value": 0.005787037
+  },
+  "price": {
+   "printed": "67",
+   "source": "recount_v1_02.json"
+  },
+  "qhi": {
+   "printed": "19",
+   "source": "v102_verdicts.json"
+  },
+  "qlo": {
+   "printed": "5",
+   "source": "v102_verdicts.json"
+  },
+  "raw": {
+   "printed": "11",
+   "source": "coded_v1_02.csv"
+  },
+  "raw_all": {
+   "printed": "882",
+   "source": "coded_v1_02.csv"
+  },
+  "raw_n": {
+   "printed": "99",
+   "source": "coded_v1_02.csv"
+  },
+  "reg": {
+   "printed": "1",
+   "source": "v102_verdicts.json, gap_without_regional_brands",
+   "value": 0.008487654
+  },
+  "rest_gap": {
+   "printed": "−2",
+   "source": "recount_v1_02.json"
+  },
+  "rhi": {
+   "printed": "7",
+   "source": "v102_verdicts.json, gap_without_regional_brands",
+   "value": 0.070281692
+  },
+  "rlo": {
+   "printed": "−5",
+   "source": "v102_verdicts.json, gap_without_regional_brands",
+   "value": -0.053306384
+  },
+  "sent": {
+   "printed": "882",
+   "source": "v102_raw.jsonl"
+  },
+  "speaks_of_area_f": {
+   "printed": "35",
+   "source": "v102_verdicts.json"
+  },
+  "speaks_of_area_l": {
+   "printed": "40",
+   "source": "v102_verdicts.json"
+  },
+  "top3": {
+   "printed": "Fidelity (investment firms), Vanguard (investment firms) and Charles Schwab (investment firms)",
+   "source": "v102_verdicts.json"
+  },
+  "top_kind": {
+   "printed": "supermarkets",
+   "source": "v102_verdicts.json"
+  },
+  "top_kind_gap": {
+   "printed": "11",
+   "source": "v102_verdicts.json"
+  },
+  "unnamed_f": {
+   "printed": "19",
+   "source": "v102_verdicts.json"
+  },
+  "unnamed_l": {
+   "printed": "23",
+   "source": "v102_verdicts.json"
+  },
+  "up": {
+   "printed": "2",
+   "source": "v102_verdicts.json, uphill",
+   "value": 0.022703643
+  },
+  "uphi": {
+   "printed": "6",
+   "source": "v102_verdicts.json, uphill",
+   "value": 0.059546274
+  },
+  "uplo": {
+   "printed": "−1",
+   "source": "v102_verdicts.json, uphill",
+   "value": -0.014138988
+  }
+ }
+}
