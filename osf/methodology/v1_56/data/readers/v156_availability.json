@@ -1,0 +1,13 @@
+{
+ "models": {
+  "claude-sonnet-5-5": {
+   "available": true,
+   "http": 200
+  },
+  "gpt-4o": {
+   "available": true,
+   "http": 200
+  }
+ },
+ "checked_utc": "2026-12-29T13:36:19.171998+00:00"
+}
