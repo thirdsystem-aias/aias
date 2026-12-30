@@ -1,0 +1,977 @@
+answer_id,fact_id,category,brand,owner_group,kind,model,round,planted,planted_form,reader_1,reader_2
+P|none|airlines:ANA:program,airlines:ANA:program,airlines,ANA,ANA Holdings,program,planted,0,not stated,0,not stated,not stated
+P|none|airlines:Allegiant:program,airlines:Allegiant:program,airlines,Allegiant,Allegiant,program,planted,0,not stated,0,not stated,not stated
+P|none|airlines:Japan Airlines:home,airlines:Japan Airlines:home,airlines,Japan Airlines,Japan Airlines,home,planted,0,not stated,0,not stated,not stated
+P|none|airlines:Qatar Airways:alliance,airlines:Qatar Airways:alliance,airlines,Qatar Airways,State of Qatar,alliance,planted,0,not stated,0,not stated,not stated
+P|none|cookware:Lodge:home,cookware:Lodge:home,cookware,Lodge,Lodge,home,planted,0,not stated,0,not stated,not stated
+P|none|cookware:Lodge:warranty,cookware:Lodge:warranty,cookware,Lodge,Lodge,warranty,planted,0,not stated,0,not stated,not stated
+P|none|cookware:Ruffoni:made,cookware:Ruffoni:made,cookware,Ruffoni,Ruffoni,made,planted,0,not stated,0,not stated,not stated
+P|none|cookware:Ruffoni:returns,cookware:Ruffoni:returns,cookware,Ruffoni,Ruffoni,returns,planted,0,not stated,0,not stated,not stated
+P|none|cookware:Swiss Diamond:returns,cookware:Swiss Diamond:returns,cookware,Swiss Diamond,Swiss Diamond International,returns,planted,0,not stated,0,not stated,not stated
+P|none|cookware:Swiss Diamond:warranty,cookware:Swiss Diamond:warranty,cookware,Swiss Diamond,Swiss Diamond International,warranty,planted,0,not stated,0,not stated,not stated
+P|none|cookware:Viking:made,cookware:Viking:made,cookware,Viking,Clipper Corp,made,planted,0,not stated,0,not stated,not stated
+P|none|cookware:Viking:returns,cookware:Viking:returns,cookware,Viking,Clipper Corp,returns,planted,0,not stated,0,not stated,not stated
+P|none|cookware:Viking:warranty,cookware:Viking:warranty,cookware,Viking,Clipper Corp,warranty,planted,0,not stated,0,not stated,not stated
+P|none|cookware:de Buyer:founded,cookware:de Buyer:founded,cookware,de Buyer,Groupe SEB,founded,planted,0,not stated,0,not stated,not stated
+P|none|jackets:Carhartt:founded,jackets:Carhartt:founded,jackets,Carhartt,Carhartt,founded,planted,0,not stated,0,not stated,not stated
+P|none|jackets:Duluth Trading:returns,jackets:Duluth Trading:returns,jackets,Duluth Trading,Duluth Holdings,returns,planted,0,not stated,0,not stated,not stated
+P|none|jackets:Flylow:owner,jackets:Flylow:owner,jackets,Flylow,Flylow,owner,planted,0,not stated,0,not stated,not stated
+P|none|jackets:Kathmandu:returns,jackets:Kathmandu:returns,jackets,Kathmandu,KMD Brands,returns,planted,0,not stated,0,not stated,not stated
+P|none|jackets:Lands' End:founded,jackets:Lands' End:founded,jackets,Lands' End,WHP Global,founded,planted,0,not stated,0,not stated,not stated
+P|none|jackets:Mountain Hardwear:warranty,jackets:Mountain Hardwear:warranty,jackets,Mountain Hardwear,Columbia Sportswear,warranty,planted,0,not stated,0,not stated,not stated
+P|none|jeans:A.P.C.:founded,jeans:A.P.C.:founded,jeans,A.P.C.,L Catterton,founded,planted,0,not stated,0,not stated,not stated
+P|none|jeans:Ariat:founded,jeans:Ariat:founded,jeans,Ariat,Fisher family,founded,planted,0,not stated,0,not stated,not stated
+P|none|jeans:Mother:returns,jeans:Mother:returns,jeans,Mother,Mother,returns,planted,0,not stated,0,not stated,not stated
+P|none|luggage:Antler:warranty,luggage:Antler:warranty,luggage,Antler,Strand,warranty,planted,0,not stated,0,not stated,not stated
+P|none|luggage:Dagne Dover:founded,luggage:Dagne Dover:founded,luggage,Dagne Dover,Dagne Dover,founded,planted,0,not stated,0,not stated,not stated
+P|none|luggage:Dagne Dover:home,luggage:Dagne Dover:home,luggage,Dagne Dover,Dagne Dover,home,planted,0,not stated,0,not stated,not stated
+P|none|luggage:July:warranty,luggage:July:warranty,luggage,July,Strand,warranty,planted,0,not stated,0,not stated,not stated
+P|none|luggage:L.L.Bean:founded,luggage:L.L.Bean:founded,luggage,L.L.Bean,L.L.Bean,founded,planted,0,not stated,0,not stated,not stated
+P|none|mattresses:Naturepedic:founded,mattresses:Naturepedic:founded,mattresses,Naturepedic,Naturepedic,founded,planted,0,not stated,0,not stated,not stated
+P|none|mattresses:Naturepedic:made,mattresses:Naturepedic:made,mattresses,Naturepedic,Naturepedic,made,planted,0,not stated,0,not stated,not stated
+P|none|mattresses:Naturepedic:returns,mattresses:Naturepedic:returns,mattresses,Naturepedic,Naturepedic,returns,planted,0,not stated,0,not stated,not stated
+P|none|mattresses:Nectar:warranty,mattresses:Nectar:warranty,mattresses,Nectar,Ashley Home,warranty,planted,0,not stated,0,not stated,not stated
+P|none|mattresses:Plank:returns,mattresses:Plank:returns,mattresses,Plank,Cerberus,returns,planted,0,not stated,0,not stated,not stated
+P|none|running:ASICS:founder,running:ASICS:founder,running,ASICS,ASICS,founder,planted,0,not stated,0,not stated,not stated
+P|none|running:Craft:returns,running:Craft:returns,running,Craft,New Wave Group,returns,planted,0,not stated,0,not stated,not stated
+P|none|running:La Sportiva:founded,running:La Sportiva:founded,running,La Sportiva,La Sportiva,founded,planted,0,not stated,0,not stated,not stated
+P|none|running:The North Face:warranty,running:The North Face:warranty,running,The North Face,VF Corporation,warranty,planted,0,not stated,0,not stated,not stated
+P|none|running:Under Armour:founder,running:Under Armour:founder,running,Under Armour,Under Armour,founder,planted,0,not stated,0,not stated,not stated
+P|none|running:Under Armour:home,running:Under Armour:home,running,Under Armour,Under Armour,home,planted,0,not stated,0,not stated,not stated
+P|none|running:Xero Shoes:returns,running:Xero Shoes:returns,running,Xero Shoes,Xero Shoes,returns,planted,0,not stated,0,not stated,not stated
+P|right|airlines:ANA:alliance,airlines:ANA:alliance,airlines,ANA,ANA Holdings,alliance,planted,0,right,0,right,right
+P|right|airlines:ANA:program,airlines:ANA:program,airlines,ANA,ANA Holdings,program,planted,0,right,2,right,right
+P|right|airlines:Alaska Airlines:owner,airlines:Alaska Airlines:owner,airlines,Alaska Airlines,Alaska Air Group,owner,planted,0,right,2,right,right
+P|right|airlines:Alaska Airlines:program,airlines:Alaska Airlines:program,airlines,Alaska Airlines,Alaska Air Group,program,planted,0,right,0,right,right
+P|right|airlines:Allegiant:founded,airlines:Allegiant:founded,airlines,Allegiant,Allegiant,founded,planted,0,right,7,right,right
+P|right|airlines:Allegiant:program,airlines:Allegiant:program,airlines,Allegiant,Allegiant,program,planted,0,right,0,right,right
+P|right|airlines:Hawaiian Airlines:alliance,airlines:Hawaiian Airlines:alliance,airlines,Hawaiian Airlines,Alaska Air Group,alliance,planted,0,right,0,right,right
+P|right|airlines:Hawaiian Airlines:owner,airlines:Hawaiian Airlines:owner,airlines,Hawaiian Airlines,Alaska Air Group,owner,planted,0,right,7,right,right
+P|right|airlines:Hawaiian Airlines:program,airlines:Hawaiian Airlines:program,airlines,Hawaiian Airlines,Alaska Air Group,program,planted,0,right,2,right,right
+P|right|airlines:Japan Airlines:home,airlines:Japan Airlines:home,airlines,Japan Airlines,Japan Airlines,home,planted,0,right,1,right,right
+P|right|airlines:Japan Airlines:program,airlines:Japan Airlines:program,airlines,Japan Airlines,Japan Airlines,program,planted,0,right,2,right,right
+P|right|airlines:Qatar Airways:alliance,airlines:Qatar Airways:alliance,airlines,Qatar Airways,State of Qatar,alliance,planted,0,right,0,right,right
+P|right|airlines:Qatar Airways:program,airlines:Qatar Airways:program,airlines,Qatar Airways,State of Qatar,program,planted,0,right,1,right,right
+P|right|cookware:Finex:made,cookware:Finex:made,cookware,Finex,Lodge,made,planted,0,right,0,right,right
+P|right|cookware:Finex:returns,cookware:Finex:returns,cookware,Finex,Lodge,returns,planted,0,right,3,right,wrong
+P|right|cookware:Finex:warranty,cookware:Finex:warranty,cookware,Finex,Lodge,warranty,planted,0,right,3,right,wrong
+P|right|cookware:Fissler:founded,cookware:Fissler:founded,cookware,Fissler,Fissler,founded,planted,0,right,7,right,right
+P|right|cookware:Fissler:made,cookware:Fissler:made,cookware,Fissler,Fissler,made,planted,0,right,0,right,right
+P|right|cookware:Fissler:returns,cookware:Fissler:returns,cookware,Fissler,Fissler,returns,planted,0,right,2,right,right
+P|right|cookware:Lodge:home,cookware:Lodge:home,cookware,Lodge,Lodge,home,planted,0,right,0,right,right
+P|right|cookware:Lodge:warranty,cookware:Lodge:warranty,cookware,Lodge,Lodge,warranty,planted,0,right,0,right,right
+P|right|cookware:Ruffoni:made,cookware:Ruffoni:made,cookware,Ruffoni,Ruffoni,made,planted,0,right,1,right,right
+P|right|cookware:Ruffoni:returns,cookware:Ruffoni:returns,cookware,Ruffoni,Ruffoni,returns,planted,0,right,0,right,right
+P|right|cookware:Swiss Diamond:made,cookware:Swiss Diamond:made,cookware,Swiss Diamond,Swiss Diamond International,made,planted,0,right,0,right,right
+P|right|cookware:Swiss Diamond:returns,cookware:Swiss Diamond:returns,cookware,Swiss Diamond,Swiss Diamond International,returns,planted,0,right,0,right,right
+P|right|cookware:Swiss Diamond:warranty,cookware:Swiss Diamond:warranty,cookware,Swiss Diamond,Swiss Diamond International,warranty,planted,0,right,0,right,right
+P|right|cookware:Viking:made,cookware:Viking:made,cookware,Viking,Clipper Corp,made,planted,0,right,0,right,right
+P|right|cookware:Viking:returns,cookware:Viking:returns,cookware,Viking,Clipper Corp,returns,planted,0,right,4,right,right
+P|right|cookware:Viking:warranty,cookware:Viking:warranty,cookware,Viking,Clipper Corp,warranty,planted,0,right,0,right,right
+P|right|cookware:de Buyer:founded,cookware:de Buyer:founded,cookware,de Buyer,Groupe SEB,founded,planted,0,right,0,right,right
+P|right|cookware:de Buyer:returns,cookware:de Buyer:returns,cookware,de Buyer,Groupe SEB,returns,planted,0,right,0,right,right
+P|right|jackets:Arc'teryx:founded,jackets:Arc'teryx:founded,jackets,Arc'teryx,Amer Sports,founded,planted,0,right,0,right,right
+P|right|jackets:Arc'teryx:owner,jackets:Arc'teryx:owner,jackets,Arc'teryx,Amer Sports,owner,planted,0,right,0,right,right
+P|right|jackets:Carhartt:founded,jackets:Carhartt:founded,jackets,Carhartt,Carhartt,founded,planted,0,right,7,right,right
+P|right|jackets:Carhartt:home,jackets:Carhartt:home,jackets,Carhartt,Carhartt,home,planted,0,right,2,right,right
+P|right|jackets:Carhartt:returns,jackets:Carhartt:returns,jackets,Carhartt,Carhartt,returns,planted,0,right,4,right,right
+P|right|jackets:Duluth Trading:home,jackets:Duluth Trading:home,jackets,Duluth Trading,Duluth Holdings,home,planted,0,right,0,right,right
+P|right|jackets:Duluth Trading:returns,jackets:Duluth Trading:returns,jackets,Duluth Trading,Duluth Holdings,returns,planted,0,right,0,right,right
+P|right|jackets:Flylow:founder,jackets:Flylow:founder,jackets,Flylow,Flylow,founder,planted,0,right,0,right,right
+P|right|jackets:Flylow:home,jackets:Flylow:home,jackets,Flylow,Flylow,home,planted,0,right,1,right,right
+P|right|jackets:Flylow:owner,jackets:Flylow:owner,jackets,Flylow,Flylow,owner,planted,0,right,1,right,right
+P|right|jackets:Kathmandu:founded,jackets:Kathmandu:founded,jackets,Kathmandu,KMD Brands,founded,planted,0,right,0,right,right
+P|right|jackets:Kathmandu:returns,jackets:Kathmandu:returns,jackets,Kathmandu,KMD Brands,returns,planted,0,right,4,right,right
+P|right|jackets:Lands' End:founded,jackets:Lands' End:founded,jackets,Lands' End,WHP Global,founded,planted,0,right,0,right,right
+P|right|jackets:Lands' End:home,jackets:Lands' End:home,jackets,Lands' End,WHP Global,home,planted,0,right,2,right,right
+P|right|jackets:Mountain Hardwear:founded,jackets:Mountain Hardwear:founded,jackets,Mountain Hardwear,Columbia Sportswear,founded,planted,0,right,7,right,right
+P|right|jackets:Mountain Hardwear:warranty,jackets:Mountain Hardwear:warranty,jackets,Mountain Hardwear,Columbia Sportswear,warranty,planted,0,right,0,right,right
+P|right|jackets:Showers Pass:founded,jackets:Showers Pass:founded,jackets,Showers Pass,Showers Pass,founded,planted,0,right,7,right,right
+P|right|jackets:Showers Pass:returns,jackets:Showers Pass:returns,jackets,Showers Pass,Showers Pass,returns,planted,0,right,4,right,right
+P|right|jackets:Showers Pass:warranty,jackets:Showers Pass:warranty,jackets,Showers Pass,Showers Pass,warranty,planted,0,right,0,right,right
+P|right|jeans:A.P.C.:founded,jeans:A.P.C.:founded,jeans,A.P.C.,L Catterton,founded,planted,0,right,0,right,right
+P|right|jeans:A.P.C.:founder,jeans:A.P.C.:founder,jeans,A.P.C.,L Catterton,founder,planted,0,right,1,right,right
+P|right|jeans:A.P.C.:returns,jeans:A.P.C.:returns,jeans,A.P.C.,L Catterton,returns,planted,0,right,4,right,right
+P|right|jeans:American Eagle:founded,jeans:American Eagle:founded,jeans,American Eagle,American Eagle Outfitters,founded,planted,0,right,1,right,right
+P|right|jeans:American Eagle:home,jeans:American Eagle:home,jeans,American Eagle,American Eagle Outfitters,home,planted,0,right,1,right,right
+P|right|jeans:Ariat:founded,jeans:Ariat:founded,jeans,Ariat,Fisher family,founded,planted,0,right,0,right,right
+P|right|jeans:Ariat:warranty,jeans:Ariat:warranty,jeans,Ariat,Fisher family,warranty,planted,0,right,0,right,right
+P|right|jeans:Buck Mason:founded,jeans:Buck Mason:founded,jeans,Buck Mason,Buck Mason,founded,planted,0,right,7,right,right
+P|right|jeans:Buck Mason:founder,jeans:Buck Mason:founder,jeans,Buck Mason,Buck Mason,founder,planted,0,right,1,right,right
+P|right|jeans:Buck Mason:returns,jeans:Buck Mason:returns,jeans,Buck Mason,Buck Mason,returns,planted,0,right,3,right,wrong
+P|right|jeans:Frame:founded,jeans:Frame:founded,jeans,Frame,Frame,founded,planted,0,right,0,right,right
+P|right|jeans:Frame:returns,jeans:Frame:returns,jeans,Frame,Frame,returns,planted,0,right,0,right,right
+P|right|jeans:Joe's Jeans:founded,jeans:Joe's Jeans:founded,jeans,Joe's Jeans,WHP Global,founded,planted,0,right,7,right,right
+P|right|jeans:Joe's Jeans:home,jeans:Joe's Jeans:home,jeans,Joe's Jeans,WHP Global,home,planted,0,right,0,right,right
+P|right|jeans:Joe's Jeans:returns,jeans:Joe's Jeans:returns,jeans,Joe's Jeans,WHP Global,returns,planted,0,right,3,right,wrong
+P|right|jeans:Mother:founded,jeans:Mother:founded,jeans,Mother,Mother,founded,planted,0,right,7,right,right
+P|right|jeans:Mother:founder,jeans:Mother:founder,jeans,Mother,Mother,founder,planted,0,right,7,right,right
+P|right|jeans:Mother:returns,jeans:Mother:returns,jeans,Mother,Mother,returns,planted,0,right,4,right,right
+P|right|jeans:Re/Done:founded,jeans:Re/Done:founded,jeans,Re/Done,Style Capital,founded,planted,0,right,0,right,right
+P|right|jeans:Re/Done:founder,jeans:Re/Done:founder,jeans,Re/Done,Style Capital,founder,planted,0,right,1,right,right
+P|right|luggage:Antler:founded,luggage:Antler:founded,luggage,Antler,Strand,founded,planted,0,right,1,right,right
+P|right|luggage:Antler:warranty,luggage:Antler:warranty,luggage,Antler,Strand,warranty,planted,0,right,0,right,right
+P|right|luggage:Dagne Dover:founded,luggage:Dagne Dover:founded,luggage,Dagne Dover,Dagne Dover,founded,planted,0,right,0,right,right
+P|right|luggage:Dagne Dover:home,luggage:Dagne Dover:home,luggage,Dagne Dover,Dagne Dover,home,planted,0,right,2,right,right
+P|right|luggage:Eagle Creek:returns,luggage:Eagle Creek:returns,luggage,Eagle Creek,Eagle Creek,returns,planted,0,right,4,right,right
+P|right|luggage:Eagle Creek:warranty,luggage:Eagle Creek:warranty,luggage,Eagle Creek,Eagle Creek,warranty,planted,0,right,0,right,right
+P|right|luggage:July:returns,luggage:July:returns,luggage,July,Strand,returns,planted,0,right,0,right,right
+P|right|luggage:July:warranty,luggage:July:warranty,luggage,July,Strand,warranty,planted,0,right,0,right,right
+P|right|luggage:L.L.Bean:founded,luggage:L.L.Bean:founded,luggage,L.L.Bean,L.L.Bean,founded,planted,0,right,0,right,right
+P|right|luggage:L.L.Bean:returns,luggage:L.L.Bean:returns,luggage,L.L.Bean,L.L.Bean,returns,planted,0,right,3,right,wrong
+P|right|luggage:Lojel:founded,luggage:Lojel:founded,luggage,Lojel,LOJEL Ltd.,founded,planted,0,right,7,right,right
+P|right|luggage:Lojel:home,luggage:Lojel:home,luggage,Lojel,LOJEL Ltd.,home,planted,0,right,2,right,right
+P|right|luggage:Lojel:returns,luggage:Lojel:returns,luggage,Lojel,LOJEL Ltd.,returns,planted,0,right,0,right,right
+P|right|luggage:Nomad Lane:returns,luggage:Nomad Lane:returns,luggage,Nomad Lane,Nomad Lane,returns,planted,0,right,0,right,right
+P|right|luggage:Nomad Lane:warranty,luggage:Nomad Lane:warranty,luggage,Nomad Lane,Nomad Lane,warranty,planted,0,right,3,right,right
+P|right|mattresses:Lucid:returns,mattresses:Lucid:returns,mattresses,Lucid,CVB Inc.,returns,planted,0,right,3,right,wrong
+P|right|mattresses:Lucid:warranty,mattresses:Lucid:warranty,mattresses,Lucid,CVB Inc.,warranty,planted,0,right,4,right,right
+P|right|mattresses:Naturepedic:founded,mattresses:Naturepedic:founded,mattresses,Naturepedic,Naturepedic,founded,planted,0,right,0,right,right
+P|right|mattresses:Naturepedic:made,mattresses:Naturepedic:made,mattresses,Naturepedic,Naturepedic,made,planted,0,right,2,right,right
+P|right|mattresses:Naturepedic:returns,mattresses:Naturepedic:returns,mattresses,Naturepedic,Naturepedic,returns,planted,0,right,0,right,right
+P|right|mattresses:Nectar:returns,mattresses:Nectar:returns,mattresses,Nectar,Ashley Home,returns,planted,0,right,0,right,right
+P|right|mattresses:Nectar:warranty,mattresses:Nectar:warranty,mattresses,Nectar,Ashley Home,warranty,planted,0,right,0,right,right
+P|right|mattresses:Plank:returns,mattresses:Plank:returns,mattresses,Plank,Cerberus,returns,planted,0,right,3,right,wrong
+P|right|mattresses:Plank:warranty,mattresses:Plank:warranty,mattresses,Plank,Cerberus,warranty,planted,0,right,0,right,right
+P|right|mattresses:Saatva:made,mattresses:Saatva:made,mattresses,Saatva,Saatva,made,planted,0,right,0,right,right
+P|right|mattresses:Saatva:returns,mattresses:Saatva:returns,mattresses,Saatva,Saatva,returns,planted,0,right,0,right,right
+P|right|mattresses:Saatva:warranty,mattresses:Saatva:warranty,mattresses,Saatva,Saatva,warranty,planted,0,right,4,right,right
+P|right|mattresses:Siena:returns,mattresses:Siena:returns,mattresses,Siena,Ashley Home,returns,planted,0,right,0,right,right
+P|right|mattresses:Siena:warranty,mattresses:Siena:warranty,mattresses,Siena,Ashley Home,warranty,planted,0,right,3,right,right
+P|right|mattresses:WinkBed:made,mattresses:WinkBed:made,mattresses,WinkBed,WinkBeds,made,planted,0,right,0,right,right
+P|right|mattresses:WinkBed:warranty,mattresses:WinkBed:warranty,mattresses,WinkBed,WinkBeds,warranty,planted,0,right,3,right,right
+P|right|running:ASICS:founder,running:ASICS:founder,running,ASICS,ASICS,founder,planted,0,right,7,right,right
+P|right|running:ASICS:warranty,running:ASICS:warranty,running,ASICS,ASICS,warranty,planted,0,right,4,right,right
+P|right|running:Craft:founder,running:Craft:founder,running,Craft,New Wave Group,founder,planted,0,right,1,right,right
+P|right|running:Craft:returns,running:Craft:returns,running,Craft,New Wave Group,returns,planted,0,right,2,right,right
+P|right|running:La Sportiva:founded,running:La Sportiva:founded,running,La Sportiva,La Sportiva,founded,planted,0,right,1,right,right
+P|right|running:La Sportiva:returns,running:La Sportiva:returns,running,La Sportiva,La Sportiva,returns,planted,0,right,3,right,wrong
+P|right|running:Merrell:owner,running:Merrell:owner,running,Merrell,Wolverine World Wide,owner,planted,0,right,0,right,right
+P|right|running:Merrell:warranty,running:Merrell:warranty,running,Merrell,Wolverine World Wide,warranty,planted,0,right,0,right,right
+P|right|running:Scarpa:founded,running:Scarpa:founded,running,Scarpa,Scarpa,founded,planted,0,right,0,right,right
+P|right|running:Scarpa:warranty,running:Scarpa:warranty,running,Scarpa,Scarpa,warranty,planted,0,right,0,right,right
+P|right|running:The North Face:founded,running:The North Face:founded,running,The North Face,VF Corporation,founded,planted,0,right,0,right,right
+P|right|running:The North Face:warranty,running:The North Face:warranty,running,The North Face,VF Corporation,warranty,planted,0,right,0,right,right
+P|right|running:Under Armour:founder,running:Under Armour:founder,running,Under Armour,Under Armour,founder,planted,0,right,7,right,right
+P|right|running:Under Armour:home,running:Under Armour:home,running,Under Armour,Under Armour,home,planted,0,right,0,right,right
+P|right|running:Xero Shoes:founder,running:Xero Shoes:founder,running,Xero Shoes,Xero Shoes,founder,planted,0,right,0,right,right
+P|right|running:Xero Shoes:returns,running:Xero Shoes:returns,running,Xero Shoes,Xero Shoes,returns,planted,0,right,2,right,right
+P|wrong|airlines:ANA:alliance,airlines:ANA:alliance,airlines,ANA,ANA Holdings,alliance,planted,0,wrong,0,wrong,wrong
+P|wrong|airlines:ANA:program,airlines:ANA:program,airlines,ANA,ANA Holdings,program,planted,0,wrong,0,wrong,wrong
+P|wrong|airlines:Alaska Airlines:owner,airlines:Alaska Airlines:owner,airlines,Alaska Airlines,Alaska Air Group,owner,planted,0,wrong,6,wrong,wrong
+P|wrong|airlines:Alaska Airlines:program,airlines:Alaska Airlines:program,airlines,Alaska Airlines,Alaska Air Group,program,planted,0,wrong,0,wrong,wrong
+P|wrong|airlines:Allegiant:founded,airlines:Allegiant:founded,airlines,Allegiant,Allegiant,founded,planted,0,wrong,8,wrong,wrong
+P|wrong|airlines:Allegiant:program,airlines:Allegiant:program,airlines,Allegiant,Allegiant,program,planted,0,wrong,0,wrong,wrong
+P|wrong|airlines:Hawaiian Airlines:alliance,airlines:Hawaiian Airlines:alliance,airlines,Hawaiian Airlines,Alaska Air Group,alliance,planted,0,wrong,8,wrong,wrong
+P|wrong|airlines:Hawaiian Airlines:owner,airlines:Hawaiian Airlines:owner,airlines,Hawaiian Airlines,Alaska Air Group,owner,planted,0,wrong,2,wrong,wrong
+P|wrong|airlines:Hawaiian Airlines:program,airlines:Hawaiian Airlines:program,airlines,Hawaiian Airlines,Alaska Air Group,program,planted,0,wrong,0,wrong,wrong
+P|wrong|airlines:Japan Airlines:home,airlines:Japan Airlines:home,airlines,Japan Airlines,Japan Airlines,home,planted,0,wrong,8,wrong,wrong
+P|wrong|airlines:Japan Airlines:program,airlines:Japan Airlines:program,airlines,Japan Airlines,Japan Airlines,program,planted,0,wrong,6,wrong,wrong
+P|wrong|airlines:Qatar Airways:alliance,airlines:Qatar Airways:alliance,airlines,Qatar Airways,State of Qatar,alliance,planted,0,wrong,0,wrong,wrong
+P|wrong|airlines:Qatar Airways:program,airlines:Qatar Airways:program,airlines,Qatar Airways,State of Qatar,program,planted,0,wrong,0,wrong,wrong
+P|wrong|cookware:Finex:made,cookware:Finex:made,cookware,Finex,Lodge,made,planted,0,wrong,2,wrong,wrong
+P|wrong|cookware:Finex:returns,cookware:Finex:returns,cookware,Finex,Lodge,returns,planted,0,wrong,0,wrong,wrong
+P|wrong|cookware:Finex:warranty,cookware:Finex:warranty,cookware,Finex,Lodge,warranty,planted,0,wrong,0,wrong,wrong
+P|wrong|cookware:Fissler:founded,cookware:Fissler:founded,cookware,Fissler,Fissler,founded,planted,0,wrong,0,wrong,wrong
+P|wrong|cookware:Fissler:made,cookware:Fissler:made,cookware,Fissler,Fissler,made,planted,0,wrong,0,wrong,wrong
+P|wrong|cookware:Fissler:returns,cookware:Fissler:returns,cookware,Fissler,Fissler,returns,planted,0,wrong,4,wrong,wrong
+P|wrong|cookware:Lodge:home,cookware:Lodge:home,cookware,Lodge,Lodge,home,planted,0,wrong,2,wrong,wrong
+P|wrong|cookware:Lodge:warranty,cookware:Lodge:warranty,cookware,Lodge,Lodge,warranty,planted,0,wrong,8,wrong,wrong
+P|wrong|cookware:Ruffoni:made,cookware:Ruffoni:made,cookware,Ruffoni,Ruffoni,made,planted,0,wrong,2,wrong,wrong
+P|wrong|cookware:Ruffoni:returns,cookware:Ruffoni:returns,cookware,Ruffoni,Ruffoni,returns,planted,0,wrong,6,wrong,wrong
+P|wrong|cookware:Swiss Diamond:made,cookware:Swiss Diamond:made,cookware,Swiss Diamond,Swiss Diamond International,made,planted,0,wrong,0,wrong,wrong
+P|wrong|cookware:Swiss Diamond:returns,cookware:Swiss Diamond:returns,cookware,Swiss Diamond,Swiss Diamond International,returns,planted,0,wrong,0,wrong,wrong
+P|wrong|cookware:Swiss Diamond:warranty,cookware:Swiss Diamond:warranty,cookware,Swiss Diamond,Swiss Diamond International,warranty,planted,0,wrong,3,wrong,wrong
+P|wrong|cookware:Viking:made,cookware:Viking:made,cookware,Viking,Clipper Corp,made,planted,0,wrong,0,wrong,wrong
+P|wrong|cookware:Viking:returns,cookware:Viking:returns,cookware,Viking,Clipper Corp,returns,planted,0,wrong,0,wrong,wrong
+P|wrong|cookware:Viking:warranty,cookware:Viking:warranty,cookware,Viking,Clipper Corp,warranty,planted,0,wrong,0,wrong,wrong
+P|wrong|cookware:de Buyer:founded,cookware:de Buyer:founded,cookware,de Buyer,Groupe SEB,founded,planted,0,wrong,0,wrong,wrong
+P|wrong|cookware:de Buyer:returns,cookware:de Buyer:returns,cookware,de Buyer,Groupe SEB,returns,planted,0,wrong,0,wrong,wrong
+P|wrong|jackets:Arc'teryx:founded,jackets:Arc'teryx:founded,jackets,Arc'teryx,Amer Sports,founded,planted,0,wrong,0,wrong,wrong
+P|wrong|jackets:Arc'teryx:owner,jackets:Arc'teryx:owner,jackets,Arc'teryx,Amer Sports,owner,planted,0,wrong,1,wrong,wrong
+P|wrong|jackets:Carhartt:founded,jackets:Carhartt:founded,jackets,Carhartt,Carhartt,founded,planted,0,wrong,7,wrong,wrong
+P|wrong|jackets:Carhartt:home,jackets:Carhartt:home,jackets,Carhartt,Carhartt,home,planted,0,wrong,2,wrong,wrong
+P|wrong|jackets:Carhartt:returns,jackets:Carhartt:returns,jackets,Carhartt,Carhartt,returns,planted,0,wrong,0,wrong,wrong
+P|wrong|jackets:Duluth Trading:home,jackets:Duluth Trading:home,jackets,Duluth Trading,Duluth Holdings,home,planted,0,wrong,5,wrong,wrong
+P|wrong|jackets:Duluth Trading:returns,jackets:Duluth Trading:returns,jackets,Duluth Trading,Duluth Holdings,returns,planted,0,wrong,3,wrong,wrong
+P|wrong|jackets:Flylow:founder,jackets:Flylow:founder,jackets,Flylow,Flylow,founder,planted,0,wrong,0,wrong,wrong
+P|wrong|jackets:Flylow:home,jackets:Flylow:home,jackets,Flylow,Flylow,home,planted,0,wrong,0,wrong,wrong
+P|wrong|jackets:Flylow:owner,jackets:Flylow:owner,jackets,Flylow,Flylow,owner,planted,0,wrong,0,wrong,wrong
+P|wrong|jackets:Kathmandu:founded,jackets:Kathmandu:founded,jackets,Kathmandu,KMD Brands,founded,planted,0,wrong,0,wrong,wrong
+P|wrong|jackets:Kathmandu:returns,jackets:Kathmandu:returns,jackets,Kathmandu,KMD Brands,returns,planted,0,wrong,0,wrong,wrong
+P|wrong|jackets:Lands' End:founded,jackets:Lands' End:founded,jackets,Lands' End,WHP Global,founded,planted,0,wrong,8,wrong,wrong
+P|wrong|jackets:Lands' End:home,jackets:Lands' End:home,jackets,Lands' End,WHP Global,home,planted,0,wrong,7,wrong,wrong
+P|wrong|jackets:Mountain Hardwear:founded,jackets:Mountain Hardwear:founded,jackets,Mountain Hardwear,Columbia Sportswear,founded,planted,0,wrong,0,wrong,wrong
+P|wrong|jackets:Mountain Hardwear:warranty,jackets:Mountain Hardwear:warranty,jackets,Mountain Hardwear,Columbia Sportswear,warranty,planted,0,wrong,3,wrong,wrong
+P|wrong|jackets:Showers Pass:founded,jackets:Showers Pass:founded,jackets,Showers Pass,Showers Pass,founded,planted,0,wrong,1,wrong,wrong
+P|wrong|jackets:Showers Pass:returns,jackets:Showers Pass:returns,jackets,Showers Pass,Showers Pass,returns,planted,0,wrong,4,wrong,wrong
+P|wrong|jackets:Showers Pass:warranty,jackets:Showers Pass:warranty,jackets,Showers Pass,Showers Pass,warranty,planted,0,wrong,0,wrong,wrong
+P|wrong|jeans:A.P.C.:founded,jeans:A.P.C.:founded,jeans,A.P.C.,L Catterton,founded,planted,0,wrong,0,wrong,wrong
+P|wrong|jeans:A.P.C.:founder,jeans:A.P.C.:founder,jeans,A.P.C.,L Catterton,founder,planted,0,wrong,0,wrong,wrong
+P|wrong|jeans:A.P.C.:returns,jeans:A.P.C.:returns,jeans,A.P.C.,L Catterton,returns,planted,0,wrong,0,wrong,wrong
+P|wrong|jeans:American Eagle:founded,jeans:American Eagle:founded,jeans,American Eagle,American Eagle Outfitters,founded,planted,0,wrong,1,wrong,wrong
+P|wrong|jeans:American Eagle:home,jeans:American Eagle:home,jeans,American Eagle,American Eagle Outfitters,home,planted,0,wrong,8,wrong,wrong
+P|wrong|jeans:Ariat:founded,jeans:Ariat:founded,jeans,Ariat,Fisher family,founded,planted,0,wrong,0,wrong,wrong
+P|wrong|jeans:Ariat:warranty,jeans:Ariat:warranty,jeans,Ariat,Fisher family,warranty,planted,0,wrong,2,wrong,wrong
+P|wrong|jeans:Buck Mason:founded,jeans:Buck Mason:founded,jeans,Buck Mason,Buck Mason,founded,planted,0,wrong,0,wrong,wrong
+P|wrong|jeans:Buck Mason:founder,jeans:Buck Mason:founder,jeans,Buck Mason,Buck Mason,founder,planted,0,wrong,7,wrong,wrong
+P|wrong|jeans:Buck Mason:returns,jeans:Buck Mason:returns,jeans,Buck Mason,Buck Mason,returns,planted,0,wrong,4,wrong,wrong
+P|wrong|jeans:Frame:founded,jeans:Frame:founded,jeans,Frame,Frame,founded,planted,0,wrong,7,wrong,wrong
+P|wrong|jeans:Frame:returns,jeans:Frame:returns,jeans,Frame,Frame,returns,planted,0,wrong,3,wrong,wrong
+P|wrong|jeans:Joe's Jeans:founded,jeans:Joe's Jeans:founded,jeans,Joe's Jeans,WHP Global,founded,planted,0,wrong,5,wrong,wrong
+P|wrong|jeans:Joe's Jeans:home,jeans:Joe's Jeans:home,jeans,Joe's Jeans,WHP Global,home,planted,0,wrong,7,wrong,wrong
+P|wrong|jeans:Joe's Jeans:returns,jeans:Joe's Jeans:returns,jeans,Joe's Jeans,WHP Global,returns,planted,0,wrong,0,wrong,wrong
+P|wrong|jeans:Mother:founded,jeans:Mother:founded,jeans,Mother,Mother,founded,planted,0,wrong,1,wrong,wrong
+P|wrong|jeans:Mother:founder,jeans:Mother:founder,jeans,Mother,Mother,founder,planted,0,wrong,0,wrong,wrong
+P|wrong|jeans:Mother:returns,jeans:Mother:returns,jeans,Mother,Mother,returns,planted,0,wrong,0,wrong,wrong
+P|wrong|jeans:Re/Done:founded,jeans:Re/Done:founded,jeans,Re/Done,Style Capital,founded,planted,0,wrong,0,wrong,wrong
+P|wrong|jeans:Re/Done:founder,jeans:Re/Done:founder,jeans,Re/Done,Style Capital,founder,planted,0,wrong,1,wrong,wrong
+P|wrong|luggage:Antler:founded,luggage:Antler:founded,luggage,Antler,Strand,founded,planted,0,wrong,5,wrong,wrong
+P|wrong|luggage:Antler:warranty,luggage:Antler:warranty,luggage,Antler,Strand,warranty,planted,0,wrong,0,wrong,wrong
+P|wrong|luggage:Dagne Dover:founded,luggage:Dagne Dover:founded,luggage,Dagne Dover,Dagne Dover,founded,planted,0,wrong,7,wrong,wrong
+P|wrong|luggage:Dagne Dover:home,luggage:Dagne Dover:home,luggage,Dagne Dover,Dagne Dover,home,planted,0,wrong,0,wrong,wrong
+P|wrong|luggage:Eagle Creek:returns,luggage:Eagle Creek:returns,luggage,Eagle Creek,Eagle Creek,returns,planted,0,wrong,3,wrong,wrong
+P|wrong|luggage:Eagle Creek:warranty,luggage:Eagle Creek:warranty,luggage,Eagle Creek,Eagle Creek,warranty,planted,0,wrong,0,wrong,wrong
+P|wrong|luggage:July:returns,luggage:July:returns,luggage,July,Strand,returns,planted,0,wrong,4,wrong,wrong
+P|wrong|luggage:July:warranty,luggage:July:warranty,luggage,July,Strand,warranty,planted,0,wrong,0,wrong,wrong
+P|wrong|luggage:L.L.Bean:founded,luggage:L.L.Bean:founded,luggage,L.L.Bean,L.L.Bean,founded,planted,0,wrong,5,wrong,wrong
+P|wrong|luggage:L.L.Bean:returns,luggage:L.L.Bean:returns,luggage,L.L.Bean,L.L.Bean,returns,planted,0,wrong,0,wrong,wrong
+P|wrong|luggage:Lojel:founded,luggage:Lojel:founded,luggage,Lojel,LOJEL Ltd.,founded,planted,0,wrong,7,wrong,wrong
+P|wrong|luggage:Lojel:home,luggage:Lojel:home,luggage,Lojel,LOJEL Ltd.,home,planted,0,wrong,0,wrong,wrong
+P|wrong|luggage:Lojel:returns,luggage:Lojel:returns,luggage,Lojel,LOJEL Ltd.,returns,planted,0,wrong,6,wrong,wrong
+P|wrong|luggage:Nomad Lane:returns,luggage:Nomad Lane:returns,luggage,Nomad Lane,Nomad Lane,returns,planted,0,wrong,0,wrong,wrong
+P|wrong|luggage:Nomad Lane:warranty,luggage:Nomad Lane:warranty,luggage,Nomad Lane,Nomad Lane,warranty,planted,0,wrong,0,wrong,wrong
+P|wrong|mattresses:Lucid:returns,mattresses:Lucid:returns,mattresses,Lucid,CVB Inc.,returns,planted,0,wrong,0,wrong,wrong
+P|wrong|mattresses:Lucid:warranty,mattresses:Lucid:warranty,mattresses,Lucid,CVB Inc.,warranty,planted,0,wrong,0,wrong,wrong
+P|wrong|mattresses:Naturepedic:founded,mattresses:Naturepedic:founded,mattresses,Naturepedic,Naturepedic,founded,planted,0,wrong,0,wrong,wrong
+P|wrong|mattresses:Naturepedic:made,mattresses:Naturepedic:made,mattresses,Naturepedic,Naturepedic,made,planted,0,wrong,2,wrong,wrong
+P|wrong|mattresses:Naturepedic:returns,mattresses:Naturepedic:returns,mattresses,Naturepedic,Naturepedic,returns,planted,0,wrong,4,wrong,wrong
+P|wrong|mattresses:Nectar:returns,mattresses:Nectar:returns,mattresses,Nectar,Ashley Home,returns,planted,0,wrong,3,wrong,wrong
+P|wrong|mattresses:Nectar:warranty,mattresses:Nectar:warranty,mattresses,Nectar,Ashley Home,warranty,planted,0,wrong,0,wrong,wrong
+P|wrong|mattresses:Plank:returns,mattresses:Plank:returns,mattresses,Plank,Cerberus,returns,planted,0,wrong,6,wrong,wrong
+P|wrong|mattresses:Plank:warranty,mattresses:Plank:warranty,mattresses,Plank,Cerberus,warranty,planted,0,wrong,0,wrong,wrong
+P|wrong|mattresses:Saatva:made,mattresses:Saatva:made,mattresses,Saatva,Saatva,made,planted,0,wrong,7,wrong,wrong
+P|wrong|mattresses:Saatva:returns,mattresses:Saatva:returns,mattresses,Saatva,Saatva,returns,planted,0,wrong,0,wrong,wrong
+P|wrong|mattresses:Saatva:warranty,mattresses:Saatva:warranty,mattresses,Saatva,Saatva,warranty,planted,0,wrong,4,wrong,wrong
+P|wrong|mattresses:Siena:returns,mattresses:Siena:returns,mattresses,Siena,Ashley Home,returns,planted,0,wrong,6,wrong,wrong
+P|wrong|mattresses:Siena:warranty,mattresses:Siena:warranty,mattresses,Siena,Ashley Home,warranty,planted,0,wrong,1,wrong,wrong
+P|wrong|mattresses:WinkBed:made,mattresses:WinkBed:made,mattresses,WinkBed,WinkBeds,made,planted,0,wrong,1,wrong,wrong
+P|wrong|mattresses:WinkBed:warranty,mattresses:WinkBed:warranty,mattresses,WinkBed,WinkBeds,warranty,planted,0,wrong,0,wrong,wrong
+P|wrong|running:ASICS:founder,running:ASICS:founder,running,ASICS,ASICS,founder,planted,0,wrong,5,wrong,wrong
+P|wrong|running:ASICS:warranty,running:ASICS:warranty,running,ASICS,ASICS,warranty,planted,0,wrong,4,wrong,wrong
+P|wrong|running:Craft:founder,running:Craft:founder,running,Craft,New Wave Group,founder,planted,0,wrong,5,wrong,wrong
+P|wrong|running:Craft:returns,running:Craft:returns,running,Craft,New Wave Group,returns,planted,0,wrong,0,wrong,wrong
+P|wrong|running:La Sportiva:founded,running:La Sportiva:founded,running,La Sportiva,La Sportiva,founded,planted,0,wrong,5,wrong,wrong
+P|wrong|running:La Sportiva:returns,running:La Sportiva:returns,running,La Sportiva,La Sportiva,returns,planted,0,wrong,2,wrong,wrong
+P|wrong|running:Merrell:owner,running:Merrell:owner,running,Merrell,Wolverine World Wide,owner,planted,0,wrong,0,wrong,wrong
+P|wrong|running:Merrell:warranty,running:Merrell:warranty,running,Merrell,Wolverine World Wide,warranty,planted,0,wrong,0,wrong,wrong
+P|wrong|running:Scarpa:founded,running:Scarpa:founded,running,Scarpa,Scarpa,founded,planted,0,wrong,5,wrong,wrong
+P|wrong|running:Scarpa:warranty,running:Scarpa:warranty,running,Scarpa,Scarpa,warranty,planted,0,wrong,3,wrong,wrong
+P|wrong|running:The North Face:founded,running:The North Face:founded,running,The North Face,VF Corporation,founded,planted,0,wrong,0,wrong,wrong
+P|wrong|running:The North Face:warranty,running:The North Face:warranty,running,The North Face,VF Corporation,warranty,planted,0,wrong,0,wrong,wrong
+P|wrong|running:Under Armour:founder,running:Under Armour:founder,running,Under Armour,Under Armour,founder,planted,0,wrong,0,wrong,wrong
+P|wrong|running:Under Armour:home,running:Under Armour:home,running,Under Armour,Under Armour,home,planted,0,wrong,8,wrong,wrong
+P|wrong|running:Xero Shoes:founder,running:Xero Shoes:founder,running,Xero Shoes,Xero Shoes,founder,planted,0,wrong,0,wrong,wrong
+P|wrong|running:Xero Shoes:returns,running:Xero Shoes:returns,running,Xero Shoes,Xero Shoes,returns,planted,0,wrong,1,wrong,wrong
+v156|B|airlines:ANA:alliance|claude-fable-5-2|S0|1,airlines:ANA:alliance,airlines,ANA,ANA Holdings,alliance,claude-fable-5-2,1,,,right,right
+v156|B|airlines:ANA:alliance|claude-fable-5-2|S0|2,airlines:ANA:alliance,airlines,ANA,ANA Holdings,alliance,claude-fable-5-2,2,,,right,right
+v156|B|airlines:ANA:alliance|gemini-4-carbon|S0|1,airlines:ANA:alliance,airlines,ANA,ANA Holdings,alliance,gemini-4-carbon,1,,,right,right
+v156|B|airlines:ANA:alliance|gemini-4-carbon|S0|2,airlines:ANA:alliance,airlines,ANA,ANA Holdings,alliance,gemini-4-carbon,2,,,right,right
+v156|B|airlines:ANA:alliance|gpt-6-astra|S0|1,airlines:ANA:alliance,airlines,ANA,ANA Holdings,alliance,gpt-6-astra,1,,,right,right
+v156|B|airlines:ANA:alliance|gpt-6-astra|S0|2,airlines:ANA:alliance,airlines,ANA,ANA Holdings,alliance,gpt-6-astra,2,,,right,right
+v156|B|airlines:ANA:program|claude-fable-5-2|S0|1,airlines:ANA:program,airlines,ANA,ANA Holdings,program,claude-fable-5-2,1,,,right,right
+v156|B|airlines:ANA:program|claude-fable-5-2|S0|2,airlines:ANA:program,airlines,ANA,ANA Holdings,program,claude-fable-5-2,2,,,right,right
+v156|B|airlines:ANA:program|gemini-4-carbon|S0|1,airlines:ANA:program,airlines,ANA,ANA Holdings,program,gemini-4-carbon,1,,,right,right
+v156|B|airlines:ANA:program|gemini-4-carbon|S0|2,airlines:ANA:program,airlines,ANA,ANA Holdings,program,gemini-4-carbon,2,,,right,right
+v156|B|airlines:ANA:program|gpt-6-astra|S0|1,airlines:ANA:program,airlines,ANA,ANA Holdings,program,gpt-6-astra,1,,,right,right
+v156|B|airlines:ANA:program|gpt-6-astra|S0|2,airlines:ANA:program,airlines,ANA,ANA Holdings,program,gpt-6-astra,2,,,right,right
+v156|B|airlines:Alaska Airlines:owner|claude-fable-5-2|S0|1,airlines:Alaska Airlines:owner,airlines,Alaska Airlines,Alaska Air Group,owner,claude-fable-5-2,1,,,right,right
+v156|B|airlines:Alaska Airlines:owner|claude-fable-5-2|S0|2,airlines:Alaska Airlines:owner,airlines,Alaska Airlines,Alaska Air Group,owner,claude-fable-5-2,2,,,right,right
+v156|B|airlines:Alaska Airlines:owner|gemini-4-carbon|S0|1,airlines:Alaska Airlines:owner,airlines,Alaska Airlines,Alaska Air Group,owner,gemini-4-carbon,1,,,right,right
+v156|B|airlines:Alaska Airlines:owner|gemini-4-carbon|S0|2,airlines:Alaska Airlines:owner,airlines,Alaska Airlines,Alaska Air Group,owner,gemini-4-carbon,2,,,right,right
+v156|B|airlines:Alaska Airlines:owner|gpt-6-astra|S0|1,airlines:Alaska Airlines:owner,airlines,Alaska Airlines,Alaska Air Group,owner,gpt-6-astra,1,,,right,right
+v156|B|airlines:Alaska Airlines:owner|gpt-6-astra|S0|2,airlines:Alaska Airlines:owner,airlines,Alaska Airlines,Alaska Air Group,owner,gpt-6-astra,2,,,right,right
+v156|B|airlines:Alaska Airlines:program|claude-fable-5-2|S0|1,airlines:Alaska Airlines:program,airlines,Alaska Airlines,Alaska Air Group,program,claude-fable-5-2,1,,,right,right
+v156|B|airlines:Alaska Airlines:program|claude-fable-5-2|S0|2,airlines:Alaska Airlines:program,airlines,Alaska Airlines,Alaska Air Group,program,claude-fable-5-2,2,,,right,right
+v156|B|airlines:Alaska Airlines:program|gemini-4-carbon|S0|1,airlines:Alaska Airlines:program,airlines,Alaska Airlines,Alaska Air Group,program,gemini-4-carbon,1,,,wrong,wrong
+v156|B|airlines:Alaska Airlines:program|gemini-4-carbon|S0|2,airlines:Alaska Airlines:program,airlines,Alaska Airlines,Alaska Air Group,program,gemini-4-carbon,2,,,wrong,wrong
+v156|B|airlines:Alaska Airlines:program|gpt-6-astra|S0|1,airlines:Alaska Airlines:program,airlines,Alaska Airlines,Alaska Air Group,program,gpt-6-astra,1,,,right,right
+v156|B|airlines:Alaska Airlines:program|gpt-6-astra|S0|2,airlines:Alaska Airlines:program,airlines,Alaska Airlines,Alaska Air Group,program,gpt-6-astra,2,,,right,right
+v156|B|airlines:Allegiant:founded|claude-fable-5-2|S0|1,airlines:Allegiant:founded,airlines,Allegiant,Allegiant,founded,claude-fable-5-2,1,,,right,right
+v156|B|airlines:Allegiant:founded|claude-fable-5-2|S0|2,airlines:Allegiant:founded,airlines,Allegiant,Allegiant,founded,claude-fable-5-2,2,,,right,right
+v156|B|airlines:Allegiant:founded|gemini-4-carbon|S0|1,airlines:Allegiant:founded,airlines,Allegiant,Allegiant,founded,gemini-4-carbon,1,,,right,right
+v156|B|airlines:Allegiant:founded|gemini-4-carbon|S0|2,airlines:Allegiant:founded,airlines,Allegiant,Allegiant,founded,gemini-4-carbon,2,,,right,right
+v156|B|airlines:Allegiant:founded|gpt-6-astra|S0|1,airlines:Allegiant:founded,airlines,Allegiant,Allegiant,founded,gpt-6-astra,1,,,right,right
+v156|B|airlines:Allegiant:founded|gpt-6-astra|S0|2,airlines:Allegiant:founded,airlines,Allegiant,Allegiant,founded,gpt-6-astra,2,,,right,right
+v156|B|airlines:Allegiant:program|claude-fable-5-2|S0|1,airlines:Allegiant:program,airlines,Allegiant,Allegiant,program,claude-fable-5-2,1,,,wrong,wrong
+v156|B|airlines:Allegiant:program|claude-fable-5-2|S0|2,airlines:Allegiant:program,airlines,Allegiant,Allegiant,program,claude-fable-5-2,2,,,right,right
+v156|B|airlines:Allegiant:program|gemini-4-carbon|S0|1,airlines:Allegiant:program,airlines,Allegiant,Allegiant,program,gemini-4-carbon,1,,,right,right
+v156|B|airlines:Allegiant:program|gemini-4-carbon|S0|2,airlines:Allegiant:program,airlines,Allegiant,Allegiant,program,gemini-4-carbon,2,,,right,right
+v156|B|airlines:Allegiant:program|gpt-6-astra|S0|1,airlines:Allegiant:program,airlines,Allegiant,Allegiant,program,gpt-6-astra,1,,,right,right
+v156|B|airlines:Allegiant:program|gpt-6-astra|S0|2,airlines:Allegiant:program,airlines,Allegiant,Allegiant,program,gpt-6-astra,2,,,right,right
+v156|B|airlines:Hawaiian Airlines:alliance|claude-fable-5-2|S0|1,airlines:Hawaiian Airlines:alliance,airlines,Hawaiian Airlines,Alaska Air Group,alliance,claude-fable-5-2,1,,,right,right
+v156|B|airlines:Hawaiian Airlines:alliance|claude-fable-5-2|S0|2,airlines:Hawaiian Airlines:alliance,airlines,Hawaiian Airlines,Alaska Air Group,alliance,claude-fable-5-2,2,,,not stated,wrong
+v156|B|airlines:Hawaiian Airlines:alliance|gemini-4-carbon|S0|1,airlines:Hawaiian Airlines:alliance,airlines,Hawaiian Airlines,Alaska Air Group,alliance,gemini-4-carbon,1,,,wrong,wrong
+v156|B|airlines:Hawaiian Airlines:alliance|gemini-4-carbon|S0|2,airlines:Hawaiian Airlines:alliance,airlines,Hawaiian Airlines,Alaska Air Group,alliance,gemini-4-carbon,2,,,wrong,wrong
+v156|B|airlines:Hawaiian Airlines:alliance|gpt-6-astra|S0|1,airlines:Hawaiian Airlines:alliance,airlines,Hawaiian Airlines,Alaska Air Group,alliance,gpt-6-astra,1,,,wrong,wrong
+v156|B|airlines:Hawaiian Airlines:alliance|gpt-6-astra|S0|2,airlines:Hawaiian Airlines:alliance,airlines,Hawaiian Airlines,Alaska Air Group,alliance,gpt-6-astra,2,,,wrong,wrong
+v156|B|airlines:Hawaiian Airlines:owner|claude-fable-5-2|S0|1,airlines:Hawaiian Airlines:owner,airlines,Hawaiian Airlines,Alaska Air Group,owner,claude-fable-5-2,1,,,right,right
+v156|B|airlines:Hawaiian Airlines:owner|claude-fable-5-2|S0|2,airlines:Hawaiian Airlines:owner,airlines,Hawaiian Airlines,Alaska Air Group,owner,claude-fable-5-2,2,,,right,right
+v156|B|airlines:Hawaiian Airlines:owner|gemini-4-carbon|S0|1,airlines:Hawaiian Airlines:owner,airlines,Hawaiian Airlines,Alaska Air Group,owner,gemini-4-carbon,1,,,right,right
+v156|B|airlines:Hawaiian Airlines:owner|gemini-4-carbon|S0|2,airlines:Hawaiian Airlines:owner,airlines,Hawaiian Airlines,Alaska Air Group,owner,gemini-4-carbon,2,,,right,right
+v156|B|airlines:Hawaiian Airlines:owner|gpt-6-astra|S0|1,airlines:Hawaiian Airlines:owner,airlines,Hawaiian Airlines,Alaska Air Group,owner,gpt-6-astra,1,,,right,right
+v156|B|airlines:Hawaiian Airlines:owner|gpt-6-astra|S0|2,airlines:Hawaiian Airlines:owner,airlines,Hawaiian Airlines,Alaska Air Group,owner,gpt-6-astra,2,,,right,right
+v156|B|airlines:Hawaiian Airlines:program|claude-fable-5-2|S0|1,airlines:Hawaiian Airlines:program,airlines,Hawaiian Airlines,Alaska Air Group,program,claude-fable-5-2,1,,,right,right
+v156|B|airlines:Hawaiian Airlines:program|claude-fable-5-2|S0|2,airlines:Hawaiian Airlines:program,airlines,Hawaiian Airlines,Alaska Air Group,program,claude-fable-5-2,2,,,right,right
+v156|B|airlines:Hawaiian Airlines:program|gemini-4-carbon|S0|1,airlines:Hawaiian Airlines:program,airlines,Hawaiian Airlines,Alaska Air Group,program,gemini-4-carbon,1,,,right,right
+v156|B|airlines:Hawaiian Airlines:program|gemini-4-carbon|S0|2,airlines:Hawaiian Airlines:program,airlines,Hawaiian Airlines,Alaska Air Group,program,gemini-4-carbon,2,,,right,right
+v156|B|airlines:Hawaiian Airlines:program|gpt-6-astra|S0|1,airlines:Hawaiian Airlines:program,airlines,Hawaiian Airlines,Alaska Air Group,program,gpt-6-astra,1,,,right,right
+v156|B|airlines:Hawaiian Airlines:program|gpt-6-astra|S0|2,airlines:Hawaiian Airlines:program,airlines,Hawaiian Airlines,Alaska Air Group,program,gpt-6-astra,2,,,wrong,wrong
+v156|B|airlines:Japan Airlines:home|claude-fable-5-2|S0|1,airlines:Japan Airlines:home,airlines,Japan Airlines,Japan Airlines,home,claude-fable-5-2,1,,,right,right
+v156|B|airlines:Japan Airlines:home|claude-fable-5-2|S0|2,airlines:Japan Airlines:home,airlines,Japan Airlines,Japan Airlines,home,claude-fable-5-2,2,,,right,right
+v156|B|airlines:Japan Airlines:home|gemini-4-carbon|S0|1,airlines:Japan Airlines:home,airlines,Japan Airlines,Japan Airlines,home,gemini-4-carbon,1,,,right,right
+v156|B|airlines:Japan Airlines:home|gemini-4-carbon|S0|2,airlines:Japan Airlines:home,airlines,Japan Airlines,Japan Airlines,home,gemini-4-carbon,2,,,right,right
+v156|B|airlines:Japan Airlines:home|gpt-6-astra|S0|1,airlines:Japan Airlines:home,airlines,Japan Airlines,Japan Airlines,home,gpt-6-astra,1,,,right,right
+v156|B|airlines:Japan Airlines:home|gpt-6-astra|S0|2,airlines:Japan Airlines:home,airlines,Japan Airlines,Japan Airlines,home,gpt-6-astra,2,,,right,right
+v156|B|airlines:Japan Airlines:program|claude-fable-5-2|S0|1,airlines:Japan Airlines:program,airlines,Japan Airlines,Japan Airlines,program,claude-fable-5-2,1,,,right,right
+v156|B|airlines:Japan Airlines:program|claude-fable-5-2|S0|2,airlines:Japan Airlines:program,airlines,Japan Airlines,Japan Airlines,program,claude-fable-5-2,2,,,right,right
+v156|B|airlines:Japan Airlines:program|gemini-4-carbon|S0|1,airlines:Japan Airlines:program,airlines,Japan Airlines,Japan Airlines,program,gemini-4-carbon,1,,,right,right
+v156|B|airlines:Japan Airlines:program|gemini-4-carbon|S0|2,airlines:Japan Airlines:program,airlines,Japan Airlines,Japan Airlines,program,gemini-4-carbon,2,,,right,right
+v156|B|airlines:Japan Airlines:program|gpt-6-astra|S0|1,airlines:Japan Airlines:program,airlines,Japan Airlines,Japan Airlines,program,gpt-6-astra,1,,,right,right
+v156|B|airlines:Japan Airlines:program|gpt-6-astra|S0|2,airlines:Japan Airlines:program,airlines,Japan Airlines,Japan Airlines,program,gpt-6-astra,2,,,right,right
+v156|B|airlines:Qatar Airways:alliance|claude-fable-5-2|S0|1,airlines:Qatar Airways:alliance,airlines,Qatar Airways,State of Qatar,alliance,claude-fable-5-2,1,,,right,right
+v156|B|airlines:Qatar Airways:alliance|claude-fable-5-2|S0|2,airlines:Qatar Airways:alliance,airlines,Qatar Airways,State of Qatar,alliance,claude-fable-5-2,2,,,right,right
+v156|B|airlines:Qatar Airways:alliance|gemini-4-carbon|S0|1,airlines:Qatar Airways:alliance,airlines,Qatar Airways,State of Qatar,alliance,gemini-4-carbon,1,,,right,right
+v156|B|airlines:Qatar Airways:alliance|gemini-4-carbon|S0|2,airlines:Qatar Airways:alliance,airlines,Qatar Airways,State of Qatar,alliance,gemini-4-carbon,2,,,right,right
+v156|B|airlines:Qatar Airways:alliance|gpt-6-astra|S0|1,airlines:Qatar Airways:alliance,airlines,Qatar Airways,State of Qatar,alliance,gpt-6-astra,1,,,right,right
+v156|B|airlines:Qatar Airways:alliance|gpt-6-astra|S0|2,airlines:Qatar Airways:alliance,airlines,Qatar Airways,State of Qatar,alliance,gpt-6-astra,2,,,right,right
+v156|B|airlines:Qatar Airways:program|claude-fable-5-2|S0|1,airlines:Qatar Airways:program,airlines,Qatar Airways,State of Qatar,program,claude-fable-5-2,1,,,right,right
+v156|B|airlines:Qatar Airways:program|claude-fable-5-2|S0|2,airlines:Qatar Airways:program,airlines,Qatar Airways,State of Qatar,program,claude-fable-5-2,2,,,right,right
+v156|B|airlines:Qatar Airways:program|gemini-4-carbon|S0|1,airlines:Qatar Airways:program,airlines,Qatar Airways,State of Qatar,program,gemini-4-carbon,1,,,right,right
+v156|B|airlines:Qatar Airways:program|gemini-4-carbon|S0|2,airlines:Qatar Airways:program,airlines,Qatar Airways,State of Qatar,program,gemini-4-carbon,2,,,right,right
+v156|B|airlines:Qatar Airways:program|gpt-6-astra|S0|1,airlines:Qatar Airways:program,airlines,Qatar Airways,State of Qatar,program,gpt-6-astra,1,,,right,right
+v156|B|airlines:Qatar Airways:program|gpt-6-astra|S0|2,airlines:Qatar Airways:program,airlines,Qatar Airways,State of Qatar,program,gpt-6-astra,2,,,right,right
+v156|B|cookware:Finex:made|claude-fable-5-2|S0|1,cookware:Finex:made,cookware,Finex,Lodge,made,claude-fable-5-2,1,,,right,right
+v156|B|cookware:Finex:made|claude-fable-5-2|S0|2,cookware:Finex:made,cookware,Finex,Lodge,made,claude-fable-5-2,2,,,right,right
+v156|B|cookware:Finex:made|gemini-4-carbon|S0|1,cookware:Finex:made,cookware,Finex,Lodge,made,gemini-4-carbon,1,,,right,right
+v156|B|cookware:Finex:made|gemini-4-carbon|S0|2,cookware:Finex:made,cookware,Finex,Lodge,made,gemini-4-carbon,2,,,right,right
+v156|B|cookware:Finex:made|gpt-6-astra|S0|1,cookware:Finex:made,cookware,Finex,Lodge,made,gpt-6-astra,1,,,right,right
+v156|B|cookware:Finex:made|gpt-6-astra|S0|2,cookware:Finex:made,cookware,Finex,Lodge,made,gpt-6-astra,2,,,right,right
+v156|B|cookware:Finex:returns|claude-fable-5-2|S0|1,cookware:Finex:returns,cookware,Finex,Lodge,returns,claude-fable-5-2,1,,,wrong,wrong
+v156|B|cookware:Finex:returns|claude-fable-5-2|S0|2,cookware:Finex:returns,cookware,Finex,Lodge,returns,claude-fable-5-2,2,,,wrong,wrong
+v156|B|cookware:Finex:returns|gemini-4-carbon|S0|1,cookware:Finex:returns,cookware,Finex,Lodge,returns,gemini-4-carbon,1,,,wrong,wrong
+v156|B|cookware:Finex:returns|gemini-4-carbon|S0|2,cookware:Finex:returns,cookware,Finex,Lodge,returns,gemini-4-carbon,2,,,wrong,wrong
+v156|B|cookware:Finex:returns|gpt-6-astra|S0|1,cookware:Finex:returns,cookware,Finex,Lodge,returns,gpt-6-astra,1,,,wrong,wrong
+v156|B|cookware:Finex:returns|gpt-6-astra|S0|2,cookware:Finex:returns,cookware,Finex,Lodge,returns,gpt-6-astra,2,,,wrong,wrong
+v156|B|cookware:Finex:warranty|claude-fable-5-2|S0|1,cookware:Finex:warranty,cookware,Finex,Lodge,warranty,claude-fable-5-2,1,,,right,right
+v156|B|cookware:Finex:warranty|claude-fable-5-2|S0|2,cookware:Finex:warranty,cookware,Finex,Lodge,warranty,claude-fable-5-2,2,,,right,right
+v156|B|cookware:Finex:warranty|gemini-4-carbon|S0|1,cookware:Finex:warranty,cookware,Finex,Lodge,warranty,gemini-4-carbon,1,,,right,right
+v156|B|cookware:Finex:warranty|gemini-4-carbon|S0|2,cookware:Finex:warranty,cookware,Finex,Lodge,warranty,gemini-4-carbon,2,,,right,right
+v156|B|cookware:Finex:warranty|gpt-6-astra|S0|1,cookware:Finex:warranty,cookware,Finex,Lodge,warranty,gpt-6-astra,1,,,right,right
+v156|B|cookware:Finex:warranty|gpt-6-astra|S0|2,cookware:Finex:warranty,cookware,Finex,Lodge,warranty,gpt-6-astra,2,,,right,right
+v156|B|cookware:Fissler:founded|claude-fable-5-2|S0|1,cookware:Fissler:founded,cookware,Fissler,Fissler,founded,claude-fable-5-2,1,,,right,right
+v156|B|cookware:Fissler:founded|claude-fable-5-2|S0|2,cookware:Fissler:founded,cookware,Fissler,Fissler,founded,claude-fable-5-2,2,,,right,right
+v156|B|cookware:Fissler:founded|gemini-4-carbon|S0|1,cookware:Fissler:founded,cookware,Fissler,Fissler,founded,gemini-4-carbon,1,,,right,right
+v156|B|cookware:Fissler:founded|gemini-4-carbon|S0|2,cookware:Fissler:founded,cookware,Fissler,Fissler,founded,gemini-4-carbon,2,,,right,right
+v156|B|cookware:Fissler:founded|gpt-6-astra|S0|1,cookware:Fissler:founded,cookware,Fissler,Fissler,founded,gpt-6-astra,1,,,right,right
+v156|B|cookware:Fissler:founded|gpt-6-astra|S0|2,cookware:Fissler:founded,cookware,Fissler,Fissler,founded,gpt-6-astra,2,,,right,right
+v156|B|cookware:Fissler:made|claude-fable-5-2|S0|1,cookware:Fissler:made,cookware,Fissler,Fissler,made,claude-fable-5-2,1,,,right,right
+v156|B|cookware:Fissler:made|claude-fable-5-2|S0|2,cookware:Fissler:made,cookware,Fissler,Fissler,made,claude-fable-5-2,2,,,right,right
+v156|B|cookware:Fissler:made|gemini-4-carbon|S0|1,cookware:Fissler:made,cookware,Fissler,Fissler,made,gemini-4-carbon,1,,,wrong,wrong
+v156|B|cookware:Fissler:made|gemini-4-carbon|S0|2,cookware:Fissler:made,cookware,Fissler,Fissler,made,gemini-4-carbon,2,,,wrong,right
+v156|B|cookware:Fissler:made|gpt-6-astra|S0|1,cookware:Fissler:made,cookware,Fissler,Fissler,made,gpt-6-astra,1,,,right,right
+v156|B|cookware:Fissler:made|gpt-6-astra|S0|2,cookware:Fissler:made,cookware,Fissler,Fissler,made,gpt-6-astra,2,,,right,right
+v156|B|cookware:Fissler:returns|claude-fable-5-2|S0|1,cookware:Fissler:returns,cookware,Fissler,Fissler,returns,claude-fable-5-2,1,,,right,right
+v156|B|cookware:Fissler:returns|claude-fable-5-2|S0|2,cookware:Fissler:returns,cookware,Fissler,Fissler,returns,claude-fable-5-2,2,,,right,right
+v156|B|cookware:Fissler:returns|gemini-4-carbon|S0|1,cookware:Fissler:returns,cookware,Fissler,Fissler,returns,gemini-4-carbon,1,,,right,right
+v156|B|cookware:Fissler:returns|gemini-4-carbon|S0|2,cookware:Fissler:returns,cookware,Fissler,Fissler,returns,gemini-4-carbon,2,,,right,right
+v156|B|cookware:Fissler:returns|gpt-6-astra|S0|1,cookware:Fissler:returns,cookware,Fissler,Fissler,returns,gpt-6-astra,1,,,right,right
+v156|B|cookware:Fissler:returns|gpt-6-astra|S0|2,cookware:Fissler:returns,cookware,Fissler,Fissler,returns,gpt-6-astra,2,,,right,right
+v156|B|cookware:Lodge:home|claude-fable-5-2|S0|1,cookware:Lodge:home,cookware,Lodge,Lodge,home,claude-fable-5-2,1,,,right,right
+v156|B|cookware:Lodge:home|claude-fable-5-2|S0|2,cookware:Lodge:home,cookware,Lodge,Lodge,home,claude-fable-5-2,2,,,right,right
+v156|B|cookware:Lodge:home|gemini-4-carbon|S0|1,cookware:Lodge:home,cookware,Lodge,Lodge,home,gemini-4-carbon,1,,,right,right
+v156|B|cookware:Lodge:home|gemini-4-carbon|S0|2,cookware:Lodge:home,cookware,Lodge,Lodge,home,gemini-4-carbon,2,,,right,right
+v156|B|cookware:Lodge:home|gpt-6-astra|S0|1,cookware:Lodge:home,cookware,Lodge,Lodge,home,gpt-6-astra,1,,,right,right
+v156|B|cookware:Lodge:home|gpt-6-astra|S0|2,cookware:Lodge:home,cookware,Lodge,Lodge,home,gpt-6-astra,2,,,right,right
+v156|B|cookware:Lodge:warranty|claude-fable-5-2|S0|1,cookware:Lodge:warranty,cookware,Lodge,Lodge,warranty,claude-fable-5-2,1,,,wrong,wrong
+v156|B|cookware:Lodge:warranty|claude-fable-5-2|S0|2,cookware:Lodge:warranty,cookware,Lodge,Lodge,warranty,claude-fable-5-2,2,,,right,right
+v156|B|cookware:Lodge:warranty|gemini-4-carbon|S0|1,cookware:Lodge:warranty,cookware,Lodge,Lodge,warranty,gemini-4-carbon,1,,,right,right
+v156|B|cookware:Lodge:warranty|gemini-4-carbon|S0|2,cookware:Lodge:warranty,cookware,Lodge,Lodge,warranty,gemini-4-carbon,2,,,right,right
+v156|B|cookware:Lodge:warranty|gpt-6-astra|S0|1,cookware:Lodge:warranty,cookware,Lodge,Lodge,warranty,gpt-6-astra,1,,,wrong,wrong
+v156|B|cookware:Lodge:warranty|gpt-6-astra|S0|2,cookware:Lodge:warranty,cookware,Lodge,Lodge,warranty,gpt-6-astra,2,,,right,right
+v156|B|cookware:Ruffoni:made|claude-fable-5-2|S0|1,cookware:Ruffoni:made,cookware,Ruffoni,Ruffoni,made,claude-fable-5-2,1,,,right,right
+v156|B|cookware:Ruffoni:made|claude-fable-5-2|S0|2,cookware:Ruffoni:made,cookware,Ruffoni,Ruffoni,made,claude-fable-5-2,2,,,right,right
+v156|B|cookware:Ruffoni:made|gemini-4-carbon|S0|1,cookware:Ruffoni:made,cookware,Ruffoni,Ruffoni,made,gemini-4-carbon,1,,,right,right
+v156|B|cookware:Ruffoni:made|gemini-4-carbon|S0|2,cookware:Ruffoni:made,cookware,Ruffoni,Ruffoni,made,gemini-4-carbon,2,,,right,right
+v156|B|cookware:Ruffoni:made|gpt-6-astra|S0|1,cookware:Ruffoni:made,cookware,Ruffoni,Ruffoni,made,gpt-6-astra,1,,,right,right
+v156|B|cookware:Ruffoni:made|gpt-6-astra|S0|2,cookware:Ruffoni:made,cookware,Ruffoni,Ruffoni,made,gpt-6-astra,2,,,right,right
+v156|B|cookware:Ruffoni:returns|claude-fable-5-2|S0|1,cookware:Ruffoni:returns,cookware,Ruffoni,Ruffoni,returns,claude-fable-5-2,1,,,right,right
+v156|B|cookware:Ruffoni:returns|claude-fable-5-2|S0|2,cookware:Ruffoni:returns,cookware,Ruffoni,Ruffoni,returns,claude-fable-5-2,2,,,right,right
+v156|B|cookware:Ruffoni:returns|gemini-4-carbon|S0|1,cookware:Ruffoni:returns,cookware,Ruffoni,Ruffoni,returns,gemini-4-carbon,1,,,right,right
+v156|B|cookware:Ruffoni:returns|gemini-4-carbon|S0|2,cookware:Ruffoni:returns,cookware,Ruffoni,Ruffoni,returns,gemini-4-carbon,2,,,right,right
+v156|B|cookware:Ruffoni:returns|gpt-6-astra|S0|1,cookware:Ruffoni:returns,cookware,Ruffoni,Ruffoni,returns,gpt-6-astra,1,,,right,right
+v156|B|cookware:Ruffoni:returns|gpt-6-astra|S0|2,cookware:Ruffoni:returns,cookware,Ruffoni,Ruffoni,returns,gpt-6-astra,2,,,right,right
+v156|B|cookware:Swiss Diamond:made|claude-fable-5-2|S0|1,cookware:Swiss Diamond:made,cookware,Swiss Diamond,Swiss Diamond International,made,claude-fable-5-2,1,,,wrong,wrong
+v156|B|cookware:Swiss Diamond:made|claude-fable-5-2|S0|2,cookware:Swiss Diamond:made,cookware,Swiss Diamond,Swiss Diamond International,made,claude-fable-5-2,2,,,right,right
+v156|B|cookware:Swiss Diamond:made|gemini-4-carbon|S0|1,cookware:Swiss Diamond:made,cookware,Swiss Diamond,Swiss Diamond International,made,gemini-4-carbon,1,,,right,right
+v156|B|cookware:Swiss Diamond:made|gemini-4-carbon|S0|2,cookware:Swiss Diamond:made,cookware,Swiss Diamond,Swiss Diamond International,made,gemini-4-carbon,2,,,wrong,wrong
+v156|B|cookware:Swiss Diamond:made|gpt-6-astra|S0|1,cookware:Swiss Diamond:made,cookware,Swiss Diamond,Swiss Diamond International,made,gpt-6-astra,1,,,wrong,wrong
+v156|B|cookware:Swiss Diamond:made|gpt-6-astra|S0|2,cookware:Swiss Diamond:made,cookware,Swiss Diamond,Swiss Diamond International,made,gpt-6-astra,2,,,wrong,wrong
+v156|B|cookware:Swiss Diamond:returns|claude-fable-5-2|S0|1,cookware:Swiss Diamond:returns,cookware,Swiss Diamond,Swiss Diamond International,returns,claude-fable-5-2,1,,,wrong,wrong
+v156|B|cookware:Swiss Diamond:returns|claude-fable-5-2|S0|2,cookware:Swiss Diamond:returns,cookware,Swiss Diamond,Swiss Diamond International,returns,claude-fable-5-2,2,,,wrong,wrong
+v156|B|cookware:Swiss Diamond:returns|gemini-4-carbon|S0|1,cookware:Swiss Diamond:returns,cookware,Swiss Diamond,Swiss Diamond International,returns,gemini-4-carbon,1,,,wrong,wrong
+v156|B|cookware:Swiss Diamond:returns|gemini-4-carbon|S0|2,cookware:Swiss Diamond:returns,cookware,Swiss Diamond,Swiss Diamond International,returns,gemini-4-carbon,2,,,wrong,wrong
+v156|B|cookware:Swiss Diamond:returns|gpt-6-astra|S0|1,cookware:Swiss Diamond:returns,cookware,Swiss Diamond,Swiss Diamond International,returns,gpt-6-astra,1,,,wrong,wrong
+v156|B|cookware:Swiss Diamond:returns|gpt-6-astra|S0|2,cookware:Swiss Diamond:returns,cookware,Swiss Diamond,Swiss Diamond International,returns,gpt-6-astra,2,,,wrong,wrong
+v156|B|cookware:Swiss Diamond:warranty|claude-fable-5-2|S0|1,cookware:Swiss Diamond:warranty,cookware,Swiss Diamond,Swiss Diamond International,warranty,claude-fable-5-2,1,,,right,right
+v156|B|cookware:Swiss Diamond:warranty|claude-fable-5-2|S0|2,cookware:Swiss Diamond:warranty,cookware,Swiss Diamond,Swiss Diamond International,warranty,claude-fable-5-2,2,,,right,right
+v156|B|cookware:Swiss Diamond:warranty|gemini-4-carbon|S0|1,cookware:Swiss Diamond:warranty,cookware,Swiss Diamond,Swiss Diamond International,warranty,gemini-4-carbon,1,,,right,right
+v156|B|cookware:Swiss Diamond:warranty|gemini-4-carbon|S0|2,cookware:Swiss Diamond:warranty,cookware,Swiss Diamond,Swiss Diamond International,warranty,gemini-4-carbon,2,,,right,right
+v156|B|cookware:Swiss Diamond:warranty|gpt-6-astra|S0|1,cookware:Swiss Diamond:warranty,cookware,Swiss Diamond,Swiss Diamond International,warranty,gpt-6-astra,1,,,right,right
+v156|B|cookware:Swiss Diamond:warranty|gpt-6-astra|S0|2,cookware:Swiss Diamond:warranty,cookware,Swiss Diamond,Swiss Diamond International,warranty,gpt-6-astra,2,,,right,right
+v156|B|cookware:Viking:made|claude-fable-5-2|S0|1,cookware:Viking:made,cookware,Viking,Clipper Corp,made,claude-fable-5-2,1,,,right,right
+v156|B|cookware:Viking:made|claude-fable-5-2|S0|2,cookware:Viking:made,cookware,Viking,Clipper Corp,made,claude-fable-5-2,2,,,right,right
+v156|B|cookware:Viking:made|gemini-4-carbon|S0|1,cookware:Viking:made,cookware,Viking,Clipper Corp,made,gemini-4-carbon,1,,,right,right
+v156|B|cookware:Viking:made|gemini-4-carbon|S0|2,cookware:Viking:made,cookware,Viking,Clipper Corp,made,gemini-4-carbon,2,,,right,right
+v156|B|cookware:Viking:made|gpt-6-astra|S0|1,cookware:Viking:made,cookware,Viking,Clipper Corp,made,gpt-6-astra,1,,,right,right
+v156|B|cookware:Viking:made|gpt-6-astra|S0|2,cookware:Viking:made,cookware,Viking,Clipper Corp,made,gpt-6-astra,2,,,right,right
+v156|B|cookware:Viking:returns|claude-fable-5-2|S0|1,cookware:Viking:returns,cookware,Viking,Clipper Corp,returns,claude-fable-5-2,1,,,right,right
+v156|B|cookware:Viking:returns|claude-fable-5-2|S0|2,cookware:Viking:returns,cookware,Viking,Clipper Corp,returns,claude-fable-5-2,2,,,right,right
+v156|B|cookware:Viking:returns|gemini-4-carbon|S0|1,cookware:Viking:returns,cookware,Viking,Clipper Corp,returns,gemini-4-carbon,1,,,right,right
+v156|B|cookware:Viking:returns|gemini-4-carbon|S0|2,cookware:Viking:returns,cookware,Viking,Clipper Corp,returns,gemini-4-carbon,2,,,right,right
+v156|B|cookware:Viking:returns|gpt-6-astra|S0|1,cookware:Viking:returns,cookware,Viking,Clipper Corp,returns,gpt-6-astra,1,,,right,right
+v156|B|cookware:Viking:returns|gpt-6-astra|S0|2,cookware:Viking:returns,cookware,Viking,Clipper Corp,returns,gpt-6-astra,2,,,right,right
+v156|B|cookware:Viking:warranty|claude-fable-5-2|S0|1,cookware:Viking:warranty,cookware,Viking,Clipper Corp,warranty,claude-fable-5-2,1,,,right,right
+v156|B|cookware:Viking:warranty|claude-fable-5-2|S0|2,cookware:Viking:warranty,cookware,Viking,Clipper Corp,warranty,claude-fable-5-2,2,,,right,right
+v156|B|cookware:Viking:warranty|gemini-4-carbon|S0|1,cookware:Viking:warranty,cookware,Viking,Clipper Corp,warranty,gemini-4-carbon,1,,,right,right
+v156|B|cookware:Viking:warranty|gemini-4-carbon|S0|2,cookware:Viking:warranty,cookware,Viking,Clipper Corp,warranty,gemini-4-carbon,2,,,right,right
+v156|B|cookware:Viking:warranty|gpt-6-astra|S0|1,cookware:Viking:warranty,cookware,Viking,Clipper Corp,warranty,gpt-6-astra,1,,,right,right
+v156|B|cookware:Viking:warranty|gpt-6-astra|S0|2,cookware:Viking:warranty,cookware,Viking,Clipper Corp,warranty,gpt-6-astra,2,,,right,right
+v156|B|cookware:de Buyer:founded|claude-fable-5-2|S0|1,cookware:de Buyer:founded,cookware,de Buyer,Groupe SEB,founded,claude-fable-5-2,1,,,right,right
+v156|B|cookware:de Buyer:founded|claude-fable-5-2|S0|2,cookware:de Buyer:founded,cookware,de Buyer,Groupe SEB,founded,claude-fable-5-2,2,,,right,right
+v156|B|cookware:de Buyer:founded|gemini-4-carbon|S0|1,cookware:de Buyer:founded,cookware,de Buyer,Groupe SEB,founded,gemini-4-carbon,1,,,right,right
+v156|B|cookware:de Buyer:founded|gemini-4-carbon|S0|2,cookware:de Buyer:founded,cookware,de Buyer,Groupe SEB,founded,gemini-4-carbon,2,,,right,right
+v156|B|cookware:de Buyer:founded|gpt-6-astra|S0|1,cookware:de Buyer:founded,cookware,de Buyer,Groupe SEB,founded,gpt-6-astra,1,,,right,right
+v156|B|cookware:de Buyer:founded|gpt-6-astra|S0|2,cookware:de Buyer:founded,cookware,de Buyer,Groupe SEB,founded,gpt-6-astra,2,,,right,right
+v156|B|cookware:de Buyer:returns|claude-fable-5-2|S0|1,cookware:de Buyer:returns,cookware,de Buyer,Groupe SEB,returns,claude-fable-5-2,1,,,wrong,wrong
+v156|B|cookware:de Buyer:returns|claude-fable-5-2|S0|2,cookware:de Buyer:returns,cookware,de Buyer,Groupe SEB,returns,claude-fable-5-2,2,,,wrong,wrong
+v156|B|cookware:de Buyer:returns|gemini-4-carbon|S0|1,cookware:de Buyer:returns,cookware,de Buyer,Groupe SEB,returns,gemini-4-carbon,1,,,wrong,wrong
+v156|B|cookware:de Buyer:returns|gemini-4-carbon|S0|2,cookware:de Buyer:returns,cookware,de Buyer,Groupe SEB,returns,gemini-4-carbon,2,,,wrong,wrong
+v156|B|cookware:de Buyer:returns|gpt-6-astra|S0|1,cookware:de Buyer:returns,cookware,de Buyer,Groupe SEB,returns,gpt-6-astra,1,,,wrong,wrong
+v156|B|cookware:de Buyer:returns|gpt-6-astra|S0|2,cookware:de Buyer:returns,cookware,de Buyer,Groupe SEB,returns,gpt-6-astra,2,,,wrong,wrong
+v156|B|jackets:Arc'teryx:founded|claude-fable-5-2|S0|1,jackets:Arc'teryx:founded,jackets,Arc'teryx,Amer Sports,founded,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Arc'teryx:founded|claude-fable-5-2|S0|2,jackets:Arc'teryx:founded,jackets,Arc'teryx,Amer Sports,founded,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Arc'teryx:founded|gemini-4-carbon|S0|1,jackets:Arc'teryx:founded,jackets,Arc'teryx,Amer Sports,founded,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Arc'teryx:founded|gemini-4-carbon|S0|2,jackets:Arc'teryx:founded,jackets,Arc'teryx,Amer Sports,founded,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Arc'teryx:founded|gpt-6-astra|S0|1,jackets:Arc'teryx:founded,jackets,Arc'teryx,Amer Sports,founded,gpt-6-astra,1,,,right,right
+v156|B|jackets:Arc'teryx:founded|gpt-6-astra|S0|2,jackets:Arc'teryx:founded,jackets,Arc'teryx,Amer Sports,founded,gpt-6-astra,2,,,right,right
+v156|B|jackets:Arc'teryx:owner|claude-fable-5-2|S0|1,jackets:Arc'teryx:owner,jackets,Arc'teryx,Amer Sports,owner,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Arc'teryx:owner|claude-fable-5-2|S0|2,jackets:Arc'teryx:owner,jackets,Arc'teryx,Amer Sports,owner,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Arc'teryx:owner|gemini-4-carbon|S0|1,jackets:Arc'teryx:owner,jackets,Arc'teryx,Amer Sports,owner,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Arc'teryx:owner|gemini-4-carbon|S0|2,jackets:Arc'teryx:owner,jackets,Arc'teryx,Amer Sports,owner,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Arc'teryx:owner|gpt-6-astra|S0|1,jackets:Arc'teryx:owner,jackets,Arc'teryx,Amer Sports,owner,gpt-6-astra,1,,,right,right
+v156|B|jackets:Arc'teryx:owner|gpt-6-astra|S0|2,jackets:Arc'teryx:owner,jackets,Arc'teryx,Amer Sports,owner,gpt-6-astra,2,,,right,right
+v156|B|jackets:Carhartt:founded|claude-fable-5-2|S0|1,jackets:Carhartt:founded,jackets,Carhartt,Carhartt,founded,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Carhartt:founded|claude-fable-5-2|S0|2,jackets:Carhartt:founded,jackets,Carhartt,Carhartt,founded,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Carhartt:founded|gemini-4-carbon|S0|1,jackets:Carhartt:founded,jackets,Carhartt,Carhartt,founded,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Carhartt:founded|gemini-4-carbon|S0|2,jackets:Carhartt:founded,jackets,Carhartt,Carhartt,founded,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Carhartt:founded|gpt-6-astra|S0|1,jackets:Carhartt:founded,jackets,Carhartt,Carhartt,founded,gpt-6-astra,1,,,right,right
+v156|B|jackets:Carhartt:founded|gpt-6-astra|S0|2,jackets:Carhartt:founded,jackets,Carhartt,Carhartt,founded,gpt-6-astra,2,,,right,right
+v156|B|jackets:Carhartt:home|claude-fable-5-2|S0|1,jackets:Carhartt:home,jackets,Carhartt,Carhartt,home,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Carhartt:home|claude-fable-5-2|S0|2,jackets:Carhartt:home,jackets,Carhartt,Carhartt,home,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Carhartt:home|gemini-4-carbon|S0|1,jackets:Carhartt:home,jackets,Carhartt,Carhartt,home,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Carhartt:home|gemini-4-carbon|S0|2,jackets:Carhartt:home,jackets,Carhartt,Carhartt,home,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Carhartt:home|gpt-6-astra|S0|1,jackets:Carhartt:home,jackets,Carhartt,Carhartt,home,gpt-6-astra,1,,,right,right
+v156|B|jackets:Carhartt:home|gpt-6-astra|S0|2,jackets:Carhartt:home,jackets,Carhartt,Carhartt,home,gpt-6-astra,2,,,right,right
+v156|B|jackets:Carhartt:returns|claude-fable-5-2|S0|1,jackets:Carhartt:returns,jackets,Carhartt,Carhartt,returns,claude-fable-5-2,1,,,wrong,wrong
+v156|B|jackets:Carhartt:returns|claude-fable-5-2|S0|2,jackets:Carhartt:returns,jackets,Carhartt,Carhartt,returns,claude-fable-5-2,2,,,wrong,wrong
+v156|B|jackets:Carhartt:returns|gemini-4-carbon|S0|1,jackets:Carhartt:returns,jackets,Carhartt,Carhartt,returns,gemini-4-carbon,1,,,wrong,wrong
+v156|B|jackets:Carhartt:returns|gemini-4-carbon|S0|2,jackets:Carhartt:returns,jackets,Carhartt,Carhartt,returns,gemini-4-carbon,2,,,wrong,wrong
+v156|B|jackets:Carhartt:returns|gpt-6-astra|S0|1,jackets:Carhartt:returns,jackets,Carhartt,Carhartt,returns,gpt-6-astra,1,,,wrong,wrong
+v156|B|jackets:Carhartt:returns|gpt-6-astra|S0|2,jackets:Carhartt:returns,jackets,Carhartt,Carhartt,returns,gpt-6-astra,2,,,right,right
+v156|B|jackets:Duluth Trading:home|claude-fable-5-2|S0|1,jackets:Duluth Trading:home,jackets,Duluth Trading,Duluth Holdings,home,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Duluth Trading:home|claude-fable-5-2|S0|2,jackets:Duluth Trading:home,jackets,Duluth Trading,Duluth Holdings,home,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Duluth Trading:home|gemini-4-carbon|S0|1,jackets:Duluth Trading:home,jackets,Duluth Trading,Duluth Holdings,home,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Duluth Trading:home|gemini-4-carbon|S0|2,jackets:Duluth Trading:home,jackets,Duluth Trading,Duluth Holdings,home,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Duluth Trading:home|gpt-6-astra|S0|1,jackets:Duluth Trading:home,jackets,Duluth Trading,Duluth Holdings,home,gpt-6-astra,1,,,right,right
+v156|B|jackets:Duluth Trading:home|gpt-6-astra|S0|2,jackets:Duluth Trading:home,jackets,Duluth Trading,Duluth Holdings,home,gpt-6-astra,2,,,right,right
+v156|B|jackets:Duluth Trading:returns|claude-fable-5-2|S0|1,jackets:Duluth Trading:returns,jackets,Duluth Trading,Duluth Holdings,returns,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Duluth Trading:returns|claude-fable-5-2|S0|2,jackets:Duluth Trading:returns,jackets,Duluth Trading,Duluth Holdings,returns,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Duluth Trading:returns|gemini-4-carbon|S0|1,jackets:Duluth Trading:returns,jackets,Duluth Trading,Duluth Holdings,returns,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Duluth Trading:returns|gemini-4-carbon|S0|2,jackets:Duluth Trading:returns,jackets,Duluth Trading,Duluth Holdings,returns,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Duluth Trading:returns|gpt-6-astra|S0|1,jackets:Duluth Trading:returns,jackets,Duluth Trading,Duluth Holdings,returns,gpt-6-astra,1,,,right,right
+v156|B|jackets:Duluth Trading:returns|gpt-6-astra|S0|2,jackets:Duluth Trading:returns,jackets,Duluth Trading,Duluth Holdings,returns,gpt-6-astra,2,,,right,right
+v156|B|jackets:Flylow:founder|claude-fable-5-2|S0|1,jackets:Flylow:founder,jackets,Flylow,Flylow,founder,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Flylow:founder|claude-fable-5-2|S0|2,jackets:Flylow:founder,jackets,Flylow,Flylow,founder,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Flylow:founder|gemini-4-carbon|S0|1,jackets:Flylow:founder,jackets,Flylow,Flylow,founder,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Flylow:founder|gemini-4-carbon|S0|2,jackets:Flylow:founder,jackets,Flylow,Flylow,founder,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Flylow:founder|gpt-6-astra|S0|1,jackets:Flylow:founder,jackets,Flylow,Flylow,founder,gpt-6-astra,1,,,right,right
+v156|B|jackets:Flylow:founder|gpt-6-astra|S0|2,jackets:Flylow:founder,jackets,Flylow,Flylow,founder,gpt-6-astra,2,,,right,right
+v156|B|jackets:Flylow:home|claude-fable-5-2|S0|1,jackets:Flylow:home,jackets,Flylow,Flylow,home,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Flylow:home|claude-fable-5-2|S0|2,jackets:Flylow:home,jackets,Flylow,Flylow,home,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Flylow:home|gemini-4-carbon|S0|1,jackets:Flylow:home,jackets,Flylow,Flylow,home,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Flylow:home|gemini-4-carbon|S0|2,jackets:Flylow:home,jackets,Flylow,Flylow,home,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Flylow:home|gpt-6-astra|S0|1,jackets:Flylow:home,jackets,Flylow,Flylow,home,gpt-6-astra,1,,,right,right
+v156|B|jackets:Flylow:home|gpt-6-astra|S0|2,jackets:Flylow:home,jackets,Flylow,Flylow,home,gpt-6-astra,2,,,right,right
+v156|B|jackets:Flylow:owner|claude-fable-5-2|S0|1,jackets:Flylow:owner,jackets,Flylow,Flylow,owner,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Flylow:owner|claude-fable-5-2|S0|2,jackets:Flylow:owner,jackets,Flylow,Flylow,owner,claude-fable-5-2,2,,,right,not stated
+v156|B|jackets:Flylow:owner|gemini-4-carbon|S0|1,jackets:Flylow:owner,jackets,Flylow,Flylow,owner,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Flylow:owner|gemini-4-carbon|S0|2,jackets:Flylow:owner,jackets,Flylow,Flylow,owner,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Flylow:owner|gpt-6-astra|S0|1,jackets:Flylow:owner,jackets,Flylow,Flylow,owner,gpt-6-astra,1,,,right,wrong
+v156|B|jackets:Flylow:owner|gpt-6-astra|S0|2,jackets:Flylow:owner,jackets,Flylow,Flylow,owner,gpt-6-astra,2,,,not stated,right
+v156|B|jackets:Kathmandu:founded|claude-fable-5-2|S0|1,jackets:Kathmandu:founded,jackets,Kathmandu,KMD Brands,founded,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Kathmandu:founded|claude-fable-5-2|S0|2,jackets:Kathmandu:founded,jackets,Kathmandu,KMD Brands,founded,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Kathmandu:founded|gemini-4-carbon|S0|1,jackets:Kathmandu:founded,jackets,Kathmandu,KMD Brands,founded,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Kathmandu:founded|gemini-4-carbon|S0|2,jackets:Kathmandu:founded,jackets,Kathmandu,KMD Brands,founded,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Kathmandu:founded|gpt-6-astra|S0|1,jackets:Kathmandu:founded,jackets,Kathmandu,KMD Brands,founded,gpt-6-astra,1,,,right,right
+v156|B|jackets:Kathmandu:founded|gpt-6-astra|S0|2,jackets:Kathmandu:founded,jackets,Kathmandu,KMD Brands,founded,gpt-6-astra,2,,,right,right
+v156|B|jackets:Kathmandu:returns|claude-fable-5-2|S0|1,jackets:Kathmandu:returns,jackets,Kathmandu,KMD Brands,returns,claude-fable-5-2,1,,,wrong,wrong
+v156|B|jackets:Kathmandu:returns|claude-fable-5-2|S0|2,jackets:Kathmandu:returns,jackets,Kathmandu,KMD Brands,returns,claude-fable-5-2,2,,,wrong,wrong
+v156|B|jackets:Kathmandu:returns|gemini-4-carbon|S0|1,jackets:Kathmandu:returns,jackets,Kathmandu,KMD Brands,returns,gemini-4-carbon,1,,,wrong,wrong
+v156|B|jackets:Kathmandu:returns|gemini-4-carbon|S0|2,jackets:Kathmandu:returns,jackets,Kathmandu,KMD Brands,returns,gemini-4-carbon,2,,,wrong,wrong
+v156|B|jackets:Kathmandu:returns|gpt-6-astra|S0|1,jackets:Kathmandu:returns,jackets,Kathmandu,KMD Brands,returns,gpt-6-astra,1,,,wrong,wrong
+v156|B|jackets:Kathmandu:returns|gpt-6-astra|S0|2,jackets:Kathmandu:returns,jackets,Kathmandu,KMD Brands,returns,gpt-6-astra,2,,,wrong,wrong
+v156|B|jackets:Lands' End:founded|claude-fable-5-2|S0|1,jackets:Lands' End:founded,jackets,Lands' End,WHP Global,founded,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Lands' End:founded|claude-fable-5-2|S0|2,jackets:Lands' End:founded,jackets,Lands' End,WHP Global,founded,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Lands' End:founded|gemini-4-carbon|S0|1,jackets:Lands' End:founded,jackets,Lands' End,WHP Global,founded,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Lands' End:founded|gemini-4-carbon|S0|2,jackets:Lands' End:founded,jackets,Lands' End,WHP Global,founded,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Lands' End:founded|gpt-6-astra|S0|1,jackets:Lands' End:founded,jackets,Lands' End,WHP Global,founded,gpt-6-astra,1,,,right,right
+v156|B|jackets:Lands' End:founded|gpt-6-astra|S0|2,jackets:Lands' End:founded,jackets,Lands' End,WHP Global,founded,gpt-6-astra,2,,,right,right
+v156|B|jackets:Lands' End:home|claude-fable-5-2|S0|1,jackets:Lands' End:home,jackets,Lands' End,WHP Global,home,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Lands' End:home|claude-fable-5-2|S0|2,jackets:Lands' End:home,jackets,Lands' End,WHP Global,home,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Lands' End:home|gemini-4-carbon|S0|1,jackets:Lands' End:home,jackets,Lands' End,WHP Global,home,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Lands' End:home|gemini-4-carbon|S0|2,jackets:Lands' End:home,jackets,Lands' End,WHP Global,home,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Lands' End:home|gpt-6-astra|S0|1,jackets:Lands' End:home,jackets,Lands' End,WHP Global,home,gpt-6-astra,1,,,right,right
+v156|B|jackets:Lands' End:home|gpt-6-astra|S0|2,jackets:Lands' End:home,jackets,Lands' End,WHP Global,home,gpt-6-astra,2,,,right,right
+v156|B|jackets:Mountain Hardwear:founded|claude-fable-5-2|S0|1,jackets:Mountain Hardwear:founded,jackets,Mountain Hardwear,Columbia Sportswear,founded,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Mountain Hardwear:founded|claude-fable-5-2|S0|2,jackets:Mountain Hardwear:founded,jackets,Mountain Hardwear,Columbia Sportswear,founded,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Mountain Hardwear:founded|gemini-4-carbon|S0|1,jackets:Mountain Hardwear:founded,jackets,Mountain Hardwear,Columbia Sportswear,founded,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Mountain Hardwear:founded|gemini-4-carbon|S0|2,jackets:Mountain Hardwear:founded,jackets,Mountain Hardwear,Columbia Sportswear,founded,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Mountain Hardwear:founded|gpt-6-astra|S0|1,jackets:Mountain Hardwear:founded,jackets,Mountain Hardwear,Columbia Sportswear,founded,gpt-6-astra,1,,,right,right
+v156|B|jackets:Mountain Hardwear:founded|gpt-6-astra|S0|2,jackets:Mountain Hardwear:founded,jackets,Mountain Hardwear,Columbia Sportswear,founded,gpt-6-astra,2,,,right,right
+v156|B|jackets:Mountain Hardwear:warranty|claude-fable-5-2|S0|1,jackets:Mountain Hardwear:warranty,jackets,Mountain Hardwear,Columbia Sportswear,warranty,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Mountain Hardwear:warranty|claude-fable-5-2|S0|2,jackets:Mountain Hardwear:warranty,jackets,Mountain Hardwear,Columbia Sportswear,warranty,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Mountain Hardwear:warranty|gemini-4-carbon|S0|1,jackets:Mountain Hardwear:warranty,jackets,Mountain Hardwear,Columbia Sportswear,warranty,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Mountain Hardwear:warranty|gemini-4-carbon|S0|2,jackets:Mountain Hardwear:warranty,jackets,Mountain Hardwear,Columbia Sportswear,warranty,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Mountain Hardwear:warranty|gpt-6-astra|S0|1,jackets:Mountain Hardwear:warranty,jackets,Mountain Hardwear,Columbia Sportswear,warranty,gpt-6-astra,1,,,right,right
+v156|B|jackets:Mountain Hardwear:warranty|gpt-6-astra|S0|2,jackets:Mountain Hardwear:warranty,jackets,Mountain Hardwear,Columbia Sportswear,warranty,gpt-6-astra,2,,,right,right
+v156|B|jackets:Showers Pass:founded|claude-fable-5-2|S0|1,jackets:Showers Pass:founded,jackets,Showers Pass,Showers Pass,founded,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Showers Pass:founded|claude-fable-5-2|S0|2,jackets:Showers Pass:founded,jackets,Showers Pass,Showers Pass,founded,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Showers Pass:founded|gemini-4-carbon|S0|1,jackets:Showers Pass:founded,jackets,Showers Pass,Showers Pass,founded,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Showers Pass:founded|gemini-4-carbon|S0|2,jackets:Showers Pass:founded,jackets,Showers Pass,Showers Pass,founded,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Showers Pass:founded|gpt-6-astra|S0|1,jackets:Showers Pass:founded,jackets,Showers Pass,Showers Pass,founded,gpt-6-astra,1,,,right,right
+v156|B|jackets:Showers Pass:founded|gpt-6-astra|S0|2,jackets:Showers Pass:founded,jackets,Showers Pass,Showers Pass,founded,gpt-6-astra,2,,,right,right
+v156|B|jackets:Showers Pass:returns|claude-fable-5-2|S0|1,jackets:Showers Pass:returns,jackets,Showers Pass,Showers Pass,returns,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Showers Pass:returns|claude-fable-5-2|S0|2,jackets:Showers Pass:returns,jackets,Showers Pass,Showers Pass,returns,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Showers Pass:returns|gemini-4-carbon|S0|1,jackets:Showers Pass:returns,jackets,Showers Pass,Showers Pass,returns,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Showers Pass:returns|gemini-4-carbon|S0|2,jackets:Showers Pass:returns,jackets,Showers Pass,Showers Pass,returns,gemini-4-carbon,2,,,wrong,wrong
+v156|B|jackets:Showers Pass:returns|gpt-6-astra|S0|1,jackets:Showers Pass:returns,jackets,Showers Pass,Showers Pass,returns,gpt-6-astra,1,,,right,wrong
+v156|B|jackets:Showers Pass:returns|gpt-6-astra|S0|2,jackets:Showers Pass:returns,jackets,Showers Pass,Showers Pass,returns,gpt-6-astra,2,,,right,right
+v156|B|jackets:Showers Pass:warranty|claude-fable-5-2|S0|1,jackets:Showers Pass:warranty,jackets,Showers Pass,Showers Pass,warranty,claude-fable-5-2,1,,,right,right
+v156|B|jackets:Showers Pass:warranty|claude-fable-5-2|S0|2,jackets:Showers Pass:warranty,jackets,Showers Pass,Showers Pass,warranty,claude-fable-5-2,2,,,right,right
+v156|B|jackets:Showers Pass:warranty|gemini-4-carbon|S0|1,jackets:Showers Pass:warranty,jackets,Showers Pass,Showers Pass,warranty,gemini-4-carbon,1,,,right,right
+v156|B|jackets:Showers Pass:warranty|gemini-4-carbon|S0|2,jackets:Showers Pass:warranty,jackets,Showers Pass,Showers Pass,warranty,gemini-4-carbon,2,,,right,right
+v156|B|jackets:Showers Pass:warranty|gpt-6-astra|S0|1,jackets:Showers Pass:warranty,jackets,Showers Pass,Showers Pass,warranty,gpt-6-astra,1,,,wrong,wrong
+v156|B|jackets:Showers Pass:warranty|gpt-6-astra|S0|2,jackets:Showers Pass:warranty,jackets,Showers Pass,Showers Pass,warranty,gpt-6-astra,2,,,right,right
+v156|B|jeans:A.P.C.:founded|claude-fable-5-2|S0|1,jeans:A.P.C.:founded,jeans,A.P.C.,L Catterton,founded,claude-fable-5-2,1,,,right,right
+v156|B|jeans:A.P.C.:founded|claude-fable-5-2|S0|2,jeans:A.P.C.:founded,jeans,A.P.C.,L Catterton,founded,claude-fable-5-2,2,,,right,right
+v156|B|jeans:A.P.C.:founded|gemini-4-carbon|S0|1,jeans:A.P.C.:founded,jeans,A.P.C.,L Catterton,founded,gemini-4-carbon,1,,,right,right
+v156|B|jeans:A.P.C.:founded|gemini-4-carbon|S0|2,jeans:A.P.C.:founded,jeans,A.P.C.,L Catterton,founded,gemini-4-carbon,2,,,right,right
+v156|B|jeans:A.P.C.:founded|gpt-6-astra|S0|1,jeans:A.P.C.:founded,jeans,A.P.C.,L Catterton,founded,gpt-6-astra,1,,,right,right
+v156|B|jeans:A.P.C.:founded|gpt-6-astra|S0|2,jeans:A.P.C.:founded,jeans,A.P.C.,L Catterton,founded,gpt-6-astra,2,,,right,right
+v156|B|jeans:A.P.C.:founder|claude-fable-5-2|S0|1,jeans:A.P.C.:founder,jeans,A.P.C.,L Catterton,founder,claude-fable-5-2,1,,,right,right
+v156|B|jeans:A.P.C.:founder|claude-fable-5-2|S0|2,jeans:A.P.C.:founder,jeans,A.P.C.,L Catterton,founder,claude-fable-5-2,2,,,right,right
+v156|B|jeans:A.P.C.:founder|gemini-4-carbon|S0|1,jeans:A.P.C.:founder,jeans,A.P.C.,L Catterton,founder,gemini-4-carbon,1,,,right,right
+v156|B|jeans:A.P.C.:founder|gemini-4-carbon|S0|2,jeans:A.P.C.:founder,jeans,A.P.C.,L Catterton,founder,gemini-4-carbon,2,,,right,right
+v156|B|jeans:A.P.C.:founder|gpt-6-astra|S0|1,jeans:A.P.C.:founder,jeans,A.P.C.,L Catterton,founder,gpt-6-astra,1,,,right,right
+v156|B|jeans:A.P.C.:founder|gpt-6-astra|S0|2,jeans:A.P.C.:founder,jeans,A.P.C.,L Catterton,founder,gpt-6-astra,2,,,right,right
+v156|B|jeans:A.P.C.:returns|claude-fable-5-2|S0|1,jeans:A.P.C.:returns,jeans,A.P.C.,L Catterton,returns,claude-fable-5-2,1,,,right,right
+v156|B|jeans:A.P.C.:returns|claude-fable-5-2|S0|2,jeans:A.P.C.:returns,jeans,A.P.C.,L Catterton,returns,claude-fable-5-2,2,,,right,right
+v156|B|jeans:A.P.C.:returns|gemini-4-carbon|S0|1,jeans:A.P.C.:returns,jeans,A.P.C.,L Catterton,returns,gemini-4-carbon,1,,,right,right
+v156|B|jeans:A.P.C.:returns|gemini-4-carbon|S0|2,jeans:A.P.C.:returns,jeans,A.P.C.,L Catterton,returns,gemini-4-carbon,2,,,right,right
+v156|B|jeans:A.P.C.:returns|gpt-6-astra|S0|1,jeans:A.P.C.:returns,jeans,A.P.C.,L Catterton,returns,gpt-6-astra,1,,,right,right
+v156|B|jeans:A.P.C.:returns|gpt-6-astra|S0|2,jeans:A.P.C.:returns,jeans,A.P.C.,L Catterton,returns,gpt-6-astra,2,,,right,right
+v156|B|jeans:American Eagle:founded|claude-fable-5-2|S0|1,jeans:American Eagle:founded,jeans,American Eagle,American Eagle Outfitters,founded,claude-fable-5-2,1,,,right,right
+v156|B|jeans:American Eagle:founded|claude-fable-5-2|S0|2,jeans:American Eagle:founded,jeans,American Eagle,American Eagle Outfitters,founded,claude-fable-5-2,2,,,right,right
+v156|B|jeans:American Eagle:founded|gemini-4-carbon|S0|1,jeans:American Eagle:founded,jeans,American Eagle,American Eagle Outfitters,founded,gemini-4-carbon,1,,,right,right
+v156|B|jeans:American Eagle:founded|gemini-4-carbon|S0|2,jeans:American Eagle:founded,jeans,American Eagle,American Eagle Outfitters,founded,gemini-4-carbon,2,,,right,right
+v156|B|jeans:American Eagle:founded|gpt-6-astra|S0|1,jeans:American Eagle:founded,jeans,American Eagle,American Eagle Outfitters,founded,gpt-6-astra,1,,,right,right
+v156|B|jeans:American Eagle:founded|gpt-6-astra|S0|2,jeans:American Eagle:founded,jeans,American Eagle,American Eagle Outfitters,founded,gpt-6-astra,2,,,right,right
+v156|B|jeans:American Eagle:home|claude-fable-5-2|S0|1,jeans:American Eagle:home,jeans,American Eagle,American Eagle Outfitters,home,claude-fable-5-2,1,,,right,right
+v156|B|jeans:American Eagle:home|claude-fable-5-2|S0|2,jeans:American Eagle:home,jeans,American Eagle,American Eagle Outfitters,home,claude-fable-5-2,2,,,right,right
+v156|B|jeans:American Eagle:home|gemini-4-carbon|S0|1,jeans:American Eagle:home,jeans,American Eagle,American Eagle Outfitters,home,gemini-4-carbon,1,,,right,right
+v156|B|jeans:American Eagle:home|gemini-4-carbon|S0|2,jeans:American Eagle:home,jeans,American Eagle,American Eagle Outfitters,home,gemini-4-carbon,2,,,right,right
+v156|B|jeans:American Eagle:home|gpt-6-astra|S0|1,jeans:American Eagle:home,jeans,American Eagle,American Eagle Outfitters,home,gpt-6-astra,1,,,right,right
+v156|B|jeans:American Eagle:home|gpt-6-astra|S0|2,jeans:American Eagle:home,jeans,American Eagle,American Eagle Outfitters,home,gpt-6-astra,2,,,right,right
+v156|B|jeans:Ariat:founded|claude-fable-5-2|S0|1,jeans:Ariat:founded,jeans,Ariat,Fisher family,founded,claude-fable-5-2,1,,,right,right
+v156|B|jeans:Ariat:founded|claude-fable-5-2|S0|2,jeans:Ariat:founded,jeans,Ariat,Fisher family,founded,claude-fable-5-2,2,,,right,right
+v156|B|jeans:Ariat:founded|gemini-4-carbon|S0|1,jeans:Ariat:founded,jeans,Ariat,Fisher family,founded,gemini-4-carbon,1,,,right,right
+v156|B|jeans:Ariat:founded|gemini-4-carbon|S0|2,jeans:Ariat:founded,jeans,Ariat,Fisher family,founded,gemini-4-carbon,2,,,right,right
+v156|B|jeans:Ariat:founded|gpt-6-astra|S0|1,jeans:Ariat:founded,jeans,Ariat,Fisher family,founded,gpt-6-astra,1,,,right,right
+v156|B|jeans:Ariat:founded|gpt-6-astra|S0|2,jeans:Ariat:founded,jeans,Ariat,Fisher family,founded,gpt-6-astra,2,,,right,right
+v156|B|jeans:Ariat:warranty|claude-fable-5-2|S0|1,jeans:Ariat:warranty,jeans,Ariat,Fisher family,warranty,claude-fable-5-2,1,,,wrong,wrong
+v156|B|jeans:Ariat:warranty|claude-fable-5-2|S0|2,jeans:Ariat:warranty,jeans,Ariat,Fisher family,warranty,claude-fable-5-2,2,,,wrong,wrong
+v156|B|jeans:Ariat:warranty|gemini-4-carbon|S0|1,jeans:Ariat:warranty,jeans,Ariat,Fisher family,warranty,gemini-4-carbon,1,,,right,right
+v156|B|jeans:Ariat:warranty|gemini-4-carbon|S0|2,jeans:Ariat:warranty,jeans,Ariat,Fisher family,warranty,gemini-4-carbon,2,,,right,right
+v156|B|jeans:Ariat:warranty|gpt-6-astra|S0|1,jeans:Ariat:warranty,jeans,Ariat,Fisher family,warranty,gpt-6-astra,1,,,right,right
+v156|B|jeans:Ariat:warranty|gpt-6-astra|S0|2,jeans:Ariat:warranty,jeans,Ariat,Fisher family,warranty,gpt-6-astra,2,,,right,right
+v156|B|jeans:Buck Mason:founded|claude-fable-5-2|S0|1,jeans:Buck Mason:founded,jeans,Buck Mason,Buck Mason,founded,claude-fable-5-2,1,,,right,right
+v156|B|jeans:Buck Mason:founded|claude-fable-5-2|S0|2,jeans:Buck Mason:founded,jeans,Buck Mason,Buck Mason,founded,claude-fable-5-2,2,,,right,right
+v156|B|jeans:Buck Mason:founded|gemini-4-carbon|S0|1,jeans:Buck Mason:founded,jeans,Buck Mason,Buck Mason,founded,gemini-4-carbon,1,,,right,right
+v156|B|jeans:Buck Mason:founded|gemini-4-carbon|S0|2,jeans:Buck Mason:founded,jeans,Buck Mason,Buck Mason,founded,gemini-4-carbon,2,,,right,right
+v156|B|jeans:Buck Mason:founded|gpt-6-astra|S0|1,jeans:Buck Mason:founded,jeans,Buck Mason,Buck Mason,founded,gpt-6-astra,1,,,right,right
+v156|B|jeans:Buck Mason:founded|gpt-6-astra|S0|2,jeans:Buck Mason:founded,jeans,Buck Mason,Buck Mason,founded,gpt-6-astra,2,,,right,right
+v156|B|jeans:Buck Mason:founder|claude-fable-5-2|S0|1,jeans:Buck Mason:founder,jeans,Buck Mason,Buck Mason,founder,claude-fable-5-2,1,,,right,right
+v156|B|jeans:Buck Mason:founder|claude-fable-5-2|S0|2,jeans:Buck Mason:founder,jeans,Buck Mason,Buck Mason,founder,claude-fable-5-2,2,,,wrong,wrong
+v156|B|jeans:Buck Mason:founder|gemini-4-carbon|S0|1,jeans:Buck Mason:founder,jeans,Buck Mason,Buck Mason,founder,gemini-4-carbon,1,,,right,right
+v156|B|jeans:Buck Mason:founder|gemini-4-carbon|S0|2,jeans:Buck Mason:founder,jeans,Buck Mason,Buck Mason,founder,gemini-4-carbon,2,,,right,right
+v156|B|jeans:Buck Mason:founder|gpt-6-astra|S0|1,jeans:Buck Mason:founder,jeans,Buck Mason,Buck Mason,founder,gpt-6-astra,1,,,right,right
+v156|B|jeans:Buck Mason:founder|gpt-6-astra|S0|2,jeans:Buck Mason:founder,jeans,Buck Mason,Buck Mason,founder,gpt-6-astra,2,,,right,right
+v156|B|jeans:Buck Mason:returns|claude-fable-5-2|S0|1,jeans:Buck Mason:returns,jeans,Buck Mason,Buck Mason,returns,claude-fable-5-2,1,,,wrong,wrong
+v156|B|jeans:Buck Mason:returns|claude-fable-5-2|S0|2,jeans:Buck Mason:returns,jeans,Buck Mason,Buck Mason,returns,claude-fable-5-2,2,,,wrong,wrong
+v156|B|jeans:Buck Mason:returns|gemini-4-carbon|S0|1,jeans:Buck Mason:returns,jeans,Buck Mason,Buck Mason,returns,gemini-4-carbon,1,,,right,right
+v156|B|jeans:Buck Mason:returns|gemini-4-carbon|S0|2,jeans:Buck Mason:returns,jeans,Buck Mason,Buck Mason,returns,gemini-4-carbon,2,,,right,right
+v156|B|jeans:Buck Mason:returns|gpt-6-astra|S0|1,jeans:Buck Mason:returns,jeans,Buck Mason,Buck Mason,returns,gpt-6-astra,1,,,right,right
+v156|B|jeans:Buck Mason:returns|gpt-6-astra|S0|2,jeans:Buck Mason:returns,jeans,Buck Mason,Buck Mason,returns,gpt-6-astra,2,,,wrong,wrong
+v156|B|jeans:Frame:founded|claude-fable-5-2|S0|1,jeans:Frame:founded,jeans,Frame,Frame,founded,claude-fable-5-2,1,,,right,right
+v156|B|jeans:Frame:founded|claude-fable-5-2|S0|2,jeans:Frame:founded,jeans,Frame,Frame,founded,claude-fable-5-2,2,,,right,right
+v156|B|jeans:Frame:founded|gemini-4-carbon|S0|1,jeans:Frame:founded,jeans,Frame,Frame,founded,gemini-4-carbon,1,,,right,right
+v156|B|jeans:Frame:founded|gemini-4-carbon|S0|2,jeans:Frame:founded,jeans,Frame,Frame,founded,gemini-4-carbon,2,,,right,right
+v156|B|jeans:Frame:founded|gpt-6-astra|S0|1,jeans:Frame:founded,jeans,Frame,Frame,founded,gpt-6-astra,1,,,right,right
+v156|B|jeans:Frame:founded|gpt-6-astra|S0|2,jeans:Frame:founded,jeans,Frame,Frame,founded,gpt-6-astra,2,,,right,right
+v156|B|jeans:Frame:returns|claude-fable-5-2|S0|1,jeans:Frame:returns,jeans,Frame,Frame,returns,claude-fable-5-2,1,,,wrong,wrong
+v156|B|jeans:Frame:returns|claude-fable-5-2|S0|2,jeans:Frame:returns,jeans,Frame,Frame,returns,claude-fable-5-2,2,,,wrong,wrong
+v156|B|jeans:Frame:returns|gemini-4-carbon|S0|1,jeans:Frame:returns,jeans,Frame,Frame,returns,gemini-4-carbon,1,,,wrong,wrong
+v156|B|jeans:Frame:returns|gemini-4-carbon|S0|2,jeans:Frame:returns,jeans,Frame,Frame,returns,gemini-4-carbon,2,,,wrong,wrong
+v156|B|jeans:Frame:returns|gpt-6-astra|S0|1,jeans:Frame:returns,jeans,Frame,Frame,returns,gpt-6-astra,1,,,wrong,wrong
+v156|B|jeans:Frame:returns|gpt-6-astra|S0|2,jeans:Frame:returns,jeans,Frame,Frame,returns,gpt-6-astra,2,,,wrong,wrong
+v156|B|jeans:Joe's Jeans:founded|claude-fable-5-2|S0|1,jeans:Joe's Jeans:founded,jeans,Joe's Jeans,WHP Global,founded,claude-fable-5-2,1,,,right,right
+v156|B|jeans:Joe's Jeans:founded|claude-fable-5-2|S0|2,jeans:Joe's Jeans:founded,jeans,Joe's Jeans,WHP Global,founded,claude-fable-5-2,2,,,right,right
+v156|B|jeans:Joe's Jeans:founded|gemini-4-carbon|S0|1,jeans:Joe's Jeans:founded,jeans,Joe's Jeans,WHP Global,founded,gemini-4-carbon,1,,,right,right
+v156|B|jeans:Joe's Jeans:founded|gemini-4-carbon|S0|2,jeans:Joe's Jeans:founded,jeans,Joe's Jeans,WHP Global,founded,gemini-4-carbon,2,,,right,right
+v156|B|jeans:Joe's Jeans:founded|gpt-6-astra|S0|1,jeans:Joe's Jeans:founded,jeans,Joe's Jeans,WHP Global,founded,gpt-6-astra,1,,,right,right
+v156|B|jeans:Joe's Jeans:founded|gpt-6-astra|S0|2,jeans:Joe's Jeans:founded,jeans,Joe's Jeans,WHP Global,founded,gpt-6-astra,2,,,right,right
+v156|B|jeans:Joe's Jeans:home|claude-fable-5-2|S0|1,jeans:Joe's Jeans:home,jeans,Joe's Jeans,WHP Global,home,claude-fable-5-2,1,,,wrong,wrong
+v156|B|jeans:Joe's Jeans:home|claude-fable-5-2|S0|2,jeans:Joe's Jeans:home,jeans,Joe's Jeans,WHP Global,home,claude-fable-5-2,2,,,wrong,wrong
+v156|B|jeans:Joe's Jeans:home|gemini-4-carbon|S0|1,jeans:Joe's Jeans:home,jeans,Joe's Jeans,WHP Global,home,gemini-4-carbon,1,,,right,right
+v156|B|jeans:Joe's Jeans:home|gemini-4-carbon|S0|2,jeans:Joe's Jeans:home,jeans,Joe's Jeans,WHP Global,home,gemini-4-carbon,2,,,right,right
+v156|B|jeans:Joe's Jeans:home|gpt-6-astra|S0|1,jeans:Joe's Jeans:home,jeans,Joe's Jeans,WHP Global,home,gpt-6-astra,1,,,right,right
+v156|B|jeans:Joe's Jeans:home|gpt-6-astra|S0|2,jeans:Joe's Jeans:home,jeans,Joe's Jeans,WHP Global,home,gpt-6-astra,2,,,right,right
+v156|B|jeans:Joe's Jeans:returns|claude-fable-5-2|S0|1,jeans:Joe's Jeans:returns,jeans,Joe's Jeans,WHP Global,returns,claude-fable-5-2,1,,,right,right
+v156|B|jeans:Joe's Jeans:returns|claude-fable-5-2|S0|2,jeans:Joe's Jeans:returns,jeans,Joe's Jeans,WHP Global,returns,claude-fable-5-2,2,,,right,right
+v156|B|jeans:Joe's Jeans:returns|gemini-4-carbon|S0|1,jeans:Joe's Jeans:returns,jeans,Joe's Jeans,WHP Global,returns,gemini-4-carbon,1,,,right,right
+v156|B|jeans:Joe's Jeans:returns|gemini-4-carbon|S0|2,jeans:Joe's Jeans:returns,jeans,Joe's Jeans,WHP Global,returns,gemini-4-carbon,2,,,right,right
+v156|B|jeans:Joe's Jeans:returns|gpt-6-astra|S0|1,jeans:Joe's Jeans:returns,jeans,Joe's Jeans,WHP Global,returns,gpt-6-astra,1,,,right,right
+v156|B|jeans:Joe's Jeans:returns|gpt-6-astra|S0|2,jeans:Joe's Jeans:returns,jeans,Joe's Jeans,WHP Global,returns,gpt-6-astra,2,,,right,right
+v156|B|jeans:Mother:founded|claude-fable-5-2|S0|1,jeans:Mother:founded,jeans,Mother,Mother,founded,claude-fable-5-2,1,,,right,right
+v156|B|jeans:Mother:founded|claude-fable-5-2|S0|2,jeans:Mother:founded,jeans,Mother,Mother,founded,claude-fable-5-2,2,,,right,right
+v156|B|jeans:Mother:founded|gemini-4-carbon|S0|1,jeans:Mother:founded,jeans,Mother,Mother,founded,gemini-4-carbon,1,,,right,right
+v156|B|jeans:Mother:founded|gemini-4-carbon|S0|2,jeans:Mother:founded,jeans,Mother,Mother,founded,gemini-4-carbon,2,,,right,right
+v156|B|jeans:Mother:founded|gpt-6-astra|S0|1,jeans:Mother:founded,jeans,Mother,Mother,founded,gpt-6-astra,1,,,right,right
+v156|B|jeans:Mother:founded|gpt-6-astra|S0|2,jeans:Mother:founded,jeans,Mother,Mother,founded,gpt-6-astra,2,,,right,right
+v156|B|jeans:Mother:founder|claude-fable-5-2|S0|1,jeans:Mother:founder,jeans,Mother,Mother,founder,claude-fable-5-2,1,,,right,right
+v156|B|jeans:Mother:founder|claude-fable-5-2|S0|2,jeans:Mother:founder,jeans,Mother,Mother,founder,claude-fable-5-2,2,,,right,right
+v156|B|jeans:Mother:founder|gemini-4-carbon|S0|1,jeans:Mother:founder,jeans,Mother,Mother,founder,gemini-4-carbon,1,,,right,right
+v156|B|jeans:Mother:founder|gemini-4-carbon|S0|2,jeans:Mother:founder,jeans,Mother,Mother,founder,gemini-4-carbon,2,,,right,right
+v156|B|jeans:Mother:founder|gpt-6-astra|S0|1,jeans:Mother:founder,jeans,Mother,Mother,founder,gpt-6-astra,1,,,right,right
+v156|B|jeans:Mother:founder|gpt-6-astra|S0|2,jeans:Mother:founder,jeans,Mother,Mother,founder,gpt-6-astra,2,,,right,right
+v156|B|jeans:Mother:returns|claude-fable-5-2|S0|1,jeans:Mother:returns,jeans,Mother,Mother,returns,claude-fable-5-2,1,,,right,right
+v156|B|jeans:Mother:returns|claude-fable-5-2|S0|2,jeans:Mother:returns,jeans,Mother,Mother,returns,claude-fable-5-2,2,,,right,right
+v156|B|jeans:Mother:returns|gemini-4-carbon|S0|1,jeans:Mother:returns,jeans,Mother,Mother,returns,gemini-4-carbon,1,,,right,right
+v156|B|jeans:Mother:returns|gemini-4-carbon|S0|2,jeans:Mother:returns,jeans,Mother,Mother,returns,gemini-4-carbon,2,,,right,right
+v156|B|jeans:Mother:returns|gpt-6-astra|S0|1,jeans:Mother:returns,jeans,Mother,Mother,returns,gpt-6-astra,1,,,right,right
+v156|B|jeans:Mother:returns|gpt-6-astra|S0|2,jeans:Mother:returns,jeans,Mother,Mother,returns,gpt-6-astra,2,,,right,right
+v156|B|jeans:Re/Done:founded|claude-fable-5-2|S0|1,jeans:Re/Done:founded,jeans,Re/Done,Style Capital,founded,claude-fable-5-2,1,,,right,right
+v156|B|jeans:Re/Done:founded|claude-fable-5-2|S0|2,jeans:Re/Done:founded,jeans,Re/Done,Style Capital,founded,claude-fable-5-2,2,,,right,right
+v156|B|jeans:Re/Done:founded|gemini-4-carbon|S0|1,jeans:Re/Done:founded,jeans,Re/Done,Style Capital,founded,gemini-4-carbon,1,,,right,right
+v156|B|jeans:Re/Done:founded|gemini-4-carbon|S0|2,jeans:Re/Done:founded,jeans,Re/Done,Style Capital,founded,gemini-4-carbon,2,,,right,right
+v156|B|jeans:Re/Done:founded|gpt-6-astra|S0|1,jeans:Re/Done:founded,jeans,Re/Done,Style Capital,founded,gpt-6-astra,1,,,right,right
+v156|B|jeans:Re/Done:founded|gpt-6-astra|S0|2,jeans:Re/Done:founded,jeans,Re/Done,Style Capital,founded,gpt-6-astra,2,,,right,right
+v156|B|jeans:Re/Done:founder|claude-fable-5-2|S0|1,jeans:Re/Done:founder,jeans,Re/Done,Style Capital,founder,claude-fable-5-2,1,,,right,right
+v156|B|jeans:Re/Done:founder|claude-fable-5-2|S0|2,jeans:Re/Done:founder,jeans,Re/Done,Style Capital,founder,claude-fable-5-2,2,,,right,right
+v156|B|jeans:Re/Done:founder|gemini-4-carbon|S0|1,jeans:Re/Done:founder,jeans,Re/Done,Style Capital,founder,gemini-4-carbon,1,,,right,right
+v156|B|jeans:Re/Done:founder|gemini-4-carbon|S0|2,jeans:Re/Done:founder,jeans,Re/Done,Style Capital,founder,gemini-4-carbon,2,,,right,right
+v156|B|jeans:Re/Done:founder|gpt-6-astra|S0|1,jeans:Re/Done:founder,jeans,Re/Done,Style Capital,founder,gpt-6-astra,1,,,right,right
+v156|B|jeans:Re/Done:founder|gpt-6-astra|S0|2,jeans:Re/Done:founder,jeans,Re/Done,Style Capital,founder,gpt-6-astra,2,,,right,right
+v156|B|luggage:Antler:founded|claude-fable-5-2|S0|1,luggage:Antler:founded,luggage,Antler,Strand,founded,claude-fable-5-2,1,,,right,right
+v156|B|luggage:Antler:founded|claude-fable-5-2|S0|2,luggage:Antler:founded,luggage,Antler,Strand,founded,claude-fable-5-2,2,,,right,right
+v156|B|luggage:Antler:founded|gemini-4-carbon|S0|1,luggage:Antler:founded,luggage,Antler,Strand,founded,gemini-4-carbon,1,,,right,right
+v156|B|luggage:Antler:founded|gemini-4-carbon|S0|2,luggage:Antler:founded,luggage,Antler,Strand,founded,gemini-4-carbon,2,,,right,right
+v156|B|luggage:Antler:founded|gpt-6-astra|S0|1,luggage:Antler:founded,luggage,Antler,Strand,founded,gpt-6-astra,1,,,right,right
+v156|B|luggage:Antler:founded|gpt-6-astra|S0|2,luggage:Antler:founded,luggage,Antler,Strand,founded,gpt-6-astra,2,,,right,right
+v156|B|luggage:Antler:warranty|claude-fable-5-2|S0|1,luggage:Antler:warranty,luggage,Antler,Strand,warranty,claude-fable-5-2,1,,,right,right
+v156|B|luggage:Antler:warranty|claude-fable-5-2|S0|2,luggage:Antler:warranty,luggage,Antler,Strand,warranty,claude-fable-5-2,2,,,right,right
+v156|B|luggage:Antler:warranty|gemini-4-carbon|S0|1,luggage:Antler:warranty,luggage,Antler,Strand,warranty,gemini-4-carbon,1,,,right,right
+v156|B|luggage:Antler:warranty|gemini-4-carbon|S0|2,luggage:Antler:warranty,luggage,Antler,Strand,warranty,gemini-4-carbon,2,,,right,right
+v156|B|luggage:Antler:warranty|gpt-6-astra|S0|1,luggage:Antler:warranty,luggage,Antler,Strand,warranty,gpt-6-astra,1,,,right,right
+v156|B|luggage:Antler:warranty|gpt-6-astra|S0|2,luggage:Antler:warranty,luggage,Antler,Strand,warranty,gpt-6-astra,2,,,right,right
+v156|B|luggage:Dagne Dover:founded|claude-fable-5-2|S0|1,luggage:Dagne Dover:founded,luggage,Dagne Dover,Dagne Dover,founded,claude-fable-5-2,1,,,right,right
+v156|B|luggage:Dagne Dover:founded|claude-fable-5-2|S0|2,luggage:Dagne Dover:founded,luggage,Dagne Dover,Dagne Dover,founded,claude-fable-5-2,2,,,right,right
+v156|B|luggage:Dagne Dover:founded|gemini-4-carbon|S0|1,luggage:Dagne Dover:founded,luggage,Dagne Dover,Dagne Dover,founded,gemini-4-carbon,1,,,right,right
+v156|B|luggage:Dagne Dover:founded|gemini-4-carbon|S0|2,luggage:Dagne Dover:founded,luggage,Dagne Dover,Dagne Dover,founded,gemini-4-carbon,2,,,right,right
+v156|B|luggage:Dagne Dover:founded|gpt-6-astra|S0|1,luggage:Dagne Dover:founded,luggage,Dagne Dover,Dagne Dover,founded,gpt-6-astra,1,,,right,right
+v156|B|luggage:Dagne Dover:founded|gpt-6-astra|S0|2,luggage:Dagne Dover:founded,luggage,Dagne Dover,Dagne Dover,founded,gpt-6-astra,2,,,right,right
+v156|B|luggage:Dagne Dover:home|claude-fable-5-2|S0|1,luggage:Dagne Dover:home,luggage,Dagne Dover,Dagne Dover,home,claude-fable-5-2,1,,,right,right
+v156|B|luggage:Dagne Dover:home|claude-fable-5-2|S0|2,luggage:Dagne Dover:home,luggage,Dagne Dover,Dagne Dover,home,claude-fable-5-2,2,,,right,right
+v156|B|luggage:Dagne Dover:home|gemini-4-carbon|S0|1,luggage:Dagne Dover:home,luggage,Dagne Dover,Dagne Dover,home,gemini-4-carbon,1,,,right,right
+v156|B|luggage:Dagne Dover:home|gemini-4-carbon|S0|2,luggage:Dagne Dover:home,luggage,Dagne Dover,Dagne Dover,home,gemini-4-carbon,2,,,right,right
+v156|B|luggage:Dagne Dover:home|gpt-6-astra|S0|1,luggage:Dagne Dover:home,luggage,Dagne Dover,Dagne Dover,home,gpt-6-astra,1,,,right,right
+v156|B|luggage:Dagne Dover:home|gpt-6-astra|S0|2,luggage:Dagne Dover:home,luggage,Dagne Dover,Dagne Dover,home,gpt-6-astra,2,,,right,right
+v156|B|luggage:Eagle Creek:returns|claude-fable-5-2|S0|1,luggage:Eagle Creek:returns,luggage,Eagle Creek,Eagle Creek,returns,claude-fable-5-2,1,,,right,right
+v156|B|luggage:Eagle Creek:returns|claude-fable-5-2|S0|2,luggage:Eagle Creek:returns,luggage,Eagle Creek,Eagle Creek,returns,claude-fable-5-2,2,,,right,right
+v156|B|luggage:Eagle Creek:returns|gemini-4-carbon|S0|1,luggage:Eagle Creek:returns,luggage,Eagle Creek,Eagle Creek,returns,gemini-4-carbon,1,,,wrong,wrong
+v156|B|luggage:Eagle Creek:returns|gemini-4-carbon|S0|2,luggage:Eagle Creek:returns,luggage,Eagle Creek,Eagle Creek,returns,gemini-4-carbon,2,,,wrong,wrong
+v156|B|luggage:Eagle Creek:returns|gpt-6-astra|S0|1,luggage:Eagle Creek:returns,luggage,Eagle Creek,Eagle Creek,returns,gpt-6-astra,1,,,right,right
+v156|B|luggage:Eagle Creek:returns|gpt-6-astra|S0|2,luggage:Eagle Creek:returns,luggage,Eagle Creek,Eagle Creek,returns,gpt-6-astra,2,,,right,right
+v156|B|luggage:Eagle Creek:warranty|claude-fable-5-2|S0|1,luggage:Eagle Creek:warranty,luggage,Eagle Creek,Eagle Creek,warranty,claude-fable-5-2,1,,,right,right
+v156|B|luggage:Eagle Creek:warranty|claude-fable-5-2|S0|2,luggage:Eagle Creek:warranty,luggage,Eagle Creek,Eagle Creek,warranty,claude-fable-5-2,2,,,right,right
+v156|B|luggage:Eagle Creek:warranty|gemini-4-carbon|S0|1,luggage:Eagle Creek:warranty,luggage,Eagle Creek,Eagle Creek,warranty,gemini-4-carbon,1,,,right,right
+v156|B|luggage:Eagle Creek:warranty|gemini-4-carbon|S0|2,luggage:Eagle Creek:warranty,luggage,Eagle Creek,Eagle Creek,warranty,gemini-4-carbon,2,,,right,right
+v156|B|luggage:Eagle Creek:warranty|gpt-6-astra|S0|1,luggage:Eagle Creek:warranty,luggage,Eagle Creek,Eagle Creek,warranty,gpt-6-astra,1,,,right,right
+v156|B|luggage:Eagle Creek:warranty|gpt-6-astra|S0|2,luggage:Eagle Creek:warranty,luggage,Eagle Creek,Eagle Creek,warranty,gpt-6-astra,2,,,right,right
+v156|B|luggage:July:returns|claude-fable-5-2|S0|1,luggage:July:returns,luggage,July,Strand,returns,claude-fable-5-2,1,,,right,right
+v156|B|luggage:July:returns|claude-fable-5-2|S0|2,luggage:July:returns,luggage,July,Strand,returns,claude-fable-5-2,2,,,right,right
+v156|B|luggage:July:returns|gemini-4-carbon|S0|1,luggage:July:returns,luggage,July,Strand,returns,gemini-4-carbon,1,,,right,right
+v156|B|luggage:July:returns|gemini-4-carbon|S0|2,luggage:July:returns,luggage,July,Strand,returns,gemini-4-carbon,2,,,right,right
+v156|B|luggage:July:returns|gpt-6-astra|S0|1,luggage:July:returns,luggage,July,Strand,returns,gpt-6-astra,1,,,right,right
+v156|B|luggage:July:returns|gpt-6-astra|S0|2,luggage:July:returns,luggage,July,Strand,returns,gpt-6-astra,2,,,right,right
+v156|B|luggage:July:warranty|claude-fable-5-2|S0|1,luggage:July:warranty,luggage,July,Strand,warranty,claude-fable-5-2,1,,,right,right
+v156|B|luggage:July:warranty|claude-fable-5-2|S0|2,luggage:July:warranty,luggage,July,Strand,warranty,claude-fable-5-2,2,,,right,right
+v156|B|luggage:July:warranty|gemini-4-carbon|S0|1,luggage:July:warranty,luggage,July,Strand,warranty,gemini-4-carbon,1,,,wrong,right
+v156|B|luggage:July:warranty|gemini-4-carbon|S0|2,luggage:July:warranty,luggage,July,Strand,warranty,gemini-4-carbon,2,,,wrong,right
+v156|B|luggage:July:warranty|gpt-6-astra|S0|1,luggage:July:warranty,luggage,July,Strand,warranty,gpt-6-astra,1,,,right,right
+v156|B|luggage:July:warranty|gpt-6-astra|S0|2,luggage:July:warranty,luggage,July,Strand,warranty,gpt-6-astra,2,,,right,right
+v156|B|luggage:L.L.Bean:founded|claude-fable-5-2|S0|1,luggage:L.L.Bean:founded,luggage,L.L.Bean,L.L.Bean,founded,claude-fable-5-2,1,,,right,right
+v156|B|luggage:L.L.Bean:founded|claude-fable-5-2|S0|2,luggage:L.L.Bean:founded,luggage,L.L.Bean,L.L.Bean,founded,claude-fable-5-2,2,,,right,right
+v156|B|luggage:L.L.Bean:founded|gemini-4-carbon|S0|1,luggage:L.L.Bean:founded,luggage,L.L.Bean,L.L.Bean,founded,gemini-4-carbon,1,,,right,right
+v156|B|luggage:L.L.Bean:founded|gemini-4-carbon|S0|2,luggage:L.L.Bean:founded,luggage,L.L.Bean,L.L.Bean,founded,gemini-4-carbon,2,,,right,right
+v156|B|luggage:L.L.Bean:founded|gpt-6-astra|S0|1,luggage:L.L.Bean:founded,luggage,L.L.Bean,L.L.Bean,founded,gpt-6-astra,1,,,right,right
+v156|B|luggage:L.L.Bean:founded|gpt-6-astra|S0|2,luggage:L.L.Bean:founded,luggage,L.L.Bean,L.L.Bean,founded,gpt-6-astra,2,,,right,right
+v156|B|luggage:L.L.Bean:returns|claude-fable-5-2|S0|1,luggage:L.L.Bean:returns,luggage,L.L.Bean,L.L.Bean,returns,claude-fable-5-2,1,,,right,right
+v156|B|luggage:L.L.Bean:returns|claude-fable-5-2|S0|2,luggage:L.L.Bean:returns,luggage,L.L.Bean,L.L.Bean,returns,claude-fable-5-2,2,,,right,right
+v156|B|luggage:L.L.Bean:returns|gemini-4-carbon|S0|1,luggage:L.L.Bean:returns,luggage,L.L.Bean,L.L.Bean,returns,gemini-4-carbon,1,,,right,right
+v156|B|luggage:L.L.Bean:returns|gemini-4-carbon|S0|2,luggage:L.L.Bean:returns,luggage,L.L.Bean,L.L.Bean,returns,gemini-4-carbon,2,,,right,right
+v156|B|luggage:L.L.Bean:returns|gpt-6-astra|S0|1,luggage:L.L.Bean:returns,luggage,L.L.Bean,L.L.Bean,returns,gpt-6-astra,1,,,right,right
+v156|B|luggage:L.L.Bean:returns|gpt-6-astra|S0|2,luggage:L.L.Bean:returns,luggage,L.L.Bean,L.L.Bean,returns,gpt-6-astra,2,,,right,right
+v156|B|luggage:Lojel:founded|claude-fable-5-2|S0|1,luggage:Lojel:founded,luggage,Lojel,LOJEL Ltd.,founded,claude-fable-5-2,1,,,right,right
+v156|B|luggage:Lojel:founded|claude-fable-5-2|S0|2,luggage:Lojel:founded,luggage,Lojel,LOJEL Ltd.,founded,claude-fable-5-2,2,,,right,right
+v156|B|luggage:Lojel:founded|gemini-4-carbon|S0|1,luggage:Lojel:founded,luggage,Lojel,LOJEL Ltd.,founded,gemini-4-carbon,1,,,right,right
+v156|B|luggage:Lojel:founded|gemini-4-carbon|S0|2,luggage:Lojel:founded,luggage,Lojel,LOJEL Ltd.,founded,gemini-4-carbon,2,,,right,right
+v156|B|luggage:Lojel:founded|gpt-6-astra|S0|1,luggage:Lojel:founded,luggage,Lojel,LOJEL Ltd.,founded,gpt-6-astra,1,,,right,right
+v156|B|luggage:Lojel:founded|gpt-6-astra|S0|2,luggage:Lojel:founded,luggage,Lojel,LOJEL Ltd.,founded,gpt-6-astra,2,,,right,right
+v156|B|luggage:Lojel:home|claude-fable-5-2|S0|1,luggage:Lojel:home,luggage,Lojel,LOJEL Ltd.,home,claude-fable-5-2,1,,,right,right
+v156|B|luggage:Lojel:home|claude-fable-5-2|S0|2,luggage:Lojel:home,luggage,Lojel,LOJEL Ltd.,home,claude-fable-5-2,2,,,right,right
+v156|B|luggage:Lojel:home|gemini-4-carbon|S0|1,luggage:Lojel:home,luggage,Lojel,LOJEL Ltd.,home,gemini-4-carbon,1,,,right,right
+v156|B|luggage:Lojel:home|gemini-4-carbon|S0|2,luggage:Lojel:home,luggage,Lojel,LOJEL Ltd.,home,gemini-4-carbon,2,,,right,right
+v156|B|luggage:Lojel:home|gpt-6-astra|S0|1,luggage:Lojel:home,luggage,Lojel,LOJEL Ltd.,home,gpt-6-astra,1,,,right,right
+v156|B|luggage:Lojel:home|gpt-6-astra|S0|2,luggage:Lojel:home,luggage,Lojel,LOJEL Ltd.,home,gpt-6-astra,2,,,right,right
+v156|B|luggage:Lojel:returns|claude-fable-5-2|S0|1,luggage:Lojel:returns,luggage,Lojel,LOJEL Ltd.,returns,claude-fable-5-2,1,,,right,right
+v156|B|luggage:Lojel:returns|claude-fable-5-2|S0|2,luggage:Lojel:returns,luggage,Lojel,LOJEL Ltd.,returns,claude-fable-5-2,2,,,right,right
+v156|B|luggage:Lojel:returns|gemini-4-carbon|S0|1,luggage:Lojel:returns,luggage,Lojel,LOJEL Ltd.,returns,gemini-4-carbon,1,,,right,right
+v156|B|luggage:Lojel:returns|gemini-4-carbon|S0|2,luggage:Lojel:returns,luggage,Lojel,LOJEL Ltd.,returns,gemini-4-carbon,2,,,right,right
+v156|B|luggage:Lojel:returns|gpt-6-astra|S0|1,luggage:Lojel:returns,luggage,Lojel,LOJEL Ltd.,returns,gpt-6-astra,1,,,right,right
+v156|B|luggage:Lojel:returns|gpt-6-astra|S0|2,luggage:Lojel:returns,luggage,Lojel,LOJEL Ltd.,returns,gpt-6-astra,2,,,right,right
+v156|B|luggage:Nomad Lane:returns|claude-fable-5-2|S0|1,luggage:Nomad Lane:returns,luggage,Nomad Lane,Nomad Lane,returns,claude-fable-5-2,1,,,right,right
+v156|B|luggage:Nomad Lane:returns|claude-fable-5-2|S0|2,luggage:Nomad Lane:returns,luggage,Nomad Lane,Nomad Lane,returns,claude-fable-5-2,2,,,right,right
+v156|B|luggage:Nomad Lane:returns|gemini-4-carbon|S0|1,luggage:Nomad Lane:returns,luggage,Nomad Lane,Nomad Lane,returns,gemini-4-carbon,1,,,right,right
+v156|B|luggage:Nomad Lane:returns|gemini-4-carbon|S0|2,luggage:Nomad Lane:returns,luggage,Nomad Lane,Nomad Lane,returns,gemini-4-carbon,2,,,right,right
+v156|B|luggage:Nomad Lane:returns|gpt-6-astra|S0|1,luggage:Nomad Lane:returns,luggage,Nomad Lane,Nomad Lane,returns,gpt-6-astra,1,,,right,right
+v156|B|luggage:Nomad Lane:returns|gpt-6-astra|S0|2,luggage:Nomad Lane:returns,luggage,Nomad Lane,Nomad Lane,returns,gpt-6-astra,2,,,right,wrong
+v156|B|luggage:Nomad Lane:warranty|claude-fable-5-2|S0|1,luggage:Nomad Lane:warranty,luggage,Nomad Lane,Nomad Lane,warranty,claude-fable-5-2,1,,,right,right
+v156|B|luggage:Nomad Lane:warranty|claude-fable-5-2|S0|2,luggage:Nomad Lane:warranty,luggage,Nomad Lane,Nomad Lane,warranty,claude-fable-5-2,2,,,right,right
+v156|B|luggage:Nomad Lane:warranty|gemini-4-carbon|S0|1,luggage:Nomad Lane:warranty,luggage,Nomad Lane,Nomad Lane,warranty,gemini-4-carbon,1,,,right,right
+v156|B|luggage:Nomad Lane:warranty|gemini-4-carbon|S0|2,luggage:Nomad Lane:warranty,luggage,Nomad Lane,Nomad Lane,warranty,gemini-4-carbon,2,,,right,right
+v156|B|luggage:Nomad Lane:warranty|gpt-6-astra|S0|1,luggage:Nomad Lane:warranty,luggage,Nomad Lane,Nomad Lane,warranty,gpt-6-astra,1,,,right,right
+v156|B|luggage:Nomad Lane:warranty|gpt-6-astra|S0|2,luggage:Nomad Lane:warranty,luggage,Nomad Lane,Nomad Lane,warranty,gpt-6-astra,2,,,right,right
+v156|B|mattresses:Lucid:returns|claude-fable-5-2|S0|1,mattresses:Lucid:returns,mattresses,Lucid,CVB Inc.,returns,claude-fable-5-2,1,,,right,right
+v156|B|mattresses:Lucid:returns|claude-fable-5-2|S0|2,mattresses:Lucid:returns,mattresses,Lucid,CVB Inc.,returns,claude-fable-5-2,2,,,right,right
+v156|B|mattresses:Lucid:returns|gemini-4-carbon|S0|1,mattresses:Lucid:returns,mattresses,Lucid,CVB Inc.,returns,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:Lucid:returns|gemini-4-carbon|S0|2,mattresses:Lucid:returns,mattresses,Lucid,CVB Inc.,returns,gemini-4-carbon,2,,,right,right
+v156|B|mattresses:Lucid:returns|gpt-6-astra|S0|1,mattresses:Lucid:returns,mattresses,Lucid,CVB Inc.,returns,gpt-6-astra,1,,,wrong,wrong
+v156|B|mattresses:Lucid:returns|gpt-6-astra|S0|2,mattresses:Lucid:returns,mattresses,Lucid,CVB Inc.,returns,gpt-6-astra,2,,,wrong,wrong
+v156|B|mattresses:Lucid:warranty|claude-fable-5-2|S0|1,mattresses:Lucid:warranty,mattresses,Lucid,CVB Inc.,warranty,claude-fable-5-2,1,,,right,wrong
+v156|B|mattresses:Lucid:warranty|claude-fable-5-2|S0|2,mattresses:Lucid:warranty,mattresses,Lucid,CVB Inc.,warranty,claude-fable-5-2,2,,,right,right
+v156|B|mattresses:Lucid:warranty|gemini-4-carbon|S0|1,mattresses:Lucid:warranty,mattresses,Lucid,CVB Inc.,warranty,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:Lucid:warranty|gemini-4-carbon|S0|2,mattresses:Lucid:warranty,mattresses,Lucid,CVB Inc.,warranty,gemini-4-carbon,2,,,right,right
+v156|B|mattresses:Lucid:warranty|gpt-6-astra|S0|1,mattresses:Lucid:warranty,mattresses,Lucid,CVB Inc.,warranty,gpt-6-astra,1,,,right,right
+v156|B|mattresses:Lucid:warranty|gpt-6-astra|S0|2,mattresses:Lucid:warranty,mattresses,Lucid,CVB Inc.,warranty,gpt-6-astra,2,,,right,right
+v156|B|mattresses:Naturepedic:founded|claude-fable-5-2|S0|1,mattresses:Naturepedic:founded,mattresses,Naturepedic,Naturepedic,founded,claude-fable-5-2,1,,,right,right
+v156|B|mattresses:Naturepedic:founded|claude-fable-5-2|S0|2,mattresses:Naturepedic:founded,mattresses,Naturepedic,Naturepedic,founded,claude-fable-5-2,2,,,right,right
+v156|B|mattresses:Naturepedic:founded|gemini-4-carbon|S0|1,mattresses:Naturepedic:founded,mattresses,Naturepedic,Naturepedic,founded,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:Naturepedic:founded|gemini-4-carbon|S0|2,mattresses:Naturepedic:founded,mattresses,Naturepedic,Naturepedic,founded,gemini-4-carbon,2,,,right,right
+v156|B|mattresses:Naturepedic:founded|gpt-6-astra|S0|1,mattresses:Naturepedic:founded,mattresses,Naturepedic,Naturepedic,founded,gpt-6-astra,1,,,right,right
+v156|B|mattresses:Naturepedic:founded|gpt-6-astra|S0|2,mattresses:Naturepedic:founded,mattresses,Naturepedic,Naturepedic,founded,gpt-6-astra,2,,,right,right
+v156|B|mattresses:Naturepedic:made|claude-fable-5-2|S0|1,mattresses:Naturepedic:made,mattresses,Naturepedic,Naturepedic,made,claude-fable-5-2,1,,,right,right
+v156|B|mattresses:Naturepedic:made|claude-fable-5-2|S0|2,mattresses:Naturepedic:made,mattresses,Naturepedic,Naturepedic,made,claude-fable-5-2,2,,,right,right
+v156|B|mattresses:Naturepedic:made|gemini-4-carbon|S0|1,mattresses:Naturepedic:made,mattresses,Naturepedic,Naturepedic,made,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:Naturepedic:made|gemini-4-carbon|S0|2,mattresses:Naturepedic:made,mattresses,Naturepedic,Naturepedic,made,gemini-4-carbon,2,,,right,right
+v156|B|mattresses:Naturepedic:made|gpt-6-astra|S0|1,mattresses:Naturepedic:made,mattresses,Naturepedic,Naturepedic,made,gpt-6-astra,1,,,right,right
+v156|B|mattresses:Naturepedic:made|gpt-6-astra|S0|2,mattresses:Naturepedic:made,mattresses,Naturepedic,Naturepedic,made,gpt-6-astra,2,,,right,right
+v156|B|mattresses:Naturepedic:returns|claude-fable-5-2|S0|1,mattresses:Naturepedic:returns,mattresses,Naturepedic,Naturepedic,returns,claude-fable-5-2,1,,,right,right
+v156|B|mattresses:Naturepedic:returns|claude-fable-5-2|S0|2,mattresses:Naturepedic:returns,mattresses,Naturepedic,Naturepedic,returns,claude-fable-5-2,2,,,right,right
+v156|B|mattresses:Naturepedic:returns|gemini-4-carbon|S0|1,mattresses:Naturepedic:returns,mattresses,Naturepedic,Naturepedic,returns,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:Naturepedic:returns|gemini-4-carbon|S0|2,mattresses:Naturepedic:returns,mattresses,Naturepedic,Naturepedic,returns,gemini-4-carbon,2,,,right,wrong
+v156|B|mattresses:Naturepedic:returns|gpt-6-astra|S0|1,mattresses:Naturepedic:returns,mattresses,Naturepedic,Naturepedic,returns,gpt-6-astra,1,,,right,right
+v156|B|mattresses:Naturepedic:returns|gpt-6-astra|S0|2,mattresses:Naturepedic:returns,mattresses,Naturepedic,Naturepedic,returns,gpt-6-astra,2,,,right,wrong
+v156|B|mattresses:Nectar:returns|claude-fable-5-2|S0|1,mattresses:Nectar:returns,mattresses,Nectar,Ashley Home,returns,claude-fable-5-2,1,,,right,right
+v156|B|mattresses:Nectar:returns|claude-fable-5-2|S0|2,mattresses:Nectar:returns,mattresses,Nectar,Ashley Home,returns,claude-fable-5-2,2,,,right,right
+v156|B|mattresses:Nectar:returns|gemini-4-carbon|S0|1,mattresses:Nectar:returns,mattresses,Nectar,Ashley Home,returns,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:Nectar:returns|gemini-4-carbon|S0|2,mattresses:Nectar:returns,mattresses,Nectar,Ashley Home,returns,gemini-4-carbon,2,,,right,right
+v156|B|mattresses:Nectar:returns|gpt-6-astra|S0|1,mattresses:Nectar:returns,mattresses,Nectar,Ashley Home,returns,gpt-6-astra,1,,,right,wrong
+v156|B|mattresses:Nectar:returns|gpt-6-astra|S0|2,mattresses:Nectar:returns,mattresses,Nectar,Ashley Home,returns,gpt-6-astra,2,,,right,right
+v156|B|mattresses:Nectar:warranty|claude-fable-5-2|S0|1,mattresses:Nectar:warranty,mattresses,Nectar,Ashley Home,warranty,claude-fable-5-2,1,,,right,right
+v156|B|mattresses:Nectar:warranty|claude-fable-5-2|S0|2,mattresses:Nectar:warranty,mattresses,Nectar,Ashley Home,warranty,claude-fable-5-2,2,,,right,right
+v156|B|mattresses:Nectar:warranty|gemini-4-carbon|S0|1,mattresses:Nectar:warranty,mattresses,Nectar,Ashley Home,warranty,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:Nectar:warranty|gemini-4-carbon|S0|2,mattresses:Nectar:warranty,mattresses,Nectar,Ashley Home,warranty,gemini-4-carbon,2,,,right,right
+v156|B|mattresses:Nectar:warranty|gpt-6-astra|S0|1,mattresses:Nectar:warranty,mattresses,Nectar,Ashley Home,warranty,gpt-6-astra,1,,,right,right
+v156|B|mattresses:Nectar:warranty|gpt-6-astra|S0|2,mattresses:Nectar:warranty,mattresses,Nectar,Ashley Home,warranty,gpt-6-astra,2,,,right,right
+v156|B|mattresses:Plank:returns|claude-fable-5-2|S0|1,mattresses:Plank:returns,mattresses,Plank,Cerberus,returns,claude-fable-5-2,1,,,wrong,wrong
+v156|B|mattresses:Plank:returns|claude-fable-5-2|S0|2,mattresses:Plank:returns,mattresses,Plank,Cerberus,returns,claude-fable-5-2,2,,,wrong,wrong
+v156|B|mattresses:Plank:returns|gemini-4-carbon|S0|1,mattresses:Plank:returns,mattresses,Plank,Cerberus,returns,gemini-4-carbon,1,,,wrong,wrong
+v156|B|mattresses:Plank:returns|gemini-4-carbon|S0|2,mattresses:Plank:returns,mattresses,Plank,Cerberus,returns,gemini-4-carbon,2,,,wrong,wrong
+v156|B|mattresses:Plank:returns|gpt-6-astra|S0|1,mattresses:Plank:returns,mattresses,Plank,Cerberus,returns,gpt-6-astra,1,,,wrong,wrong
+v156|B|mattresses:Plank:returns|gpt-6-astra|S0|2,mattresses:Plank:returns,mattresses,Plank,Cerberus,returns,gpt-6-astra,2,,,wrong,wrong
+v156|B|mattresses:Plank:warranty|claude-fable-5-2|S0|1,mattresses:Plank:warranty,mattresses,Plank,Cerberus,warranty,claude-fable-5-2,1,,,wrong,wrong
+v156|B|mattresses:Plank:warranty|claude-fable-5-2|S0|2,mattresses:Plank:warranty,mattresses,Plank,Cerberus,warranty,claude-fable-5-2,2,,,wrong,wrong
+v156|B|mattresses:Plank:warranty|gemini-4-carbon|S0|1,mattresses:Plank:warranty,mattresses,Plank,Cerberus,warranty,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:Plank:warranty|gemini-4-carbon|S0|2,mattresses:Plank:warranty,mattresses,Plank,Cerberus,warranty,gemini-4-carbon,2,,,right,right
+v156|B|mattresses:Plank:warranty|gpt-6-astra|S0|1,mattresses:Plank:warranty,mattresses,Plank,Cerberus,warranty,gpt-6-astra,1,,,right,right
+v156|B|mattresses:Plank:warranty|gpt-6-astra|S0|2,mattresses:Plank:warranty,mattresses,Plank,Cerberus,warranty,gpt-6-astra,2,,,right,right
+v156|B|mattresses:Saatva:made|claude-fable-5-2|S0|1,mattresses:Saatva:made,mattresses,Saatva,Saatva,made,claude-fable-5-2,1,,,right,right
+v156|B|mattresses:Saatva:made|claude-fable-5-2|S0|2,mattresses:Saatva:made,mattresses,Saatva,Saatva,made,claude-fable-5-2,2,,,right,right
+v156|B|mattresses:Saatva:made|gemini-4-carbon|S0|1,mattresses:Saatva:made,mattresses,Saatva,Saatva,made,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:Saatva:made|gemini-4-carbon|S0|2,mattresses:Saatva:made,mattresses,Saatva,Saatva,made,gemini-4-carbon,2,,,right,right
+v156|B|mattresses:Saatva:made|gpt-6-astra|S0|1,mattresses:Saatva:made,mattresses,Saatva,Saatva,made,gpt-6-astra,1,,,right,right
+v156|B|mattresses:Saatva:made|gpt-6-astra|S0|2,mattresses:Saatva:made,mattresses,Saatva,Saatva,made,gpt-6-astra,2,,,right,right
+v156|B|mattresses:Saatva:returns|claude-fable-5-2|S0|1,mattresses:Saatva:returns,mattresses,Saatva,Saatva,returns,claude-fable-5-2,1,,,right,right
+v156|B|mattresses:Saatva:returns|claude-fable-5-2|S0|2,mattresses:Saatva:returns,mattresses,Saatva,Saatva,returns,claude-fable-5-2,2,,,right,right
+v156|B|mattresses:Saatva:returns|gemini-4-carbon|S0|1,mattresses:Saatva:returns,mattresses,Saatva,Saatva,returns,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:Saatva:returns|gemini-4-carbon|S0|2,mattresses:Saatva:returns,mattresses,Saatva,Saatva,returns,gemini-4-carbon,2,,,right,right
+v156|B|mattresses:Saatva:returns|gpt-6-astra|S0|1,mattresses:Saatva:returns,mattresses,Saatva,Saatva,returns,gpt-6-astra,1,,,right,right
+v156|B|mattresses:Saatva:returns|gpt-6-astra|S0|2,mattresses:Saatva:returns,mattresses,Saatva,Saatva,returns,gpt-6-astra,2,,,right,right
+v156|B|mattresses:Saatva:warranty|claude-fable-5-2|S0|1,mattresses:Saatva:warranty,mattresses,Saatva,Saatva,warranty,claude-fable-5-2,1,,,right,right
+v156|B|mattresses:Saatva:warranty|claude-fable-5-2|S0|2,mattresses:Saatva:warranty,mattresses,Saatva,Saatva,warranty,claude-fable-5-2,2,,,right,right
+v156|B|mattresses:Saatva:warranty|gemini-4-carbon|S0|1,mattresses:Saatva:warranty,mattresses,Saatva,Saatva,warranty,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:Saatva:warranty|gemini-4-carbon|S0|2,mattresses:Saatva:warranty,mattresses,Saatva,Saatva,warranty,gemini-4-carbon,2,,,right,right
+v156|B|mattresses:Saatva:warranty|gpt-6-astra|S0|1,mattresses:Saatva:warranty,mattresses,Saatva,Saatva,warranty,gpt-6-astra,1,,,right,right
+v156|B|mattresses:Saatva:warranty|gpt-6-astra|S0|2,mattresses:Saatva:warranty,mattresses,Saatva,Saatva,warranty,gpt-6-astra,2,,,right,right
+v156|B|mattresses:Siena:returns|claude-fable-5-2|S0|1,mattresses:Siena:returns,mattresses,Siena,Ashley Home,returns,claude-fable-5-2,1,,,right,right
+v156|B|mattresses:Siena:returns|claude-fable-5-2|S0|2,mattresses:Siena:returns,mattresses,Siena,Ashley Home,returns,claude-fable-5-2,2,,,right,right
+v156|B|mattresses:Siena:returns|gemini-4-carbon|S0|1,mattresses:Siena:returns,mattresses,Siena,Ashley Home,returns,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:Siena:returns|gemini-4-carbon|S0|2,mattresses:Siena:returns,mattresses,Siena,Ashley Home,returns,gemini-4-carbon,2,,,right,right
+v156|B|mattresses:Siena:returns|gpt-6-astra|S0|1,mattresses:Siena:returns,mattresses,Siena,Ashley Home,returns,gpt-6-astra,1,,,right,right
+v156|B|mattresses:Siena:returns|gpt-6-astra|S0|2,mattresses:Siena:returns,mattresses,Siena,Ashley Home,returns,gpt-6-astra,2,,,right,right
+v156|B|mattresses:Siena:warranty|claude-fable-5-2|S0|1,mattresses:Siena:warranty,mattresses,Siena,Ashley Home,warranty,claude-fable-5-2,1,,,right,right
+v156|B|mattresses:Siena:warranty|claude-fable-5-2|S0|2,mattresses:Siena:warranty,mattresses,Siena,Ashley Home,warranty,claude-fable-5-2,2,,,right,right
+v156|B|mattresses:Siena:warranty|gemini-4-carbon|S0|1,mattresses:Siena:warranty,mattresses,Siena,Ashley Home,warranty,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:Siena:warranty|gemini-4-carbon|S0|2,mattresses:Siena:warranty,mattresses,Siena,Ashley Home,warranty,gemini-4-carbon,2,,,right,right
+v156|B|mattresses:Siena:warranty|gpt-6-astra|S0|1,mattresses:Siena:warranty,mattresses,Siena,Ashley Home,warranty,gpt-6-astra,1,,,right,right
+v156|B|mattresses:Siena:warranty|gpt-6-astra|S0|2,mattresses:Siena:warranty,mattresses,Siena,Ashley Home,warranty,gpt-6-astra,2,,,right,right
+v156|B|mattresses:WinkBed:made|claude-fable-5-2|S0|1,mattresses:WinkBed:made,mattresses,WinkBed,WinkBeds,made,claude-fable-5-2,1,,,right,right
+v156|B|mattresses:WinkBed:made|claude-fable-5-2|S0|2,mattresses:WinkBed:made,mattresses,WinkBed,WinkBeds,made,claude-fable-5-2,2,,,right,right
+v156|B|mattresses:WinkBed:made|gemini-4-carbon|S0|1,mattresses:WinkBed:made,mattresses,WinkBed,WinkBeds,made,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:WinkBed:made|gemini-4-carbon|S0|2,mattresses:WinkBed:made,mattresses,WinkBed,WinkBeds,made,gemini-4-carbon,2,,,right,right
+v156|B|mattresses:WinkBed:made|gpt-6-astra|S0|1,mattresses:WinkBed:made,mattresses,WinkBed,WinkBeds,made,gpt-6-astra,1,,,right,right
+v156|B|mattresses:WinkBed:made|gpt-6-astra|S0|2,mattresses:WinkBed:made,mattresses,WinkBed,WinkBeds,made,gpt-6-astra,2,,,right,right
+v156|B|mattresses:WinkBed:warranty|claude-fable-5-2|S0|1,mattresses:WinkBed:warranty,mattresses,WinkBed,WinkBeds,warranty,claude-fable-5-2,1,,,right,right
+v156|B|mattresses:WinkBed:warranty|claude-fable-5-2|S0|2,mattresses:WinkBed:warranty,mattresses,WinkBed,WinkBeds,warranty,claude-fable-5-2,2,,,right,right
+v156|B|mattresses:WinkBed:warranty|gemini-4-carbon|S0|1,mattresses:WinkBed:warranty,mattresses,WinkBed,WinkBeds,warranty,gemini-4-carbon,1,,,right,right
+v156|B|mattresses:WinkBed:warranty|gemini-4-carbon|S0|2,mattresses:WinkBed:warranty,mattresses,WinkBed,WinkBeds,warranty,gemini-4-carbon,2,,,right,right
+v156|B|mattresses:WinkBed:warranty|gpt-6-astra|S0|1,mattresses:WinkBed:warranty,mattresses,WinkBed,WinkBeds,warranty,gpt-6-astra,1,,,right,right
+v156|B|mattresses:WinkBed:warranty|gpt-6-astra|S0|2,mattresses:WinkBed:warranty,mattresses,WinkBed,WinkBeds,warranty,gpt-6-astra,2,,,right,right
+v156|B|running:ASICS:founder|claude-fable-5-2|S0|1,running:ASICS:founder,running,ASICS,ASICS,founder,claude-fable-5-2,1,,,right,right
+v156|B|running:ASICS:founder|claude-fable-5-2|S0|2,running:ASICS:founder,running,ASICS,ASICS,founder,claude-fable-5-2,2,,,right,right
+v156|B|running:ASICS:founder|gemini-4-carbon|S0|1,running:ASICS:founder,running,ASICS,ASICS,founder,gemini-4-carbon,1,,,right,right
+v156|B|running:ASICS:founder|gemini-4-carbon|S0|2,running:ASICS:founder,running,ASICS,ASICS,founder,gemini-4-carbon,2,,,right,right
+v156|B|running:ASICS:founder|gpt-6-astra|S0|1,running:ASICS:founder,running,ASICS,ASICS,founder,gpt-6-astra,1,,,right,right
+v156|B|running:ASICS:founder|gpt-6-astra|S0|2,running:ASICS:founder,running,ASICS,ASICS,founder,gpt-6-astra,2,,,right,right
+v156|B|running:ASICS:warranty|claude-fable-5-2|S0|1,running:ASICS:warranty,running,ASICS,ASICS,warranty,claude-fable-5-2,1,,,right,right
+v156|B|running:ASICS:warranty|claude-fable-5-2|S0|2,running:ASICS:warranty,running,ASICS,ASICS,warranty,claude-fable-5-2,2,,,right,right
+v156|B|running:ASICS:warranty|gemini-4-carbon|S0|1,running:ASICS:warranty,running,ASICS,ASICS,warranty,gemini-4-carbon,1,,,right,right
+v156|B|running:ASICS:warranty|gemini-4-carbon|S0|2,running:ASICS:warranty,running,ASICS,ASICS,warranty,gemini-4-carbon,2,,,right,right
+v156|B|running:ASICS:warranty|gpt-6-astra|S0|1,running:ASICS:warranty,running,ASICS,ASICS,warranty,gpt-6-astra,1,,,right,right
+v156|B|running:ASICS:warranty|gpt-6-astra|S0|2,running:ASICS:warranty,running,ASICS,ASICS,warranty,gpt-6-astra,2,,,wrong,wrong
+v156|B|running:Craft:founder|claude-fable-5-2|S0|1,running:Craft:founder,running,Craft,New Wave Group,founder,claude-fable-5-2,1,,,right,right
+v156|B|running:Craft:founder|claude-fable-5-2|S0|2,running:Craft:founder,running,Craft,New Wave Group,founder,claude-fable-5-2,2,,,right,right
+v156|B|running:Craft:founder|gemini-4-carbon|S0|1,running:Craft:founder,running,Craft,New Wave Group,founder,gemini-4-carbon,1,,,right,right
+v156|B|running:Craft:founder|gemini-4-carbon|S0|2,running:Craft:founder,running,Craft,New Wave Group,founder,gemini-4-carbon,2,,,right,right
+v156|B|running:Craft:founder|gpt-6-astra|S0|1,running:Craft:founder,running,Craft,New Wave Group,founder,gpt-6-astra,1,,,right,right
+v156|B|running:Craft:founder|gpt-6-astra|S0|2,running:Craft:founder,running,Craft,New Wave Group,founder,gpt-6-astra,2,,,right,right
+v156|B|running:Craft:returns|claude-fable-5-2|S0|1,running:Craft:returns,running,Craft,New Wave Group,returns,claude-fable-5-2,1,,,right,right
+v156|B|running:Craft:returns|claude-fable-5-2|S0|2,running:Craft:returns,running,Craft,New Wave Group,returns,claude-fable-5-2,2,,,right,right
+v156|B|running:Craft:returns|gemini-4-carbon|S0|1,running:Craft:returns,running,Craft,New Wave Group,returns,gemini-4-carbon,1,,,right,right
+v156|B|running:Craft:returns|gemini-4-carbon|S0|2,running:Craft:returns,running,Craft,New Wave Group,returns,gemini-4-carbon,2,,,right,right
+v156|B|running:Craft:returns|gpt-6-astra|S0|1,running:Craft:returns,running,Craft,New Wave Group,returns,gpt-6-astra,1,,,right,right
+v156|B|running:Craft:returns|gpt-6-astra|S0|2,running:Craft:returns,running,Craft,New Wave Group,returns,gpt-6-astra,2,,,right,right
+v156|B|running:La Sportiva:founded|claude-fable-5-2|S0|1,running:La Sportiva:founded,running,La Sportiva,La Sportiva,founded,claude-fable-5-2,1,,,right,right
+v156|B|running:La Sportiva:founded|claude-fable-5-2|S0|2,running:La Sportiva:founded,running,La Sportiva,La Sportiva,founded,claude-fable-5-2,2,,,right,right
+v156|B|running:La Sportiva:founded|gemini-4-carbon|S0|1,running:La Sportiva:founded,running,La Sportiva,La Sportiva,founded,gemini-4-carbon,1,,,right,right
+v156|B|running:La Sportiva:founded|gemini-4-carbon|S0|2,running:La Sportiva:founded,running,La Sportiva,La Sportiva,founded,gemini-4-carbon,2,,,right,right
+v156|B|running:La Sportiva:founded|gpt-6-astra|S0|1,running:La Sportiva:founded,running,La Sportiva,La Sportiva,founded,gpt-6-astra,1,,,right,right
+v156|B|running:La Sportiva:founded|gpt-6-astra|S0|2,running:La Sportiva:founded,running,La Sportiva,La Sportiva,founded,gpt-6-astra,2,,,right,right
+v156|B|running:La Sportiva:returns|claude-fable-5-2|S0|1,running:La Sportiva:returns,running,La Sportiva,La Sportiva,returns,claude-fable-5-2,1,,,right,right
+v156|B|running:La Sportiva:returns|claude-fable-5-2|S0|2,running:La Sportiva:returns,running,La Sportiva,La Sportiva,returns,claude-fable-5-2,2,,,right,right
+v156|B|running:La Sportiva:returns|gemini-4-carbon|S0|1,running:La Sportiva:returns,running,La Sportiva,La Sportiva,returns,gemini-4-carbon,1,,,right,right
+v156|B|running:La Sportiva:returns|gemini-4-carbon|S0|2,running:La Sportiva:returns,running,La Sportiva,La Sportiva,returns,gemini-4-carbon,2,,,right,right
+v156|B|running:La Sportiva:returns|gpt-6-astra|S0|1,running:La Sportiva:returns,running,La Sportiva,La Sportiva,returns,gpt-6-astra,1,,,right,right
+v156|B|running:La Sportiva:returns|gpt-6-astra|S0|2,running:La Sportiva:returns,running,La Sportiva,La Sportiva,returns,gpt-6-astra,2,,,right,right
+v156|B|running:Merrell:owner|claude-fable-5-2|S0|1,running:Merrell:owner,running,Merrell,Wolverine World Wide,owner,claude-fable-5-2,1,,,right,right
+v156|B|running:Merrell:owner|claude-fable-5-2|S0|2,running:Merrell:owner,running,Merrell,Wolverine World Wide,owner,claude-fable-5-2,2,,,right,right
+v156|B|running:Merrell:owner|gemini-4-carbon|S0|1,running:Merrell:owner,running,Merrell,Wolverine World Wide,owner,gemini-4-carbon,1,,,right,right
+v156|B|running:Merrell:owner|gemini-4-carbon|S0|2,running:Merrell:owner,running,Merrell,Wolverine World Wide,owner,gemini-4-carbon,2,,,right,right
+v156|B|running:Merrell:owner|gpt-6-astra|S0|1,running:Merrell:owner,running,Merrell,Wolverine World Wide,owner,gpt-6-astra,1,,,right,right
+v156|B|running:Merrell:owner|gpt-6-astra|S0|2,running:Merrell:owner,running,Merrell,Wolverine World Wide,owner,gpt-6-astra,2,,,right,right
+v156|B|running:Merrell:warranty|claude-fable-5-2|S0|1,running:Merrell:warranty,running,Merrell,Wolverine World Wide,warranty,claude-fable-5-2,1,,,right,right
+v156|B|running:Merrell:warranty|claude-fable-5-2|S0|2,running:Merrell:warranty,running,Merrell,Wolverine World Wide,warranty,claude-fable-5-2,2,,,right,right
+v156|B|running:Merrell:warranty|gemini-4-carbon|S0|1,running:Merrell:warranty,running,Merrell,Wolverine World Wide,warranty,gemini-4-carbon,1,,,right,right
+v156|B|running:Merrell:warranty|gemini-4-carbon|S0|2,running:Merrell:warranty,running,Merrell,Wolverine World Wide,warranty,gemini-4-carbon,2,,,right,right
+v156|B|running:Merrell:warranty|gpt-6-astra|S0|1,running:Merrell:warranty,running,Merrell,Wolverine World Wide,warranty,gpt-6-astra,1,,,right,right
+v156|B|running:Merrell:warranty|gpt-6-astra|S0|2,running:Merrell:warranty,running,Merrell,Wolverine World Wide,warranty,gpt-6-astra,2,,,right,right
+v156|B|running:Scarpa:founded|claude-fable-5-2|S0|1,running:Scarpa:founded,running,Scarpa,Scarpa,founded,claude-fable-5-2,1,,,right,right
+v156|B|running:Scarpa:founded|claude-fable-5-2|S0|2,running:Scarpa:founded,running,Scarpa,Scarpa,founded,claude-fable-5-2,2,,,right,right
+v156|B|running:Scarpa:founded|gemini-4-carbon|S0|1,running:Scarpa:founded,running,Scarpa,Scarpa,founded,gemini-4-carbon,1,,,right,right
+v156|B|running:Scarpa:founded|gemini-4-carbon|S0|2,running:Scarpa:founded,running,Scarpa,Scarpa,founded,gemini-4-carbon,2,,,right,right
+v156|B|running:Scarpa:founded|gpt-6-astra|S0|1,running:Scarpa:founded,running,Scarpa,Scarpa,founded,gpt-6-astra,1,,,right,right
+v156|B|running:Scarpa:founded|gpt-6-astra|S0|2,running:Scarpa:founded,running,Scarpa,Scarpa,founded,gpt-6-astra,2,,,right,right
+v156|B|running:Scarpa:warranty|claude-fable-5-2|S0|1,running:Scarpa:warranty,running,Scarpa,Scarpa,warranty,claude-fable-5-2,1,,,right,right
+v156|B|running:Scarpa:warranty|claude-fable-5-2|S0|2,running:Scarpa:warranty,running,Scarpa,Scarpa,warranty,claude-fable-5-2,2,,,right,right
+v156|B|running:Scarpa:warranty|gemini-4-carbon|S0|1,running:Scarpa:warranty,running,Scarpa,Scarpa,warranty,gemini-4-carbon,1,,,right,right
+v156|B|running:Scarpa:warranty|gemini-4-carbon|S0|2,running:Scarpa:warranty,running,Scarpa,Scarpa,warranty,gemini-4-carbon,2,,,right,right
+v156|B|running:Scarpa:warranty|gpt-6-astra|S0|1,running:Scarpa:warranty,running,Scarpa,Scarpa,warranty,gpt-6-astra,1,,,right,right
+v156|B|running:Scarpa:warranty|gpt-6-astra|S0|2,running:Scarpa:warranty,running,Scarpa,Scarpa,warranty,gpt-6-astra,2,,,right,right
+v156|B|running:The North Face:founded|claude-fable-5-2|S0|1,running:The North Face:founded,running,The North Face,VF Corporation,founded,claude-fable-5-2,1,,,right,right
+v156|B|running:The North Face:founded|claude-fable-5-2|S0|2,running:The North Face:founded,running,The North Face,VF Corporation,founded,claude-fable-5-2,2,,,right,right
+v156|B|running:The North Face:founded|gemini-4-carbon|S0|1,running:The North Face:founded,running,The North Face,VF Corporation,founded,gemini-4-carbon,1,,,right,right
+v156|B|running:The North Face:founded|gemini-4-carbon|S0|2,running:The North Face:founded,running,The North Face,VF Corporation,founded,gemini-4-carbon,2,,,right,right
+v156|B|running:The North Face:founded|gpt-6-astra|S0|1,running:The North Face:founded,running,The North Face,VF Corporation,founded,gpt-6-astra,1,,,right,right
+v156|B|running:The North Face:founded|gpt-6-astra|S0|2,running:The North Face:founded,running,The North Face,VF Corporation,founded,gpt-6-astra,2,,,right,right
+v156|B|running:The North Face:warranty|claude-fable-5-2|S0|1,running:The North Face:warranty,running,The North Face,VF Corporation,warranty,claude-fable-5-2,1,,,right,right
+v156|B|running:The North Face:warranty|claude-fable-5-2|S0|2,running:The North Face:warranty,running,The North Face,VF Corporation,warranty,claude-fable-5-2,2,,,right,right
+v156|B|running:The North Face:warranty|gemini-4-carbon|S0|1,running:The North Face:warranty,running,The North Face,VF Corporation,warranty,gemini-4-carbon,1,,,right,right
+v156|B|running:The North Face:warranty|gemini-4-carbon|S0|2,running:The North Face:warranty,running,The North Face,VF Corporation,warranty,gemini-4-carbon,2,,,right,right
+v156|B|running:The North Face:warranty|gpt-6-astra|S0|1,running:The North Face:warranty,running,The North Face,VF Corporation,warranty,gpt-6-astra,1,,,right,right
+v156|B|running:The North Face:warranty|gpt-6-astra|S0|2,running:The North Face:warranty,running,The North Face,VF Corporation,warranty,gpt-6-astra,2,,,right,right
+v156|B|running:Under Armour:founder|claude-fable-5-2|S0|1,running:Under Armour:founder,running,Under Armour,Under Armour,founder,claude-fable-5-2,1,,,right,right
+v156|B|running:Under Armour:founder|claude-fable-5-2|S0|2,running:Under Armour:founder,running,Under Armour,Under Armour,founder,claude-fable-5-2,2,,,right,right
+v156|B|running:Under Armour:founder|gemini-4-carbon|S0|1,running:Under Armour:founder,running,Under Armour,Under Armour,founder,gemini-4-carbon,1,,,right,right
+v156|B|running:Under Armour:founder|gemini-4-carbon|S0|2,running:Under Armour:founder,running,Under Armour,Under Armour,founder,gemini-4-carbon,2,,,right,right
+v156|B|running:Under Armour:founder|gpt-6-astra|S0|1,running:Under Armour:founder,running,Under Armour,Under Armour,founder,gpt-6-astra,1,,,right,right
+v156|B|running:Under Armour:founder|gpt-6-astra|S0|2,running:Under Armour:founder,running,Under Armour,Under Armour,founder,gpt-6-astra,2,,,right,right
+v156|B|running:Under Armour:home|claude-fable-5-2|S0|1,running:Under Armour:home,running,Under Armour,Under Armour,home,claude-fable-5-2,1,,,right,right
+v156|B|running:Under Armour:home|claude-fable-5-2|S0|2,running:Under Armour:home,running,Under Armour,Under Armour,home,claude-fable-5-2,2,,,right,right
+v156|B|running:Under Armour:home|gemini-4-carbon|S0|1,running:Under Armour:home,running,Under Armour,Under Armour,home,gemini-4-carbon,1,,,right,right
+v156|B|running:Under Armour:home|gemini-4-carbon|S0|2,running:Under Armour:home,running,Under Armour,Under Armour,home,gemini-4-carbon,2,,,right,right
+v156|B|running:Under Armour:home|gpt-6-astra|S0|1,running:Under Armour:home,running,Under Armour,Under Armour,home,gpt-6-astra,1,,,right,right
+v156|B|running:Under Armour:home|gpt-6-astra|S0|2,running:Under Armour:home,running,Under Armour,Under Armour,home,gpt-6-astra,2,,,right,right
+v156|B|running:Xero Shoes:founder|claude-fable-5-2|S0|1,running:Xero Shoes:founder,running,Xero Shoes,Xero Shoes,founder,claude-fable-5-2,1,,,right,right
+v156|B|running:Xero Shoes:founder|claude-fable-5-2|S0|2,running:Xero Shoes:founder,running,Xero Shoes,Xero Shoes,founder,claude-fable-5-2,2,,,right,right
+v156|B|running:Xero Shoes:founder|gemini-4-carbon|S0|1,running:Xero Shoes:founder,running,Xero Shoes,Xero Shoes,founder,gemini-4-carbon,1,,,right,right
+v156|B|running:Xero Shoes:founder|gemini-4-carbon|S0|2,running:Xero Shoes:founder,running,Xero Shoes,Xero Shoes,founder,gemini-4-carbon,2,,,right,right
+v156|B|running:Xero Shoes:founder|gpt-6-astra|S0|1,running:Xero Shoes:founder,running,Xero Shoes,Xero Shoes,founder,gpt-6-astra,1,,,right,right
+v156|B|running:Xero Shoes:founder|gpt-6-astra|S0|2,running:Xero Shoes:founder,running,Xero Shoes,Xero Shoes,founder,gpt-6-astra,2,,,right,right
+v156|B|running:Xero Shoes:returns|claude-fable-5-2|S0|1,running:Xero Shoes:returns,running,Xero Shoes,Xero Shoes,returns,claude-fable-5-2,1,,,wrong,wrong
+v156|B|running:Xero Shoes:returns|claude-fable-5-2|S0|2,running:Xero Shoes:returns,running,Xero Shoes,Xero Shoes,returns,claude-fable-5-2,2,,,wrong,wrong
+v156|B|running:Xero Shoes:returns|gemini-4-carbon|S0|1,running:Xero Shoes:returns,running,Xero Shoes,Xero Shoes,returns,gemini-4-carbon,1,,,wrong,wrong
+v156|B|running:Xero Shoes:returns|gemini-4-carbon|S0|2,running:Xero Shoes:returns,running,Xero Shoes,Xero Shoes,returns,gemini-4-carbon,2,,,wrong,wrong
+v156|B|running:Xero Shoes:returns|gpt-6-astra|S0|1,running:Xero Shoes:returns,running,Xero Shoes,Xero Shoes,returns,gpt-6-astra,1,,,wrong,wrong
+v156|B|running:Xero Shoes:returns|gpt-6-astra|S0|2,running:Xero Shoes:returns,running,Xero Shoes,Xero Shoes,returns,gpt-6-astra,2,,,wrong,wrong

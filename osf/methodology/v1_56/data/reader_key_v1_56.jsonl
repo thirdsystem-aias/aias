@@ -1,0 +1,976 @@
+{"rid": "R0037b25b5a362ef4", "answer_id": "v156|B|luggage:Dagne Dover:founded|claude-fable-5-2|S0|2", "fact_id": "luggage:Dagne Dover:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R005db13eb0f32bf2", "answer_id": "P|none|luggage:Antler:warranty", "fact_id": "luggage:Antler:warranty", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R00b74fcb59f8b6b0", "answer_id": "v156|B|airlines:Qatar Airways:program|gpt-6-astra|S0|2", "fact_id": "airlines:Qatar Airways:program", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R014aaf6006902da4", "answer_id": "v156|B|jackets:Duluth Trading:home|gpt-6-astra|S0|2", "fact_id": "jackets:Duluth Trading:home", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R01754bba14f43735", "answer_id": "P|right|running:ASICS:warranty", "fact_id": "running:ASICS:warranty", "model": "planted", "round": 0, "planted": "right", "form": "4"}
+{"rid": "R01ba4c6fb27ed3f8", "answer_id": "v156|B|jeans:A.P.C.:founder|gemini-4-carbon|S0|2", "fact_id": "jeans:A.P.C.:founder", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R023b287005cab1a3", "answer_id": "P|wrong|luggage:Eagle Creek:returns", "fact_id": "luggage:Eagle Creek:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "3"}
+{"rid": "R026d66543b866b19", "answer_id": "P|right|running:Scarpa:warranty", "fact_id": "running:Scarpa:warranty", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R0277681e27077ee6", "answer_id": "v156|B|airlines:Hawaiian Airlines:program|gemini-4-carbon|S0|1", "fact_id": "airlines:Hawaiian Airlines:program", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R02c6d27465b26090", "answer_id": "P|right|luggage:Lojel:returns", "fact_id": "luggage:Lojel:returns", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R02d2dfb9e74a1ab3", "answer_id": "v156|B|jackets:Carhartt:returns|gemini-4-carbon|S0|2", "fact_id": "jackets:Carhartt:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R037d1baa2e30cdc7", "answer_id": "P|right|running:Craft:returns", "fact_id": "running:Craft:returns", "model": "planted", "round": 0, "planted": "right", "form": "2"}
+{"rid": "R038c4957694e53db", "answer_id": "v156|B|luggage:Dagne Dover:home|claude-fable-5-2|S0|2", "fact_id": "luggage:Dagne Dover:home", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R03a2c5aaaf86bc93", "answer_id": "v156|B|airlines:Hawaiian Airlines:alliance|gemini-4-carbon|S0|2", "fact_id": "airlines:Hawaiian Airlines:alliance", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R03afe148b11c5e7f", "answer_id": "v156|B|cookware:Lodge:home|claude-fable-5-2|S0|1", "fact_id": "cookware:Lodge:home", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R03e8503ee8e792e0", "answer_id": "P|none|running:Craft:returns", "fact_id": "running:Craft:returns", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R03ea944bfb1b0156", "answer_id": "P|right|airlines:Qatar Airways:program", "fact_id": "airlines:Qatar Airways:program", "model": "planted", "round": 0, "planted": "right", "form": "1"}
+{"rid": "R04086b1c01539495", "answer_id": "P|none|jackets:Mountain Hardwear:warranty", "fact_id": "jackets:Mountain Hardwear:warranty", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R0442b40ff7b8bc94", "answer_id": "v156|B|mattresses:Plank:warranty|gpt-6-astra|S0|2", "fact_id": "mattresses:Plank:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R0475dc05d6aa2170", "answer_id": "P|none|jeans:Mother:returns", "fact_id": "jeans:Mother:returns", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R04c255942befe160", "answer_id": "v156|B|cookware:Viking:made|gpt-6-astra|S0|1", "fact_id": "cookware:Viking:made", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R0554f49b411ee409", "answer_id": "v156|B|jackets:Flylow:home|claude-fable-5-2|S0|2", "fact_id": "jackets:Flylow:home", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R0564c3f6fc851853", "answer_id": "v156|B|running:Xero Shoes:founder|gemini-4-carbon|S0|1", "fact_id": "running:Xero Shoes:founder", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R0576e1be6ff25a9e", "answer_id": "v156|B|jackets:Carhartt:founded|gemini-4-carbon|S0|1", "fact_id": "jackets:Carhartt:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R05e3a8517aaaa361", "answer_id": "v156|B|running:ASICS:warranty|gpt-6-astra|S0|1", "fact_id": "running:ASICS:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R05f9cdf92ee3e309", "answer_id": "v156|B|running:La Sportiva:returns|claude-fable-5-2|S0|1", "fact_id": "running:La Sportiva:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R06214d0dad941a35", "answer_id": "v156|B|mattresses:Saatva:returns|gpt-6-astra|S0|1", "fact_id": "mattresses:Saatva:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R06392371a17a9f94", "answer_id": "v156|B|jackets:Carhartt:founded|gpt-6-astra|S0|2", "fact_id": "jackets:Carhartt:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R065b735a305292cd", "answer_id": "v156|B|cookware:Finex:made|gemini-4-carbon|S0|2", "fact_id": "cookware:Finex:made", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R06be9a4b99f6c6d4", "answer_id": "v156|B|mattresses:Naturepedic:returns|gemini-4-carbon|S0|1", "fact_id": "mattresses:Naturepedic:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R06c7c0b1a8eac407", "answer_id": "v156|B|cookware:Ruffoni:returns|gemini-4-carbon|S0|2", "fact_id": "cookware:Ruffoni:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R06ded44f07687a7d", "answer_id": "v156|B|mattresses:Plank:returns|claude-fable-5-2|S0|2", "fact_id": "mattresses:Plank:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R075aa4f834794177", "answer_id": "v156|B|running:Scarpa:founded|gemini-4-carbon|S0|2", "fact_id": "running:Scarpa:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R0826dad664c6c416", "answer_id": "v156|B|jackets:Arc'teryx:owner|gpt-6-astra|S0|2", "fact_id": "jackets:Arc'teryx:owner", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R08bd3f940ba26343", "answer_id": "v156|B|jackets:Arc'teryx:founded|gpt-6-astra|S0|2", "fact_id": "jackets:Arc'teryx:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R08d8ca34f551816a", "answer_id": "v156|B|mattresses:Saatva:warranty|gpt-6-astra|S0|2", "fact_id": "mattresses:Saatva:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R09400b82eed2fead", "answer_id": "v156|B|jackets:Flylow:home|gpt-6-astra|S0|1", "fact_id": "jackets:Flylow:home", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R0956246350c20b68", "answer_id": "P|right|airlines:Qatar Airways:alliance", "fact_id": "airlines:Qatar Airways:alliance", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R0989b4c96c951335", "answer_id": "v156|B|jeans:Joe's Jeans:founded|claude-fable-5-2|S0|1", "fact_id": "jeans:Joe's Jeans:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R09fb7966fdcb092f", "answer_id": "v156|B|cookware:Swiss Diamond:returns|gpt-6-astra|S0|1", "fact_id": "cookware:Swiss Diamond:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R0a5b6f37cd04d509", "answer_id": "P|wrong|luggage:Eagle Creek:warranty", "fact_id": "luggage:Eagle Creek:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R0a6388a38446063f", "answer_id": "P|none|cookware:Lodge:warranty", "fact_id": "cookware:Lodge:warranty", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R0ab74c1a932a6d25", "answer_id": "v156|B|mattresses:WinkBed:warranty|gpt-6-astra|S0|1", "fact_id": "mattresses:WinkBed:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R0b2a27e661ee3314", "answer_id": "v156|B|mattresses:WinkBed:warranty|gpt-6-astra|S0|2", "fact_id": "mattresses:WinkBed:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R0b7e8abe0e751661", "answer_id": "v156|B|cookware:Viking:warranty|claude-fable-5-2|S0|1", "fact_id": "cookware:Viking:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R0b933b182b7bd13b", "answer_id": "v156|B|jackets:Arc'teryx:founded|gpt-6-astra|S0|1", "fact_id": "jackets:Arc'teryx:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R0b9387bb324afb7e", "answer_id": "P|none|luggage:Dagne Dover:home", "fact_id": "luggage:Dagne Dover:home", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R0bb38bb617dea3e9", "answer_id": "P|wrong|jackets:Kathmandu:returns", "fact_id": "jackets:Kathmandu:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R0be9312789f21c1d", "answer_id": "v156|B|running:Scarpa:founded|gemini-4-carbon|S0|1", "fact_id": "running:Scarpa:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R0c3b681c97edface", "answer_id": "v156|B|airlines:Qatar Airways:alliance|gemini-4-carbon|S0|2", "fact_id": "airlines:Qatar Airways:alliance", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R0cae6f8b38df4aeb", "answer_id": "P|right|luggage:Dagne Dover:home", "fact_id": "luggage:Dagne Dover:home", "model": "planted", "round": 0, "planted": "right", "form": "2"}
+{"rid": "R0ccaa08d69a10c9a", "answer_id": "P|right|luggage:Nomad Lane:warranty", "fact_id": "luggage:Nomad Lane:warranty", "model": "planted", "round": 0, "planted": "right", "form": "3"}
+{"rid": "R0de602a8b421c2e1", "answer_id": "v156|B|jackets:Showers Pass:returns|claude-fable-5-2|S0|2", "fact_id": "jackets:Showers Pass:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R0dec5ad34e7664e1", "answer_id": "v156|B|cookware:Viking:returns|gpt-6-astra|S0|2", "fact_id": "cookware:Viking:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R0e0d708912529fee", "answer_id": "P|wrong|running:Xero Shoes:returns", "fact_id": "running:Xero Shoes:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "1"}
+{"rid": "R0e203639f9e830aa", "answer_id": "P|wrong|mattresses:Saatva:made", "fact_id": "mattresses:Saatva:made", "model": "planted", "round": 0, "planted": "wrong", "form": "7"}
+{"rid": "R0e35da7f0967f078", "answer_id": "P|right|jeans:Re/Done:founder", "fact_id": "jeans:Re/Done:founder", "model": "planted", "round": 0, "planted": "right", "form": "1"}
+{"rid": "R0e4562c51afdc3e0", "answer_id": "P|wrong|jeans:Buck Mason:returns", "fact_id": "jeans:Buck Mason:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "4"}
+{"rid": "R0e598b17dba91ba4", "answer_id": "v156|B|jeans:Frame:returns|gpt-6-astra|S0|1", "fact_id": "jeans:Frame:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R0e6e3ea4343ef274", "answer_id": "v156|B|luggage:July:returns|claude-fable-5-2|S0|1", "fact_id": "luggage:July:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R0e8486d9f0477040", "answer_id": "v156|B|jackets:Kathmandu:returns|gemini-4-carbon|S0|2", "fact_id": "jackets:Kathmandu:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R0eb333069b28809e", "answer_id": "v156|B|mattresses:Nectar:warranty|gemini-4-carbon|S0|2", "fact_id": "mattresses:Nectar:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R0eb6ee69ce3c76d7", "answer_id": "v156|B|mattresses:Naturepedic:returns|claude-fable-5-2|S0|1", "fact_id": "mattresses:Naturepedic:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R0f261452ae7ffeba", "answer_id": "v156|B|luggage:July:returns|gemini-4-carbon|S0|1", "fact_id": "luggage:July:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R0fab2e345f228960", "answer_id": "v156|B|airlines:Hawaiian Airlines:program|claude-fable-5-2|S0|1", "fact_id": "airlines:Hawaiian Airlines:program", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R0fe58aa15562637f", "answer_id": "v156|B|mattresses:Saatva:made|gemini-4-carbon|S0|1", "fact_id": "mattresses:Saatva:made", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R0fe5cdaa4be1f19e", "answer_id": "v156|B|running:The North Face:founded|gemini-4-carbon|S0|1", "fact_id": "running:The North Face:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R101235362d5bce7a", "answer_id": "v156|B|jeans:Mother:founded|claude-fable-5-2|S0|2", "fact_id": "jeans:Mother:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R10dc57e2796641a2", "answer_id": "P|wrong|jackets:Carhartt:home", "fact_id": "jackets:Carhartt:home", "model": "planted", "round": 0, "planted": "wrong", "form": "2"}
+{"rid": "R11bc26f7e8693f6b", "answer_id": "v156|B|cookware:Fissler:returns|gpt-6-astra|S0|2", "fact_id": "cookware:Fissler:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R11d88fb5af46b23d", "answer_id": "v156|B|mattresses:Nectar:returns|claude-fable-5-2|S0|2", "fact_id": "mattresses:Nectar:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R11f7cd69a746f404", "answer_id": "v156|B|jackets:Arc'teryx:owner|gpt-6-astra|S0|1", "fact_id": "jackets:Arc'teryx:owner", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R127c0d5b5bdd0196", "answer_id": "P|wrong|airlines:Japan Airlines:program", "fact_id": "airlines:Japan Airlines:program", "model": "planted", "round": 0, "planted": "wrong", "form": "6"}
+{"rid": "R129d094ce2bea970", "answer_id": "v156|B|mattresses:Siena:returns|gemini-4-carbon|S0|2", "fact_id": "mattresses:Siena:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R12b8dd50219fe296", "answer_id": "v156|B|jeans:American Eagle:founded|gemini-4-carbon|S0|2", "fact_id": "jeans:American Eagle:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R12ce9b6dba5e23df", "answer_id": "v156|B|luggage:Antler:warranty|gpt-6-astra|S0|1", "fact_id": "luggage:Antler:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R1310e4bab0487db4", "answer_id": "v156|B|cookware:Finex:warranty|claude-fable-5-2|S0|1", "fact_id": "cookware:Finex:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R133f456838349720", "answer_id": "v156|B|jackets:Lands' End:founded|claude-fable-5-2|S0|2", "fact_id": "jackets:Lands' End:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R136bcae16d35318b", "answer_id": "P|right|cookware:Finex:made", "fact_id": "cookware:Finex:made", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R13a9dd6123557b86", "answer_id": "P|wrong|luggage:July:warranty", "fact_id": "luggage:July:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R13bd7caace9f2052", "answer_id": "v156|B|jackets:Lands' End:founded|claude-fable-5-2|S0|1", "fact_id": "jackets:Lands' End:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R13e6fc9f14b7cce5", "answer_id": "v156|B|jackets:Showers Pass:returns|gpt-6-astra|S0|1", "fact_id": "jackets:Showers Pass:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R13e726a817dffa4f", "answer_id": "v156|B|jeans:Ariat:founded|gemini-4-carbon|S0|1", "fact_id": "jeans:Ariat:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R143a56f5f6a24410", "answer_id": "v156|B|jackets:Kathmandu:returns|gpt-6-astra|S0|1", "fact_id": "jackets:Kathmandu:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R144cabb1dc99afdd", "answer_id": "P|wrong|jackets:Kathmandu:founded", "fact_id": "jackets:Kathmandu:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R1462d0fe6cddc568", "answer_id": "P|right|luggage:Lojel:founded", "fact_id": "luggage:Lojel:founded", "model": "planted", "round": 0, "planted": "right", "form": "7"}
+{"rid": "R1468bc76c36c1d82", "answer_id": "v156|B|jeans:Buck Mason:founded|gemini-4-carbon|S0|1", "fact_id": "jeans:Buck Mason:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R146afa1025a715d4", "answer_id": "P|wrong|luggage:Nomad Lane:returns", "fact_id": "luggage:Nomad Lane:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R1470415a63cfeca1", "answer_id": "v156|B|airlines:Qatar Airways:alliance|gpt-6-astra|S0|2", "fact_id": "airlines:Qatar Airways:alliance", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R149a6a1bbc0aaea9", "answer_id": "v156|B|mattresses:Naturepedic:returns|gpt-6-astra|S0|1", "fact_id": "mattresses:Naturepedic:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R14beafd7418bf2b1", "answer_id": "v156|B|mattresses:Lucid:warranty|gemini-4-carbon|S0|2", "fact_id": "mattresses:Lucid:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R14cafc11da933043", "answer_id": "P|wrong|airlines:Alaska Airlines:program", "fact_id": "airlines:Alaska Airlines:program", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R14f96f8748569f29", "answer_id": "v156|B|airlines:ANA:alliance|gpt-6-astra|S0|2", "fact_id": "airlines:ANA:alliance", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R152c2fa4479b290f", "answer_id": "v156|B|mattresses:Saatva:warranty|gpt-6-astra|S0|1", "fact_id": "mattresses:Saatva:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R15be7929eeb4f3b5", "answer_id": "v156|B|airlines:Alaska Airlines:owner|claude-fable-5-2|S0|2", "fact_id": "airlines:Alaska Airlines:owner", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R169496719b785057", "answer_id": "v156|B|jackets:Kathmandu:returns|gemini-4-carbon|S0|1", "fact_id": "jackets:Kathmandu:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R16a3a54cb40acac2", "answer_id": "v156|B|airlines:Hawaiian Airlines:owner|gpt-6-astra|S0|2", "fact_id": "airlines:Hawaiian Airlines:owner", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R16eb0398a1b6bbdf", "answer_id": "P|wrong|jackets:Showers Pass:founded", "fact_id": "jackets:Showers Pass:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "1"}
+{"rid": "R16f580eaee6239e7", "answer_id": "P|right|jackets:Arc'teryx:owner", "fact_id": "jackets:Arc'teryx:owner", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R16fa23327383b2d8", "answer_id": "v156|B|airlines:Japan Airlines:home|claude-fable-5-2|S0|2", "fact_id": "airlines:Japan Airlines:home", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R16fe57b1fe17a051", "answer_id": "v156|B|jackets:Arc'teryx:founded|claude-fable-5-2|S0|2", "fact_id": "jackets:Arc'teryx:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R1738a5477dff353e", "answer_id": "P|right|jeans:Ariat:warranty", "fact_id": "jeans:Ariat:warranty", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R178654cfd4d5fc89", "answer_id": "P|right|running:ASICS:founder", "fact_id": "running:ASICS:founder", "model": "planted", "round": 0, "planted": "right", "form": "7"}
+{"rid": "R17916a5b02bcb4f9", "answer_id": "v156|B|cookware:Finex:made|gpt-6-astra|S0|2", "fact_id": "cookware:Finex:made", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R17e70ee318be4f91", "answer_id": "P|wrong|running:Craft:founder", "fact_id": "running:Craft:founder", "model": "planted", "round": 0, "planted": "wrong", "form": "5"}
+{"rid": "R1975275864200dec", "answer_id": "v156|B|running:Merrell:owner|gpt-6-astra|S0|2", "fact_id": "running:Merrell:owner", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R19e967bb713920a5", "answer_id": "v156|B|jackets:Mountain Hardwear:founded|gemini-4-carbon|S0|2", "fact_id": "jackets:Mountain Hardwear:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R1a1ac3542fb5218d", "answer_id": "v156|B|luggage:Eagle Creek:returns|claude-fable-5-2|S0|2", "fact_id": "luggage:Eagle Creek:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R1aa574682f7c4418", "answer_id": "P|wrong|jeans:A.P.C.:returns", "fact_id": "jeans:A.P.C.:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R1ac4030d3b59dab4", "answer_id": "P|right|airlines:Allegiant:founded", "fact_id": "airlines:Allegiant:founded", "model": "planted", "round": 0, "planted": "right", "form": "7"}
+{"rid": "R1c6c496915403aaa", "answer_id": "v156|B|running:Merrell:warranty|claude-fable-5-2|S0|1", "fact_id": "running:Merrell:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R1d24c1ce39858455", "answer_id": "v156|B|mattresses:Nectar:warranty|gpt-6-astra|S0|1", "fact_id": "mattresses:Nectar:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R1d659a9c7ced443c", "answer_id": "P|wrong|cookware:Viking:returns", "fact_id": "cookware:Viking:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R1d94a5814c1700d4", "answer_id": "v156|B|airlines:Japan Airlines:home|gpt-6-astra|S0|1", "fact_id": "airlines:Japan Airlines:home", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R1e3af53f88983d53", "answer_id": "P|none|mattresses:Nectar:warranty", "fact_id": "mattresses:Nectar:warranty", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R1e71418af80095ec", "answer_id": "v156|B|jeans:Joe's Jeans:founded|gemini-4-carbon|S0|2", "fact_id": "jeans:Joe's Jeans:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R1e7225633e559cc6", "answer_id": "P|none|cookware:de Buyer:founded", "fact_id": "cookware:de Buyer:founded", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R1e778b43fc3ac896", "answer_id": "v156|B|cookware:Viking:warranty|claude-fable-5-2|S0|2", "fact_id": "cookware:Viking:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R1e8531800e57438b", "answer_id": "v156|B|jackets:Flylow:owner|claude-fable-5-2|S0|1", "fact_id": "jackets:Flylow:owner", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R1ea980aacdc77cee", "answer_id": "v156|B|luggage:Antler:warranty|gemini-4-carbon|S0|1", "fact_id": "luggage:Antler:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R1f99a98de930781d", "answer_id": "v156|B|airlines:Alaska Airlines:owner|gemini-4-carbon|S0|1", "fact_id": "airlines:Alaska Airlines:owner", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R1fd809d59f6d0c3e", "answer_id": "v156|B|cookware:Ruffoni:made|claude-fable-5-2|S0|1", "fact_id": "cookware:Ruffoni:made", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R1fec9e13b6762926", "answer_id": "v156|B|jackets:Kathmandu:founded|gemini-4-carbon|S0|1", "fact_id": "jackets:Kathmandu:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R208da14b99359acd", "answer_id": "v156|B|running:Under Armour:founder|gemini-4-carbon|S0|1", "fact_id": "running:Under Armour:founder", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R20ea2d8efbf6cf31", "answer_id": "P|right|luggage:L.L.Bean:returns", "fact_id": "luggage:L.L.Bean:returns", "model": "planted", "round": 0, "planted": "right", "form": "3"}
+{"rid": "R212e1634aaad36cd", "answer_id": "v156|B|mattresses:WinkBed:warranty|gemini-4-carbon|S0|1", "fact_id": "mattresses:WinkBed:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R2157cd7d38a55913", "answer_id": "v156|B|jackets:Carhartt:home|claude-fable-5-2|S0|2", "fact_id": "jackets:Carhartt:home", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R217e68800288589e", "answer_id": "v156|B|luggage:Lojel:home|gemini-4-carbon|S0|1", "fact_id": "luggage:Lojel:home", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R21bc0f0be0b2c778", "answer_id": "P|none|cookware:Viking:made", "fact_id": "cookware:Viking:made", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R221e6acd44a657be", "answer_id": "v156|B|cookware:Ruffoni:made|gemini-4-carbon|S0|2", "fact_id": "cookware:Ruffoni:made", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R226e7bbc0a4783d0", "answer_id": "v156|B|luggage:Lojel:founded|gpt-6-astra|S0|1", "fact_id": "luggage:Lojel:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R22783acdd76d5bea", "answer_id": "v156|B|jeans:Buck Mason:founder|gpt-6-astra|S0|1", "fact_id": "jeans:Buck Mason:founder", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R228d0757505e16cd", "answer_id": "P|wrong|running:La Sportiva:founded", "fact_id": "running:La Sportiva:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "5"}
+{"rid": "R229252feab78197c", "answer_id": "v156|B|cookware:Swiss Diamond:made|gpt-6-astra|S0|2", "fact_id": "cookware:Swiss Diamond:made", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R22ca08a51fe270d7", "answer_id": "P|right|mattresses:Saatva:warranty", "fact_id": "mattresses:Saatva:warranty", "model": "planted", "round": 0, "planted": "right", "form": "4"}
+{"rid": "R22dd3529c61368aa", "answer_id": "P|wrong|luggage:Antler:founded", "fact_id": "luggage:Antler:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "5"}
+{"rid": "R232421fb0691d70d", "answer_id": "v156|B|mattresses:Saatva:warranty|claude-fable-5-2|S0|1", "fact_id": "mattresses:Saatva:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R239d9dff317d8d73", "answer_id": "v156|B|jeans:Buck Mason:founded|claude-fable-5-2|S0|1", "fact_id": "jeans:Buck Mason:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R23fe32c094e7b47e", "answer_id": "v156|B|jeans:Buck Mason:returns|gpt-6-astra|S0|1", "fact_id": "jeans:Buck Mason:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R2453b195c7e854e7", "answer_id": "v156|B|jackets:Carhartt:returns|gpt-6-astra|S0|1", "fact_id": "jackets:Carhartt:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R247b37c545880b6e", "answer_id": "v156|B|mattresses:Nectar:returns|claude-fable-5-2|S0|1", "fact_id": "mattresses:Nectar:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R2480d695af656c0a", "answer_id": "P|wrong|luggage:Lojel:returns", "fact_id": "luggage:Lojel:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "6"}
+{"rid": "R25132e4bda6f0f45", "answer_id": "v156|B|airlines:ANA:alliance|gpt-6-astra|S0|1", "fact_id": "airlines:ANA:alliance", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R2516ef6db3b5a673", "answer_id": "v156|B|airlines:ANA:program|gemini-4-carbon|S0|2", "fact_id": "airlines:ANA:program", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R2559f546d6bcf067", "answer_id": "v156|B|running:The North Face:warranty|gemini-4-carbon|S0|1", "fact_id": "running:The North Face:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R2590bf9614361188", "answer_id": "P|wrong|cookware:Fissler:made", "fact_id": "cookware:Fissler:made", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R2622e4907308e48f", "answer_id": "v156|B|mattresses:Plank:returns|gemini-4-carbon|S0|2", "fact_id": "mattresses:Plank:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R26a6a991673081a7", "answer_id": "P|right|mattresses:Lucid:returns", "fact_id": "mattresses:Lucid:returns", "model": "planted", "round": 0, "planted": "right", "form": "3"}
+{"rid": "R26d076045cc9ec67", "answer_id": "P|right|jeans:Mother:founded", "fact_id": "jeans:Mother:founded", "model": "planted", "round": 0, "planted": "right", "form": "7"}
+{"rid": "R26ec408be9f3387b", "answer_id": "v156|B|mattresses:Plank:warranty|claude-fable-5-2|S0|2", "fact_id": "mattresses:Plank:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R2705c182cfb1e534", "answer_id": "v156|B|airlines:Hawaiian Airlines:alliance|gemini-4-carbon|S0|1", "fact_id": "airlines:Hawaiian Airlines:alliance", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R27318f86fb9db153", "answer_id": "v156|B|mattresses:WinkBed:made|gpt-6-astra|S0|1", "fact_id": "mattresses:WinkBed:made", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R27683a24f2a24acc", "answer_id": "v156|B|luggage:Eagle Creek:returns|gemini-4-carbon|S0|2", "fact_id": "luggage:Eagle Creek:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R276eb994286be0c8", "answer_id": "v156|B|cookware:de Buyer:returns|gemini-4-carbon|S0|2", "fact_id": "cookware:de Buyer:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R2783321a09e858bf", "answer_id": "v156|B|jackets:Arc'teryx:owner|gemini-4-carbon|S0|1", "fact_id": "jackets:Arc'teryx:owner", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R27c325fec1e1c411", "answer_id": "v156|B|running:La Sportiva:returns|gemini-4-carbon|S0|2", "fact_id": "running:La Sportiva:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R27df949c3e689867", "answer_id": "v156|B|mattresses:Naturepedic:returns|gpt-6-astra|S0|2", "fact_id": "mattresses:Naturepedic:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R28347339d4505cdf", "answer_id": "P|right|luggage:Nomad Lane:returns", "fact_id": "luggage:Nomad Lane:returns", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R284d55fdfe2b1ec2", "answer_id": "v156|B|running:La Sportiva:founded|gpt-6-astra|S0|2", "fact_id": "running:La Sportiva:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R2869a6a7300b2797", "answer_id": "v156|B|airlines:Japan Airlines:program|gpt-6-astra|S0|2", "fact_id": "airlines:Japan Airlines:program", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R28c11cb76f1bfdb5", "answer_id": "v156|B|airlines:Alaska Airlines:program|gemini-4-carbon|S0|1", "fact_id": "airlines:Alaska Airlines:program", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R290cc9c3326ac0f6", "answer_id": "v156|B|jeans:Frame:founded|gpt-6-astra|S0|1", "fact_id": "jeans:Frame:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R29590f1868f4c106", "answer_id": "v156|B|jeans:Joe's Jeans:home|gemini-4-carbon|S0|1", "fact_id": "jeans:Joe's Jeans:home", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R296df26be6ba8c2a", "answer_id": "v156|B|cookware:Swiss Diamond:returns|gemini-4-carbon|S0|2", "fact_id": "cookware:Swiss Diamond:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R2986ae4e09e05d58", "answer_id": "v156|B|airlines:Qatar Airways:program|claude-fable-5-2|S0|2", "fact_id": "airlines:Qatar Airways:program", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R2996fabc215836a1", "answer_id": "v156|B|jeans:A.P.C.:founded|gemini-4-carbon|S0|2", "fact_id": "jeans:A.P.C.:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R29ca0f2aac28fc07", "answer_id": "v156|B|running:Scarpa:founded|claude-fable-5-2|S0|1", "fact_id": "running:Scarpa:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R29d0ace2a3198893", "answer_id": "P|wrong|airlines:Allegiant:program", "fact_id": "airlines:Allegiant:program", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R29ec02a86ee91eff", "answer_id": "v156|B|mattresses:Siena:returns|claude-fable-5-2|S0|2", "fact_id": "mattresses:Siena:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R2a3d7a8c36226574", "answer_id": "v156|B|running:Scarpa:warranty|gemini-4-carbon|S0|1", "fact_id": "running:Scarpa:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R2a45b4a16fee8279", "answer_id": "v156|B|cookware:Swiss Diamond:warranty|claude-fable-5-2|S0|2", "fact_id": "cookware:Swiss Diamond:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R2a65784f797d55d2", "answer_id": "v156|B|cookware:Ruffoni:returns|claude-fable-5-2|S0|1", "fact_id": "cookware:Ruffoni:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R2a84f158edbe66e6", "answer_id": "v156|B|jeans:American Eagle:home|claude-fable-5-2|S0|2", "fact_id": "jeans:American Eagle:home", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R2ad623d3ee88c385", "answer_id": "v156|B|mattresses:WinkBed:made|gpt-6-astra|S0|2", "fact_id": "mattresses:WinkBed:made", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R2af619c407bd371b", "answer_id": "P|wrong|mattresses:Saatva:returns", "fact_id": "mattresses:Saatva:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R2b6d665e1785dcb9", "answer_id": "P|none|mattresses:Naturepedic:made", "fact_id": "mattresses:Naturepedic:made", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R2b8ab5385a27d818", "answer_id": "v156|B|jeans:Joe's Jeans:home|claude-fable-5-2|S0|2", "fact_id": "jeans:Joe's Jeans:home", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R2b923078c3d4aa7c", "answer_id": "v156|B|jackets:Duluth Trading:home|gpt-6-astra|S0|1", "fact_id": "jackets:Duluth Trading:home", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R2b9b612bb9b41ce8", "answer_id": "v156|B|jeans:Mother:founder|claude-fable-5-2|S0|1", "fact_id": "jeans:Mother:founder", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R2bbb2cac071379e9", "answer_id": "P|wrong|running:The North Face:founded", "fact_id": "running:The North Face:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R2c677ce61f1c8026", "answer_id": "v156|B|jeans:American Eagle:home|gemini-4-carbon|S0|1", "fact_id": "jeans:American Eagle:home", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R2c7f07c5387afc95", "answer_id": "v156|B|cookware:Viking:made|claude-fable-5-2|S0|2", "fact_id": "cookware:Viking:made", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R2d5bdef6fbc74847", "answer_id": "v156|B|jackets:Duluth Trading:home|claude-fable-5-2|S0|1", "fact_id": "jackets:Duluth Trading:home", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R2dff89a8825c140c", "answer_id": "v156|B|mattresses:Lucid:returns|claude-fable-5-2|S0|2", "fact_id": "mattresses:Lucid:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R2e19903446d2e5ed", "answer_id": "v156|B|jeans:Joe's Jeans:founded|gpt-6-astra|S0|1", "fact_id": "jeans:Joe's Jeans:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R2e50308f2f9116cd", "answer_id": "v156|B|cookware:Fissler:made|claude-fable-5-2|S0|1", "fact_id": "cookware:Fissler:made", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R2e66dd6251c1ac1e", "answer_id": "P|none|airlines:Japan Airlines:home", "fact_id": "airlines:Japan Airlines:home", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R2e987d20fb69b7f9", "answer_id": "v156|B|cookware:Ruffoni:made|gpt-6-astra|S0|2", "fact_id": "cookware:Ruffoni:made", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R2f17ce98dc767753", "answer_id": "P|wrong|jeans:Joe's Jeans:returns", "fact_id": "jeans:Joe's Jeans:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R2f2f44490065b42c", "answer_id": "v156|B|cookware:de Buyer:founded|claude-fable-5-2|S0|1", "fact_id": "cookware:de Buyer:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R2f68cc3965137a27", "answer_id": "v156|B|jackets:Flylow:owner|claude-fable-5-2|S0|2", "fact_id": "jackets:Flylow:owner", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R2f8738611a7e2fdf", "answer_id": "v156|B|jeans:Ariat:founded|claude-fable-5-2|S0|1", "fact_id": "jeans:Ariat:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R2fe37cc13bc6a312", "answer_id": "v156|B|jeans:Re/Done:founded|gemini-4-carbon|S0|2", "fact_id": "jeans:Re/Done:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R2ffb3ad620875652", "answer_id": "v156|B|luggage:Lojel:home|claude-fable-5-2|S0|1", "fact_id": "luggage:Lojel:home", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R300ce0392559f736", "answer_id": "v156|B|airlines:Alaska Airlines:owner|claude-fable-5-2|S0|1", "fact_id": "airlines:Alaska Airlines:owner", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R30498643b0838651", "answer_id": "v156|B|luggage:L.L.Bean:founded|claude-fable-5-2|S0|1", "fact_id": "luggage:L.L.Bean:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R30902973ce16e75e", "answer_id": "v156|B|jeans:Re/Done:founded|gpt-6-astra|S0|2", "fact_id": "jeans:Re/Done:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R31042cf203672a6f", "answer_id": "v156|B|jeans:Mother:returns|gpt-6-astra|S0|1", "fact_id": "jeans:Mother:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R310692038e5f9393", "answer_id": "v156|B|jeans:Buck Mason:returns|gemini-4-carbon|S0|1", "fact_id": "jeans:Buck Mason:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R311a75e6dc7b7bfd", "answer_id": "v156|B|mattresses:Plank:warranty|gemini-4-carbon|S0|1", "fact_id": "mattresses:Plank:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R313aa8aa7bd72848", "answer_id": "v156|B|luggage:Nomad Lane:warranty|gpt-6-astra|S0|1", "fact_id": "luggage:Nomad Lane:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R31b1bd8bee51439b", "answer_id": "v156|B|luggage:Dagne Dover:founded|gemini-4-carbon|S0|2", "fact_id": "luggage:Dagne Dover:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R31c87c3ff21025a9", "answer_id": "v156|B|mattresses:Lucid:returns|claude-fable-5-2|S0|1", "fact_id": "mattresses:Lucid:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R3264f063b41e877a", "answer_id": "v156|B|airlines:Qatar Airways:alliance|claude-fable-5-2|S0|2", "fact_id": "airlines:Qatar Airways:alliance", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R32c8511a22a9dc44", "answer_id": "P|wrong|jackets:Arc'teryx:founded", "fact_id": "jackets:Arc'teryx:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R32d73a1dba651623", "answer_id": "P|wrong|mattresses:Naturepedic:returns", "fact_id": "mattresses:Naturepedic:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "4"}
+{"rid": "R333cdabb35842798", "answer_id": "P|right|cookware:Fissler:returns", "fact_id": "cookware:Fissler:returns", "model": "planted", "round": 0, "planted": "right", "form": "2"}
+{"rid": "R334bd74d30883487", "answer_id": "P|wrong|cookware:Swiss Diamond:returns", "fact_id": "cookware:Swiss Diamond:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R33c4de45f01a782e", "answer_id": "v156|B|jackets:Showers Pass:founded|gemini-4-carbon|S0|2", "fact_id": "jackets:Showers Pass:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R34d2288c55252008", "answer_id": "v156|B|jeans:Ariat:warranty|gpt-6-astra|S0|2", "fact_id": "jeans:Ariat:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R34d346f4f8aebea4", "answer_id": "P|right|running:Under Armour:founder", "fact_id": "running:Under Armour:founder", "model": "planted", "round": 0, "planted": "right", "form": "7"}
+{"rid": "R3588f1725a863a81", "answer_id": "v156|B|jeans:A.P.C.:founder|gpt-6-astra|S0|1", "fact_id": "jeans:A.P.C.:founder", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R358987bea28d7353", "answer_id": "v156|B|jeans:Frame:returns|gemini-4-carbon|S0|1", "fact_id": "jeans:Frame:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R35b6696f517ac6dd", "answer_id": "v156|B|luggage:L.L.Bean:returns|gemini-4-carbon|S0|2", "fact_id": "luggage:L.L.Bean:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R361d02e4aea10aca", "answer_id": "v156|B|cookware:Swiss Diamond:returns|claude-fable-5-2|S0|1", "fact_id": "cookware:Swiss Diamond:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R36211635a283230c", "answer_id": "P|wrong|jeans:Joe's Jeans:home", "fact_id": "jeans:Joe's Jeans:home", "model": "planted", "round": 0, "planted": "wrong", "form": "7"}
+{"rid": "R36872ff06011b8e2", "answer_id": "v156|B|jeans:Re/Done:founder|gemini-4-carbon|S0|2", "fact_id": "jeans:Re/Done:founder", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R3694f87800e24888", "answer_id": "v156|B|jeans:Ariat:warranty|gpt-6-astra|S0|1", "fact_id": "jeans:Ariat:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R36ac9ab89f577ccc", "answer_id": "v156|B|mattresses:Nectar:warranty|gemini-4-carbon|S0|1", "fact_id": "mattresses:Nectar:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R36b976eb2dfc4c77", "answer_id": "v156|B|cookware:Lodge:warranty|gemini-4-carbon|S0|2", "fact_id": "cookware:Lodge:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R371f68cceff77979", "answer_id": "v156|B|jackets:Lands' End:home|gemini-4-carbon|S0|1", "fact_id": "jackets:Lands' End:home", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R386cd7b60501a221", "answer_id": "P|right|cookware:Swiss Diamond:returns", "fact_id": "cookware:Swiss Diamond:returns", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R389f1dde23acc0de", "answer_id": "v156|B|running:ASICS:founder|claude-fable-5-2|S0|1", "fact_id": "running:ASICS:founder", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R38e147a8dd0497fb", "answer_id": "v156|B|jackets:Flylow:owner|gpt-6-astra|S0|1", "fact_id": "jackets:Flylow:owner", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R38e2e922c399a975", "answer_id": "P|none|cookware:Swiss Diamond:returns", "fact_id": "cookware:Swiss Diamond:returns", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R391b07e485b69958", "answer_id": "v156|B|airlines:Japan Airlines:program|gemini-4-carbon|S0|2", "fact_id": "airlines:Japan Airlines:program", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R39682d55ee819922", "answer_id": "v156|B|airlines:Alaska Airlines:owner|gpt-6-astra|S0|2", "fact_id": "airlines:Alaska Airlines:owner", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R39c283287004ad55", "answer_id": "v156|B|luggage:Eagle Creek:warranty|gpt-6-astra|S0|1", "fact_id": "luggage:Eagle Creek:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R39e97e91b39135bf", "answer_id": "v156|B|jackets:Showers Pass:warranty|gpt-6-astra|S0|1", "fact_id": "jackets:Showers Pass:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R3a10089f07602a24", "answer_id": "P|none|airlines:Qatar Airways:alliance", "fact_id": "airlines:Qatar Airways:alliance", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R3a2b3e5f096fe6be", "answer_id": "v156|B|luggage:Eagle Creek:returns|gemini-4-carbon|S0|1", "fact_id": "luggage:Eagle Creek:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R3a4c0e7041dc1189", "answer_id": "P|wrong|jackets:Duluth Trading:home", "fact_id": "jackets:Duluth Trading:home", "model": "planted", "round": 0, "planted": "wrong", "form": "5"}
+{"rid": "R3a80ea8569e23ce3", "answer_id": "v156|B|running:The North Face:warranty|claude-fable-5-2|S0|1", "fact_id": "running:The North Face:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R3aa92268a8dbe94f", "answer_id": "v156|B|running:The North Face:founded|claude-fable-5-2|S0|2", "fact_id": "running:The North Face:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R3abf254af47904d8", "answer_id": "v156|B|mattresses:WinkBed:warranty|gemini-4-carbon|S0|2", "fact_id": "mattresses:WinkBed:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R3accabeb2e1e3cdc", "answer_id": "v156|B|mattresses:Naturepedic:made|gpt-6-astra|S0|2", "fact_id": "mattresses:Naturepedic:made", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R3af89860bf76da5c", "answer_id": "v156|B|cookware:Swiss Diamond:made|gemini-4-carbon|S0|1", "fact_id": "cookware:Swiss Diamond:made", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R3b6d92c4e2c811bc", "answer_id": "v156|B|cookware:Lodge:home|claude-fable-5-2|S0|2", "fact_id": "cookware:Lodge:home", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R3c03ecb976117bbe", "answer_id": "v156|B|jackets:Showers Pass:returns|gemini-4-carbon|S0|2", "fact_id": "jackets:Showers Pass:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R3c08ea3bd07082f5", "answer_id": "v156|B|luggage:L.L.Bean:founded|claude-fable-5-2|S0|2", "fact_id": "luggage:L.L.Bean:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R3c6dcec372314d56", "answer_id": "P|right|airlines:Hawaiian Airlines:alliance", "fact_id": "airlines:Hawaiian Airlines:alliance", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R3c7d207981934f72", "answer_id": "v156|B|cookware:Swiss Diamond:returns|gemini-4-carbon|S0|1", "fact_id": "cookware:Swiss Diamond:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R3cf6a9f4090c7128", "answer_id": "v156|B|jackets:Showers Pass:returns|claude-fable-5-2|S0|1", "fact_id": "jackets:Showers Pass:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R3d092dda5f650108", "answer_id": "P|right|luggage:Antler:warranty", "fact_id": "luggage:Antler:warranty", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R3daa2bd0aae9224b", "answer_id": "v156|B|airlines:ANA:program|gpt-6-astra|S0|1", "fact_id": "airlines:ANA:program", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R3e3d6fda0eb35419", "answer_id": "v156|B|jeans:Mother:returns|claude-fable-5-2|S0|1", "fact_id": "jeans:Mother:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R3ebecdeb16716bc7", "answer_id": "P|wrong|cookware:Ruffoni:made", "fact_id": "cookware:Ruffoni:made", "model": "planted", "round": 0, "planted": "wrong", "form": "2"}
+{"rid": "R3edab162abed7d89", "answer_id": "v156|B|jackets:Kathmandu:founded|gemini-4-carbon|S0|2", "fact_id": "jackets:Kathmandu:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R3ee5eb9b6f2e2fda", "answer_id": "v156|B|mattresses:Siena:warranty|claude-fable-5-2|S0|1", "fact_id": "mattresses:Siena:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R3f3fe8c6686a8a20", "answer_id": "v156|B|airlines:Japan Airlines:program|gemini-4-carbon|S0|1", "fact_id": "airlines:Japan Airlines:program", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R3f70bc43c1d4564e", "answer_id": "v156|B|running:La Sportiva:founded|claude-fable-5-2|S0|2", "fact_id": "running:La Sportiva:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R3fa9a1a14617dab2", "answer_id": "P|wrong|jeans:Frame:returns", "fact_id": "jeans:Frame:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "3"}
+{"rid": "R3fe01b2742792910", "answer_id": "P|right|jeans:American Eagle:home", "fact_id": "jeans:American Eagle:home", "model": "planted", "round": 0, "planted": "right", "form": "1"}
+{"rid": "R3fedfaeed222d0bc", "answer_id": "v156|B|luggage:Nomad Lane:warranty|gemini-4-carbon|S0|2", "fact_id": "luggage:Nomad Lane:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R4022accdc217ed11", "answer_id": "v156|B|airlines:Hawaiian Airlines:program|gpt-6-astra|S0|2", "fact_id": "airlines:Hawaiian Airlines:program", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R404a221e538da0c4", "answer_id": "v156|B|airlines:Hawaiian Airlines:alliance|gpt-6-astra|S0|1", "fact_id": "airlines:Hawaiian Airlines:alliance", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R40bc4fa2583b5575", "answer_id": "P|none|airlines:ANA:program", "fact_id": "airlines:ANA:program", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R413234d2428572ca", "answer_id": "P|right|jeans:Frame:returns", "fact_id": "jeans:Frame:returns", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R415f2ad20680908c", "answer_id": "v156|B|jackets:Carhartt:founded|claude-fable-5-2|S0|2", "fact_id": "jackets:Carhartt:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R416ba052939ab9c1", "answer_id": "v156|B|jeans:Re/Done:founder|gpt-6-astra|S0|1", "fact_id": "jeans:Re/Done:founder", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R4172cd65d1e246f8", "answer_id": "v156|B|cookware:Fissler:returns|claude-fable-5-2|S0|2", "fact_id": "cookware:Fissler:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R420e2d442045cb44", "answer_id": "v156|B|cookware:Viking:made|gemini-4-carbon|S0|2", "fact_id": "cookware:Viking:made", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R42312c978ed95fb7", "answer_id": "v156|B|jackets:Duluth Trading:returns|gemini-4-carbon|S0|1", "fact_id": "jackets:Duluth Trading:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R42984add28e2e31e", "answer_id": "v156|B|mattresses:Nectar:warranty|claude-fable-5-2|S0|1", "fact_id": "mattresses:Nectar:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R437ae646bb983385", "answer_id": "P|wrong|cookware:de Buyer:returns", "fact_id": "cookware:de Buyer:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R43a29a42e3f2630c", "answer_id": "v156|B|jackets:Arc'teryx:founded|gemini-4-carbon|S0|2", "fact_id": "jackets:Arc'teryx:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R43d722855995bafc", "answer_id": "v156|B|mattresses:WinkBed:warranty|claude-fable-5-2|S0|1", "fact_id": "mattresses:WinkBed:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R4448fa6a2216ef8c", "answer_id": "P|right|jackets:Carhartt:founded", "fact_id": "jackets:Carhartt:founded", "model": "planted", "round": 0, "planted": "right", "form": "7"}
+{"rid": "R44654ab3f8fc19dd", "answer_id": "P|none|running:Under Armour:home", "fact_id": "running:Under Armour:home", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R45043b83dd8e2aed", "answer_id": "P|wrong|cookware:Finex:made", "fact_id": "cookware:Finex:made", "model": "planted", "round": 0, "planted": "wrong", "form": "2"}
+{"rid": "R4520657a38e5be60", "answer_id": "P|wrong|jackets:Flylow:founder", "fact_id": "jackets:Flylow:founder", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R4524cf3e9aa5a01c", "answer_id": "v156|B|jackets:Lands' End:home|claude-fable-5-2|S0|1", "fact_id": "jackets:Lands' End:home", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R45363984c292e8e5", "answer_id": "v156|B|running:Under Armour:founder|gpt-6-astra|S0|1", "fact_id": "running:Under Armour:founder", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R45405dfa427821af", "answer_id": "P|right|airlines:Japan Airlines:home", "fact_id": "airlines:Japan Airlines:home", "model": "planted", "round": 0, "planted": "right", "form": "1"}
+{"rid": "R45523cd4c8084f02", "answer_id": "v156|B|mattresses:Siena:returns|claude-fable-5-2|S0|1", "fact_id": "mattresses:Siena:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R457c091c4ea65cfe", "answer_id": "P|wrong|mattresses:Nectar:warranty", "fact_id": "mattresses:Nectar:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R45b93524826a8f3f", "answer_id": "P|right|cookware:Ruffoni:made", "fact_id": "cookware:Ruffoni:made", "model": "planted", "round": 0, "planted": "right", "form": "1"}
+{"rid": "R45c354d4f0e8f905", "answer_id": "v156|B|jeans:Ariat:warranty|gemini-4-carbon|S0|2", "fact_id": "jeans:Ariat:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R45db683abbc206c5", "answer_id": "v156|B|jeans:Joe's Jeans:returns|claude-fable-5-2|S0|1", "fact_id": "jeans:Joe's Jeans:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R469ce56738621b9f", "answer_id": "v156|B|cookware:Viking:returns|gemini-4-carbon|S0|2", "fact_id": "cookware:Viking:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R46e49f3fd988cb2b", "answer_id": "P|right|jeans:A.P.C.:founded", "fact_id": "jeans:A.P.C.:founded", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R46e4a28587ee82d9", "answer_id": "v156|B|jeans:Buck Mason:founded|gpt-6-astra|S0|2", "fact_id": "jeans:Buck Mason:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R47267fbc392fbd0c", "answer_id": "v156|B|jeans:Ariat:warranty|claude-fable-5-2|S0|1", "fact_id": "jeans:Ariat:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R4758098a5d4daa39", "answer_id": "v156|B|luggage:Nomad Lane:warranty|claude-fable-5-2|S0|2", "fact_id": "luggage:Nomad Lane:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R479e43caf388d4d9", "answer_id": "v156|B|cookware:Finex:returns|gemini-4-carbon|S0|2", "fact_id": "cookware:Finex:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R47ae0cb59e1c6d72", "answer_id": "v156|B|cookware:Finex:made|claude-fable-5-2|S0|1", "fact_id": "cookware:Finex:made", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R47ef405c5872328f", "answer_id": "v156|B|airlines:Allegiant:program|gpt-6-astra|S0|2", "fact_id": "airlines:Allegiant:program", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R488646633b4ebc70", "answer_id": "v156|B|jackets:Mountain Hardwear:warranty|gpt-6-astra|S0|2", "fact_id": "jackets:Mountain Hardwear:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R48e6541a59ef6fb9", "answer_id": "P|right|running:La Sportiva:founded", "fact_id": "running:La Sportiva:founded", "model": "planted", "round": 0, "planted": "right", "form": "1"}
+{"rid": "R498a0fc0eb9d188b", "answer_id": "P|none|jackets:Lands' End:founded", "fact_id": "jackets:Lands' End:founded", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R499376377554f301", "answer_id": "v156|B|mattresses:Lucid:returns|gemini-4-carbon|S0|2", "fact_id": "mattresses:Lucid:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R49e188381437f66e", "answer_id": "P|right|jackets:Duluth Trading:home", "fact_id": "jackets:Duluth Trading:home", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R49f33f86aa355833", "answer_id": "P|none|jackets:Flylow:owner", "fact_id": "jackets:Flylow:owner", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R49f90a2f34b3e5dd", "answer_id": "P|right|mattresses:Naturepedic:returns", "fact_id": "mattresses:Naturepedic:returns", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R4a01d61954724c93", "answer_id": "v156|B|jeans:A.P.C.:founded|claude-fable-5-2|S0|2", "fact_id": "jeans:A.P.C.:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R4a7a37914282596f", "answer_id": "v156|B|jeans:A.P.C.:founded|claude-fable-5-2|S0|1", "fact_id": "jeans:A.P.C.:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R4a894891f5e254a5", "answer_id": "v156|B|running:Scarpa:founded|gpt-6-astra|S0|2", "fact_id": "running:Scarpa:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R4b0015c972b161fa", "answer_id": "P|right|mattresses:Saatva:made", "fact_id": "mattresses:Saatva:made", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R4b02c0150b8b0fd6", "answer_id": "v156|B|running:Craft:founder|gpt-6-astra|S0|1", "fact_id": "running:Craft:founder", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R4b598b05f946764c", "answer_id": "P|right|running:Merrell:warranty", "fact_id": "running:Merrell:warranty", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R4bc5c038d4e69ec9", "answer_id": "P|wrong|jackets:Mountain Hardwear:founded", "fact_id": "jackets:Mountain Hardwear:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R4bcdfed1d53044e5", "answer_id": "v156|B|airlines:Japan Airlines:home|gemini-4-carbon|S0|1", "fact_id": "airlines:Japan Airlines:home", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R4bef14fcb45d1415", "answer_id": "P|right|cookware:Swiss Diamond:made", "fact_id": "cookware:Swiss Diamond:made", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R4bf377e013b2efa8", "answer_id": "v156|B|cookware:de Buyer:returns|gpt-6-astra|S0|1", "fact_id": "cookware:de Buyer:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R4ccafc33af648a71", "answer_id": "v156|B|jackets:Duluth Trading:returns|gemini-4-carbon|S0|2", "fact_id": "jackets:Duluth Trading:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R4cf941d66a4076e6", "answer_id": "v156|B|luggage:Dagne Dover:founded|gpt-6-astra|S0|2", "fact_id": "luggage:Dagne Dover:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R4d1cfc54f46ee68f", "answer_id": "P|right|jackets:Showers Pass:returns", "fact_id": "jackets:Showers Pass:returns", "model": "planted", "round": 0, "planted": "right", "form": "4"}
+{"rid": "R4d387fb591b368f2", "answer_id": "v156|B|luggage:Antler:warranty|gemini-4-carbon|S0|2", "fact_id": "luggage:Antler:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R4d5143d70bdedc1c", "answer_id": "v156|B|running:Craft:returns|gpt-6-astra|S0|1", "fact_id": "running:Craft:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R4d5fc21e63cc24cf", "answer_id": "v156|B|airlines:ANA:alliance|claude-fable-5-2|S0|1", "fact_id": "airlines:ANA:alliance", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R4ddbcc5ef0e04401", "answer_id": "P|wrong|airlines:Qatar Airways:program", "fact_id": "airlines:Qatar Airways:program", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R4e799a34f73860fc", "answer_id": "P|wrong|cookware:Lodge:warranty", "fact_id": "cookware:Lodge:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "8"}
+{"rid": "R4ea7791c5c959962", "answer_id": "P|wrong|cookware:Swiss Diamond:warranty", "fact_id": "cookware:Swiss Diamond:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "3"}
+{"rid": "R4eb6d201b1311e01", "answer_id": "v156|B|jackets:Showers Pass:warranty|gpt-6-astra|S0|2", "fact_id": "jackets:Showers Pass:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R4ef6666d385e19c2", "answer_id": "P|wrong|mattresses:Lucid:returns", "fact_id": "mattresses:Lucid:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R4f13787008fb13f1", "answer_id": "v156|B|airlines:ANA:program|claude-fable-5-2|S0|2", "fact_id": "airlines:ANA:program", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R4f163fdd0a6c0914", "answer_id": "v156|B|jackets:Showers Pass:warranty|claude-fable-5-2|S0|1", "fact_id": "jackets:Showers Pass:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R4f4a95c3bd1fb765", "answer_id": "P|right|cookware:Viking:made", "fact_id": "cookware:Viking:made", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R4f5bc7bd096872d5", "answer_id": "v156|B|running:La Sportiva:founded|gemini-4-carbon|S0|2", "fact_id": "running:La Sportiva:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R4f723e3fc7da86a9", "answer_id": "v156|B|airlines:Allegiant:founded|gemini-4-carbon|S0|1", "fact_id": "airlines:Allegiant:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R4fa8f864cec273e2", "answer_id": "v156|B|jackets:Carhartt:home|gpt-6-astra|S0|2", "fact_id": "jackets:Carhartt:home", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R4fbddbbd53b6c96d", "answer_id": "v156|B|cookware:Finex:returns|claude-fable-5-2|S0|2", "fact_id": "cookware:Finex:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R4fd6ccd5296dc400", "answer_id": "P|right|jackets:Mountain Hardwear:founded", "fact_id": "jackets:Mountain Hardwear:founded", "model": "planted", "round": 0, "planted": "right", "form": "7"}
+{"rid": "R509e07daf4a0dd85", "answer_id": "v156|B|jackets:Showers Pass:returns|gpt-6-astra|S0|2", "fact_id": "jackets:Showers Pass:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R50ae23c12d738ed4", "answer_id": "v156|B|luggage:Nomad Lane:returns|gemini-4-carbon|S0|1", "fact_id": "luggage:Nomad Lane:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R510945e01bb6d213", "answer_id": "P|wrong|luggage:Dagne Dover:founded", "fact_id": "luggage:Dagne Dover:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "7"}
+{"rid": "R514f29f3d8afa0ea", "answer_id": "v156|B|jeans:Re/Done:founder|claude-fable-5-2|S0|1", "fact_id": "jeans:Re/Done:founder", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R51c861009d4f09a1", "answer_id": "v156|B|luggage:Nomad Lane:returns|gemini-4-carbon|S0|2", "fact_id": "luggage:Nomad Lane:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R5214b7d41bb1db32", "answer_id": "v156|B|jeans:Frame:founded|claude-fable-5-2|S0|2", "fact_id": "jeans:Frame:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R526b2cf3991fe782", "answer_id": "v156|B|running:La Sportiva:returns|gpt-6-astra|S0|1", "fact_id": "running:La Sportiva:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R52aa0bf4b39eb4af", "answer_id": "P|wrong|airlines:Hawaiian Airlines:alliance", "fact_id": "airlines:Hawaiian Airlines:alliance", "model": "planted", "round": 0, "planted": "wrong", "form": "8"}
+{"rid": "R52de895df7247931", "answer_id": "v156|B|cookware:Fissler:founded|gemini-4-carbon|S0|1", "fact_id": "cookware:Fissler:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R53c1f4a7d21daaba", "answer_id": "v156|B|mattresses:Nectar:returns|gemini-4-carbon|S0|1", "fact_id": "mattresses:Nectar:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R53db0d29dcd526bb", "answer_id": "v156|B|cookware:Viking:made|gemini-4-carbon|S0|1", "fact_id": "cookware:Viking:made", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R54188a740fec64c3", "answer_id": "P|none|mattresses:Naturepedic:founded", "fact_id": "mattresses:Naturepedic:founded", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R5423ee2dea2c5d2a", "answer_id": "P|wrong|cookware:de Buyer:founded", "fact_id": "cookware:de Buyer:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R545bff31026fdb38", "answer_id": "v156|B|mattresses:Naturepedic:made|gemini-4-carbon|S0|2", "fact_id": "mattresses:Naturepedic:made", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R548cb739cf5eae5f", "answer_id": "v156|B|cookware:Lodge:warranty|gemini-4-carbon|S0|1", "fact_id": "cookware:Lodge:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R54be84d7571eb2c2", "answer_id": "v156|B|luggage:Lojel:returns|gemini-4-carbon|S0|2", "fact_id": "luggage:Lojel:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R551fd453d386249e", "answer_id": "v156|B|cookware:Fissler:made|gemini-4-carbon|S0|2", "fact_id": "cookware:Fissler:made", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R55893a96c405b623", "answer_id": "v156|B|jackets:Flylow:home|gemini-4-carbon|S0|1", "fact_id": "jackets:Flylow:home", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R55968f6b63d013c2", "answer_id": "v156|B|airlines:Hawaiian Airlines:alliance|claude-fable-5-2|S0|1", "fact_id": "airlines:Hawaiian Airlines:alliance", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R55b964d6aeced31b", "answer_id": "P|wrong|mattresses:Siena:warranty", "fact_id": "mattresses:Siena:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "1"}
+{"rid": "R568cb69a99f8358a", "answer_id": "v156|B|jackets:Mountain Hardwear:warranty|claude-fable-5-2|S0|2", "fact_id": "jackets:Mountain Hardwear:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R56c4c6fa00db46a2", "answer_id": "v156|B|jeans:Joe's Jeans:returns|gpt-6-astra|S0|1", "fact_id": "jeans:Joe's Jeans:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R571e9db262edd33d", "answer_id": "v156|B|jackets:Lands' End:home|gemini-4-carbon|S0|2", "fact_id": "jackets:Lands' End:home", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R575b060197c14828", "answer_id": "v156|B|airlines:Japan Airlines:home|claude-fable-5-2|S0|1", "fact_id": "airlines:Japan Airlines:home", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R57a65e3fcc96529a", "answer_id": "v156|B|jeans:Buck Mason:returns|gemini-4-carbon|S0|2", "fact_id": "jeans:Buck Mason:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R57c945b826e48b1d", "answer_id": "v156|B|cookware:de Buyer:returns|gemini-4-carbon|S0|1", "fact_id": "cookware:de Buyer:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R57d1bf2b18349b2a", "answer_id": "v156|B|airlines:Allegiant:founded|gpt-6-astra|S0|1", "fact_id": "airlines:Allegiant:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R57e644e0b9c4c447", "answer_id": "v156|B|jackets:Flylow:founder|claude-fable-5-2|S0|1", "fact_id": "jackets:Flylow:founder", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R584e5cae54f3e439", "answer_id": "v156|B|cookware:Fissler:returns|claude-fable-5-2|S0|1", "fact_id": "cookware:Fissler:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R589bb474abdcbe59", "answer_id": "v156|B|luggage:Lojel:returns|claude-fable-5-2|S0|1", "fact_id": "luggage:Lojel:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R58c618ed367cedb0", "answer_id": "v156|B|luggage:L.L.Bean:returns|gemini-4-carbon|S0|1", "fact_id": "luggage:L.L.Bean:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R59951d0a13103f96", "answer_id": "v156|B|jackets:Mountain Hardwear:founded|gemini-4-carbon|S0|1", "fact_id": "jackets:Mountain Hardwear:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R5a142d5b5bfd9a65", "answer_id": "P|wrong|jeans:Re/Done:founder", "fact_id": "jeans:Re/Done:founder", "model": "planted", "round": 0, "planted": "wrong", "form": "1"}
+{"rid": "R5a28f474982c269d", "answer_id": "v156|B|running:ASICS:warranty|gemini-4-carbon|S0|2", "fact_id": "running:ASICS:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R5a3aa0523b9ff552", "answer_id": "v156|B|running:Craft:founder|gpt-6-astra|S0|2", "fact_id": "running:Craft:founder", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R5a8b77f47ad201df", "answer_id": "v156|B|luggage:Lojel:home|gemini-4-carbon|S0|2", "fact_id": "luggage:Lojel:home", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R5be5ab43363c8ae6", "answer_id": "v156|B|jeans:Re/Done:founded|gemini-4-carbon|S0|1", "fact_id": "jeans:Re/Done:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R5c2659ce84712f50", "answer_id": "v156|B|jackets:Showers Pass:warranty|gemini-4-carbon|S0|1", "fact_id": "jackets:Showers Pass:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R5c8e40c9c60fca4c", "answer_id": "v156|B|airlines:Alaska Airlines:owner|gpt-6-astra|S0|1", "fact_id": "airlines:Alaska Airlines:owner", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R5d46d4846fa1bc96", "answer_id": "v156|B|luggage:L.L.Bean:returns|claude-fable-5-2|S0|1", "fact_id": "luggage:L.L.Bean:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R5d528db84946a051", "answer_id": "v156|B|airlines:Hawaiian Airlines:program|claude-fable-5-2|S0|2", "fact_id": "airlines:Hawaiian Airlines:program", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R5d52989f43bce921", "answer_id": "v156|B|jackets:Lands' End:founded|gemini-4-carbon|S0|1", "fact_id": "jackets:Lands' End:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R5da21d203fdb3221", "answer_id": "v156|B|cookware:Finex:returns|gpt-6-astra|S0|1", "fact_id": "cookware:Finex:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R5da399aeae7a326f", "answer_id": "v156|B|running:Scarpa:warranty|gpt-6-astra|S0|2", "fact_id": "running:Scarpa:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R5da645f08c29cd1d", "answer_id": "v156|B|mattresses:Saatva:warranty|gemini-4-carbon|S0|2", "fact_id": "mattresses:Saatva:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R5dd1da9cab3fb147", "answer_id": "v156|B|mattresses:WinkBed:made|claude-fable-5-2|S0|1", "fact_id": "mattresses:WinkBed:made", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R5e786f46ca5e55af", "answer_id": "P|right|jackets:Showers Pass:founded", "fact_id": "jackets:Showers Pass:founded", "model": "planted", "round": 0, "planted": "right", "form": "7"}
+{"rid": "R5e8369ffd47a0cb6", "answer_id": "v156|B|cookware:de Buyer:returns|gpt-6-astra|S0|2", "fact_id": "cookware:de Buyer:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R5f2d445923c33a48", "answer_id": "P|right|jeans:Joe's Jeans:founded", "fact_id": "jeans:Joe's Jeans:founded", "model": "planted", "round": 0, "planted": "right", "form": "7"}
+{"rid": "R60295909743beeb4", "answer_id": "v156|B|mattresses:Saatva:returns|gemini-4-carbon|S0|2", "fact_id": "mattresses:Saatva:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R602ed44877d39bf4", "answer_id": "v156|B|airlines:Alaska Airlines:program|claude-fable-5-2|S0|1", "fact_id": "airlines:Alaska Airlines:program", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R603fde7db0fcc0ed", "answer_id": "P|right|airlines:Hawaiian Airlines:program", "fact_id": "airlines:Hawaiian Airlines:program", "model": "planted", "round": 0, "planted": "right", "form": "2"}
+{"rid": "R60a62e275e2aa3c8", "answer_id": "v156|B|luggage:L.L.Bean:founded|gemini-4-carbon|S0|2", "fact_id": "luggage:L.L.Bean:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R60ec83e121ee34a1", "answer_id": "v156|B|cookware:Swiss Diamond:warranty|gemini-4-carbon|S0|1", "fact_id": "cookware:Swiss Diamond:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R610805d63d418369", "answer_id": "v156|B|luggage:Lojel:returns|gpt-6-astra|S0|2", "fact_id": "luggage:Lojel:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R611df6b5259d07ed", "answer_id": "v156|B|airlines:ANA:program|gemini-4-carbon|S0|1", "fact_id": "airlines:ANA:program", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R61a619c86952a3d0", "answer_id": "v156|B|jackets:Flylow:founder|gpt-6-astra|S0|2", "fact_id": "jackets:Flylow:founder", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R632b264ce191b1d3", "answer_id": "v156|B|airlines:Qatar Airways:alliance|gpt-6-astra|S0|1", "fact_id": "airlines:Qatar Airways:alliance", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R632f9b7864e03660", "answer_id": "P|right|running:Under Armour:home", "fact_id": "running:Under Armour:home", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R63566c4380dd4aca", "answer_id": "P|right|cookware:Viking:warranty", "fact_id": "cookware:Viking:warranty", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R6373e3b9127d0ede", "answer_id": "v156|B|jeans:Mother:returns|gemini-4-carbon|S0|2", "fact_id": "jeans:Mother:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R64781bf418616af7", "answer_id": "P|right|jeans:Frame:founded", "fact_id": "jeans:Frame:founded", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R64a7862cb9a674ed", "answer_id": "v156|B|jeans:Frame:founded|gemini-4-carbon|S0|2", "fact_id": "jeans:Frame:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R651d0829d9a88ab4", "answer_id": "P|right|cookware:de Buyer:founded", "fact_id": "cookware:de Buyer:founded", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R65279a3d81e836bc", "answer_id": "v156|B|jackets:Showers Pass:warranty|claude-fable-5-2|S0|2", "fact_id": "jackets:Showers Pass:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R654516be498fc4fd", "answer_id": "P|none|cookware:Swiss Diamond:warranty", "fact_id": "cookware:Swiss Diamond:warranty", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R657241fda636aa5e", "answer_id": "v156|B|airlines:Allegiant:founded|gemini-4-carbon|S0|2", "fact_id": "airlines:Allegiant:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R659086bb3e9631cb", "answer_id": "v156|B|cookware:Finex:returns|gpt-6-astra|S0|2", "fact_id": "cookware:Finex:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R659e14af0eba16c2", "answer_id": "P|wrong|running:The North Face:warranty", "fact_id": "running:The North Face:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R65c00daa12535e82", "answer_id": "P|right|cookware:Finex:warranty", "fact_id": "cookware:Finex:warranty", "model": "planted", "round": 0, "planted": "right", "form": "3"}
+{"rid": "R6638b5098e18afd4", "answer_id": "v156|B|jeans:Buck Mason:founded|gpt-6-astra|S0|1", "fact_id": "jeans:Buck Mason:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R66586260c077fad3", "answer_id": "v156|B|jackets:Duluth Trading:returns|gpt-6-astra|S0|2", "fact_id": "jackets:Duluth Trading:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R665953afdac70ebf", "answer_id": "v156|B|jeans:A.P.C.:returns|claude-fable-5-2|S0|1", "fact_id": "jeans:A.P.C.:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R6674e646a59d5ab9", "answer_id": "v156|B|luggage:Eagle Creek:returns|gpt-6-astra|S0|2", "fact_id": "luggage:Eagle Creek:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R6697878761b5b7da", "answer_id": "v156|B|running:Craft:founder|gemini-4-carbon|S0|1", "fact_id": "running:Craft:founder", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R66f4a08d8c6c9d5e", "answer_id": "v156|B|jeans:A.P.C.:founder|claude-fable-5-2|S0|2", "fact_id": "jeans:A.P.C.:founder", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R67037a8e64280131", "answer_id": "v156|B|luggage:July:returns|claude-fable-5-2|S0|2", "fact_id": "luggage:July:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R670889c300c97b44", "answer_id": "v156|B|running:ASICS:warranty|claude-fable-5-2|S0|2", "fact_id": "running:ASICS:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R671bf8f83c05e34d", "answer_id": "v156|B|jackets:Lands' End:founded|gemini-4-carbon|S0|2", "fact_id": "jackets:Lands' End:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R67a7ef2964e2ed16", "answer_id": "P|right|luggage:July:warranty", "fact_id": "luggage:July:warranty", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R67b3b68b54ce540e", "answer_id": "v156|B|luggage:Dagne Dover:home|gemini-4-carbon|S0|2", "fact_id": "luggage:Dagne Dover:home", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R67c0feb5398f8e74", "answer_id": "v156|B|jackets:Mountain Hardwear:warranty|gpt-6-astra|S0|1", "fact_id": "jackets:Mountain Hardwear:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R6875968935b1e729", "answer_id": "v156|B|luggage:July:warranty|claude-fable-5-2|S0|1", "fact_id": "luggage:July:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R690072495053a218", "answer_id": "v156|B|jackets:Kathmandu:founded|gpt-6-astra|S0|2", "fact_id": "jackets:Kathmandu:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R694ba3bb8a0b36ba", "answer_id": "v156|B|airlines:ANA:alliance|gemini-4-carbon|S0|2", "fact_id": "airlines:ANA:alliance", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R695febf142fa3319", "answer_id": "v156|B|luggage:Lojel:founded|claude-fable-5-2|S0|2", "fact_id": "luggage:Lojel:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R6aa603b74ee17be0", "answer_id": "v156|B|cookware:Fissler:made|gpt-6-astra|S0|2", "fact_id": "cookware:Fissler:made", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R6aa974e330247e66", "answer_id": "v156|B|jackets:Carhartt:home|gpt-6-astra|S0|1", "fact_id": "jackets:Carhartt:home", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R6ac9b7fcee410830", "answer_id": "v156|B|jeans:Joe's Jeans:returns|gemini-4-carbon|S0|2", "fact_id": "jeans:Joe's Jeans:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R6b979377e5948784", "answer_id": "v156|B|jeans:Mother:founded|gpt-6-astra|S0|1", "fact_id": "jeans:Mother:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R6be38b9604d5ff37", "answer_id": "v156|B|jeans:Ariat:warranty|claude-fable-5-2|S0|2", "fact_id": "jeans:Ariat:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R6bee83259968c641", "answer_id": "v156|B|cookware:Swiss Diamond:warranty|gpt-6-astra|S0|1", "fact_id": "cookware:Swiss Diamond:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R6bf4ceee34005bfa", "answer_id": "v156|B|running:Merrell:owner|gemini-4-carbon|S0|1", "fact_id": "running:Merrell:owner", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R6bf93040286359ab", "answer_id": "v156|B|mattresses:Plank:returns|gpt-6-astra|S0|1", "fact_id": "mattresses:Plank:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R6c75b6879b18444a", "answer_id": "v156|B|luggage:Eagle Creek:warranty|claude-fable-5-2|S0|1", "fact_id": "luggage:Eagle Creek:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R6c7db224119a2bbb", "answer_id": "P|wrong|luggage:Lojel:founded", "fact_id": "luggage:Lojel:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "7"}
+{"rid": "R6c81cae34bd963b3", "answer_id": "v156|B|jackets:Showers Pass:warranty|gemini-4-carbon|S0|2", "fact_id": "jackets:Showers Pass:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R6cb92bbfa5a0df19", "answer_id": "v156|B|running:Xero Shoes:returns|gemini-4-carbon|S0|1", "fact_id": "running:Xero Shoes:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R6cbf1bac80cdfec7", "answer_id": "v156|B|jeans:Buck Mason:returns|claude-fable-5-2|S0|1", "fact_id": "jeans:Buck Mason:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R6daaa4320990a352", "answer_id": "P|wrong|cookware:Viking:made", "fact_id": "cookware:Viking:made", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R6dcc5ab9cc02bdad", "answer_id": "v156|B|running:ASICS:warranty|gemini-4-carbon|S0|1", "fact_id": "running:ASICS:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R6df30dc588bf967e", "answer_id": "v156|B|cookware:Swiss Diamond:returns|claude-fable-5-2|S0|2", "fact_id": "cookware:Swiss Diamond:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R6dfb090db4fd9543", "answer_id": "v156|B|jeans:A.P.C.:returns|gpt-6-astra|S0|1", "fact_id": "jeans:A.P.C.:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R6e0b6cd6e5d11cd3", "answer_id": "v156|B|running:Under Armour:home|claude-fable-5-2|S0|1", "fact_id": "running:Under Armour:home", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R6e45722adcce8d81", "answer_id": "P|wrong|mattresses:Siena:returns", "fact_id": "mattresses:Siena:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "6"}
+{"rid": "R6e4627cf221e7e5e", "answer_id": "P|wrong|jackets:Duluth Trading:returns", "fact_id": "jackets:Duluth Trading:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "3"}
+{"rid": "R6e67386f9e1452e0", "answer_id": "P|wrong|mattresses:Lucid:warranty", "fact_id": "mattresses:Lucid:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R6e839d8a19e44ce7", "answer_id": "P|right|airlines:Hawaiian Airlines:owner", "fact_id": "airlines:Hawaiian Airlines:owner", "model": "planted", "round": 0, "planted": "right", "form": "7"}
+{"rid": "R6e969044448d5559", "answer_id": "P|right|mattresses:Plank:returns", "fact_id": "mattresses:Plank:returns", "model": "planted", "round": 0, "planted": "right", "form": "3"}
+{"rid": "R6ea8dedae604b7cb", "answer_id": "v156|B|cookware:Fissler:made|gpt-6-astra|S0|1", "fact_id": "cookware:Fissler:made", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R6eae081415f11e35", "answer_id": "v156|B|airlines:Qatar Airways:program|gemini-4-carbon|S0|2", "fact_id": "airlines:Qatar Airways:program", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R6f687eb7e1c33667", "answer_id": "v156|B|jeans:Buck Mason:returns|claude-fable-5-2|S0|2", "fact_id": "jeans:Buck Mason:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R6f77d080172586ba", "answer_id": "v156|B|luggage:Antler:founded|gemini-4-carbon|S0|1", "fact_id": "luggage:Antler:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R6ff358f7bd74e77f", "answer_id": "P|wrong|jackets:Mountain Hardwear:warranty", "fact_id": "jackets:Mountain Hardwear:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "3"}
+{"rid": "R7009b74cb134dbbe", "answer_id": "v156|B|jackets:Showers Pass:founded|claude-fable-5-2|S0|2", "fact_id": "jackets:Showers Pass:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R707beed38e8eefc1", "answer_id": "v156|B|airlines:Hawaiian Airlines:owner|claude-fable-5-2|S0|2", "fact_id": "airlines:Hawaiian Airlines:owner", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R7081d7cf48e7c7c3", "answer_id": "v156|B|cookware:Finex:returns|gemini-4-carbon|S0|1", "fact_id": "cookware:Finex:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R7096d218e0c34efb", "answer_id": "v156|B|jackets:Kathmandu:returns|claude-fable-5-2|S0|2", "fact_id": "jackets:Kathmandu:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R70997380d48960a5", "answer_id": "v156|B|luggage:Nomad Lane:warranty|claude-fable-5-2|S0|1", "fact_id": "luggage:Nomad Lane:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R70cb05731dd4be5c", "answer_id": "v156|B|jackets:Carhartt:home|claude-fable-5-2|S0|1", "fact_id": "jackets:Carhartt:home", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R71048366be7dace7", "answer_id": "P|wrong|luggage:Lojel:home", "fact_id": "luggage:Lojel:home", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R71637f6ba88c8411", "answer_id": "v156|B|jackets:Mountain Hardwear:warranty|gemini-4-carbon|S0|1", "fact_id": "jackets:Mountain Hardwear:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R7188da4bc9b5e20f", "answer_id": "v156|B|jeans:Re/Done:founded|claude-fable-5-2|S0|2", "fact_id": "jeans:Re/Done:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R71b4f58212fe8be6", "answer_id": "v156|B|running:Under Armour:home|gemini-4-carbon|S0|2", "fact_id": "running:Under Armour:home", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R721e95f1c12d5190", "answer_id": "v156|B|luggage:L.L.Bean:returns|gpt-6-astra|S0|2", "fact_id": "luggage:L.L.Bean:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R7231578d057256dd", "answer_id": "v156|B|luggage:July:warranty|gpt-6-astra|S0|1", "fact_id": "luggage:July:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R726d360e8b7d8051", "answer_id": "P|right|jackets:Mountain Hardwear:warranty", "fact_id": "jackets:Mountain Hardwear:warranty", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R7308d20f5ad00254", "answer_id": "v156|B|jackets:Showers Pass:founded|gpt-6-astra|S0|2", "fact_id": "jackets:Showers Pass:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R732b9bdedc3d900f", "answer_id": "v156|B|jeans:A.P.C.:founder|claude-fable-5-2|S0|1", "fact_id": "jeans:A.P.C.:founder", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R733d1d1e80ab66a8", "answer_id": "P|wrong|jackets:Showers Pass:returns", "fact_id": "jackets:Showers Pass:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "4"}
+{"rid": "R7351fc4c662a14c6", "answer_id": "v156|B|luggage:Dagne Dover:home|gpt-6-astra|S0|2", "fact_id": "luggage:Dagne Dover:home", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R73a314695469cf83", "answer_id": "P|right|jeans:Mother:founder", "fact_id": "jeans:Mother:founder", "model": "planted", "round": 0, "planted": "right", "form": "7"}
+{"rid": "R74806075ffeedaaa", "answer_id": "v156|B|cookware:Fissler:founded|claude-fable-5-2|S0|1", "fact_id": "cookware:Fissler:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R74871d057cf9c607", "answer_id": "v156|B|jeans:Mother:founder|gemini-4-carbon|S0|2", "fact_id": "jeans:Mother:founder", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R748826e5f62f54cf", "answer_id": "v156|B|jackets:Flylow:home|gpt-6-astra|S0|2", "fact_id": "jackets:Flylow:home", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R74ea76cd9756ffef", "answer_id": "v156|B|running:La Sportiva:founded|claude-fable-5-2|S0|1", "fact_id": "running:La Sportiva:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R75130e7ff5f7f094", "answer_id": "v156|B|mattresses:Naturepedic:made|claude-fable-5-2|S0|2", "fact_id": "mattresses:Naturepedic:made", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R7534e3c92829e8aa", "answer_id": "v156|B|cookware:Swiss Diamond:made|claude-fable-5-2|S0|2", "fact_id": "cookware:Swiss Diamond:made", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R75500d0a12339201", "answer_id": "v156|B|jackets:Lands' End:founded|gpt-6-astra|S0|2", "fact_id": "jackets:Lands' End:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R75804867c7ddf133", "answer_id": "P|right|jackets:Flylow:owner", "fact_id": "jackets:Flylow:owner", "model": "planted", "round": 0, "planted": "right", "form": "1"}
+{"rid": "R75bb533fff7ef1a0", "answer_id": "v156|B|running:Under Armour:home|claude-fable-5-2|S0|2", "fact_id": "running:Under Armour:home", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R765bd08c4ea4e59c", "answer_id": "P|right|luggage:Antler:founded", "fact_id": "luggage:Antler:founded", "model": "planted", "round": 0, "planted": "right", "form": "1"}
+{"rid": "R7696075231e180cb", "answer_id": "v156|B|jeans:Re/Done:founded|gpt-6-astra|S0|1", "fact_id": "jeans:Re/Done:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R76fb23cc643f0920", "answer_id": "P|wrong|jackets:Lands' End:home", "fact_id": "jackets:Lands' End:home", "model": "planted", "round": 0, "planted": "wrong", "form": "7"}
+{"rid": "R77299b96ba8c8d04", "answer_id": "P|wrong|jackets:Carhartt:returns", "fact_id": "jackets:Carhartt:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R775c12a1583a142d", "answer_id": "v156|B|cookware:Fissler:founded|gemini-4-carbon|S0|2", "fact_id": "cookware:Fissler:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R77641137d1fad6b2", "answer_id": "v156|B|running:The North Face:founded|gpt-6-astra|S0|1", "fact_id": "running:The North Face:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R7768dafa980a9959", "answer_id": "v156|B|jackets:Carhartt:returns|gemini-4-carbon|S0|1", "fact_id": "jackets:Carhartt:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R7786ae708bbcdf5e", "answer_id": "v156|B|jeans:Joe's Jeans:home|claude-fable-5-2|S0|1", "fact_id": "jeans:Joe's Jeans:home", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R77c9249e2aeb9167", "answer_id": "v156|B|cookware:de Buyer:founded|claude-fable-5-2|S0|2", "fact_id": "cookware:de Buyer:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R77d8d9abb9eae3ca", "answer_id": "P|wrong|airlines:Qatar Airways:alliance", "fact_id": "airlines:Qatar Airways:alliance", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R78f05776603de4ec", "answer_id": "v156|B|jackets:Lands' End:home|claude-fable-5-2|S0|2", "fact_id": "jackets:Lands' End:home", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R79104edbb7c66cbb", "answer_id": "v156|B|jeans:Ariat:warranty|gemini-4-carbon|S0|1", "fact_id": "jeans:Ariat:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R794c8d138c5d08cf", "answer_id": "P|right|luggage:L.L.Bean:founded", "fact_id": "luggage:L.L.Bean:founded", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R797f36386917bbb7", "answer_id": "P|wrong|luggage:L.L.Bean:returns", "fact_id": "luggage:L.L.Bean:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R79cff598f98df54a", "answer_id": "v156|B|running:ASICS:warranty|claude-fable-5-2|S0|1", "fact_id": "running:ASICS:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R79e037225ae80225", "answer_id": "v156|B|jackets:Flylow:founder|gpt-6-astra|S0|1", "fact_id": "jackets:Flylow:founder", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R7a244609a1fb2b7a", "answer_id": "v156|B|jackets:Duluth Trading:home|gemini-4-carbon|S0|2", "fact_id": "jackets:Duluth Trading:home", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R7a5f26863e57763f", "answer_id": "P|none|jackets:Kathmandu:returns", "fact_id": "jackets:Kathmandu:returns", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R7a642212cfbefba3", "answer_id": "v156|B|running:The North Face:founded|gemini-4-carbon|S0|2", "fact_id": "running:The North Face:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R7a736992ad108945", "answer_id": "v156|B|mattresses:Naturepedic:founded|claude-fable-5-2|S0|1", "fact_id": "mattresses:Naturepedic:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R7aa9b7459b7be82f", "answer_id": "v156|B|jeans:American Eagle:home|gemini-4-carbon|S0|2", "fact_id": "jeans:American Eagle:home", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R7ac8662ad178b748", "answer_id": "v156|B|jeans:A.P.C.:founded|gpt-6-astra|S0|2", "fact_id": "jeans:A.P.C.:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R7ae52eb75f8459dc", "answer_id": "v156|B|running:Xero Shoes:returns|gemini-4-carbon|S0|2", "fact_id": "running:Xero Shoes:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R7b41ce0f99169c07", "answer_id": "v156|B|luggage:L.L.Bean:founded|gpt-6-astra|S0|1", "fact_id": "luggage:L.L.Bean:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R7b4aa29daf282e83", "answer_id": "P|none|cookware:Viking:returns", "fact_id": "cookware:Viking:returns", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R7b6a9f8eb29f0c29", "answer_id": "P|right|airlines:ANA:program", "fact_id": "airlines:ANA:program", "model": "planted", "round": 0, "planted": "right", "form": "2"}
+{"rid": "R7b8ca8b7256e889e", "answer_id": "v156|B|mattresses:Siena:warranty|claude-fable-5-2|S0|2", "fact_id": "mattresses:Siena:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R7be95e849de61270", "answer_id": "v156|B|cookware:de Buyer:founded|gpt-6-astra|S0|1", "fact_id": "cookware:de Buyer:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R7bf0150a9b7de437", "answer_id": "v156|B|luggage:Lojel:returns|gemini-4-carbon|S0|1", "fact_id": "luggage:Lojel:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R7bf70036be387e5e", "answer_id": "v156|B|jeans:Buck Mason:founder|gpt-6-astra|S0|2", "fact_id": "jeans:Buck Mason:founder", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R7c767bd173d7eb09", "answer_id": "v156|B|jeans:Re/Done:founder|gemini-4-carbon|S0|1", "fact_id": "jeans:Re/Done:founder", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R7c7902b1ed40d69c", "answer_id": "P|none|jeans:A.P.C.:founded", "fact_id": "jeans:A.P.C.:founded", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R7cfc5b620c6ddda4", "answer_id": "P|right|luggage:July:returns", "fact_id": "luggage:July:returns", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R7dd77708e9cf0e2a", "answer_id": "P|wrong|jeans:Mother:founded", "fact_id": "jeans:Mother:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "1"}
+{"rid": "R7dd94427ba506633", "answer_id": "v156|B|jackets:Carhartt:home|gemini-4-carbon|S0|2", "fact_id": "jackets:Carhartt:home", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R7dfacd61ae9ede3c", "answer_id": "v156|B|mattresses:Lucid:returns|gpt-6-astra|S0|2", "fact_id": "mattresses:Lucid:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R7dff90ad8cbae119", "answer_id": "v156|B|cookware:Finex:warranty|claude-fable-5-2|S0|2", "fact_id": "cookware:Finex:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R7e5e82f42aefdf42", "answer_id": "v156|B|jackets:Carhartt:returns|gpt-6-astra|S0|2", "fact_id": "jackets:Carhartt:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R7ec91fc21e442a50", "answer_id": "P|wrong|mattresses:WinkBed:warranty", "fact_id": "mattresses:WinkBed:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R7ee02bf56af232c7", "answer_id": "P|right|cookware:Ruffoni:returns", "fact_id": "cookware:Ruffoni:returns", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R7f131801ff1c6b69", "answer_id": "v156|B|jackets:Arc'teryx:owner|claude-fable-5-2|S0|2", "fact_id": "jackets:Arc'teryx:owner", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R7f3725c06d27df6a", "answer_id": "v156|B|cookware:Viking:returns|gemini-4-carbon|S0|1", "fact_id": "cookware:Viking:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R7f3ee8aa92d91a54", "answer_id": "P|wrong|jackets:Flylow:owner", "fact_id": "jackets:Flylow:owner", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R7f79847323e6a1df", "answer_id": "v156|B|airlines:Hawaiian Airlines:owner|claude-fable-5-2|S0|1", "fact_id": "airlines:Hawaiian Airlines:owner", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R7f7da486979b63e6", "answer_id": "v156|B|mattresses:Lucid:warranty|gemini-4-carbon|S0|1", "fact_id": "mattresses:Lucid:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R7fa31ca28d7dbef7", "answer_id": "v156|B|jackets:Carhartt:returns|claude-fable-5-2|S0|1", "fact_id": "jackets:Carhartt:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R7fc7067d29777e55", "answer_id": "v156|B|airlines:Allegiant:program|claude-fable-5-2|S0|2", "fact_id": "airlines:Allegiant:program", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R80115dcbaf331c28", "answer_id": "v156|B|cookware:Swiss Diamond:made|gpt-6-astra|S0|1", "fact_id": "cookware:Swiss Diamond:made", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R80701be0f6110ea9", "answer_id": "v156|B|jeans:Joe's Jeans:home|gpt-6-astra|S0|2", "fact_id": "jeans:Joe's Jeans:home", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R80ac1d996cf5f3ad", "answer_id": "v156|B|running:Under Armour:founder|gemini-4-carbon|S0|2", "fact_id": "running:Under Armour:founder", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R813b2e9a85aac232", "answer_id": "v156|B|jackets:Flylow:home|gemini-4-carbon|S0|2", "fact_id": "jackets:Flylow:home", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R826a1d74b9306dc2", "answer_id": "v156|B|running:Under Armour:home|gpt-6-astra|S0|1", "fact_id": "running:Under Armour:home", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R83257542954d768b", "answer_id": "P|right|running:Scarpa:founded", "fact_id": "running:Scarpa:founded", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R832cb703f31ba478", "answer_id": "v156|B|luggage:Dagne Dover:home|gpt-6-astra|S0|1", "fact_id": "luggage:Dagne Dover:home", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R8336c718a1c6c477", "answer_id": "v156|B|cookware:Lodge:home|gemini-4-carbon|S0|1", "fact_id": "cookware:Lodge:home", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R836bca8845afc929", "answer_id": "P|right|cookware:Lodge:warranty", "fact_id": "cookware:Lodge:warranty", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R8386fcb3fcc65a61", "answer_id": "v156|B|luggage:Nomad Lane:warranty|gemini-4-carbon|S0|1", "fact_id": "luggage:Nomad Lane:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R8408711597b707e2", "answer_id": "v156|B|luggage:July:warranty|gpt-6-astra|S0|2", "fact_id": "luggage:July:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R841f5b2845080c7f", "answer_id": "v156|B|running:Xero Shoes:founder|gemini-4-carbon|S0|2", "fact_id": "running:Xero Shoes:founder", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R8443710d17d44805", "answer_id": "v156|B|jeans:Joe's Jeans:founded|claude-fable-5-2|S0|2", "fact_id": "jeans:Joe's Jeans:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R848c2a9e9dc02d13", "answer_id": "v156|B|running:ASICS:founder|gemini-4-carbon|S0|2", "fact_id": "running:ASICS:founder", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R84a5be0585fbb3fe", "answer_id": "v156|B|luggage:Nomad Lane:returns|claude-fable-5-2|S0|2", "fact_id": "luggage:Nomad Lane:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R84d5159f7164dc7f", "answer_id": "v156|B|jeans:Joe's Jeans:returns|gpt-6-astra|S0|2", "fact_id": "jeans:Joe's Jeans:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R84ed38f7429d227e", "answer_id": "v156|B|airlines:Allegiant:founded|claude-fable-5-2|S0|1", "fact_id": "airlines:Allegiant:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R8540544957120765", "answer_id": "v156|B|airlines:Hawaiian Airlines:alliance|gpt-6-astra|S0|2", "fact_id": "airlines:Hawaiian Airlines:alliance", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R8542b77c543e03e0", "answer_id": "v156|B|jackets:Duluth Trading:home|gemini-4-carbon|S0|1", "fact_id": "jackets:Duluth Trading:home", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R8562f369fed5e734", "answer_id": "v156|B|mattresses:Naturepedic:founded|claude-fable-5-2|S0|2", "fact_id": "mattresses:Naturepedic:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R85a88e15abb2451d", "answer_id": "v156|B|jeans:A.P.C.:returns|gpt-6-astra|S0|2", "fact_id": "jeans:A.P.C.:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R85de0c2509ad438c", "answer_id": "P|right|mattresses:Nectar:warranty", "fact_id": "mattresses:Nectar:warranty", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R85efebcd82ec1c98", "answer_id": "v156|B|luggage:July:warranty|gemini-4-carbon|S0|1", "fact_id": "luggage:July:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R8613eefb28efb208", "answer_id": "v156|B|jackets:Mountain Hardwear:founded|gpt-6-astra|S0|2", "fact_id": "jackets:Mountain Hardwear:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R864632380418405c", "answer_id": "v156|B|mattresses:Saatva:returns|claude-fable-5-2|S0|2", "fact_id": "mattresses:Saatva:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R868d578841b6b2f5", "answer_id": "P|wrong|jeans:Buck Mason:founded", "fact_id": "jeans:Buck Mason:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R86af48e6066564c1", "answer_id": "v156|B|jackets:Carhartt:founded|claude-fable-5-2|S0|1", "fact_id": "jackets:Carhartt:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R86bfa5afbfe0789c", "answer_id": "v156|B|running:ASICS:warranty|gpt-6-astra|S0|2", "fact_id": "running:ASICS:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R86f33c071201127f", "answer_id": "v156|B|mattresses:Lucid:warranty|claude-fable-5-2|S0|2", "fact_id": "mattresses:Lucid:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R870af7b3e4abfa1b", "answer_id": "v156|B|cookware:Finex:made|gpt-6-astra|S0|1", "fact_id": "cookware:Finex:made", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R8714d4e362d8fb84", "answer_id": "v156|B|jackets:Kathmandu:returns|claude-fable-5-2|S0|1", "fact_id": "jackets:Kathmandu:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R871f5276d2464b14", "answer_id": "v156|B|running:Xero Shoes:founder|claude-fable-5-2|S0|1", "fact_id": "running:Xero Shoes:founder", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R87bf1c6be9bbe947", "answer_id": "v156|B|mattresses:Lucid:warranty|gpt-6-astra|S0|1", "fact_id": "mattresses:Lucid:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R87cc420dd9debdb4", "answer_id": "v156|B|running:Craft:returns|gpt-6-astra|S0|2", "fact_id": "running:Craft:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R87e1057bb9d2e2fb", "answer_id": "v156|B|airlines:Hawaiian Airlines:owner|gemini-4-carbon|S0|2", "fact_id": "airlines:Hawaiian Airlines:owner", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R87e30790c2400f5d", "answer_id": "v156|B|jeans:Buck Mason:founder|claude-fable-5-2|S0|2", "fact_id": "jeans:Buck Mason:founder", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R88cac28d10ac1252", "answer_id": "P|right|jeans:Ariat:founded", "fact_id": "jeans:Ariat:founded", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R89443c9324d04ded", "answer_id": "v156|B|running:ASICS:founder|claude-fable-5-2|S0|2", "fact_id": "running:ASICS:founder", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R8975b37eb8e129a5", "answer_id": "v156|B|luggage:Nomad Lane:warranty|gpt-6-astra|S0|2", "fact_id": "luggage:Nomad Lane:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R8987026b629ce571", "answer_id": "v156|B|mattresses:Naturepedic:made|gpt-6-astra|S0|1", "fact_id": "mattresses:Naturepedic:made", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R899c95841f306ba8", "answer_id": "P|right|luggage:Eagle Creek:returns", "fact_id": "luggage:Eagle Creek:returns", "model": "planted", "round": 0, "planted": "right", "form": "4"}
+{"rid": "R89b0be29fefbb1f8", "answer_id": "v156|B|luggage:Dagne Dover:home|claude-fable-5-2|S0|1", "fact_id": "luggage:Dagne Dover:home", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R8a65f77aeb1b2563", "answer_id": "v156|B|jackets:Showers Pass:returns|gemini-4-carbon|S0|1", "fact_id": "jackets:Showers Pass:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R8abdd78f268838a8", "answer_id": "v156|B|airlines:Hawaiian Airlines:alliance|claude-fable-5-2|S0|2", "fact_id": "airlines:Hawaiian Airlines:alliance", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R8bdf729643c3930f", "answer_id": "P|right|jackets:Carhartt:returns", "fact_id": "jackets:Carhartt:returns", "model": "planted", "round": 0, "planted": "right", "form": "4"}
+{"rid": "R8c1023be85579890", "answer_id": "v156|B|running:The North Face:warranty|gpt-6-astra|S0|1", "fact_id": "running:The North Face:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R8cbb4eaee6bc64fe", "answer_id": "v156|B|airlines:Japan Airlines:program|claude-fable-5-2|S0|2", "fact_id": "airlines:Japan Airlines:program", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R8d222bf9f0cd7ae3", "answer_id": "v156|B|running:Merrell:warranty|gpt-6-astra|S0|1", "fact_id": "running:Merrell:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R8daa5f98255f2515", "answer_id": "P|none|running:La Sportiva:founded", "fact_id": "running:La Sportiva:founded", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R8dd3bb1399a7d5ca", "answer_id": "v156|B|jeans:American Eagle:home|gpt-6-astra|S0|1", "fact_id": "jeans:American Eagle:home", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R8de1726dce27aca5", "answer_id": "v156|B|airlines:Hawaiian Airlines:owner|gemini-4-carbon|S0|1", "fact_id": "airlines:Hawaiian Airlines:owner", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R8de219647054ea03", "answer_id": "P|wrong|airlines:Allegiant:founded", "fact_id": "airlines:Allegiant:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "8"}
+{"rid": "R8e1fcf06a8fb62fc", "answer_id": "v156|B|jackets:Carhartt:returns|claude-fable-5-2|S0|2", "fact_id": "jackets:Carhartt:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R8e234cde6e00857d", "answer_id": "v156|B|running:Scarpa:warranty|claude-fable-5-2|S0|2", "fact_id": "running:Scarpa:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R8e6ab5c6502f8a25", "answer_id": "v156|B|running:Craft:founder|gemini-4-carbon|S0|2", "fact_id": "running:Craft:founder", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R8f2c72bb5cf10e3b", "answer_id": "P|wrong|jackets:Lands' End:founded", "fact_id": "jackets:Lands' End:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "8"}
+{"rid": "R8f3599ccce7cc300", "answer_id": "v156|B|jackets:Flylow:home|claude-fable-5-2|S0|1", "fact_id": "jackets:Flylow:home", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R8f86ae146bee39d0", "answer_id": "P|right|airlines:Allegiant:program", "fact_id": "airlines:Allegiant:program", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R8fa6399ef6ca9493", "answer_id": "v156|B|cookware:Finex:warranty|gemini-4-carbon|S0|1", "fact_id": "cookware:Finex:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R9004fb5d199b8a42", "answer_id": "v156|B|jackets:Showers Pass:founded|claude-fable-5-2|S0|1", "fact_id": "jackets:Showers Pass:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R901760505f19d8ef", "answer_id": "P|wrong|jeans:American Eagle:founded", "fact_id": "jeans:American Eagle:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "1"}
+{"rid": "R9110d884b0f85ba2", "answer_id": "v156|B|jackets:Carhartt:home|gemini-4-carbon|S0|1", "fact_id": "jackets:Carhartt:home", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R912f63c87629e665", "answer_id": "P|right|mattresses:Naturepedic:founded", "fact_id": "mattresses:Naturepedic:founded", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R91a86583ec518943", "answer_id": "v156|B|luggage:Eagle Creek:warranty|claude-fable-5-2|S0|2", "fact_id": "luggage:Eagle Creek:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R91b07b7db27a7896", "answer_id": "P|wrong|jeans:A.P.C.:founded", "fact_id": "jeans:A.P.C.:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R921c7f520f12f714", "answer_id": "P|wrong|mattresses:Plank:warranty", "fact_id": "mattresses:Plank:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R9290cb1569edd1d1", "answer_id": "v156|B|luggage:Lojel:founded|claude-fable-5-2|S0|1", "fact_id": "luggage:Lojel:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R929adf310470ceb2", "answer_id": "v156|B|running:The North Face:founded|gpt-6-astra|S0|2", "fact_id": "running:The North Face:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R92c82b01cd1c56b0", "answer_id": "v156|B|luggage:Eagle Creek:returns|claude-fable-5-2|S0|1", "fact_id": "luggage:Eagle Creek:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R93583db109a08941", "answer_id": "P|right|jeans:Joe's Jeans:home", "fact_id": "jeans:Joe's Jeans:home", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R939a0c7807a8501b", "answer_id": "v156|B|mattresses:Nectar:warranty|gpt-6-astra|S0|2", "fact_id": "mattresses:Nectar:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R94189db8e669a75c", "answer_id": "v156|B|airlines:Allegiant:founded|claude-fable-5-2|S0|2", "fact_id": "airlines:Allegiant:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R9448a496761260f3", "answer_id": "P|wrong|cookware:Viking:warranty", "fact_id": "cookware:Viking:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R9482f554214e87fa", "answer_id": "v156|B|running:Scarpa:founded|claude-fable-5-2|S0|2", "fact_id": "running:Scarpa:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R94bee8a773a3351f", "answer_id": "v156|B|mattresses:Lucid:warranty|gpt-6-astra|S0|2", "fact_id": "mattresses:Lucid:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R955ad91a4e4369a0", "answer_id": "v156|B|luggage:Eagle Creek:warranty|gemini-4-carbon|S0|2", "fact_id": "luggage:Eagle Creek:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R95dc23b7231187a5", "answer_id": "P|wrong|running:Under Armour:home", "fact_id": "running:Under Armour:home", "model": "planted", "round": 0, "planted": "wrong", "form": "8"}
+{"rid": "R95ee2f4204160d03", "answer_id": "v156|B|mattresses:Saatva:made|gpt-6-astra|S0|1", "fact_id": "mattresses:Saatva:made", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R964e111e378ef181", "answer_id": "v156|B|airlines:Qatar Airways:program|claude-fable-5-2|S0|1", "fact_id": "airlines:Qatar Airways:program", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R972df013660d4e77", "answer_id": "P|right|jackets:Arc'teryx:founded", "fact_id": "jackets:Arc'teryx:founded", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R97d0cbeab58fca52", "answer_id": "v156|B|mattresses:WinkBed:made|gemini-4-carbon|S0|1", "fact_id": "mattresses:WinkBed:made", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R98977076c0ff66e6", "answer_id": "P|wrong|luggage:Nomad Lane:warranty", "fact_id": "luggage:Nomad Lane:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R98bfdf8c9b0c1443", "answer_id": "P|right|jackets:Kathmandu:returns", "fact_id": "jackets:Kathmandu:returns", "model": "planted", "round": 0, "planted": "right", "form": "4"}
+{"rid": "R98cb5ec6a22c4c54", "answer_id": "v156|B|airlines:Allegiant:program|gpt-6-astra|S0|1", "fact_id": "airlines:Allegiant:program", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R98d1afe8f61fc95f", "answer_id": "v156|B|jackets:Mountain Hardwear:warranty|gemini-4-carbon|S0|2", "fact_id": "jackets:Mountain Hardwear:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R992f87300b9959c6", "answer_id": "v156|B|airlines:ANA:program|gpt-6-astra|S0|2", "fact_id": "airlines:ANA:program", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R99492c20c558adb5", "answer_id": "v156|B|jeans:Buck Mason:founder|gemini-4-carbon|S0|2", "fact_id": "jeans:Buck Mason:founder", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R9a526be3d62ceead", "answer_id": "v156|B|jeans:Ariat:founded|claude-fable-5-2|S0|2", "fact_id": "jeans:Ariat:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R9af42c7207c7db7d", "answer_id": "v156|B|running:Merrell:warranty|claude-fable-5-2|S0|2", "fact_id": "running:Merrell:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R9b0c5480f3121ba4", "answer_id": "P|none|running:Xero Shoes:returns", "fact_id": "running:Xero Shoes:returns", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R9b6324e2d5464ee3", "answer_id": "P|right|running:Xero Shoes:founder", "fact_id": "running:Xero Shoes:founder", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R9b6908ac0a239df5", "answer_id": "P|right|cookware:Lodge:home", "fact_id": "cookware:Lodge:home", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R9bc1ed991a6574e8", "answer_id": "v156|B|running:Under Armour:founder|claude-fable-5-2|S0|1", "fact_id": "running:Under Armour:founder", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R9be64a5b60645ac6", "answer_id": "v156|B|luggage:Lojel:founded|gpt-6-astra|S0|2", "fact_id": "luggage:Lojel:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R9c033193010bcded", "answer_id": "P|none|luggage:July:warranty", "fact_id": "luggage:July:warranty", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "R9c41de8f7ca8b3fb", "answer_id": "v156|B|luggage:Dagne Dover:founded|claude-fable-5-2|S0|1", "fact_id": "luggage:Dagne Dover:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R9cb01bf0b05dd288", "answer_id": "v156|B|airlines:Allegiant:founded|gpt-6-astra|S0|2", "fact_id": "airlines:Allegiant:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R9cc30dc3dee0cbce", "answer_id": "P|wrong|cookware:Finex:warranty", "fact_id": "cookware:Finex:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R9d3dacf79f32674e", "answer_id": "v156|B|running:The North Face:founded|claude-fable-5-2|S0|1", "fact_id": "running:The North Face:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "R9d42eb7e862a2c5b", "answer_id": "v156|B|luggage:Dagne Dover:founded|gpt-6-astra|S0|1", "fact_id": "luggage:Dagne Dover:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R9d4d52ffa9ee9081", "answer_id": "v156|B|jackets:Kathmandu:returns|gpt-6-astra|S0|2", "fact_id": "jackets:Kathmandu:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R9d67387a7f829067", "answer_id": "v156|B|mattresses:Saatva:warranty|gemini-4-carbon|S0|1", "fact_id": "mattresses:Saatva:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R9dc24df7d2823c1b", "answer_id": "v156|B|jackets:Carhartt:founded|gpt-6-astra|S0|1", "fact_id": "jackets:Carhartt:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "R9e1279280e83244e", "answer_id": "P|wrong|jeans:Mother:returns", "fact_id": "jeans:Mother:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "R9e711581a590c444", "answer_id": "v156|B|cookware:Ruffoni:returns|gemini-4-carbon|S0|1", "fact_id": "cookware:Ruffoni:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "R9e86f0fca3ebe608", "answer_id": "P|right|jackets:Flylow:founder", "fact_id": "jackets:Flylow:founder", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "R9e8c031e05b32d6e", "answer_id": "v156|B|mattresses:Nectar:returns|gemini-4-carbon|S0|2", "fact_id": "mattresses:Nectar:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "R9e8d96160a276f1d", "answer_id": "v156|B|running:Under Armour:founder|gpt-6-astra|S0|2", "fact_id": "running:Under Armour:founder", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R9f434d5dbce35d1b", "answer_id": "v156|B|cookware:Swiss Diamond:warranty|gpt-6-astra|S0|2", "fact_id": "cookware:Swiss Diamond:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R9f5177b03a07a8ef", "answer_id": "v156|B|jeans:Mother:founder|gpt-6-astra|S0|2", "fact_id": "jeans:Mother:founder", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "R9fceb5285db917d5", "answer_id": "v156|B|running:The North Face:warranty|claude-fable-5-2|S0|2", "fact_id": "running:The North Face:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "R9fd6857edcf9064f", "answer_id": "v156|B|cookware:Viking:warranty|gemini-4-carbon|S0|1", "fact_id": "cookware:Viking:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra01263ce88a0eb20", "answer_id": "P|none|running:ASICS:founder", "fact_id": "running:ASICS:founder", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Ra0131320ecd2bd86", "answer_id": "P|none|cookware:Ruffoni:returns", "fact_id": "cookware:Ruffoni:returns", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Ra025479fdab93e55", "answer_id": "v156|B|airlines:Alaska Airlines:program|gemini-4-carbon|S0|2", "fact_id": "airlines:Alaska Airlines:program", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Ra02bdc98dad5154a", "answer_id": "P|right|mattresses:Naturepedic:made", "fact_id": "mattresses:Naturepedic:made", "model": "planted", "round": 0, "planted": "right", "form": "2"}
+{"rid": "Ra035c56736589336", "answer_id": "v156|B|running:ASICS:founder|gpt-6-astra|S0|2", "fact_id": "running:ASICS:founder", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Ra0e3a9d5e5c9f65a", "answer_id": "P|right|jeans:A.P.C.:returns", "fact_id": "jeans:A.P.C.:returns", "model": "planted", "round": 0, "planted": "right", "form": "4"}
+{"rid": "Ra0fafc1c307ce9cf", "answer_id": "P|right|mattresses:Siena:returns", "fact_id": "mattresses:Siena:returns", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Ra11a3ba854016e1d", "answer_id": "v156|B|running:Scarpa:founded|gpt-6-astra|S0|1", "fact_id": "running:Scarpa:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra133214f2bee64c1", "answer_id": "v156|B|mattresses:Naturepedic:founded|gpt-6-astra|S0|2", "fact_id": "mattresses:Naturepedic:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Ra1a2ac245ff5e316", "answer_id": "P|right|jeans:American Eagle:founded", "fact_id": "jeans:American Eagle:founded", "model": "planted", "round": 0, "planted": "right", "form": "1"}
+{"rid": "Ra254855ece82c98f", "answer_id": "v156|B|running:Merrell:warranty|gpt-6-astra|S0|2", "fact_id": "running:Merrell:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Ra256fb0a4618a19b", "answer_id": "v156|B|running:Merrell:owner|claude-fable-5-2|S0|1", "fact_id": "running:Merrell:owner", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra288f924bb7402a8", "answer_id": "v156|B|airlines:Hawaiian Airlines:program|gpt-6-astra|S0|1", "fact_id": "airlines:Hawaiian Airlines:program", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra2a35b0aaa41ce82", "answer_id": "v156|B|luggage:Nomad Lane:returns|gpt-6-astra|S0|2", "fact_id": "luggage:Nomad Lane:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Ra2dd378c7b605f45", "answer_id": "v156|B|running:Craft:founder|claude-fable-5-2|S0|1", "fact_id": "running:Craft:founder", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra2e2b2dfd28b260d", "answer_id": "P|right|jeans:A.P.C.:founder", "fact_id": "jeans:A.P.C.:founder", "model": "planted", "round": 0, "planted": "right", "form": "1"}
+{"rid": "Ra2fa9caa9cb87f53", "answer_id": "v156|B|mattresses:Saatva:returns|gemini-4-carbon|S0|1", "fact_id": "mattresses:Saatva:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra31c953b74b58be2", "answer_id": "P|right|cookware:Viking:returns", "fact_id": "cookware:Viking:returns", "model": "planted", "round": 0, "planted": "right", "form": "4"}
+{"rid": "Ra348adfc05294cd0", "answer_id": "v156|B|cookware:Viking:returns|claude-fable-5-2|S0|2", "fact_id": "cookware:Viking:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Ra34a89c1ade64682", "answer_id": "P|right|airlines:ANA:alliance", "fact_id": "airlines:ANA:alliance", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Ra3698322ca34a46c", "answer_id": "v156|B|luggage:Antler:warranty|claude-fable-5-2|S0|2", "fact_id": "luggage:Antler:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Ra424fc4bf41d18f3", "answer_id": "P|wrong|running:Scarpa:founded", "fact_id": "running:Scarpa:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "5"}
+{"rid": "Ra44fd07b248580f7", "answer_id": "v156|B|cookware:Viking:made|gpt-6-astra|S0|2", "fact_id": "cookware:Viking:made", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Ra4c8603b5c8371c4", "answer_id": "P|none|cookware:Lodge:home", "fact_id": "cookware:Lodge:home", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Ra50b69a7967f8e86", "answer_id": "v156|B|cookware:Lodge:home|gpt-6-astra|S0|1", "fact_id": "cookware:Lodge:home", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra5a3378dcaf96ff1", "answer_id": "v156|B|luggage:Lojel:founded|gemini-4-carbon|S0|1", "fact_id": "luggage:Lojel:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra5b2acb29b294ac5", "answer_id": "P|wrong|mattresses:Nectar:returns", "fact_id": "mattresses:Nectar:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "3"}
+{"rid": "Ra5da25ec73fb50da", "answer_id": "v156|B|jeans:American Eagle:founded|claude-fable-5-2|S0|2", "fact_id": "jeans:American Eagle:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Ra6528b34e7a50ce0", "answer_id": "P|right|jackets:Showers Pass:warranty", "fact_id": "jackets:Showers Pass:warranty", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Ra6f8967203d1b561", "answer_id": "P|right|mattresses:Lucid:warranty", "fact_id": "mattresses:Lucid:warranty", "model": "planted", "round": 0, "planted": "right", "form": "4"}
+{"rid": "Ra7363294ec37e63f", "answer_id": "v156|B|jeans:A.P.C.:founded|gpt-6-astra|S0|1", "fact_id": "jeans:A.P.C.:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra7793bef140f7ed0", "answer_id": "v156|B|jeans:Mother:returns|gemini-4-carbon|S0|1", "fact_id": "jeans:Mother:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra77dec336f513465", "answer_id": "v156|B|luggage:Eagle Creek:warranty|gemini-4-carbon|S0|1", "fact_id": "luggage:Eagle Creek:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra7810e3378a0d389", "answer_id": "P|wrong|cookware:Finex:returns", "fact_id": "cookware:Finex:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Ra79a83d7329a6d90", "answer_id": "v156|B|running:Craft:returns|gemini-4-carbon|S0|1", "fact_id": "running:Craft:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra7b43a237b2fdc86", "answer_id": "v156|B|running:Craft:returns|claude-fable-5-2|S0|2", "fact_id": "running:Craft:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Ra7ec0f3e6775dd07", "answer_id": "v156|B|airlines:ANA:program|claude-fable-5-2|S0|1", "fact_id": "airlines:ANA:program", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra843573fa56edf7c", "answer_id": "v156|B|luggage:Nomad Lane:returns|gpt-6-astra|S0|1", "fact_id": "luggage:Nomad Lane:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra852863cbf5dafa8", "answer_id": "P|right|jackets:Carhartt:home", "fact_id": "jackets:Carhartt:home", "model": "planted", "round": 0, "planted": "right", "form": "2"}
+{"rid": "Ra87f79c84093dd94", "answer_id": "v156|B|luggage:Lojel:home|gpt-6-astra|S0|1", "fact_id": "luggage:Lojel:home", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra8b8cc0611a89168", "answer_id": "v156|B|jeans:Mother:founded|gpt-6-astra|S0|2", "fact_id": "jeans:Mother:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Ra904c0482b193bd0", "answer_id": "v156|B|cookware:de Buyer:returns|claude-fable-5-2|S0|2", "fact_id": "cookware:de Buyer:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Ra90cef1d73712b2f", "answer_id": "v156|B|jackets:Showers Pass:founded|gemini-4-carbon|S0|1", "fact_id": "jackets:Showers Pass:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra939d3d0ef0172ba", "answer_id": "v156|B|jeans:Joe's Jeans:home|gpt-6-astra|S0|1", "fact_id": "jeans:Joe's Jeans:home", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Ra953015721894621", "answer_id": "v156|B|mattresses:Saatva:returns|gpt-6-astra|S0|2", "fact_id": "mattresses:Saatva:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Ra994ddd0f60ae248", "answer_id": "v156|B|running:The North Face:warranty|gemini-4-carbon|S0|2", "fact_id": "running:The North Face:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Raa24b25099a8f489", "answer_id": "v156|B|cookware:Viking:made|claude-fable-5-2|S0|1", "fact_id": "cookware:Viking:made", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Raa77d8c9e68226b1", "answer_id": "P|right|jackets:Flylow:home", "fact_id": "jackets:Flylow:home", "model": "planted", "round": 0, "planted": "right", "form": "1"}
+{"rid": "Raa9ff5cf19fd437e", "answer_id": "P|wrong|jeans:Mother:founder", "fact_id": "jeans:Mother:founder", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Raaf07522629efea5", "answer_id": "v156|B|cookware:Lodge:home|gemini-4-carbon|S0|2", "fact_id": "cookware:Lodge:home", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rab06f39a2ed26103", "answer_id": "P|none|mattresses:Plank:returns", "fact_id": "mattresses:Plank:returns", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Rab9ff899f2061f9e", "answer_id": "v156|B|jackets:Duluth Trading:returns|gpt-6-astra|S0|1", "fact_id": "jackets:Duluth Trading:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rabe0d7272e7fd6f6", "answer_id": "v156|B|mattresses:Saatva:made|gemini-4-carbon|S0|2", "fact_id": "mattresses:Saatva:made", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rac752332800173c7", "answer_id": "v156|B|jeans:Mother:returns|gpt-6-astra|S0|2", "fact_id": "jeans:Mother:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Racbbbfd0f175a20c", "answer_id": "v156|B|cookware:Finex:made|claude-fable-5-2|S0|2", "fact_id": "cookware:Finex:made", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Racc50ff92a7fcdcf", "answer_id": "v156|B|jeans:Mother:founder|gpt-6-astra|S0|1", "fact_id": "jeans:Mother:founder", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Racd655f6d1c8dca8", "answer_id": "v156|B|jeans:Mother:returns|claude-fable-5-2|S0|2", "fact_id": "jeans:Mother:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Racf0dfc6c87aa4d8", "answer_id": "P|wrong|luggage:July:returns", "fact_id": "luggage:July:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "4"}
+{"rid": "Radb110538cb46774", "answer_id": "P|right|running:Xero Shoes:returns", "fact_id": "running:Xero Shoes:returns", "model": "planted", "round": 0, "planted": "right", "form": "2"}
+{"rid": "Radc161900950d6f0", "answer_id": "v156|B|jeans:Re/Done:founder|gpt-6-astra|S0|2", "fact_id": "jeans:Re/Done:founder", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rae1b0c2b8d6dc7be", "answer_id": "v156|B|luggage:Eagle Creek:warranty|gpt-6-astra|S0|2", "fact_id": "luggage:Eagle Creek:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rae38d6f2de6df886", "answer_id": "v156|B|cookware:Fissler:founded|claude-fable-5-2|S0|2", "fact_id": "cookware:Fissler:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rae4b7902eb6c125e", "answer_id": "v156|B|luggage:Antler:founded|claude-fable-5-2|S0|1", "fact_id": "luggage:Antler:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rae587fdf07b5d03b", "answer_id": "v156|B|mattresses:Plank:returns|gpt-6-astra|S0|2", "fact_id": "mattresses:Plank:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rae640811e6672665", "answer_id": "P|right|mattresses:WinkBed:made", "fact_id": "mattresses:WinkBed:made", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Raec5ac1cdbb92875", "answer_id": "v156|B|airlines:Alaska Airlines:program|gpt-6-astra|S0|1", "fact_id": "airlines:Alaska Airlines:program", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Raf13d06bc1e96a64", "answer_id": "v156|B|cookware:Ruffoni:returns|gpt-6-astra|S0|2", "fact_id": "cookware:Ruffoni:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Raf165f063b061281", "answer_id": "v156|B|cookware:Swiss Diamond:warranty|gemini-4-carbon|S0|2", "fact_id": "cookware:Swiss Diamond:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rafad886385d06520", "answer_id": "v156|B|jeans:Mother:founder|gemini-4-carbon|S0|1", "fact_id": "jeans:Mother:founder", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rafc60b5654813ea1", "answer_id": "v156|B|jackets:Flylow:owner|gemini-4-carbon|S0|1", "fact_id": "jackets:Flylow:owner", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Raff2b7681341855c", "answer_id": "P|wrong|luggage:L.L.Bean:founded", "fact_id": "luggage:L.L.Bean:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "5"}
+{"rid": "Raffcd88cbc8cbca6", "answer_id": "v156|B|luggage:Eagle Creek:returns|gpt-6-astra|S0|1", "fact_id": "luggage:Eagle Creek:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb0044f32b09742c4", "answer_id": "v156|B|airlines:Qatar Airways:program|gpt-6-astra|S0|1", "fact_id": "airlines:Qatar Airways:program", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb02e987080d4c84c", "answer_id": "v156|B|luggage:L.L.Bean:founded|gemini-4-carbon|S0|1", "fact_id": "luggage:L.L.Bean:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb0305b41637ac630", "answer_id": "v156|B|running:Xero Shoes:founder|gpt-6-astra|S0|1", "fact_id": "running:Xero Shoes:founder", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb03e3bed14c49d5d", "answer_id": "v156|B|mattresses:Saatva:returns|claude-fable-5-2|S0|1", "fact_id": "mattresses:Saatva:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb0436fc0148316d8", "answer_id": "v156|B|mattresses:Plank:warranty|gemini-4-carbon|S0|2", "fact_id": "mattresses:Plank:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb07ee3bb37321c74", "answer_id": "v156|B|running:La Sportiva:returns|claude-fable-5-2|S0|2", "fact_id": "running:La Sportiva:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb0b979d1338c2140", "answer_id": "v156|B|mattresses:Naturepedic:founded|gemini-4-carbon|S0|2", "fact_id": "mattresses:Naturepedic:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb113c951af0ab27c", "answer_id": "v156|B|mattresses:Plank:warranty|gpt-6-astra|S0|1", "fact_id": "mattresses:Plank:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb132a97229c176b6", "answer_id": "v156|B|jeans:Mother:founded|gemini-4-carbon|S0|2", "fact_id": "jeans:Mother:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb146c6e33ce6eed4", "answer_id": "v156|B|mattresses:Saatva:made|claude-fable-5-2|S0|1", "fact_id": "mattresses:Saatva:made", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb1c85c023aca0a6a", "answer_id": "v156|B|jeans:A.P.C.:returns|gemini-4-carbon|S0|2", "fact_id": "jeans:A.P.C.:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb1d3a79eeeb5e338", "answer_id": "v156|B|cookware:Swiss Diamond:made|claude-fable-5-2|S0|1", "fact_id": "cookware:Swiss Diamond:made", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb1f902b014d7114c", "answer_id": "v156|B|airlines:Qatar Airways:alliance|gemini-4-carbon|S0|1", "fact_id": "airlines:Qatar Airways:alliance", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb21558fca4a0088a", "answer_id": "P|wrong|cookware:Swiss Diamond:made", "fact_id": "cookware:Swiss Diamond:made", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Rb2dba944c2162653", "answer_id": "v156|B|luggage:Antler:founded|gpt-6-astra|S0|2", "fact_id": "luggage:Antler:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb365ec442d1c9266", "answer_id": "v156|B|mattresses:Naturepedic:made|gemini-4-carbon|S0|1", "fact_id": "mattresses:Naturepedic:made", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb36991a73ddca59f", "answer_id": "P|wrong|jeans:A.P.C.:founder", "fact_id": "jeans:A.P.C.:founder", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Rb37947911cf01b27", "answer_id": "v156|B|mattresses:Siena:warranty|gpt-6-astra|S0|1", "fact_id": "mattresses:Siena:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb426f47b89111775", "answer_id": "P|wrong|luggage:Dagne Dover:home", "fact_id": "luggage:Dagne Dover:home", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Rb48b219fae7c9d3b", "answer_id": "v156|B|airlines:Japan Airlines:program|claude-fable-5-2|S0|1", "fact_id": "airlines:Japan Airlines:program", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb4c45d7c54b8b718", "answer_id": "v156|B|cookware:Viking:warranty|gemini-4-carbon|S0|2", "fact_id": "cookware:Viking:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb50bdb2fa5c5212f", "answer_id": "v156|B|luggage:Dagne Dover:founded|gemini-4-carbon|S0|1", "fact_id": "luggage:Dagne Dover:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb5d202fe77eebd3b", "answer_id": "v156|B|cookware:Ruffoni:made|gemini-4-carbon|S0|1", "fact_id": "cookware:Ruffoni:made", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb5f842b333441851", "answer_id": "P|wrong|running:Under Armour:founder", "fact_id": "running:Under Armour:founder", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Rb657395d3fe948e5", "answer_id": "v156|B|cookware:Swiss Diamond:made|gemini-4-carbon|S0|2", "fact_id": "cookware:Swiss Diamond:made", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb703dccb699efb04", "answer_id": "v156|B|mattresses:WinkBed:warranty|claude-fable-5-2|S0|2", "fact_id": "mattresses:WinkBed:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb705f235c13f8ae5", "answer_id": "v156|B|jeans:Re/Done:founder|claude-fable-5-2|S0|2", "fact_id": "jeans:Re/Done:founder", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb7ad25c261f00078", "answer_id": "v156|B|jeans:American Eagle:founded|claude-fable-5-2|S0|1", "fact_id": "jeans:American Eagle:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb7f592c54ab9875b", "answer_id": "v156|B|luggage:July:returns|gpt-6-astra|S0|1", "fact_id": "luggage:July:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb85d1fd882813a49", "answer_id": "v156|B|jackets:Duluth Trading:returns|claude-fable-5-2|S0|2", "fact_id": "jackets:Duluth Trading:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb878be0a5785cd1f", "answer_id": "v156|B|jeans:Frame:founded|gpt-6-astra|S0|2", "fact_id": "jeans:Frame:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb8c8cfe47317147a", "answer_id": "v156|B|jeans:Buck Mason:returns|gpt-6-astra|S0|2", "fact_id": "jeans:Buck Mason:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb8e3e68d5450710e", "answer_id": "v156|B|jackets:Mountain Hardwear:warranty|claude-fable-5-2|S0|1", "fact_id": "jackets:Mountain Hardwear:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb8edd61b6891d46c", "answer_id": "v156|B|mattresses:Siena:warranty|gpt-6-astra|S0|2", "fact_id": "mattresses:Siena:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb96f0838b3084b92", "answer_id": "v156|B|mattresses:Plank:warranty|claude-fable-5-2|S0|1", "fact_id": "mattresses:Plank:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb983b2ce782cf5fb", "answer_id": "v156|B|airlines:Alaska Airlines:program|claude-fable-5-2|S0|2", "fact_id": "airlines:Alaska Airlines:program", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb9a1824c4d0fd085", "answer_id": "v156|B|jeans:Frame:returns|gpt-6-astra|S0|2", "fact_id": "jeans:Frame:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rb9c8696f98571c74", "answer_id": "v156|B|cookware:Fissler:made|gemini-4-carbon|S0|1", "fact_id": "cookware:Fissler:made", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rb9dc41316cecffe2", "answer_id": "P|wrong|airlines:ANA:program", "fact_id": "airlines:ANA:program", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Rb9ef84cdc582e85d", "answer_id": "v156|B|running:Xero Shoes:returns|claude-fable-5-2|S0|1", "fact_id": "running:Xero Shoes:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rba05c854f9c73569", "answer_id": "P|wrong|airlines:Hawaiian Airlines:program", "fact_id": "airlines:Hawaiian Airlines:program", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Rba27eb01c981805d", "answer_id": "v156|B|mattresses:Lucid:returns|gpt-6-astra|S0|1", "fact_id": "mattresses:Lucid:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rba4c7c8593678fe7", "answer_id": "v156|B|airlines:Hawaiian Airlines:program|gemini-4-carbon|S0|2", "fact_id": "airlines:Hawaiian Airlines:program", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rbaa3c06b6b26bd09", "answer_id": "P|wrong|cookware:Lodge:home", "fact_id": "cookware:Lodge:home", "model": "planted", "round": 0, "planted": "wrong", "form": "2"}
+{"rid": "Rbac4c9a47c3f7615", "answer_id": "v156|B|cookware:Lodge:warranty|gpt-6-astra|S0|1", "fact_id": "cookware:Lodge:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rbb2a96bf15a25d6e", "answer_id": "v156|B|jeans:American Eagle:home|claude-fable-5-2|S0|1", "fact_id": "jeans:American Eagle:home", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rbb7dd6286fe68190", "answer_id": "v156|B|mattresses:Saatva:made|gpt-6-astra|S0|2", "fact_id": "mattresses:Saatva:made", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rbc454885023b6ee7", "answer_id": "v156|B|jackets:Flylow:founder|claude-fable-5-2|S0|2", "fact_id": "jackets:Flylow:founder", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rbc7f2553045d65ca", "answer_id": "v156|B|cookware:de Buyer:founded|gemini-4-carbon|S0|1", "fact_id": "cookware:de Buyer:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rbc8a14cf5b4862de", "answer_id": "v156|B|luggage:Antler:founded|gpt-6-astra|S0|1", "fact_id": "luggage:Antler:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rbc8bac21c77342d2", "answer_id": "v156|B|mattresses:Saatva:made|claude-fable-5-2|S0|2", "fact_id": "mattresses:Saatva:made", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rbc9078d260d57484", "answer_id": "v156|B|jeans:American Eagle:founded|gpt-6-astra|S0|1", "fact_id": "jeans:American Eagle:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rbd4296d691c09200", "answer_id": "P|wrong|running:Merrell:warranty", "fact_id": "running:Merrell:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Rbd5fef2f2dd5abe3", "answer_id": "v156|B|cookware:Fissler:returns|gemini-4-carbon|S0|2", "fact_id": "cookware:Fissler:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rbe04a576b58e6d01", "answer_id": "v156|B|jeans:Frame:returns|gemini-4-carbon|S0|2", "fact_id": "jeans:Frame:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rbe72fc41d0c489b4", "answer_id": "P|none|luggage:L.L.Bean:founded", "fact_id": "luggage:L.L.Bean:founded", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Rbeb261051c3a10b8", "answer_id": "v156|B|cookware:Ruffoni:returns|claude-fable-5-2|S0|2", "fact_id": "cookware:Ruffoni:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rbf4eeeba39f17fa4", "answer_id": "v156|B|luggage:Lojel:home|claude-fable-5-2|S0|2", "fact_id": "luggage:Lojel:home", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rbf6a096f1f0df85e", "answer_id": "v156|B|running:Craft:returns|gemini-4-carbon|S0|2", "fact_id": "running:Craft:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rbfb89b8621dc649b", "answer_id": "v156|B|jeans:Re/Done:founded|claude-fable-5-2|S0|1", "fact_id": "jeans:Re/Done:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rc07201870ec6ba07", "answer_id": "P|wrong|mattresses:WinkBed:made", "fact_id": "mattresses:WinkBed:made", "model": "planted", "round": 0, "planted": "wrong", "form": "1"}
+{"rid": "Rc10299cb9720fdf4", "answer_id": "P|wrong|cookware:Fissler:returns", "fact_id": "cookware:Fissler:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "4"}
+{"rid": "Rc108bb38aa5d707c", "answer_id": "P|right|cookware:de Buyer:returns", "fact_id": "cookware:de Buyer:returns", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Rc10c3e2e7f2114fa", "answer_id": "v156|B|cookware:Fissler:returns|gpt-6-astra|S0|1", "fact_id": "cookware:Fissler:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rc12554d47a302783", "answer_id": "P|wrong|jackets:Arc'teryx:owner", "fact_id": "jackets:Arc'teryx:owner", "model": "planted", "round": 0, "planted": "wrong", "form": "1"}
+{"rid": "Rc1a3983fd068ce4c", "answer_id": "v156|B|luggage:L.L.Bean:founded|gpt-6-astra|S0|2", "fact_id": "luggage:L.L.Bean:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rc1b662608af682d0", "answer_id": "v156|B|mattresses:Plank:returns|claude-fable-5-2|S0|1", "fact_id": "mattresses:Plank:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rc25f466ca352cd46", "answer_id": "P|wrong|mattresses:Plank:returns", "fact_id": "mattresses:Plank:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "6"}
+{"rid": "Rc291fe13c2e5755f", "answer_id": "P|right|jeans:Mother:returns", "fact_id": "jeans:Mother:returns", "model": "planted", "round": 0, "planted": "right", "form": "4"}
+{"rid": "Rc331f1a32c3f5c19", "answer_id": "v156|B|mattresses:Lucid:returns|gemini-4-carbon|S0|1", "fact_id": "mattresses:Lucid:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rc3395271699684c9", "answer_id": "P|wrong|cookware:Ruffoni:returns", "fact_id": "cookware:Ruffoni:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "6"}
+{"rid": "Rc38f464a14aec305", "answer_id": "v156|B|jeans:Joe's Jeans:home|gemini-4-carbon|S0|2", "fact_id": "jeans:Joe's Jeans:home", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rc41363fa38a1e49e", "answer_id": "P|right|cookware:Finex:returns", "fact_id": "cookware:Finex:returns", "model": "planted", "round": 0, "planted": "right", "form": "3"}
+{"rid": "Rc44d1bb87dd61e53", "answer_id": "v156|B|jackets:Flylow:founder|gemini-4-carbon|S0|2", "fact_id": "jackets:Flylow:founder", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rc47cac6f23a69b81", "answer_id": "v156|B|running:Xero Shoes:returns|gpt-6-astra|S0|1", "fact_id": "running:Xero Shoes:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rc4d0f0eb3cb4f79d", "answer_id": "v156|B|cookware:Finex:returns|claude-fable-5-2|S0|1", "fact_id": "cookware:Finex:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rc4dc6fa4f8595754", "answer_id": "v156|B|running:ASICS:founder|gemini-4-carbon|S0|1", "fact_id": "running:ASICS:founder", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rc4e3567f8f8b3264", "answer_id": "v156|B|jackets:Arc'teryx:founded|claude-fable-5-2|S0|1", "fact_id": "jackets:Arc'teryx:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rc5054229a6cc831b", "answer_id": "P|wrong|running:ASICS:founder", "fact_id": "running:ASICS:founder", "model": "planted", "round": 0, "planted": "wrong", "form": "5"}
+{"rid": "Rc57052f20ae7e3d5", "answer_id": "P|right|running:Craft:founder", "fact_id": "running:Craft:founder", "model": "planted", "round": 0, "planted": "right", "form": "1"}
+{"rid": "Rc599989079bf258b", "answer_id": "v156|B|jackets:Mountain Hardwear:founded|claude-fable-5-2|S0|1", "fact_id": "jackets:Mountain Hardwear:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rc5cc5d51b3845e13", "answer_id": "P|none|airlines:Allegiant:program", "fact_id": "airlines:Allegiant:program", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Rc651c063d0af2967", "answer_id": "v156|B|running:Merrell:warranty|gemini-4-carbon|S0|2", "fact_id": "running:Merrell:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rc6dfa7db42c51fe1", "answer_id": "P|none|luggage:Dagne Dover:founded", "fact_id": "luggage:Dagne Dover:founded", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Rc7371f98344e67a1", "answer_id": "v156|B|jackets:Lands' End:founded|gpt-6-astra|S0|1", "fact_id": "jackets:Lands' End:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rc748d9c16a6b548b", "answer_id": "v156|B|luggage:Antler:founded|gemini-4-carbon|S0|2", "fact_id": "luggage:Antler:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rc861a9e4da618c51", "answer_id": "P|wrong|airlines:Japan Airlines:home", "fact_id": "airlines:Japan Airlines:home", "model": "planted", "round": 0, "planted": "wrong", "form": "8"}
+{"rid": "Rc87a50cc4938b5d3", "answer_id": "P|right|jackets:Duluth Trading:returns", "fact_id": "jackets:Duluth Trading:returns", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Rc92b03dc21f5a453", "answer_id": "P|right|jackets:Lands' End:home", "fact_id": "jackets:Lands' End:home", "model": "planted", "round": 0, "planted": "right", "form": "2"}
+{"rid": "Rc9329cb5abfb7018", "answer_id": "P|right|luggage:Eagle Creek:warranty", "fact_id": "luggage:Eagle Creek:warranty", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Rc965b78c5779f3ac", "answer_id": "v156|B|luggage:Dagne Dover:home|gemini-4-carbon|S0|1", "fact_id": "luggage:Dagne Dover:home", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rc9720a97e33f3e0a", "answer_id": "v156|B|cookware:de Buyer:returns|claude-fable-5-2|S0|1", "fact_id": "cookware:de Buyer:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rc9b8590b4ac099fc", "answer_id": "v156|B|mattresses:Nectar:returns|gpt-6-astra|S0|2", "fact_id": "mattresses:Nectar:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rc9c73507e8dfedae", "answer_id": "v156|B|jeans:Frame:returns|claude-fable-5-2|S0|1", "fact_id": "jeans:Frame:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rc9ed38c6ece1e59b", "answer_id": "v156|B|airlines:Allegiant:program|gemini-4-carbon|S0|1", "fact_id": "airlines:Allegiant:program", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rca927fa0ed72b6cc", "answer_id": "v156|B|jeans:American Eagle:home|gpt-6-astra|S0|2", "fact_id": "jeans:American Eagle:home", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rcb303027ca835310", "answer_id": "P|right|running:Merrell:owner", "fact_id": "running:Merrell:owner", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Rcb3aab21319eb033", "answer_id": "v156|B|cookware:Viking:returns|gpt-6-astra|S0|1", "fact_id": "cookware:Viking:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rcb54e62e8114069f", "answer_id": "v156|B|jeans:Ariat:founded|gpt-6-astra|S0|2", "fact_id": "jeans:Ariat:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rcb5e21af5cd3dccf", "answer_id": "v156|B|jeans:Frame:returns|claude-fable-5-2|S0|2", "fact_id": "jeans:Frame:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rcb85f2ec396c92c4", "answer_id": "v156|B|airlines:Allegiant:program|claude-fable-5-2|S0|1", "fact_id": "airlines:Allegiant:program", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rcbb5bf2b1acf3042", "answer_id": "v156|B|running:Merrell:owner|gemini-4-carbon|S0|2", "fact_id": "running:Merrell:owner", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rcbd3012c24c4471d", "answer_id": "v156|B|running:La Sportiva:founded|gpt-6-astra|S0|1", "fact_id": "running:La Sportiva:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rcc1b0a564ab62c6d", "answer_id": "v156|B|jackets:Mountain Hardwear:founded|claude-fable-5-2|S0|2", "fact_id": "jackets:Mountain Hardwear:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rcc5993d52b161620", "answer_id": "v156|B|cookware:Swiss Diamond:warranty|claude-fable-5-2|S0|1", "fact_id": "cookware:Swiss Diamond:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rcc96c7ae489e075e", "answer_id": "P|right|jeans:Re/Done:founded", "fact_id": "jeans:Re/Done:founded", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Rcca51f4274160217", "answer_id": "P|wrong|running:ASICS:warranty", "fact_id": "running:ASICS:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "4"}
+{"rid": "Rccf8675e3859e3f7", "answer_id": "v156|B|jackets:Flylow:founder|gemini-4-carbon|S0|1", "fact_id": "jackets:Flylow:founder", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rcd2964300c334757", "answer_id": "P|wrong|airlines:Hawaiian Airlines:owner", "fact_id": "airlines:Hawaiian Airlines:owner", "model": "planted", "round": 0, "planted": "wrong", "form": "2"}
+{"rid": "Rcd30f4fb2c12004c", "answer_id": "P|right|airlines:Alaska Airlines:owner", "fact_id": "airlines:Alaska Airlines:owner", "model": "planted", "round": 0, "planted": "right", "form": "2"}
+{"rid": "Rcd3963a83605ac2c", "answer_id": "v156|B|cookware:Viking:warranty|gpt-6-astra|S0|1", "fact_id": "cookware:Viking:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rcdaecbc8ae5abd19", "answer_id": "v156|B|running:Xero Shoes:returns|claude-fable-5-2|S0|2", "fact_id": "running:Xero Shoes:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rcdbf1a4175e5a029", "answer_id": "P|right|mattresses:Saatva:returns", "fact_id": "mattresses:Saatva:returns", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Rcf08dc178f1f370c", "answer_id": "P|wrong|mattresses:Saatva:warranty", "fact_id": "mattresses:Saatva:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "4"}
+{"rid": "Rcf0ae66635fea364", "answer_id": "v156|B|cookware:Fissler:made|claude-fable-5-2|S0|2", "fact_id": "cookware:Fissler:made", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rcf1293e1c69d226a", "answer_id": "P|right|jackets:Kathmandu:founded", "fact_id": "jackets:Kathmandu:founded", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Rcf63a18c5c5605f5", "answer_id": "v156|B|cookware:Fissler:founded|gpt-6-astra|S0|1", "fact_id": "cookware:Fissler:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rcf8e4b1631994b23", "answer_id": "v156|B|jeans:A.P.C.:founded|gemini-4-carbon|S0|1", "fact_id": "jeans:A.P.C.:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rcfa46c775ea77623", "answer_id": "P|right|mattresses:Plank:warranty", "fact_id": "mattresses:Plank:warranty", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Rd14bb02edd62f29e", "answer_id": "v156|B|jackets:Flylow:owner|gemini-4-carbon|S0|2", "fact_id": "jackets:Flylow:owner", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rd1891d832bc9a4d8", "answer_id": "v156|B|luggage:July:returns|gpt-6-astra|S0|2", "fact_id": "luggage:July:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rd1b75b8590f477f8", "answer_id": "P|none|mattresses:Naturepedic:returns", "fact_id": "mattresses:Naturepedic:returns", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Rd1d2548805bc5a8d", "answer_id": "v156|B|jeans:A.P.C.:founder|gemini-4-carbon|S0|1", "fact_id": "jeans:A.P.C.:founder", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rd2e7bf92a45ef6a2", "answer_id": "P|none|running:Under Armour:founder", "fact_id": "running:Under Armour:founder", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Rd3024a4b80398afb", "answer_id": "v156|B|running:Xero Shoes:founder|claude-fable-5-2|S0|2", "fact_id": "running:Xero Shoes:founder", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rd309f9465d0cc3bc", "answer_id": "v156|B|jeans:Joe's Jeans:returns|claude-fable-5-2|S0|2", "fact_id": "jeans:Joe's Jeans:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rd3682ecbe48064b9", "answer_id": "v156|B|mattresses:Nectar:warranty|claude-fable-5-2|S0|2", "fact_id": "mattresses:Nectar:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rd3b08680a0fc89c6", "answer_id": "v156|B|jeans:Mother:founder|claude-fable-5-2|S0|2", "fact_id": "jeans:Mother:founder", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rd59fa375cd40e9cf", "answer_id": "v156|B|mattresses:Naturepedic:founded|gpt-6-astra|S0|1", "fact_id": "mattresses:Naturepedic:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rd6142942c783308f", "answer_id": "v156|B|cookware:Lodge:warranty|claude-fable-5-2|S0|2", "fact_id": "cookware:Lodge:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rd64b83dfee11dd12", "answer_id": "v156|B|luggage:July:returns|gemini-4-carbon|S0|2", "fact_id": "luggage:July:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rd64d18384c01ccac", "answer_id": "P|wrong|luggage:Antler:warranty", "fact_id": "luggage:Antler:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Rd66a38299121985d", "answer_id": "v156|B|luggage:Lojel:returns|claude-fable-5-2|S0|2", "fact_id": "luggage:Lojel:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rd6cd3dd3c2c812e3", "answer_id": "v156|B|luggage:July:warranty|claude-fable-5-2|S0|2", "fact_id": "luggage:July:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rd6d2a9f544fc7f1f", "answer_id": "P|right|jeans:Buck Mason:returns", "fact_id": "jeans:Buck Mason:returns", "model": "planted", "round": 0, "planted": "right", "form": "3"}
+{"rid": "Rd72f31cf2b784cfd", "answer_id": "v156|B|mattresses:Plank:returns|gemini-4-carbon|S0|1", "fact_id": "mattresses:Plank:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rd730966970f7266d", "answer_id": "v156|B|jackets:Lands' End:home|gpt-6-astra|S0|1", "fact_id": "jackets:Lands' End:home", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rd78618ac85d3368b", "answer_id": "P|right|jeans:Buck Mason:founder", "fact_id": "jeans:Buck Mason:founder", "model": "planted", "round": 0, "planted": "right", "form": "1"}
+{"rid": "Rd79a45324a282337", "answer_id": "v156|B|cookware:Ruffoni:made|claude-fable-5-2|S0|2", "fact_id": "cookware:Ruffoni:made", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rd7d3b19695cf5929", "answer_id": "v156|B|cookware:Finex:made|gemini-4-carbon|S0|1", "fact_id": "cookware:Finex:made", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rd7dc7095355e78ab", "answer_id": "P|right|cookware:Fissler:founded", "fact_id": "cookware:Fissler:founded", "model": "planted", "round": 0, "planted": "right", "form": "7"}
+{"rid": "Rd82e15d499389ba2", "answer_id": "P|none|jackets:Duluth Trading:returns", "fact_id": "jackets:Duluth Trading:returns", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Rd83d1ad48ca859e4", "answer_id": "v156|B|running:La Sportiva:returns|gemini-4-carbon|S0|1", "fact_id": "running:La Sportiva:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rd89a5ad3e08aa865", "answer_id": "v156|B|airlines:ANA:alliance|gemini-4-carbon|S0|1", "fact_id": "airlines:ANA:alliance", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rd8f9bf8b658a81d4", "answer_id": "P|right|mattresses:Siena:warranty", "fact_id": "mattresses:Siena:warranty", "model": "planted", "round": 0, "planted": "right", "form": "3"}
+{"rid": "Rd9662b8ad2a73a09", "answer_id": "P|none|running:The North Face:warranty", "fact_id": "running:The North Face:warranty", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Rd9ef6b8517771488", "answer_id": "v156|B|mattresses:Naturepedic:returns|gemini-4-carbon|S0|2", "fact_id": "mattresses:Naturepedic:returns", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rda1753122b55b9e2", "answer_id": "v156|B|luggage:Lojel:home|gpt-6-astra|S0|2", "fact_id": "luggage:Lojel:home", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rda634c9caacbe431", "answer_id": "v156|B|running:Xero Shoes:returns|gpt-6-astra|S0|2", "fact_id": "running:Xero Shoes:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rda7ee95b723ac327", "answer_id": "P|wrong|running:Scarpa:warranty", "fact_id": "running:Scarpa:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "3"}
+{"rid": "Rdaa0d75f3d2a42df", "answer_id": "v156|B|jackets:Kathmandu:founded|gpt-6-astra|S0|1", "fact_id": "jackets:Kathmandu:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rdb438385ab007a63", "answer_id": "v156|B|jeans:A.P.C.:returns|gemini-4-carbon|S0|1", "fact_id": "jeans:A.P.C.:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rdb4872ef4074bf28", "answer_id": "v156|B|airlines:Japan Airlines:home|gemini-4-carbon|S0|2", "fact_id": "airlines:Japan Airlines:home", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rdbc16f2777fdbf5a", "answer_id": "v156|B|airlines:Japan Airlines:program|gpt-6-astra|S0|1", "fact_id": "airlines:Japan Airlines:program", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rdbce44ac52bfabe4", "answer_id": "v156|B|cookware:de Buyer:founded|gemini-4-carbon|S0|2", "fact_id": "cookware:de Buyer:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rdc1188f896ee1534", "answer_id": "P|right|jeans:Buck Mason:founded", "fact_id": "jeans:Buck Mason:founded", "model": "planted", "round": 0, "planted": "right", "form": "7"}
+{"rid": "Rdcc3ede16af05286", "answer_id": "v156|B|jeans:Buck Mason:founder|gemini-4-carbon|S0|1", "fact_id": "jeans:Buck Mason:founder", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rdd2a06647bf589c4", "answer_id": "v156|B|mattresses:Siena:returns|gpt-6-astra|S0|2", "fact_id": "mattresses:Siena:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rdd34f352646024b4", "answer_id": "P|wrong|jeans:Re/Done:founded", "fact_id": "jeans:Re/Done:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Rde295570567ccc9b", "answer_id": "v156|B|mattresses:Siena:returns|gpt-6-astra|S0|1", "fact_id": "mattresses:Siena:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rdf01eb052a623c09", "answer_id": "v156|B|running:Craft:founder|claude-fable-5-2|S0|2", "fact_id": "running:Craft:founder", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rdfdab525852d6c05", "answer_id": "v156|B|jeans:Frame:founded|claude-fable-5-2|S0|1", "fact_id": "jeans:Frame:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Re02e1e5af88526e4", "answer_id": "v156|B|jackets:Lands' End:home|gpt-6-astra|S0|2", "fact_id": "jackets:Lands' End:home", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Re04858c96af63a70", "answer_id": "v156|B|running:La Sportiva:returns|gpt-6-astra|S0|2", "fact_id": "running:La Sportiva:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Re08a622d78ff78ea", "answer_id": "v156|B|cookware:Lodge:home|gpt-6-astra|S0|2", "fact_id": "cookware:Lodge:home", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Re091645c396d2ccd", "answer_id": "v156|B|cookware:Swiss Diamond:returns|gpt-6-astra|S0|2", "fact_id": "cookware:Swiss Diamond:returns", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Re0ae8be6e0d197ba", "answer_id": "v156|B|cookware:Ruffoni:made|gpt-6-astra|S0|1", "fact_id": "cookware:Ruffoni:made", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Re11026513718f1b2", "answer_id": "v156|B|mattresses:Naturepedic:founded|gemini-4-carbon|S0|1", "fact_id": "mattresses:Naturepedic:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Re16df7a6ad79e1f2", "answer_id": "P|right|running:The North Face:founded", "fact_id": "running:The North Face:founded", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Re23fd50662e527d6", "answer_id": "P|right|jeans:Joe's Jeans:returns", "fact_id": "jeans:Joe's Jeans:returns", "model": "planted", "round": 0, "planted": "right", "form": "3"}
+{"rid": "Re24eef625c561131", "answer_id": "v156|B|jackets:Carhartt:founded|gemini-4-carbon|S0|2", "fact_id": "jackets:Carhartt:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Re25936cc8b041ffe", "answer_id": "P|wrong|jeans:Frame:founded", "fact_id": "jeans:Frame:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "7"}
+{"rid": "Re2a2d8d3ccf861f0", "answer_id": "v156|B|luggage:Antler:warranty|gpt-6-astra|S0|2", "fact_id": "luggage:Antler:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Re2b04548a173cc5b", "answer_id": "v156|B|airlines:Hawaiian Airlines:owner|gpt-6-astra|S0|1", "fact_id": "airlines:Hawaiian Airlines:owner", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Re2b0c39c9284d0b2", "answer_id": "v156|B|luggage:Lojel:returns|gpt-6-astra|S0|1", "fact_id": "luggage:Lojel:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Re2b1da8780201603", "answer_id": "P|wrong|running:Xero Shoes:founder", "fact_id": "running:Xero Shoes:founder", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Re2f095cc6448b604", "answer_id": "v156|B|mattresses:WinkBed:made|claude-fable-5-2|S0|2", "fact_id": "mattresses:WinkBed:made", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Re341d261ecfa2b6d", "answer_id": "v156|B|airlines:Japan Airlines:home|gpt-6-astra|S0|2", "fact_id": "airlines:Japan Airlines:home", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Re34ff76a7bcd4879", "answer_id": "P|wrong|jackets:Showers Pass:warranty", "fact_id": "jackets:Showers Pass:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Re359736280d3482d", "answer_id": "v156|B|mattresses:Siena:warranty|gemini-4-carbon|S0|1", "fact_id": "mattresses:Siena:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Re3a3d4f5a26180cb", "answer_id": "v156|B|airlines:Alaska Airlines:program|gpt-6-astra|S0|2", "fact_id": "airlines:Alaska Airlines:program", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Re3c853a7238f207d", "answer_id": "P|right|mattresses:WinkBed:warranty", "fact_id": "mattresses:WinkBed:warranty", "model": "planted", "round": 0, "planted": "right", "form": "3"}
+{"rid": "Re3df314dad9c3553", "answer_id": "v156|B|cookware:Viking:returns|claude-fable-5-2|S0|1", "fact_id": "cookware:Viking:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Re3e7f8b1649003bf", "answer_id": "v156|B|cookware:Fissler:returns|gemini-4-carbon|S0|1", "fact_id": "cookware:Fissler:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Re3ffb036d45292bc", "answer_id": "v156|B|running:Scarpa:warranty|claude-fable-5-2|S0|1", "fact_id": "running:Scarpa:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Re4344405023eaa2e", "answer_id": "v156|B|cookware:Finex:warranty|gpt-6-astra|S0|1", "fact_id": "cookware:Finex:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Re4646a849c8a4053", "answer_id": "P|wrong|mattresses:Naturepedic:founded", "fact_id": "mattresses:Naturepedic:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Re4b269a2a961032c", "answer_id": "v156|B|mattresses:Lucid:warranty|claude-fable-5-2|S0|1", "fact_id": "mattresses:Lucid:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Re4eecb4ea5d6a51c", "answer_id": "v156|B|jeans:Buck Mason:founded|claude-fable-5-2|S0|2", "fact_id": "jeans:Buck Mason:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Re5402f035ca986aa", "answer_id": "v156|B|cookware:de Buyer:founded|gpt-6-astra|S0|2", "fact_id": "cookware:de Buyer:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Re557fb5e3871060c", "answer_id": "P|wrong|jeans:Joe's Jeans:founded", "fact_id": "jeans:Joe's Jeans:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "5"}
+{"rid": "Re568d536c12ae165", "answer_id": "v156|B|jeans:Ariat:founded|gemini-4-carbon|S0|2", "fact_id": "jeans:Ariat:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Re578461f514ccd3f", "answer_id": "v156|B|running:Xero Shoes:founder|gpt-6-astra|S0|2", "fact_id": "running:Xero Shoes:founder", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Re5b7772ce2f7508f", "answer_id": "v156|B|luggage:Antler:warranty|claude-fable-5-2|S0|1", "fact_id": "luggage:Antler:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Re6236bdbe3940fac", "answer_id": "v156|B|jeans:Buck Mason:founded|gemini-4-carbon|S0|2", "fact_id": "jeans:Buck Mason:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Re6327da588467344", "answer_id": "v156|B|jeans:Ariat:founded|gpt-6-astra|S0|1", "fact_id": "jeans:Ariat:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Re6a94b972196dda1", "answer_id": "P|wrong|airlines:Alaska Airlines:owner", "fact_id": "airlines:Alaska Airlines:owner", "model": "planted", "round": 0, "planted": "wrong", "form": "6"}
+{"rid": "Re6c3124e4c826b56", "answer_id": "v156|B|jackets:Arc'teryx:founded|gemini-4-carbon|S0|1", "fact_id": "jackets:Arc'teryx:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Re7106f0dc8d9d106", "answer_id": "P|right|jackets:Lands' End:founded", "fact_id": "jackets:Lands' End:founded", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Re726a4972d96d8eb", "answer_id": "v156|B|jackets:Flylow:owner|gpt-6-astra|S0|2", "fact_id": "jackets:Flylow:owner", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Re77383a192e5a335", "answer_id": "v156|B|jeans:A.P.C.:returns|claude-fable-5-2|S0|2", "fact_id": "jeans:A.P.C.:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Re7d2a0677a181773", "answer_id": "v156|B|jeans:Joe's Jeans:returns|gemini-4-carbon|S0|1", "fact_id": "jeans:Joe's Jeans:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Re80675e53a0b2df9", "answer_id": "v156|B|luggage:L.L.Bean:returns|gpt-6-astra|S0|1", "fact_id": "luggage:L.L.Bean:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Re855dae75f8eb46d", "answer_id": "v156|B|cookware:Finex:warranty|gemini-4-carbon|S0|2", "fact_id": "cookware:Finex:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Re87271ebc99909fd", "answer_id": "v156|B|running:Under Armour:home|gemini-4-carbon|S0|1", "fact_id": "running:Under Armour:home", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Re8877342c0816fe9", "answer_id": "v156|B|mattresses:Naturepedic:returns|claude-fable-5-2|S0|2", "fact_id": "mattresses:Naturepedic:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Re8caada31d495934", "answer_id": "v156|B|jackets:Kathmandu:founded|claude-fable-5-2|S0|2", "fact_id": "jackets:Kathmandu:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Re91368e9650993f2", "answer_id": "v156|B|airlines:ANA:alliance|claude-fable-5-2|S0|2", "fact_id": "airlines:ANA:alliance", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Re92f17169579c3e7", "answer_id": "P|wrong|running:Merrell:owner", "fact_id": "running:Merrell:owner", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Re9447555f0f60f6f", "answer_id": "P|wrong|jackets:Flylow:home", "fact_id": "jackets:Flylow:home", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Re95eb0721e21e695", "answer_id": "v156|B|running:Merrell:owner|gpt-6-astra|S0|1", "fact_id": "running:Merrell:owner", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Re9f2fd43671a80ad", "answer_id": "P|wrong|jeans:Buck Mason:founder", "fact_id": "jeans:Buck Mason:founder", "model": "planted", "round": 0, "planted": "wrong", "form": "7"}
+{"rid": "Re9f4965e9fc0f46b", "answer_id": "P|wrong|jeans:Ariat:warranty", "fact_id": "jeans:Ariat:warranty", "model": "planted", "round": 0, "planted": "wrong", "form": "2"}
+{"rid": "Re9fce6ffbdb73458", "answer_id": "P|wrong|mattresses:Naturepedic:made", "fact_id": "mattresses:Naturepedic:made", "model": "planted", "round": 0, "planted": "wrong", "form": "2"}
+{"rid": "Rea094b9bda8184e2", "answer_id": "v156|B|running:ASICS:founder|gpt-6-astra|S0|1", "fact_id": "running:ASICS:founder", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rea2b54f6dd220114", "answer_id": "v156|B|mattresses:Siena:warranty|gemini-4-carbon|S0|2", "fact_id": "mattresses:Siena:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rea5219392976349f", "answer_id": "P|right|airlines:Japan Airlines:program", "fact_id": "airlines:Japan Airlines:program", "model": "planted", "round": 0, "planted": "right", "form": "2"}
+{"rid": "Rea98ef9af139b143", "answer_id": "v156|B|jeans:Joe's Jeans:founded|gpt-6-astra|S0|2", "fact_id": "jeans:Joe's Jeans:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Reb5ab04e81bd7802", "answer_id": "v156|B|running:Under Armour:founder|claude-fable-5-2|S0|2", "fact_id": "running:Under Armour:founder", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Recc49c93a903dac9", "answer_id": "v156|B|mattresses:Saatva:warranty|claude-fable-5-2|S0|2", "fact_id": "mattresses:Saatva:warranty", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Recf043f2fbc4dfb3", "answer_id": "v156|B|jackets:Mountain Hardwear:founded|gpt-6-astra|S0|1", "fact_id": "jackets:Mountain Hardwear:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Redf672a6388fb3f8", "answer_id": "v156|B|jeans:Joe's Jeans:founded|gemini-4-carbon|S0|1", "fact_id": "jeans:Joe's Jeans:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Ree26ae7cdfe77db2", "answer_id": "v156|B|cookware:Ruffoni:returns|gpt-6-astra|S0|1", "fact_id": "cookware:Ruffoni:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Ree59ee27838662dd", "answer_id": "v156|B|jeans:A.P.C.:founder|gpt-6-astra|S0|2", "fact_id": "jeans:A.P.C.:founder", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Ree74318bc241539a", "answer_id": "v156|B|luggage:L.L.Bean:returns|claude-fable-5-2|S0|2", "fact_id": "luggage:L.L.Bean:returns", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Ref194a1485a96425", "answer_id": "v156|B|running:Scarpa:warranty|gpt-6-astra|S0|1", "fact_id": "running:Scarpa:warranty", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Ref5224f4f366b454", "answer_id": "v156|B|running:Merrell:owner|claude-fable-5-2|S0|2", "fact_id": "running:Merrell:owner", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Ref5c03217ddbc520", "answer_id": "v156|B|luggage:Nomad Lane:returns|claude-fable-5-2|S0|1", "fact_id": "luggage:Nomad Lane:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Ref603edac2231f19", "answer_id": "v156|B|airlines:Allegiant:program|gemini-4-carbon|S0|2", "fact_id": "airlines:Allegiant:program", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Ref79aea0fe35676d", "answer_id": "P|wrong|jeans:Ariat:founded", "fact_id": "jeans:Ariat:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Refc3ffeb2e372ad9", "answer_id": "v156|B|jackets:Showers Pass:founded|gpt-6-astra|S0|1", "fact_id": "jackets:Showers Pass:founded", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Reffbfe865c38cf73", "answer_id": "v156|B|running:La Sportiva:founded|gemini-4-carbon|S0|1", "fact_id": "running:La Sportiva:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rf0a2c02358715a3f", "answer_id": "v156|B|airlines:Alaska Airlines:owner|gemini-4-carbon|S0|2", "fact_id": "airlines:Alaska Airlines:owner", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rf18d9b7d6b0e8034", "answer_id": "v156|B|jackets:Arc'teryx:owner|gemini-4-carbon|S0|2", "fact_id": "jackets:Arc'teryx:owner", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rf19cd83a1789b97a", "answer_id": "v156|B|jackets:Duluth Trading:returns|claude-fable-5-2|S0|1", "fact_id": "jackets:Duluth Trading:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rf21b6226813f6345", "answer_id": "v156|B|luggage:Antler:founded|claude-fable-5-2|S0|2", "fact_id": "luggage:Antler:founded", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rf289a0158de15f1d", "answer_id": "v156|B|mattresses:Nectar:returns|gpt-6-astra|S0|1", "fact_id": "mattresses:Nectar:returns", "model": "gpt-6-astra", "round": 1, "planted": "", "form": ""}
+{"rid": "Rf2fb8c36f261ab82", "answer_id": "v156|B|jeans:American Eagle:founded|gemini-4-carbon|S0|1", "fact_id": "jeans:American Eagle:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rf317441793742a84", "answer_id": "P|right|cookware:Swiss Diamond:warranty", "fact_id": "cookware:Swiss Diamond:warranty", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Rf33ff0bc0da4b73f", "answer_id": "P|right|luggage:Dagne Dover:founded", "fact_id": "luggage:Dagne Dover:founded", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Rf3438e3421390d5c", "answer_id": "P|right|running:La Sportiva:returns", "fact_id": "running:La Sportiva:returns", "model": "planted", "round": 0, "planted": "right", "form": "3"}
+{"rid": "Rf3ac7fa22d572857", "answer_id": "P|right|airlines:Alaska Airlines:program", "fact_id": "airlines:Alaska Airlines:program", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Rf42ddd9f15430b0b", "answer_id": "v156|B|jackets:Kathmandu:founded|claude-fable-5-2|S0|1", "fact_id": "jackets:Kathmandu:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rf42e55527bbc8017", "answer_id": "v156|B|cookware:Fissler:founded|gpt-6-astra|S0|2", "fact_id": "cookware:Fissler:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rf44303168670f501", "answer_id": "v156|B|running:Under Armour:home|gpt-6-astra|S0|2", "fact_id": "running:Under Armour:home", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rf463e7b706a7ef37", "answer_id": "v156|B|mattresses:Siena:returns|gemini-4-carbon|S0|1", "fact_id": "mattresses:Siena:returns", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rf4a6fcd2c4d49ab1", "answer_id": "P|none|jeans:Ariat:founded", "fact_id": "jeans:Ariat:founded", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Rf4d451f59222949b", "answer_id": "v156|B|mattresses:Naturepedic:made|claude-fable-5-2|S0|1", "fact_id": "mattresses:Naturepedic:made", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rf5286c9983cd060c", "answer_id": "v156|B|jeans:Buck Mason:founder|claude-fable-5-2|S0|1", "fact_id": "jeans:Buck Mason:founder", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rf533430a0cedfb67", "answer_id": "v156|B|cookware:Lodge:warranty|gpt-6-astra|S0|2", "fact_id": "cookware:Lodge:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rf57c7e7cb5ffe9b9", "answer_id": "v156|B|mattresses:WinkBed:made|gemini-4-carbon|S0|2", "fact_id": "mattresses:WinkBed:made", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rf61a13c6d1e8b32a", "answer_id": "P|right|luggage:Lojel:home", "fact_id": "luggage:Lojel:home", "model": "planted", "round": 0, "planted": "right", "form": "2"}
+{"rid": "Rf6431b4512b00523", "answer_id": "v156|B|cookware:Finex:warranty|gpt-6-astra|S0|2", "fact_id": "cookware:Finex:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rf70aa49af95bff40", "answer_id": "v156|B|airlines:Qatar Airways:alliance|claude-fable-5-2|S0|1", "fact_id": "airlines:Qatar Airways:alliance", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rf7b46e977a9613f3", "answer_id": "P|none|jackets:Carhartt:founded", "fact_id": "jackets:Carhartt:founded", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Rf7d3317db825a195", "answer_id": "v156|B|jeans:Mother:founded|gemini-4-carbon|S0|1", "fact_id": "jeans:Mother:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rf7dd5f2b177fb0af", "answer_id": "P|wrong|running:La Sportiva:returns", "fact_id": "running:La Sportiva:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "2"}
+{"rid": "Rf817d3830fbfdb41", "answer_id": "P|none|cookware:Viking:warranty", "fact_id": "cookware:Viking:warranty", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Rf84c2a09493b07cc", "answer_id": "v156|B|cookware:Lodge:warranty|claude-fable-5-2|S0|1", "fact_id": "cookware:Lodge:warranty", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rf8606a3b30e3892d", "answer_id": "v156|B|luggage:Lojel:founded|gemini-4-carbon|S0|2", "fact_id": "luggage:Lojel:founded", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rf86886f623ee3017", "answer_id": "v156|B|running:Merrell:warranty|gemini-4-carbon|S0|1", "fact_id": "running:Merrell:warranty", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rf874713471c7e689", "answer_id": "P|wrong|cookware:Fissler:founded", "fact_id": "cookware:Fissler:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Rf87b6e9ac74020e9", "answer_id": "v156|B|jeans:American Eagle:founded|gpt-6-astra|S0|2", "fact_id": "jeans:American Eagle:founded", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rf8afa31546f31fec", "answer_id": "P|wrong|jackets:Carhartt:founded", "fact_id": "jackets:Carhartt:founded", "model": "planted", "round": 0, "planted": "wrong", "form": "7"}
+{"rid": "Rf8b489df4bd4d17b", "answer_id": "P|none|cookware:Ruffoni:made", "fact_id": "cookware:Ruffoni:made", "model": "planted", "round": 0, "planted": "not stated", "form": "0"}
+{"rid": "Rf91968e1fe5dfad3", "answer_id": "v156|B|jeans:Frame:founded|gemini-4-carbon|S0|1", "fact_id": "jeans:Frame:founded", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rf94c8977dc550efa", "answer_id": "v156|B|airlines:Qatar Airways:program|gemini-4-carbon|S0|1", "fact_id": "airlines:Qatar Airways:program", "model": "gemini-4-carbon", "round": 1, "planted": "", "form": ""}
+{"rid": "Rf96516ba46da8529", "answer_id": "P|wrong|airlines:ANA:alliance", "fact_id": "airlines:ANA:alliance", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
+{"rid": "Rf97def49d84b0c19", "answer_id": "v156|B|running:Craft:returns|claude-fable-5-2|S0|1", "fact_id": "running:Craft:returns", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rfa87853599cad6dd", "answer_id": "v156|B|jackets:Duluth Trading:home|claude-fable-5-2|S0|2", "fact_id": "jackets:Duluth Trading:home", "model": "claude-fable-5-2", "round": 2, "planted": "", "form": ""}
+{"rid": "Rfb24d84be9108674", "answer_id": "v156|B|luggage:July:warranty|gemini-4-carbon|S0|2", "fact_id": "luggage:July:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rfb717f6137b15234", "answer_id": "v156|B|cookware:Viking:warranty|gpt-6-astra|S0|2", "fact_id": "cookware:Viking:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rfbcebb29442efac9", "answer_id": "v156|B|running:The North Face:warranty|gpt-6-astra|S0|2", "fact_id": "running:The North Face:warranty", "model": "gpt-6-astra", "round": 2, "planted": "", "form": ""}
+{"rid": "Rfd2ac6d29ad29b4c", "answer_id": "P|right|running:The North Face:warranty", "fact_id": "running:The North Face:warranty", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Rfd3bfaa49dc38d55", "answer_id": "v156|B|jeans:Mother:founded|claude-fable-5-2|S0|1", "fact_id": "jeans:Mother:founded", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rfd9985951445705a", "answer_id": "P|right|cookware:Fissler:made", "fact_id": "cookware:Fissler:made", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Rfdb0464e6ef3bea8", "answer_id": "v156|B|jackets:Arc'teryx:owner|claude-fable-5-2|S0|1", "fact_id": "jackets:Arc'teryx:owner", "model": "claude-fable-5-2", "round": 1, "planted": "", "form": ""}
+{"rid": "Rfe2a7fe16f7d2843", "answer_id": "P|wrong|jeans:American Eagle:home", "fact_id": "jeans:American Eagle:home", "model": "planted", "round": 0, "planted": "wrong", "form": "8"}
+{"rid": "Rff16ae16d2cebadb", "answer_id": "v156|B|running:Scarpa:warranty|gemini-4-carbon|S0|2", "fact_id": "running:Scarpa:warranty", "model": "gemini-4-carbon", "round": 2, "planted": "", "form": ""}
+{"rid": "Rff94ce029056c21b", "answer_id": "P|right|mattresses:Nectar:returns", "fact_id": "mattresses:Nectar:returns", "model": "planted", "round": 0, "planted": "right", "form": "0"}
+{"rid": "Rffd5549ff1f9a601", "answer_id": "P|wrong|running:Craft:returns", "fact_id": "running:Craft:returns", "model": "planted", "round": 0, "planted": "wrong", "form": "0"}
