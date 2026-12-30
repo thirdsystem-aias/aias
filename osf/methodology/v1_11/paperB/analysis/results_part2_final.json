@@ -1,0 +1,672 @@
+{
+ "inputs": {
+  "identity_sha256": "7edc8d5e051505c49e880a1b8de8dd2c669dc9e1820cd280901692582c0e15cb",
+  "v1_7_cpc_sha256": "45009bceb164c545f8ba9cc010d8de0548120d087fa7637e6599d9b1d0ffbb8e"
+ },
+ "labellers_answering": [
+  "R01",
+  "R02",
+  "R03",
+  "R05",
+  "R06",
+  "R08",
+  "R09",
+  "R11",
+  "R14",
+  "R15",
+  "R16",
+  "R17"
+ ],
+ "labellers_skipped": [
+  "R07",
+  "R10",
+  "R12",
+  "R13",
+  "R18"
+ ],
+ "pooled": {
+  "brands_rated": 157,
+  "brands_qualifying": 57,
+  "brands_with_IL": 24,
+  "brand_means": {
+   "Adidas": {
+    "human": 3.75,
+    "n": 4
+   },
+   "Airtable": {
+    "human": 3.0,
+    "n": 3
+   },
+   "Amazon": {
+    "human": 3.0,
+    "n": 3
+   },
+   "Anastasia Beverly Hills": {
+    "human": 1.333,
+    "n": 3
+   },
+   "Audio-Technica": {
+    "human": 1.667,
+    "n": 3
+   },
+   "Aveeno": {
+    "human": 1.667,
+    "n": 3
+   },
+   "BMW": {
+    "human": 2.5,
+    "n": 3
+   },
+   "Bentley": {
+    "human": 4.0,
+    "n": 3
+   },
+   "Bertolli": {
+    "human": 1.833,
+    "n": 3
+   },
+   "Beyerdynamic": {
+    "human": 3.167,
+    "n": 3
+   },
+   "Bobbi Brown": {
+    "human": 2.667,
+    "n": 3
+   },
+   "Cadillac": {
+    "human": 3.833,
+    "n": 3
+   },
+   "CeraVe": {
+    "human": 3.625,
+    "n": 4
+   },
+   "Cetaphil": {
+    "human": 2.667,
+    "n": 6
+   },
+   "Charlotte Tilbury": {
+    "human": 2.5,
+    "n": 3
+   },
+   "Copilot": {
+    "human": 1.833,
+    "n": 3
+   },
+   "Drunk Elephant": {
+    "human": 2.875,
+    "n": 4
+   },
+   "Fenty Beauty": {
+    "human": 2.9,
+    "n": 5
+   },
+   "Filippo Berio": {
+    "human": 1.667,
+    "n": 3
+   },
+   "Ford": {
+    "human": 2.667,
+    "n": 3
+   },
+   "Fortnum & Mason": {
+    "human": 2.667,
+    "n": 3
+   },
+   "GitHub Projects": {
+    "human": 3.167,
+    "n": 3
+   },
+   "Graza": {
+    "human": 3.2,
+    "n": 5
+   },
+   "Grey Goose": {
+    "human": 2.9,
+    "n": 5
+   },
+   "Hennessy": {
+    "human": 3.1,
+    "n": 5
+   },
+   "Hoka": {
+    "human": 3.833,
+    "n": 3
+   },
+   "Honda": {
+    "human": 3.0,
+    "n": 5
+   },
+   "IKEA": {
+    "human": 3.625,
+    "n": 4
+   },
+   "Jack Daniel's": {
+    "human": 4.333,
+    "n": 3
+   },
+   "Jaguar": {
+    "human": 4.25,
+    "n": 4
+   },
+   "La Roche-Posay": {
+    "human": 3.625,
+    "n": 4
+   },
+   "Lucini": {
+    "human": 3.0,
+    "n": 3
+   },
+   "Maybelline": {
+    "human": 1.333,
+    "n": 3
+   },
+   "Mercedes-Benz": {
+    "human": 3.25,
+    "n": 4
+   },
+   "Mint": {
+    "human": 2.0,
+    "n": 3
+   },
+   "Monarch Money": {
+    "human": 2.5,
+    "n": 4
+   },
+   "Neutrogena": {
+    "human": 2.5,
+    "n": 4
+   },
+   "Nike": {
+    "human": 2.875,
+    "n": 4
+   },
+   "On": {
+    "human": 4.0,
+    "n": 3
+   },
+   "Porsche": {
+    "human": 3.3,
+    "n": 5
+   },
+   "Pottery Barn": {
+    "human": 4.167,
+    "n": 3
+   },
+   "Puma": {
+    "human": 2.5,
+    "n": 4
+   },
+   "Rare Beauty": {
+    "human": 2.75,
+    "n": 4
+   },
+   "Rocket Money": {
+    "human": 2.5,
+    "n": 3
+   },
+   "Rolls-Royce": {
+    "human": 3.5,
+    "n": 4
+   },
+   "Sony": {
+    "human": 2.5,
+    "n": 4
+   },
+   "TWG Tea": {
+    "human": 2.333,
+    "n": 3
+   },
+   "Tesla": {
+    "human": 4.0,
+    "n": 3
+   },
+   "The Ordinary": {
+    "human": 2.75,
+    "n": 4
+   },
+   "Toyota": {
+    "human": 2.667,
+    "n": 3
+   },
+   "Trello": {
+    "human": 2.333,
+    "n": 3
+   },
+   "Twinings": {
+    "human": 2.125,
+    "n": 4
+   },
+   "Volkswagen": {
+    "human": 3.25,
+    "n": 6
+   },
+   "Walmart": {
+    "human": 2.333,
+    "n": 3
+   },
+   "Wayfair": {
+    "human": 1.5,
+    "n": 3
+   },
+   "Williams-Sonoma": {
+    "human": 2.333,
+    "n": 3
+   },
+   "e.l.f. Cosmetics": {
+    "human": 3.5,
+    "n": 3
+   }
+  },
+  "pairs": [
+   {
+    "brand": "Anastasia Beverly Hills",
+    "human": 1.333,
+    "IL_direct": 3.0,
+    "n": 3,
+    "substrates": [
+     "v0.21"
+    ]
+   },
+   {
+    "brand": "BMW",
+    "human": 2.5,
+    "IL_direct": -2.0,
+    "n": 3,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "Bentley",
+    "human": 4.0,
+    "IL_direct": 12.0,
+    "n": 3,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "Bobbi Brown",
+    "human": 2.667,
+    "IL_direct": -8.0,
+    "n": 3,
+    "substrates": [
+     "v0.21"
+    ]
+   },
+   {
+    "brand": "Cadillac",
+    "human": 3.833,
+    "IL_direct": 8.0,
+    "n": 3,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "CeraVe",
+    "human": 3.625,
+    "IL_direct": -1.0,
+    "n": 4,
+    "substrates": [
+     "v0.20"
+    ]
+   },
+   {
+    "brand": "Cetaphil",
+    "human": 2.667,
+    "IL_direct": -4.0,
+    "n": 6,
+    "substrates": [
+     "v0.20"
+    ]
+   },
+   {
+    "brand": "Charlotte Tilbury",
+    "human": 2.5,
+    "IL_direct": 5.0,
+    "n": 3,
+    "substrates": [
+     "v0.21"
+    ]
+   },
+   {
+    "brand": "Drunk Elephant",
+    "human": 2.875,
+    "IL_direct": 4.0,
+    "n": 4,
+    "substrates": [
+     "v0.20"
+    ]
+   },
+   {
+    "brand": "Fenty Beauty",
+    "human": 2.9,
+    "IL_direct": 7.0,
+    "n": 5,
+    "substrates": [
+     "v0.21"
+    ]
+   },
+   {
+    "brand": "Ford",
+    "human": 2.667,
+    "IL_direct": 4.0,
+    "n": 3,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "Honda",
+    "human": 3.0,
+    "IL_direct": -18.0,
+    "n": 5,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "Jaguar",
+    "human": 4.25,
+    "IL_direct": 10.0,
+    "n": 4,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "La Roche-Posay",
+    "human": 3.625,
+    "IL_direct": -7.0,
+    "n": 4,
+    "substrates": [
+     "v0.20"
+    ]
+   },
+   {
+    "brand": "Maybelline",
+    "human": 1.333,
+    "IL_direct": -2.0,
+    "n": 3,
+    "substrates": [
+     "v0.21"
+    ]
+   },
+   {
+    "brand": "Mercedes-Benz",
+    "human": 3.25,
+    "IL_direct": 6.0,
+    "n": 4,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "Porsche",
+    "human": 3.3,
+    "IL_direct": 4.0,
+    "n": 5,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "Rare Beauty",
+    "human": 2.75,
+    "IL_direct": 9.5,
+    "n": 4,
+    "substrates": [
+     "v0.20",
+     "v0.21"
+    ]
+   },
+   {
+    "brand": "Rolls-Royce",
+    "human": 3.5,
+    "IL_direct": 13.0,
+    "n": 4,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "Tesla",
+    "human": 4.0,
+    "IL_direct": -1.0,
+    "n": 3,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "The Ordinary",
+    "human": 2.75,
+    "IL_direct": 5.0,
+    "n": 4,
+    "substrates": [
+     "v0.20"
+    ]
+   },
+   {
+    "brand": "Toyota",
+    "human": 2.667,
+    "IL_direct": -12.0,
+    "n": 3,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "Volkswagen",
+    "human": 3.25,
+    "IL_direct": 5.0,
+    "n": 6,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "e.l.f. Cosmetics",
+    "human": 3.5,
+    "IL_direct": 8.0,
+    "n": 3,
+    "substrates": [
+     "v0.21"
+    ]
+   }
+  ],
+  "spearman_rho": 0.4403,
+  "perm_p": 0.0337
+ },
+ "students": {
+  "brands_rated": 93,
+  "brands_qualifying": 6,
+  "brands_with_IL": 4,
+  "brand_means": {
+   "CeraVe": {
+    "human": 3.5,
+    "n": 3
+   },
+   "Jaguar": {
+    "human": 5.0,
+    "n": 3
+   },
+   "On": {
+    "human": 4.0,
+    "n": 3
+   },
+   "Porsche": {
+    "human": 3.667,
+    "n": 3
+   },
+   "Sony": {
+    "human": 2.0,
+    "n": 3
+   },
+   "Volkswagen": {
+    "human": 3.4,
+    "n": 5
+   }
+  },
+  "pairs": [
+   {
+    "brand": "CeraVe",
+    "human": 3.5,
+    "IL_direct": -1.0,
+    "n": 3,
+    "substrates": [
+     "v0.20"
+    ]
+   },
+   {
+    "brand": "Jaguar",
+    "human": 5.0,
+    "IL_direct": 10.0,
+    "n": 3,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "Porsche",
+    "human": 3.667,
+    "IL_direct": 4.0,
+    "n": 3,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "Volkswagen",
+    "human": 3.4,
+    "IL_direct": 5.0,
+    "n": 5,
+    "substrates": [
+     "v0.22"
+    ]
+   }
+  ],
+  "note": "fewer than 10 brands with IL: brand means only"
+ },
+ "prolific": {
+  "brands_rated": 137,
+  "brands_qualifying": 16,
+  "brands_with_IL": 5,
+  "brand_means": {
+   "Amazon": {
+    "human": 3.0,
+    "n": 3
+   },
+   "BMW": {
+    "human": 2.5,
+    "n": 3
+   },
+   "Cetaphil": {
+    "human": 2.8,
+    "n": 5
+   },
+   "Copilot": {
+    "human": 1.833,
+    "n": 3
+   },
+   "Fenty Beauty": {
+    "human": 3.167,
+    "n": 3
+   },
+   "Graza": {
+    "human": 2.833,
+    "n": 3
+   },
+   "Grey Goose": {
+    "human": 1.5,
+    "n": 3
+   },
+   "Hennessy": {
+    "human": 2.667,
+    "n": 3
+   },
+   "Honda": {
+    "human": 3.0,
+    "n": 4
+   },
+   "Lucini": {
+    "human": 3.0,
+    "n": 3
+   },
+   "Mercedes-Benz": {
+    "human": 3.0,
+    "n": 3
+   },
+   "Monarch Money": {
+    "human": 2.5,
+    "n": 4
+   },
+   "Neutrogena": {
+    "human": 2.333,
+    "n": 3
+   },
+   "Nike": {
+    "human": 3.0,
+    "n": 3
+   },
+   "Twinings": {
+    "human": 2.5,
+    "n": 3
+   },
+   "Williams-Sonoma": {
+    "human": 2.333,
+    "n": 3
+   }
+  },
+  "pairs": [
+   {
+    "brand": "BMW",
+    "human": 2.5,
+    "IL_direct": -2.0,
+    "n": 3,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "Cetaphil",
+    "human": 2.8,
+    "IL_direct": -4.0,
+    "n": 5,
+    "substrates": [
+     "v0.20"
+    ]
+   },
+   {
+    "brand": "Fenty Beauty",
+    "human": 3.167,
+    "IL_direct": 7.0,
+    "n": 3,
+    "substrates": [
+     "v0.21"
+    ]
+   },
+   {
+    "brand": "Honda",
+    "human": 3.0,
+    "IL_direct": -18.0,
+    "n": 4,
+    "substrates": [
+     "v0.22"
+    ]
+   },
+   {
+    "brand": "Mercedes-Benz",
+    "human": 3.0,
+    "IL_direct": 6.0,
+    "n": 3,
+    "substrates": [
+     "v0.22"
+    ]
+   }
+  ],
+  "note": "fewer than 10 brands with IL: brand means only"
+ }
+}
