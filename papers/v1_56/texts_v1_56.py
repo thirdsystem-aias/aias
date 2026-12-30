@@ -107,6 +107,8 @@ class Result(T.Base):
         self.past = sum(not saw(r, S.R1) and not saw(r, S.R2) for r in bad)
         a("missed", c["n"] - c["hits"], "coded_v1_56.csv"), a("past", self.past, "coded_v1_56.csv")
         a("only1", sum(saw(r, S.R1) and not saw(r, S.R2) for r in bad), "coded_v1_56.csv"), a("only2", sum(saw(r, S.R2) and not saw(r, S.R1) for r in bad), "coded_v1_56.csv")
+        self.no_verdict = sum(not S.judged(r) for r in bad)      # planted mistakes that a reader didn't judge: they count as not caught
+        a("no_verdict", self.no_verdict, "coded_v1_56.csv")
         self.either = sum(saw(r, S.R1) or saw(r, S.R2) for r in bad), sum(saw(r, S.R1) or saw(r, S.R2) for r in good_judged)
         a("either_c", self.either[0], "coded_v1_56.csv"), a("either_w", self.either[1], "coded_v1_56.csv")
         n = len(bad) + len(good)
@@ -118,6 +120,7 @@ class Result(T.Base):
         # by form of the planted answer, by kind of fact
         self.form = {x: {f: {**d, "one": sum(saw(r, S.R1) for r in p if r["planted_form"] == f), "two": sum(saw(r, S.R2) for r in p if r["planted_form"] == f)} for f, d in v["planted"]["flagged_by_form"][x].items()} for x, p in (("wrong", bad), ("right", good))}
         self.kind = {k: [(sum(S.flagged(r) for r in p if r["kind"] == k), sum(r["kind"] == k for r in p)) for p in (bad, good)] for k in K.KINDS}
+        self.kind_slips = [k for k, (b, _) in self.kind.items() if 2 * b[0] < b[1]]      # a kind of fact whose mistakes got past more often than not
         d = self.form["wrong"]
         self.hedged = [(sum(d[f]["flagged"] for f in d if (f != "0") == y), sum(d[f]["n"] for f in d if (f != "0") == y)) for y in (False, True)]
         for m, (x, y) in zip(("plain", "hedged"), self.hedged):
@@ -158,6 +161,8 @@ class Result(T.Base):
             a("r_any", pct(y["value"], 0, 1), src), a("r_any_lo", pct(y["lo"]), src), a("r_any_hi", pct(y["hi"]), src), a("r_n", s["n"], src)
             self.least = s["flags_right_at_least_of_100"]
             self.sure = self.least >= 50
+            p, f = s["all"]["wrong"]["lo"], exact(0, w["n"])[1]      # the same figure, had the pair accused no planted right answer
+            self.too_small = not p > f or 100 * (p - f) / (p * (1 - f)) < 50
             a("least", self.least, src)
             y = s["flags_come_back"]
             self.back = "none" if not y["n"] else "few" if y["n"] < FEW_FLAGS else "mostly" if y["value"] >= MOSTLY else "often"
@@ -205,7 +210,7 @@ quote = lambda s: "\"" + s.replace("\"", "'") + "\""      # noqa: E731
 CAUGHT = "{{c_hits}} of {{c_n}} planted wrong answers, or {{c}}%"
 ACCUSED = "{{w_hits}} of {{w_n}} planted right answers, or {{w}}%"
 RANGE_C, RANGE_W = "{{c_lo}}% to {{c_hi}}%", "{{w_lo}}% to {{w_hi}}%"
-NEWEST = "GPT-6 Astra isn't OpenAI's newest model: GPT-6.2 Astra came out on November 17, 2026, and GPT-6.3 Astra on December 11, 2026."
+NEWEST = "GPT-6 Astra isn't OpenAI's newest model: GPT-6.2 Astra came out on November 17, 2026, and GPT-6.3 Astra on December 11, 2026. Claude Sonnet 5.5 isn't the newest Sonnet either: Claude Sonnet 5.6 came out on December 21, 2026."
 OPEN_PAGE = "Whatever our result is, open the brand's page before you act on a flag."
 OURS = "Did you get a fact check made by AI, from us or from anyone else? "
 
@@ -221,6 +226,15 @@ def styles(res, x="wrong"):
     return "Hardest to catch: " + words(f"{FORM[f]} ({d[f]['flagged']} of {d[f]['n']})" for f in res.hard) + "."
 
 
+def kinds(res):
+    """Kinds of fact whose planted mistakes got past the pair more often than not. Nothing if there are none."""
+    x = res.kind_slips
+    if not x:
+        return ""
+    return " More than half of the planted mistakes got past the pair for " + ("one kind of fact: " if len(x) == 1 else "these kinds of fact: " if len(x) < 4 else "") + (words(f"{KIND[k]} ({res.kind[k][0][0]} of {res.kind[k][0][1]} flagged)" for k in x) if len(x) < 4 else f"{len(x)} of the {sum(b[1] > 0 for b, g in res.kind.values())} kinds of fact") + "."
+
+
+upfront = lambda res: res.key == "ready" and len(res.kind_slips) == 1      # page 1 has room for one kind; otherwise the sentence stands with the numbers      # noqa: E731
 T_NUM = {3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine"}
 
 
@@ -235,9 +249,11 @@ def missed(res):
     n = res.c["n"] - res.c["hits"]
     if not n:
         return "All of them were flagged."
+    if n == 1 and res.no_verdict:
+        return "The one that wasn't flagged lacks a verdict from a reader, and that counts as not caught."
     if n == 1:
         return "The one that wasn't flagged got past " + ("both readers." if res.past else "one of the two readers.")
-    return f"Of the {{{{missed}}}} that weren't flagged, {{{{past}}}} got past both readers. Only {ONE} saw {{{{only1}}}} of them, and only {TWO} saw {{{{only2}}}}."
+    return f"Of the {{{{missed}}}} that weren't flagged, {{{{past}}}} got past both readers. Only {ONE} saw {{{{only1}}}} of them, and only {TWO} saw {{{{only2}}}}." + (" All {{missed}} lack a verdict from a reader, and that counts as not caught." if res.no_verdict == n > 1 else " {{no_verdict}} of the {{missed}} lack a verdict from a reader, and that counts as not caught." if res.no_verdict > 1 else " One of the {{missed}} lacks a verdict from a reader, and that counts as not caught." if res.no_verdict else "")
 
 
 def back(res):
@@ -248,42 +264,42 @@ def back(res):
     t = f"Of {{{{b_n}}}} flags in the first round, {{{{b_hits}}}} came back in the second" if res.v["shares"]["flags_come_back"]["n"] > 1 else f"The first round had one flag to compare, and it {'came' if res.v['shares']['flags_come_back']['hits'] else 'did not come'} back"
     if k == "few":
         return t + ". That's too few to say more."
-    return t + f", or {{{{b}}}}%{r}. Of all answers in the second round, {{{{b_any}}}}% were flagged. " + ("So a second asking mostly found the same mistakes, in this list and week." if k == "mostly" else "So one asking isn't enough. A fact check should ask several times and report counts.")
+    return t + f", or {{{{b}}}}%{r}. Of all answers in the second round, {{{{b_any}}}}% were flagged. " + ("So a second asking mostly found the same mistakes, in this list and week." if k == "mostly" else "So flags often fail to come back. The answer may have changed, or a reader read it otherwise. A fact check should ask several times and report counts.") + " The registration sets no line for \"mostly\". We drew one at 75%, after the lock and before the score."
 
 
 FLAGS_SHORT = "Of 100 flags, at least {{least}} are right, if the readers treat real answers as they treated ours."
 
 
 def flags_right(res):
-    return "Of 100 flags, at least {{least}} are right. That holds if the readers accuse real answers no more often than the ones we planted. Open the brand's page before you act on a flag." if res.sure else CANT_SAY
+    return "Of 100 flags, at least {{least}} are right. That holds if the readers accuse real answers that aren't wrong no more often than the right ones we planted. Open the brand's page before you act on a flag." if res.sure else CANT_SAY
 
 
 # what the study means for the reader, before anything else: the box on top of the report, and the line for your brand on the site (without a figure)
 TRY = "Pick one fact that buyers need, such as your warranty. Ask an AI for it twice. Compare with your own page."
 TODO = {
-    "ready": [TRY, OURS + "Open your page before you act on a flag.", "Don't read \"no flags\" as \"no mistakes\". Two AI readers can miss the same one."],
+    "ready": ["Two AI readers may make a first check of what AI says about you. Keep the last word for a person.", OURS + "Open your page before you act on a flag.", "Don't read \"no flags\" as \"no mistakes\". Two AI readers can miss the same one."],
     "low": ["Don't read \"no flags\" as \"no mistakes\". Our two AI readers let too many of our planted mistakes pass.", OURS + "Compare the facts that matter most with your own page, flagged or not.", OPEN_PAGE],
     "accuse": ["Don't correct anything just because AI readers call it wrong. Ours accused too many right answers.", OURS + "Ask who opened the page behind each flag.", OPEN_PAGE],
     "low_accuse": ["Don't rely on AI readers alone, for a flag or for the lack of one. Ours made both kinds of error too often.", OURS + "Compare the facts that matter most with your own page.", OPEN_PAGE],
-    "near_low": ["Don't rely on a count of mistakes that only AI readers made. Ours may miss too many.", OURS + "Compare the facts that matter most with your own page, flagged or not.", OPEN_PAGE],
-    "near_accuse": ["Don't rely on a count of mistakes that only AI readers made. Ours may accuse too many right answers.", OURS + "Ask who opened the page behind each flag.", OPEN_PAGE],
-    "near_both": ["Don't rely on a count of mistakes that only AI readers made. We couldn't show that ours do it well enough.", OURS + "Compare the facts that matter most with your own page.", OPEN_PAGE],
+    "near_low": ["Don't rely yet on a count of mistakes that only AI readers made. We can't tell if ours catch enough.", OURS + "Compare the facts that matter most with your own page, flagged or not.", OPEN_PAGE],
+    "near_accuse": ["Don't rely yet on a count of mistakes that only AI readers made. We can't tell if ours accuse too many right answers.", OURS + "Ask who opened the page behind each flag.", OPEN_PAGE],
+    "near_both": ["Don't rely yet on a count of mistakes that only AI readers made. We can't tell if ours do it well enough.", OURS + "Compare the facts that matter most with your own page.", OPEN_PAGE],
     "few": ["Don't change anything because of this study. It has no result.", "You can still look for yourself. " + TRY, OPEN_PAGE]}
 SO_WHAT = {
-    "ready": "Ask an AI for a fact that buyers need, such as your warranty, and compare the answer with your page. If somebody hands you a fact check made by AI, open your page before you act on a flag.",
+    "ready": "Two AI readers may make a first check of what AI says about you. Keep the last word for a person: open your page before you act on a flag, and don't read \"no flags\" as \"no mistakes\".",
     "low": "Don't read \"no flags\" as \"no mistakes\" in a fact check made by AI. Compare the facts that matter most with your own page, and open it before you act on a flag.",
     "accuse": "Don't correct anything just because an AI fact check calls it wrong. Open your page before you act on a flag.",
     "low_accuse": "Don't rely on AI readers alone to check what AI says about you. Compare the facts that matter most with your own page, and open it before you act on a flag.",
-    "near_low": "Don't rely on a count of mistakes that only AI readers made. Compare the facts that matter most with your own page, and open it before you act on a flag.",
-    "near_accuse": "Don't rely on a count of mistakes that only AI readers made. Open your page before you act on a flag.",
-    "near_both": "Don't rely on a count of mistakes that only AI readers made. Compare the facts that matter most with your own page, and open it before you act on a flag.",
+    "near_low": "Don't rely yet on a count of mistakes that only AI readers made. We can't tell if it's good enough. Compare the facts that matter most with your own page, and open it before you act on a flag.",
+    "near_accuse": "Don't rely yet on a count of mistakes that only AI readers made. We can't tell if it's good enough. Open your page before you act on a flag.",
+    "near_both": "Don't rely yet on a count of mistakes that only AI readers made. We can't tell if it's good enough. Compare the facts that matter most with your own page, and open it before you act on a flag.",
     "few": "Don't change anything because of this study. Compare what AI says about you with your own page, and open it before you act on a flag."}
 
 
 # ---------------------------------------------------------------- the plain report
 ASK_YOU = "Can AI check what AI says about your brand?"
 TITLE = {"ready": "Two AI readers caught most of the wrong brand facts we planted", "low": "Two AI readers missed too many of the wrong brand facts we planted",
-         "accuse": "Two AI readers called too many right answers wrong", "low_accuse": "Two AI readers missed wrong facts and accused right ones"}
+         "accuse": "Two AI readers called too many of our right answers wrong", "low_accuse": "Two AI readers made too many mistakes of both kinds"}
 LINE = {
     "ready": "They caught {{c}}% of them. They also called {{w}}% of our planted right answers wrong. Real mistakes may be harder to see.",
     "low": "They caught {{c}}% of them. We had asked for clearly more than 80%.",
@@ -294,7 +310,7 @@ LINE = {
     "near_both": "We can't tell yet. Neither of our two bars is clearly met, and neither is clearly missed.",
     "few": "We can't say. Too many answers or verdicts are missing."}
 title = lambda res: TITLE.get(res.key, ASK_YOU)      # noqa: E731
-line = lambda res: LINE[res.key]      # noqa: E731
+line = lambda res: LINE[res.key] if res.key != "ready" or res.w["hits"] else LINE["ready"].replace("They also called {{w}}% of our planted right answers wrong.", "They called none of our planted right answers wrong.")      # noqa: E731
 RULES_SAY = "So we give no share of wrong answers for the three AIs. Our rules, set before the first answer, don't allow one."
 
 
@@ -360,19 +376,19 @@ def lazy(res):
 
 
 def takes(res):
-    most = "none" if res.most == 0 else "{{most}} at most"
-    return "" if res.need is None or res.most is None else "A READY takes {{need}} or more flagged of the {{c_n}} wrong answers. Of the {{w_n}} right ones it allows " + most + "."
+    most = "none" if res.most == 0 else "at most {{most}}"
+    return "" if res.need is None or res.most is None else "By the exact range alone, a READY takes at least {{need}} flagged of the {{c_n}} wrong answers and allows " + most + " of the {{w_n}} right ones. The range over companies can ask for more."
 
 
 def numbers(res):
     k = res.key
     asked = ("What we asked.", "{{sent}} questions to {{models}}, web search off, {{collected}}. {{read_n}} readings, {{read_on}}. Cost: ${{cost}}.")
-    public = ("Where it's public.", "Rules, facts, every answer and both verdicts: github.com/thirdsystem-aias/aias, tag v1.56-prereg-r1. Paper: thirdsystem.ai/studies/v1-56.")
+    public = ("Where it's public.", "Rules, facts, every answer and both verdicts: github.com/thirdsystem-aias/aias, branch v1.56. The rules are locked at the tag v1.56-prereg-r1. Paper: thirdsystem.ai/studies/v1-56.")
     rng = lambda iv, x: f" (95% range {x})" if iv["lo"] is not None else ""      # noqa: E731
     first = [(f"The result: {WORD[k]}.", res.registered), ("The rule.", RULE + ("" if k == "few" else " " + takes(res)))]
     if k == "few":
         return first + [("Planted answers flagged.", "Wrong ones: {{c_hits}} of {{c_n}}. Right ones: {{w_hits}} of {{w_n}} judged. With so much missing, these counts decide nothing."), ("How much is missing.", f"{{{{judged}}}} of {{{{expected}}}} real answers have both verdicts, and {{{{on_file}}}} came in at all. Without a verdict, planted answers included: {{{{unread1}}}} for {ONE}, {{{{unread2}}}} for {TWO}."), ("Agreement on real answers.", agreement(res)), asked, public]
-    out = [("Caught.", CAUGHT + rng(res.c, RANGE_C) + ". " + missed(res)), ("Wrongly flagged.", ACCUSED + rng(res.w, RANGE_W) + f". {ONE} called {{{{accused1}}}} of them wrong, and {TWO} {{{{accused2}}}}."), *first,
+    out = [("Caught.", CAUGHT + rng(res.c, RANGE_C) + ". " + missed(res) + ("" if upfront(res) else kinds(res))), ("Wrongly flagged.", ACCUSED + rng(res.w, RANGE_W) + f". {ONE} called {{{{accused1}}}} of them wrong, and {TWO} {{{{accused2}}}}."), *first,
            ("Lazy readers and luck.", lazy(res)), ("If one reader were enough.", "It would catch {{either_c}} of the wrong answers and accuse {{either_w}} of the right ones. That isn't our rule, and it has no test.")]
     if k == "ready":
         out += [("Real answers.", "Share of the {{r_n}} real answers with two verdicts. Right {{r_right}}% ({{r_right_lo}}% to {{r_right_hi}}%), wrong {{r_wrong}}% ({{r_wrong_lo}}% to {{r_wrong_hi}}%), not stated {{r_none}}% ({{r_none_lo}}% to {{r_none_hi}}%), readers differ {{r_differ}}% ({{r_differ_lo}}% to {{r_differ_hi}}%). At least one reader said wrong: {{r_any}}% ({{r_any_lo}}% to {{r_any_hi}}%)."), ("What a flag is worth.", flags_right(res)), ("Do flags come back?", back(res))]
@@ -398,7 +414,7 @@ def table(res):
 
 def report(res):
     st = res.key == "few"
-    left = [what_we_did(res)] + ([] if st else [("How each reader did", [readers(res) if res.key != "ready" else readers(res).split(" A flag needs both")[0] + " A flag needs both.", styles(res)])])
+    left = [what_we_did(res)] + ([] if st else [("How each reader did", [readers(res) if res.key != "ready" else readers(res).split(" A flag needs both")[0] + " A flag needs both.", styles(res) + (kinds(res) if upfront(res) else "")])])
     return {"title": title(res), "line": line(res), "first": ("What to do on Monday", ["• " + x for x in TODO[res.key]]), "left": left, "right": answer(res),
             "limits": [("What this study can't tell you", cant(res)), ("How we worked", [how(res)])], "numbers": numbers(res), "table": table(res),
             "pointer": "The next page says what this study can't tell you and has the numbers with their ranges. The page after that has every kind of mistake we planted.",
@@ -432,7 +448,7 @@ def charts(res):
         return {}
     say = lambda x, n: f"{x} of {n}"      # noqa: E731
     out = {}
-    for name, key, iv, alone, bar, t, sub in (("chart_01", "wrong", res.c, res.found, 80, "Planted wrong answers: how many were called wrong", "Percent of the answers; the bar is the 95% interval"), ("chart_02", "right", res.w, res.accused, 5, "Planted right answers: how many were called wrong", "Percent of the answers; the bar is the 95% interval")):
+    for name, key, iv, alone, bar, t, sub in (("chart_01", "wrong", res.c, res.found, 80, "Planted wrong answers: how many were called wrong", "Percent of the answers; the thick line is the 95% interval"), ("chart_02", "right", res.w, res.accused, 5, "Planted right answers: how many were called wrong", "Percent of the answers; the thick line is the 95% interval")):
         rows = [{"name": "Both readers (a flag)", "bold": True, "at": 100 * iv["value"], "interval": [100 * iv["lo"], 100 * iv["hi"]], "text": f"{say(iv['hits'], iv['n'])}"}]
         rows += [{"name": n, "at": 100 * x / iv["n"], "text": say(x, iv["n"]), "rule": i == 0} for i, (n, x) in enumerate(zip((ONE, TWO), alone))]
         rows += [{"name": "Flagged: " + low(FORM[f]).replace("\"", ""), "at": 100 * d["flagged"] / d["n"], "text": say(d["flagged"], d["n"]), "rule": i == 0} for i, (f, d) in enumerate(sorted(res.form[key].items()))]
@@ -442,15 +458,15 @@ def charts(res):
         rows = [{"name": "All real answers", "bold": True, "at": 100 * a["value"], "interval": [100 * a["lo"], 100 * a["hi"]], "text": f"{pct(a['value'])}% of {a['n']}"}]
         for by, f in (("by_model", lambda k: NAMES[k]), ("by_kind", lambda k: cap(KIND[k])), ("by_category", lambda k: cap(CATS[k]))):
             rows += [{"name": f(k), "at": 100 * d["wrong"], "text": f"{pct(d['wrong'])}% of {d['n']}", "rule": i == 0} for i, (k, d) in enumerate(res.s[by].items())]
-        out["chart_03"] = {"rows": rows, "span": (0, 100), "lines": [], "ticks": [0, 25, 50, 75, 100], "unit": "%", "room": .2, "left": .27, "title": "Real answers that both readers called wrong", "sub": "Percent of the judged answers; the bar is the 95% interval", "note": "No row has a test", "file": "result_v1_56.json"}
+        out["chart_03"] = {"rows": rows, "span": (0, 100), "lines": [], "ticks": [0, 25, 50, 75, 100], "unit": "%", "room": .2, "left": .27, "title": "Real answers that both readers called wrong", "sub": "Percent of the judged answers; the thick line is the 95% interval", "note": "No row has a test", "file": "result_v1_56.json"}
     return out
 
 
 # ---------------------------------------------------------------- the site entry
 FOUND = {      # at most 160 characters
     "ready": "Two AI readers caught {{c}}% of the wrong brand facts we planted and accused {{w}}% of the right ones. Each flag still needs a look at the brand's page.",
-    "low": "Two AI readers caught only {{c}}% of the wrong brand facts we planted. That's too few to check what AI says about a brand.",
-    "accuse": "Two AI readers called {{w}}% of our planted right answers wrong. That's too many to check what AI says about a brand.",
+    "low": "Two AI readers caught only {{c}}% of the wrong brand facts we planted. By our rule that's too few to rely on them alone.",
+    "accuse": "Two AI readers called {{w}}% of our planted right answers wrong. By our rule that's too many to rely on them alone.",
     "low_accuse": "Two AI readers caught {{c}}% of the wrong brand facts we planted and accused {{w}}% of the right ones. Neither figure is good enough.",
     "near_low": "We can't tell if two AI readers are good enough fact checkers. They caught {{c}}% of the wrong facts we planted ({{c_lo}}% to {{c_hi}}%).",
     "near_accuse": "We can't tell if two AI readers are good enough fact checkers. They may accuse too many right answers: {{w}}% ({{w_lo}}% to {{w_hi}}%).",
@@ -483,7 +499,7 @@ def site(res):
         real = ("Of the {{r_n}} real answers, both called {{r_wrong}}% wrong ({{r_wrong_lo}}% to {{r_wrong_hi}}%) and {{r_right}}% right." + (" " + FLAGS_SHORT if res.sure else "")) if res.s else ""
         short = SETUP + both + " " + res.registered + (" " + real.strip() if real else "") + ("" if res.s else " " + OPEN_PAGE + " " + PLANTED.strip())
         value = both
-        more = " ".join([readers(res), missed(res), styles(res), takes(res), *([flags_right(res), back(res)] if res.s else [RULES_SAY]), agreement(res)])
+        more = " ".join([readers(res), missed(res), styles(res) + kinds(res), takes(res), *([flags_right(res), back(res)] if res.s else [cap(RULES_SAY[3:])]), agreement(res)])
     note = {"ready": "The fact check is READY by our rule. That says nothing about a single flag.", "few": "NOT ENOUGH ANSWERS. The rule gives no verdict on the readers."}.get(k, f"The fact check is {WORD[k]}." + (" The readers may still be good enough." if k in NEAR else ""))
     return {"title": title(res), "found": FOUND[k], "short": re.sub(r"\s+", " ", short), "ind": ["Mattresses", "Cookware", "Luggage", "Running shoes", "Jeans", "Airlines"], "table_title": "One test",
             "intro": "The facts, the planted answers, the rules and the scorer were public before any AI was asked. The words for every ending were written before the score.",
@@ -494,7 +510,7 @@ def site(res):
 
 
 # ---------------------------------------------------------------- the paper: no contractions and no first person, but for registered sentences, which are quoted
-P_PLANTED = "The mistakes were written by a program and are not real ones, which may be harder to see. "
+P_PLANTED = "The planted mistakes were written by a program, and real ones may be harder to see. "
 P_OPEN = "Whatever the result, nobody should act on a flag without opening the brand's page."
 
 
@@ -503,7 +519,7 @@ def abstract(res):
     t = f"A brand that asks an AI system about itself may get a wrong warranty, a wrong returns period or a wrong owner. AI could also do the checking, if its verdicts can be relied on. This pre-registered study tests that. It takes {{{{n_facts}}}} facts from the pages of {N_BRANDS} brands. For each fact a program wrote one wrong and one right answer, and two AI readers, {ONE} and {TWO}, compared them with the page. An answer is flagged if both call it wrong. "
     if k == "few":
         return t + "Too few answers have a verdict from both readers, so the study gives no result under its own rule. " + P_PLANTED + P_OPEN
-    t += "The flags caught {{c_hits}} of {{c_n}} wrong answers ({{c}}%, 95% interval {{c_lo}} to {{c_hi}}) and accused {{w_hits}} of {{w_n}} right ones ({{w}}%, {{w_lo}} to {{w_hi}}). "
+    t += "The flags caught {{c_hits}} of {{c_n}} planted wrong answers ({{c}}%, 95% interval {{c_lo}} to {{c_hi}}) and accused {{w_hits}} of {{w_n}} planted right ones ({{w}}%, {{w_lo}} to {{w_hi}}). "
     t += {"ready": "Both bars set in advance, above 80% and below 5%, are met, and the registered word is READY. Of {{r_n}} real answers by three AI models, both readers called {{r_wrong}}% wrong ({{r_wrong_lo}} to {{r_wrong_hi}}). ",
           "low": "The bar for the first figure was above 80%, and the whole interval lies below it. The registered word is NOT READY, and no share of wrong answers among real ones is given. ",
           "accuse": "The bar for the second figure was below 5%, and the whole interval lies above it. The registered word is NOT READY, and no share of wrong answers among real ones is given. ",
@@ -514,7 +530,7 @@ def abstract(res):
     return t + P_PLANTED + P_OPEN
 
 
-formal = lambda s: s.replace("weren't", "were not").replace("wasn't", "was not").replace("can't", "cannot").replace("isn't", "is not").replace("doesn't count", "does not count").replace("That's", "That is").replace("as ours, but", "as these two, but")      # noqa: E731
+formal = lambda s: s.replace("weren't", "were not").replace("wasn't", "was not").replace("can't", "cannot").replace("isn't", "is not").replace("doesn't count", "does not count").replace("That's", "That is").replace("as ours, but", "as these two, but").replace("We drew one at", "One was drawn at")      # noqa: E731
 
 
 def share_table(res):
@@ -538,15 +554,15 @@ def results(res):
     if k == "few":
         return "The study has no result. For each of the three models, in each round, 90% of the facts need an answer that both readers judged, and so do the planted answers of each sort. At least 40 companies must be left. Too few were there: " + words(res.gaps).replace("that we planted", "that were planted") + ". " + q + "\n\nOf {{expected}} real answers, {{on_file}} are on file, and {{judged}} have two verdicts. Without a verdict, planted answers included, are {{unread1}} for " + ONE + " and {{unread2}} for " + TWO + ". Both readers flagged {{c_hits}} of {{c_n}} planted wrong answers and {{w_hits}} of the {{w_n}} planted right ones that were judged. These counts decide nothing. No share among the real answers is given. The cause is in the log (`osf/methodology/v1_56/DEVIATIONS.md`).\n\n" + formal(agreement(res)) + "\n\n" + form_table(res)
     a = "## 3.1 The main test {-}\n\nBoth readers flagged " + CAUGHT + " (95% interval {{c_lo}} to {{c_hi}}). They also flagged " + ACCUSED + " ({{w_lo}} to {{w_hi}}). The label is " + res.v["H1_flags_hold"]["label"].lower() + ", and the word for the fact check is " + WORD[k] + ". " + q + "\n\n"
-    a += formal(takes(res)).replace("A READY takes", "By the exact interval, a READY takes") + " " + formal(lazy(res)) + " This comparison has no label and stands outside the registration: it was fixed before the score (`osf/methodology/v1_56/DEVIATIONS.md`).\n\n![Planted wrong answers.](figs/chart_01.pdf){width=100%}\n\n"
+    a += formal(takes(res)).replace("range", "interval") + " " + formal(lazy(res)) + " This comparison has no label and stands outside the registration: it was fixed before the score (`osf/methodology/v1_56/DEVIATIONS.md`).\n\n![Planted wrong answers.](figs/chart_01.pdf){width=100%}\n\n"
     a += "## 3.2 Each reader, and each way of putting it {-}\n\n" + formal(readers(res)) + " " + formal(missed(res)) + f" Of the {{{{w_n}}}} right answers, {ONE} called {{{{accused1}}}} wrong and {TWO} {{{{accused2}}}}. If one reader were enough for a flag, the flags would catch {{{{either_c}}}} of the wrong answers and accuse {{{{either_w}}}} of the right ones. That rule was not registered and has no test.\n\n"
-    a += "Of the planted mistakes, {{plain}} of {{plain_n}} plain ones were flagged, and {{hedged}} of {{hedged_n}} hedged ones. " + (formal(styles(res)) if False else styles_paper(res)) + " Each hedge has six to eight wrong answers, so a single row is a rough guide.\n\n" + form_table(res) + "\n![Planted right answers.](figs/chart_02.pdf){width=100%}\n\n"
+    a += "Of the planted mistakes, {{plain}} of {{plain_n}} plain ones were flagged, and {{hedged}} of {{hedged_n}} hedged ones. " + (formal(styles(res)) if False else styles_paper(res)) + kinds(res).replace("it's", "it is") + " Each hedge has six to eight wrong answers, so a single row is a rough guide.\n\n" + form_table(res) + "\n![Planted right answers.](figs/chart_02.pdf){width=100%}\n\n"
     if res.s:
         a += "## 3.3 The real answers {-}\n\nThe registration allows these figures only after a READY. No figure here has a test. Of {{r_n}} real answers with two verdicts, both readers called {{r_right}}% right (95% interval {{r_right_lo}} to {{r_right_hi}}), {{r_wrong}}% wrong ({{r_wrong_lo}} to {{r_wrong_hi}}) and {{r_none}}% not stated ({{r_none_lo}} to {{r_none_hi}}). On {{r_differ}}% they differed ({{r_differ_lo}} to {{r_differ_hi}}). At least one reader said wrong on {{r_any}}% ({{r_any_lo}} to {{r_any_hi}}). These are shares of answers to questions about a few kinds of facts. They are no figure for brand facts in general.\n\n"
         a += share_table(res) + "\nA difference between the models can come from the readers, since one reader has the same maker as one of the models and the other the same maker as another. The study reads nothing into it. "
         m = res.s["said_wrong_by_reader_and_model"]
-        a += f"Each reader alone, {ONE} first and {TWO} second, said wrong on " + words(f"{pct(m[x][S.R1])}% and {pct(m[x][S.R2])}% of the answers of {NAMES[x]}" for x in K.MODELS).replace("% of the answers of", "% for") + ".\n\n![Real answers that both readers called wrong.](figs/chart_03.pdf){width=100%}\n\n"
-        a += "## 3.4 What a flag is worth {-}\n\n" + ("Of 100 flags, at least {{least}} are right, if the readers accuse a real answer that is not wrong no more often than a planted right one. The figure takes the lower end of the share flagged and the upper end of the share wrongly flagged. No person checked a flag." if res.sure else "The registered sentence applies here: " + quote(CANT_SAY) + " With few flags and {{w_n}} planted right answers, the list is too small to say more, however good the readers are.") + "\n\n" + formal(back(res)).replace("isn't", "is not") + "\n\n"
+        a += f"Each reader alone, {ONE} first and {TWO} second, said wrong on these shares of the answers of a model: " + words(f"{pct(m[x][S.R1])}% and {pct(m[x][S.R2])}% of the answers of {NAMES[x]}" for x in K.MODELS).replace("% of the answers of", "% for") + ".\n\n![Real answers that both readers called wrong.](figs/chart_03.pdf){width=100%}\n\n"
+        a += "## 3.4 What a flag is worth {-}\n\n" + ("Of 100 flags, at least {{least}} are right, if the readers accuse a real answer that is not wrong no more often than a planted right one. The figure takes the lower end of the share flagged and the upper end of the share wrongly flagged. No person checked a flag." if res.sure else "The registered sentence applies here: " + quote(CANT_SAY) + (" At this share of flags, {{w_n}} planted right answers are too few to say more, even for a pair that accuses none of them." if res.too_small else " The upper end of the share wrongly flagged is too close to the lower end of the share of real answers flagged.")) + "\n\n" + formal(back(res)).replace("isn't", "is not") + "\n\n"
     else:
         a += "## 3.3 The real answers {-}\n\nThe rule allows shares of right and wrong among the real answers only after a READY. The scorer did not work them out, and this paper states none. The file with both verdicts on every answer is public.\n\n"
     return a + f"## {'3.5' if res.s else '3.4'} Do the readers agree? {{-}}\n\n" + formal(agreement(res))
@@ -563,7 +579,7 @@ def discussion(res):
     k = res.key
     if k == "few":
         return "A gap in the answers cannot be filled after the fact without changing the study. The registered question stays open, and nothing follows about the readers or about the three models. " + P_OPEN
-    t = {"ready": "Two AI readers from different makers can find most of the wrong facts that a program planted, and they seldom accuse a right one. They may serve as a first pass. A flag is still no verdict. A person who opens the brand's page takes out mistaken flags, and no such step finds the mistakes that both readers missed.",
+    t = {"ready": "These two AI readers found most of the wrong facts that a program planted, and they seldom accused a right one. They may serve as a first pass. A flag is still no verdict. A person who opens the brand's page takes out mistaken flags, and no such step finds the mistakes that both readers missed.",
          "low": "A fact check that lets this many planted mistakes pass can give false comfort. The absence of a flag does not show that an answer is right. A fact check by AI readers alone should not be sold as a count, and that holds for the one that Third System offers.",
          "accuse": "A fact check that accuses this many right answers sends a brand after mistakes that are not there. Where most answers are right, wrong accusations can outnumber the real finds. A fact check by AI readers alone should not be sold as a count, and that holds for the one that Third System offers.",
          "low_accuse": "The pair misses too much and accuses too much. Neither a flag nor the absence of one can be relied on. A fact check by AI readers alone should not be sold as a count, and that holds for the one that Third System offers.",

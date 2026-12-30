@@ -52,7 +52,7 @@ def one(name, d):
     check(first < t["report"].index(quotes(flat(T.fill(X.line(r), r)))[:22].replace("'", "'")) and t["site"].index("For your brand.") < t["site"].index("In short"), f"{name}: the advice isn't first")
     body = [T.fill(x, r) for x in X.TODO[r.key]] + [T.fill(X.SO_WHAT[r.key], r)]
     check(all(len(s.split()) <= 24 for x in body for s in re.split(r"(?<=[.?!]) ", x)), f"{name}: a long sentence in the advice: {max((len(s.split()), s) for x in body for s in re.split(r'(?<=[.?!]) ', x))}")
-    check(all("GPT-6.3 Astra" in x and "GPT-6.2 Astra" in x for x in t.values()) and not re.search(r"(?<!OpenAI's )(?<!the )(newest|latest)|current (AI )?models|today's models|newest models", everything), f"{name}: which model is the newest")
+    check(all("GPT-6.3 Astra" in x and "GPT-6.2 Astra" in x and "Claude Sonnet 5.6" in x for x in t.values()) and not re.search(r"(?<!OpenAI's )(?<!the )(newest|latest)|current (AI )?models|today's models|newest models", everything), f"{name}: which model is the newest")
     check(not re.search(r"words for every ending were written before (any|the first)", everything), f"{name}: says that the words were written before any answer")
     check(f"{X.WORD[r.key]}" in t["paper"] and f"The result: {X.WORD[r.key]}." in t["report"] and X.WORD[r.key] in t["site"], f"{name}: the word of the result")
     check(not any(X.WORD[r.key] != w and f"The result: {w}." in t["report"] for w in X.WORD.values()), f"{name}: another word")
@@ -67,6 +67,7 @@ def one(name, d):
         check(("at least " + str(r.least) + " are right" in t["report"]) == r.sure, f"{name}: the figure on 100 flags")
         check("read nothing into it" in t["report"] and "reads nothing into it" in t["paper"], f"{name}: the gap between models")
         check("no figure for brand facts in general" in t["report"], f"{name}: brand facts in general")
+        check(all(("We drew one at 75%" in t[w] or "One was drawn at 75%" in t[w]) == (r.back in ("mostly", "often")) for w in t), f"{name}: the line for \"mostly\" isn't marked")
     else:
         check(not shares and "Real answers, by" not in t["report"] and "chart_03" not in t["paper"], f"{name}: a share without a READY: {shares}")
     if r.key in X.NEAR:
@@ -79,6 +80,9 @@ def one(name, d):
     # what a READY takes: with fewer caught or more accused the exact range alone would miss the bar
     check(X.exact(r.need, r.c["n"])[0] > .8 >= X.exact(r.need - 1, r.c["n"])[0] and X.exact(r.most, r.w["n"])[1] < .05 <= X.exact(r.most + 1, r.w["n"])[1], f"{name}: what a READY takes")
     check(r.key != "ready" or r.c["hits"] >= r.need and r.w["hits"] <= r.most, f"{name}: a READY with less than it takes")
+    check(all(("lacks a verdict from a reader" in t[w] or "lack a verdict from a reader" in t[w]) == bool(r.no_verdict) for w in t), f"{name}: a mistake without a verdict")
+    check(all(("half of the planted mistakes got past the pair for" in t[w]) == bool(r.kind_slips) for w in t), f"{name}: a kind of fact that mostly got past")
+    check(all("can ask for more" in x for x in t.values()), f"{name}: the range over companies")
     # the sums hang together
     v = {k: int(r.val[k]) for k in ("only1", "only2", "past", "missed", "found1", "found2", "either_c", "c_hits", "plain", "hedged")}
     check(v["found1"] == v["c_hits"] + v["only1"] and v["found2"] == v["c_hits"] + v["only2"] and v["missed"] == v["only1"] + v["only2"] + v["past"] and v["either_c"] == v["c_hits"] + v["only1"] + v["only2"] and v["plain"] + v["hedged"] == v["c_hits"], f"{name}: the counts don't add up")

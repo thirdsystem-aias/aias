@@ -5,6 +5,7 @@ import csv
 import json
 import random
 import sys
+from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -21,18 +22,19 @@ PLANTED = [json.loads(x) for x in (K.PREREG / "planted_v1_56.jsonl").read_text(e
 V = K.VERDICTS
 
 
-def world(right=.8, find=(.98, .98), spare=(.995, .995), pass_forms=(), accuse_forms=(), change=.05, drop=None, unread=(0, 0), exact=None, seed=1):
+def world(right=.8, find=(.98, .98), spare=(.995, .995), pass_forms=(), accuse_forms=(), change=.05, drop=None, unread=(0, 0), exact=None, seed=1, pass_kinds=(), accuse_kinds=(), together=False):
     """right: how often the made-up AIs are right. find, spare: how often each reader sees a mistake, and leaves a right answer alone. pass_forms: forms of mistake that both let pass.
-    accuse_forms: forms of right answers that both call wrong. drop: (model, round, share) of answers that never came. unread: share without a verdict. exact: (caught, accused) sets the two counts of flags."""
+    accuse_forms: forms of right answers that both call wrong. drop: (model, round, share) of answers that never came. unread: share without a verdict. exact: (caught, accused) sets the two counts of flags.
+    pass_kinds, accuse_kinds: kinds of fact whose mistakes both let pass, or whose right answers both call wrong. together: with exact, the mistakes that get past belong to as few companies as possible."""
     g = random.Random(seed)
 
-    def reads(t, i, form=None):
+    def reads(t, i, form=None, kind=None):
         if g.random() < unread[i]:
             return ""
         if t == "wrong":
-            return "right" if form in pass_forms else "wrong" if g.random() < find[i] else g.choice(("right", "not stated"))
+            return "right" if form in pass_forms or kind in pass_kinds and form is not None else "wrong" if g.random() < find[i] else g.choice(("right", "not stated"))
         if t == "right":
-            return "wrong" if form in accuse_forms else "right" if g.random() < spare[i] else g.choice(("wrong", "wrong", "not stated"))
+            return "wrong" if form in accuse_forms or kind in accuse_kinds and form is not None else "right" if g.random() < spare[i] else g.choice(("wrong", "wrong", "not stated"))
         return "not stated" if g.random() < .97 else "right"
     rows, by = [], {f["fact_id"]: f for f in FACTS}
     known = {}
@@ -48,11 +50,12 @@ def world(right=.8, find=(.98, .98), spare=(.995, .995), pass_forms=(), accuse_f
                 if not (drop and drop[0] == m and drop[1] == k and g.random() < drop[2]):
                     row(f"a|{f['fact_id']}|{m}|{k}", f, m, k, "", "", (reads(t, 0), reads(t, 1)))
     for p in PLANTED:
-        row(p["planted_id"], by[p["fact_id"]], "planted", 0, p["verdict"], p["form"], (reads(p["verdict"], 0, p["form"]), reads(p["verdict"], 1, p["form"])))
+        row(p["planted_id"], by[p["fact_id"]], "planted", 0, p["verdict"], p["form"], tuple(reads(p["verdict"], i, p["form"], by[p["fact_id"]]["kind"]) for i in (0, 1)))
     if exact:
         for v, n in zip(("wrong", "right"), exact):
             sub = [r for r in rows if r["planted"] == v]
-            on = set(map(id, g.sample(sub, n)))
+            size = Counter(r["owner_group"] for r in sub)
+            on = set(map(id, sorted(sub, key=lambda r: (size[r["owner_group"]], r["owner_group"]))[:n] if together and v == "wrong" else g.sample(sub, n)))
             for r in sub:
                 r["reader_1"], r["reader_2"] = ("wrong", "wrong") if id(r) in on else (("right", "wrong") if v == "wrong" else ("right", "right"))
     return rows
@@ -69,6 +72,11 @@ WORLDS = {      # name: (ending, what else has to hold, the world)
     "ready_perfect": ("ready", {}, dict(right=.8, find=(1, 1), spare=(1, 1))),
     "ready_one_form_passes": ("ready", {}, dict(right=.8, find=(1, 1), spare=(1, 1), pass_forms=("5",))),
     "ready_just": ("ready", {}, dict(exact=(105, 0))),
+    "ready_one_accused": ("ready", {"sure": False, "too_small": False}, dict(exact=(117, 1))),
+    "ready_one_kind_fails": ("ready", {"kind_slips": ["owner"]}, dict(find=(1, 1), spare=(1, 1), pass_kinds=("owner",))),
+    "ready_some_unread": ("ready", {}, dict(find=(1, 1), spare=(1, 1), unread=(0, .03))),
+    "accuse_one_kind": ("accuse", {}, dict(find=(1, 1), spare=(1, 1), accuse_kinds=("founded",))),
+    "near_low_by_companies": ("near_low", {}, dict(exact=(104, 0), together=True)),
     "low_one_reader": ("low", {}, dict(find=(.98, .6))),
     "low_hedges_pass": ("low", {}, dict(pass_forms=tuple("12345678"))),
     "low_always_right": ("low", {}, dict(find=(0, 0), spare=(1, 1))),

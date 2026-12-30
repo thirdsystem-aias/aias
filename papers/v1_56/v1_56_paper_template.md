@@ -42,7 +42,7 @@ The planted wrong answers are false on purpose. They say nothing about the brand
 
 ## 2.4 The two readers {-}
 
-Claude Sonnet 5.5 and GPT-4o come from two makers, and neither gives an answer in this study. Each read every answer once, with the question, the fact and the words of the page beside it. The rule tells them to use the page and to leave aside what they know. They were not told which model gave an answer, or that some answers were planted. Each verdict is right, wrong or not stated. A program reads the verdict from the last line.
+Claude Sonnet 5.5 and GPT-4o come from two makers, and neither gives an answer in this study. Claude Sonnet 5.5 is not the newest Sonnet: Claude Sonnet 5.6 came out on December 21, 2026. Each read every answer once, with the question, the fact and the words of the page beside it. The rule tells them to use the page and to leave aside what they know. They were not told which model gave an answer, or that some answers were planted. Each verdict is right, wrong or not stated. A program reads the verdict from the last line.
 
 ## 2.5 The rule {-}
 
@@ -77,7 +77,7 @@ All of this holds for made-up answers. Unless too much is missing, section 3 say
 
 The registration, the facts, the questions, the planted answers, the scorer and the second scoring program were locked at a public tag before any model was asked. Before the lock, reviews by other sessions had changed the main test, and the log has each change. {{>ORDER}}
 
-The words of this paper for every possible ending were written on December 30, 2026, after the lock and before the score, by a session that had seen no answer and no verdict. A program chose among them and put in the figures.
+The words of this paper for every possible ending were written on December 30, 2026, after the lock and before the score, by a session that had seen no answer and no verdict. A second session, which had not seen any either, read them all and changed some, also before the score. A program chose among them and put in the figures.
 
 {{>NOTE}}
 
