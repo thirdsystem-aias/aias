@@ -1,0 +1,554 @@
+{
+ "inputs": {
+  "labels_sha256": "844d900c849f350b624fde54d44746c97fe0b470bb70620672a7d67fa3a92bca",
+  "item_key_sha256": "7a352623de52690808d3ad9277227e7662a9e76576d8fa1282be75b6484c6fb2",
+  "sample_sha256": "94d120f4a752d72f4fe96f90523fb3be663b3feba92fc3ff0dcdd2a11da0295e",
+  "judge_raw_sha256": "0517f8e567b12f0fc849edfa702581371977f04b45a30efe6e4ac36c26ebd862",
+  "labels_rows": 1036,
+  "packets_sha256": "f2ac7d0e9b78216e50b28c8d06bdfc24fbbcde1d59bfae7da15bb025e73bc5b0",
+  "item_ids_restored_from_packets": [
+   "R02:42",
+   "R04:57"
+  ]
+ },
+ "labellers": {
+  "submitted": [
+   "R01",
+   "R02",
+   "R03",
+   "R04",
+   "R05",
+   "R06",
+   "R07",
+   "R08",
+   "R09",
+   "R10",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R17",
+   "R18"
+  ],
+  "excluded": {
+   "R04": "submitted after cut-off (2026-12-15 13:44:24 New York)",
+   "R09": "post-hoc screen (non-registered sensitivity)",
+   "R10": "post-hoc screen (non-registered sensitivity)"
+  },
+  "included": [
+   "R01",
+   "R02",
+   "R03",
+   "R05",
+   "R06",
+   "R07",
+   "R08",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R17",
+   "R18"
+  ],
+  "top_tone_share": {
+   "R01": 0.466,
+   "R02": 0.5,
+   "R03": 0.586,
+   "R04": 0.397,
+   "R05": 0.526,
+   "R06": 0.414,
+   "R07": 0.466,
+   "R08": 0.483,
+   "R09": 0.649,
+   "R10": 0.448,
+   "R11": 0.491,
+   "R12": 0.614,
+   "R13": 0.526,
+   "R14": 0.431,
+   "R15": 0.561,
+   "R16": 0.579,
+   "R17": 0.526,
+   "R18": 0.552
+  },
+  "non_registered_includes": [],
+  "judge_rule": "v1.11 (registered)"
+ },
+ "units": {
+  "total": 518,
+  "both_not_about_brand": 4,
+  "coi_units": [
+   "OMNI t1 v0.19::claude-opus-4-5|q4_famous|#Audio-Technica",
+   "OMNI t2 v0.19::claude-opus-4-5|q4_famous|#Sony",
+   "OMNI t2 v0.19::gpt-4o|q3_reference|#Stax"
+  ],
+  "J1_status": {
+   "VALID": 501,
+   "JUDGE_FAIL": 17
+  },
+  "J1_refers_false": 7,
+  "J2_judged": 234
+ },
+ "primary_J1": {
+  "units_in_set": 514,
+  "units_two_human_valences": 339,
+  "alpha_HH": 0.3389,
+  "units_judge_valid": 499,
+  "pairs_JH": 808,
+  "alpha_JH": 0.529,
+  "units_common_for_delta": 328,
+  "alpha_HH_common": 0.3539,
+  "alpha_JH_common": 0.5202,
+  "delta": 0.1663,
+  "B_points": -0.1562,
+  "units_for_B": 480,
+  "alpha_evaluative_nominal": 0.5168,
+  "pairs_evaluative": 829,
+  "alpha_HH_ci": [
+   0.2301,
+   0.4316
+  ],
+  "alpha_JH_ci": [
+   0.4692,
+   0.5841
+  ],
+  "delta_ci": [
+   0.0856,
+   0.2456
+  ],
+  "B_ci": [
+   -1.4989,
+   1.1929
+  ],
+  "alpha_evaluative_ci": [
+   0.4429,
+   0.5828
+  ]
+ },
+ "verdicts": {
+  "V0": "FAIL",
+  "V1": "MARGINAL",
+  "V1_alpha_JH_ge_0667": false,
+  "V1_delta_lower_ge_-0.10": true,
+  "V2": "NO BIAS",
+  "V3": "NOT MET",
+  "PaperB": "INCONCLUSIVE"
+ },
+ "secondary": {
+  "J2": {
+   "units_in_set": 234,
+   "units_two_human_valences": 155,
+   "alpha_HH": 0.1843,
+   "units_judge_valid": 234,
+   "pairs_JH": 381,
+   "alpha_JH": 0.455,
+   "units_common_for_delta": 155,
+   "alpha_HH_common": 0.1843,
+   "alpha_JH_common": 0.4358,
+   "delta": 0.2514,
+   "B_points": 2.1018,
+   "units_for_B": 226,
+   "alpha_evaluative_nominal": 0.4597,
+   "pairs_evaluative": 386,
+   "alpha_HH_ci": [
+    0.0308,
+    0.3336
+   ],
+   "alpha_JH_ci": [
+    0.3662,
+    0.5425
+   ],
+   "delta_ci": [
+    0.1199,
+    0.3696
+   ],
+   "B_ci": [
+    0.1092,
+    4.0929
+   ],
+   "alpha_evaluative_ci": [
+    0.3385,
+    0.5737
+   ],
+   "verdicts_descriptive": {
+    "V0": "NOT EVALUABLE",
+    "V1": "MARGINAL",
+    "V1_alpha_JH_ge_0667": false,
+    "V1_delta_lower_ge_-0.10": true,
+    "V2": "NO BIAS",
+    "V3": "NOT MET",
+    "PaperB": "INCONCLUSIVE"
+   }
+  },
+  "interval_J1": {
+   "units_in_set": 514,
+   "units_two_human_valences": 339,
+   "alpha_HH": 0.3415,
+   "units_judge_valid": 499,
+   "pairs_JH": 808,
+   "alpha_JH": 0.525,
+   "units_common_for_delta": 328,
+   "alpha_HH_common": 0.3546,
+   "alpha_JH_common": 0.5152,
+   "delta": 0.1606,
+   "B_points": -0.1562,
+   "units_for_B": 480,
+   "alpha_evaluative_nominal": 0.5168,
+   "pairs_evaluative": 829
+  },
+  "by_category": {
+   "audiophile headphones": {
+    "units_in_set": 38,
+    "units_two_human_valences": 27,
+    "alpha_HH": 0.396,
+    "units_judge_valid": 36,
+    "pairs_JH": 60,
+    "alpha_JH": 0.5848,
+    "units_common_for_delta": 25,
+    "alpha_HH_common": 0.3969,
+    "alpha_JH_common": 0.5967,
+    "delta": 0.1997,
+    "B_points": 2.1429,
+    "units_for_B": 35,
+    "alpha_evaluative_nominal": 0.5754,
+    "pairs_evaluative": 61
+   },
+   "automotive": {
+    "units_in_set": 40,
+    "units_two_human_valences": 31,
+    "alpha_HH": 0.2451,
+    "units_judge_valid": 39,
+    "pairs_JH": 70,
+    "alpha_JH": 0.4605,
+    "units_common_for_delta": 31,
+    "alpha_HH_common": 0.2451,
+    "alpha_JH_common": 0.4268,
+    "delta": 0.1817,
+    "B_points": 0.641,
+    "units_for_B": 39,
+    "alpha_evaluative_nominal": 0.305,
+    "pairs_evaluative": 70
+   },
+   "cosmetics": {
+    "units_in_set": 40,
+    "units_two_human_valences": 22,
+    "alpha_HH": -0.1411,
+    "units_judge_valid": 39,
+    "pairs_JH": 60,
+    "alpha_JH": 0.3661,
+    "units_common_for_delta": 21,
+    "alpha_HH_common": -0.1414,
+    "alpha_JH_common": 0.292,
+    "delta": 0.4334,
+    "B_points": 3.5256,
+    "units_for_B": 39,
+    "alpha_evaluative_nominal": 0.5255,
+    "pairs_evaluative": 61
+   },
+   "household goods retail": {
+    "units_in_set": 39,
+    "units_two_human_valences": 27,
+    "alpha_HH": 0.3624,
+    "units_judge_valid": 38,
+    "pairs_JH": 62,
+    "alpha_JH": 0.6601,
+    "units_common_for_delta": 25,
+    "alpha_HH_common": 0.3972,
+    "alpha_JH_common": 0.6127,
+    "delta": 0.2155,
+    "B_points": -1.3514,
+    "units_for_B": 37,
+    "alpha_evaluative_nominal": 0.4983,
+    "pairs_evaluative": 65
+   },
+   "personal finance apps": {
+    "units_in_set": 39,
+    "units_two_human_valences": 24,
+    "alpha_HH": 0.4004,
+    "units_judge_valid": 39,
+    "pairs_JH": 61,
+    "alpha_JH": 0.6561,
+    "units_common_for_delta": 24,
+    "alpha_HH_common": 0.4004,
+    "alpha_JH_common": 0.5972,
+    "delta": 0.1967,
+    "B_points": -1.6892,
+    "units_for_B": 37,
+    "alpha_evaluative_nominal": 0.568,
+    "pairs_evaluative": 64
+   },
+   "premium facial skincare": {
+    "units_in_set": 40,
+    "units_two_human_valences": 22,
+    "alpha_HH": 0.1587,
+    "units_judge_valid": 38,
+    "pairs_JH": 57,
+    "alpha_JH": 0.483,
+    "units_common_for_delta": 21,
+    "alpha_HH_common": 0.1343,
+    "alpha_JH_common": 0.5181,
+    "delta": 0.3838,
+    "B_points": 1.0417,
+    "units_for_B": 36,
+    "alpha_evaluative_nominal": 0.4612,
+    "pairs_evaluative": 59
+   },
+   "premium kitchen knives": {
+    "units_in_set": 39,
+    "units_two_human_valences": 24,
+    "alpha_HH": 0.5726,
+    "units_judge_valid": 38,
+    "pairs_JH": 61,
+    "alpha_JH": 0.5517,
+    "units_common_for_delta": 24,
+    "alpha_HH_common": 0.5726,
+    "alpha_JH_common": 0.5774,
+    "delta": 0.0048,
+    "B_points": -0.6757,
+    "units_for_B": 37,
+    "alpha_evaluative_nominal": 0.5134,
+    "pairs_evaluative": 64
+   },
+   "premium olive oil": {
+    "units_in_set": 40,
+    "units_two_human_valences": 29,
+    "alpha_HH": 0.2372,
+    "units_judge_valid": 39,
+    "pairs_JH": 67,
+    "alpha_JH": 0.5725,
+    "units_common_for_delta": 28,
+    "alpha_HH_common": 0.2384,
+    "alpha_JH_common": 0.5113,
+    "delta": 0.2729,
+    "B_points": -3.8462,
+    "units_for_B": 39,
+    "alpha_evaluative_nominal": 0.4885,
+    "pairs_evaluative": 67
+   },
+   "premium spirits": {
+    "units_in_set": 40,
+    "units_two_human_valences": 26,
+    "alpha_HH": 0.1106,
+    "units_judge_valid": 40,
+    "pairs_JH": 63,
+    "alpha_JH": 0.1684,
+    "units_common_for_delta": 26,
+    "alpha_HH_common": 0.1106,
+    "alpha_JH_common": 0.1436,
+    "delta": 0.033,
+    "B_points": 5.4054,
+    "units_for_B": 37,
+    "alpha_evaluative_nominal": -0.0331,
+    "pairs_evaluative": 63
+   },
+   "premium tea": {
+    "units_in_set": 40,
+    "units_two_human_valences": 29,
+    "alpha_HH": 0.3885,
+    "units_judge_valid": 38,
+    "pairs_JH": 66,
+    "alpha_JH": 0.5743,
+    "units_common_for_delta": 28,
+    "alpha_HH_common": 0.4565,
+    "alpha_JH_common": 0.6342,
+    "delta": 0.1777,
+    "B_points": -5.2632,
+    "units_for_B": 38,
+    "alpha_evaluative_nominal": 0.6163,
+    "pairs_evaluative": 67
+   },
+   "project management software": {
+    "units_in_set": 40,
+    "units_two_human_valences": 30,
+    "alpha_HH": 0.405,
+    "units_judge_valid": 37,
+    "pairs_JH": 62,
+    "alpha_JH": 0.4511,
+    "units_common_for_delta": 28,
+    "alpha_HH_common": 0.4669,
+    "alpha_JH_common": 0.5046,
+    "delta": 0.0377,
+    "B_points": -1.8382,
+    "units_for_B": 34,
+    "alpha_evaluative_nominal": 0.4548,
+    "pairs_evaluative": 65
+   },
+   "running shoes": {
+    "units_in_set": 39,
+    "units_two_human_valences": 22,
+    "alpha_HH": 0.4213,
+    "units_judge_valid": 38,
+    "pairs_JH": 55,
+    "alpha_JH": 0.2166,
+    "units_common_for_delta": 21,
+    "alpha_HH_common": 0.4675,
+    "alpha_JH_common": 0.1389,
+    "delta": -0.3286,
+    "B_points": 3.3088,
+    "units_for_B": 34,
+    "alpha_evaluative_nominal": 0.5227,
+    "pairs_evaluative": 59
+   },
+   "skincare": {
+    "units_in_set": 40,
+    "units_two_human_valences": 26,
+    "alpha_HH": 0.2477,
+    "units_judge_valid": 40,
+    "pairs_JH": 64,
+    "alpha_JH": 0.4861,
+    "units_common_for_delta": 26,
+    "alpha_HH_common": 0.2477,
+    "alpha_JH_common": 0.4575,
+    "delta": 0.2097,
+    "B_points": -2.9605,
+    "units_for_B": 38,
+    "alpha_evaluative_nominal": 0.4734,
+    "pairs_evaluative": 64
+   }
+  },
+  "by_block": {
+   "F": {
+    "units_in_set": 198,
+    "units_two_human_valences": 132,
+    "alpha_HH": 0.1823,
+    "units_judge_valid": 194,
+    "pairs_JH": 317,
+    "alpha_JH": 0.4319,
+    "units_common_for_delta": 129,
+    "alpha_HH_common": 0.1829,
+    "alpha_JH_common": 0.408,
+    "delta": 0.225,
+    "B_points": 1.7287,
+    "units_for_B": 188,
+    "alpha_evaluative_nominal": 0.464,
+    "pairs_evaluative": 319
+   },
+   "E": {
+    "units_in_set": 316,
+    "units_two_human_valences": 207,
+    "alpha_HH": 0.4003,
+    "units_judge_valid": 305,
+    "pairs_JH": 491,
+    "alpha_JH": 0.5355,
+    "units_common_for_delta": 199,
+    "alpha_HH_common": 0.4261,
+    "alpha_JH_common": 0.54,
+    "delta": 0.1139,
+    "B_points": -1.3699,
+    "units_for_B": 292,
+    "alpha_evaluative_nominal": 0.5226,
+    "pairs_evaluative": 510
+   }
+  },
+  "refers_to_brand_nominal": {
+   "alpha_nominal": 0.4748,
+   "pairs": 833
+  },
+  "mixed_nominal": {
+   "alpha_nominal": -0.0528,
+   "pairs": 833
+  }
+ },
+ "sensitivity_without_AKG_JBL": {
+  "stats": {
+   "units_in_set": 511,
+   "units_two_human_valences": 337,
+   "alpha_HH": 0.336,
+   "units_judge_valid": 496,
+   "pairs_JH": 803,
+   "alpha_JH": 0.5251,
+   "units_common_for_delta": 326,
+   "alpha_HH_common": 0.3511,
+   "alpha_JH_common": 0.5165,
+   "delta": 0.1653,
+   "B_points": -0.1834,
+   "units_for_B": 477,
+   "alpha_evaluative_nominal": 0.5108,
+   "pairs_evaluative": 824,
+   "alpha_HH_ci": [
+    0.23,
+    0.432
+   ],
+   "alpha_JH_ci": [
+    0.4646,
+    0.578
+   ],
+   "delta_ci": [
+    0.0836,
+    0.2461
+   ],
+   "B_ci": [
+    -1.6271,
+    1.1719
+   ],
+   "alpha_evaluative_ci": [
+    0.4367,
+    0.581
+   ]
+  },
+  "verdicts": {
+   "V0": "FAIL",
+   "V1": "MARGINAL",
+   "V1_alpha_JH_ge_0667": false,
+   "V1_delta_lower_ge_-0.10": true,
+   "V2": "NO BIAS",
+   "V3": "NOT MET",
+   "PaperB": "INCONCLUSIVE"
+  }
+ },
+ "rater_type": {
+  "alpha_HH_within": {
+   "students": 0.4212,
+   "prolific": -0.0467,
+   "across_types": 0.4386,
+   "across_types_ci": [
+    0.3018,
+    0.5546
+   ],
+   "students_ci": [
+    0.2,
+    0.6006
+   ],
+   "prolific_ci": [
+    -0.2536,
+    0.1667
+   ],
+   "units": {
+    "students": 68,
+    "prolific": 84,
+    "across": 187
+   }
+  },
+  "within_type_gap_gt_0.10": true,
+  "alpha_JH_students": 0.5974,
+  "alpha_JH_students_ci": [
+   0.5174,
+   0.6676
+  ],
+  "alpha_JH_prolific": 0.4611,
+  "alpha_JH_prolific_ci": [
+   0.3774,
+   0.5344
+  ],
+  "mean_valence": {
+   "student": 0.8684,
+   "prolific": 0.8307
+  },
+  "mean_valence_J1": 0.8381
+ },
+ "exploratory": {
+  "alpha_HH_both_sure": 0.4199,
+  "units_both_sure": 227,
+  "units_split": 27,
+  "labels_no_judgment_with_nonzero_tone": 22,
+  "source_counts": {
+   "The AI's own voice": 491,
+   "No judgment": 199,
+   "Both": 92,
+   "Quoted sources": 81
+  }
+ }
+}

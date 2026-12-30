@@ -1,0 +1,182 @@
+{
+ "R01": {
+  "type": "student",
+  "labels": 58,
+  "pairs_with_J1": 50,
+  "alpha_with_J1": 0.746,
+  "exact_with_J1": 0.76,
+  "rule_breaks": 0.0,
+  "q2_top_share": 0.81,
+  "q3_top_share": 0.741
+ },
+ "R02": {
+  "type": "student",
+  "labels": 58,
+  "pairs_with_J1": 55,
+  "alpha_with_J1": 0.366,
+  "exact_with_J1": 0.545,
+  "rule_breaks": 0.0,
+  "q2_top_share": 0.931,
+  "q3_top_share": 0.448
+ },
+ "R03": {
+  "type": "student",
+  "labels": 58,
+  "pairs_with_J1": 56,
+  "alpha_with_J1": 0.566,
+  "exact_with_J1": 0.518,
+  "rule_breaks": 0.0,
+  "q2_top_share": 0.534,
+  "q3_top_share": 0.379
+ },
+ "R04": {
+  "type": "student",
+  "labels": 58,
+  "pairs_with_J1": 56,
+  "alpha_with_J1": 0.639,
+  "exact_with_J1": 0.589,
+  "rule_breaks": 0.017,
+  "q2_top_share": 0.534,
+  "q3_top_share": 0.466
+ },
+ "R05": {
+  "type": "student",
+  "labels": 57,
+  "pairs_with_J1": 55,
+  "alpha_with_J1": 0.626,
+  "exact_with_J1": 0.618,
+  "rule_breaks": 0.105,
+  "q2_top_share": 0.895,
+  "q3_top_share": 0.386
+ },
+ "R06": {
+  "type": "student",
+  "labels": 58,
+  "pairs_with_J1": 55,
+  "alpha_with_J1": 0.47,
+  "exact_with_J1": 0.564,
+  "rule_breaks": 0.017,
+  "q2_top_share": 0.776,
+  "q3_top_share": 0.569
+ },
+ "R07": {
+  "type": "student",
+  "labels": 58,
+  "pairs_with_J1": 55,
+  "alpha_with_J1": 0.769,
+  "exact_with_J1": 0.745,
+  "rule_breaks": 0.0,
+  "q2_top_share": 0.862,
+  "q3_top_share": 0.638
+ },
+ "R08": {
+  "type": "student",
+  "labels": 58,
+  "pairs_with_J1": 54,
+  "alpha_with_J1": 0.493,
+  "exact_with_J1": 0.556,
+  "rule_breaks": 0.017,
+  "q2_top_share": 0.517,
+  "q3_top_share": 0.672
+ },
+ "R09": {
+  "type": "prolific",
+  "labels": 57,
+  "pairs_with_J1": 54,
+  "alpha_with_J1": -0.018,
+  "exact_with_J1": 0.5,
+  "rule_breaks": 0.0,
+  "q2_top_share": 1.0,
+  "q3_top_share": 1.0
+ },
+ "R10": {
+  "type": "prolific",
+  "labels": 58,
+  "pairs_with_J1": 57,
+  "alpha_with_J1": -0.219,
+  "exact_with_J1": 0.193,
+  "rule_breaks": 0.621,
+  "q2_top_share": 0.828,
+  "q3_top_share": 0.655
+ },
+ "R11": {
+  "type": "prolific",
+  "labels": 57,
+  "pairs_with_J1": 51,
+  "alpha_with_J1": 0.629,
+  "exact_with_J1": 0.627,
+  "rule_breaks": 0.018,
+  "q2_top_share": 0.789,
+  "q3_top_share": 0.737
+ },
+ "R12": {
+  "type": "prolific",
+  "labels": 57,
+  "pairs_with_J1": 55,
+  "alpha_with_J1": 0.306,
+  "exact_with_J1": 0.527,
+  "rule_breaks": 0.088,
+  "q2_top_share": 0.596,
+  "q3_top_share": 0.526
+ },
+ "R13": {
+  "type": "prolific",
+  "labels": 57,
+  "pairs_with_J1": 54,
+  "alpha_with_J1": 0.214,
+  "exact_with_J1": 0.426,
+  "rule_breaks": 0.053,
+  "q2_top_share": 0.596,
+  "q3_top_share": 0.351
+ },
+ "R14": {
+  "type": "prolific",
+  "labels": 58,
+  "pairs_with_J1": 56,
+  "alpha_with_J1": 0.374,
+  "exact_with_J1": 0.429,
+  "rule_breaks": 0.0,
+  "q2_top_share": 0.862,
+  "q3_top_share": 0.862
+ },
+ "R15": {
+  "type": "prolific",
+  "labels": 57,
+  "pairs_with_J1": 49,
+  "alpha_with_J1": 0.609,
+  "exact_with_J1": 0.694,
+  "rule_breaks": 0.053,
+  "q2_top_share": 0.614,
+  "q3_top_share": 0.386
+ },
+ "R16": {
+  "type": "prolific",
+  "labels": 57,
+  "pairs_with_J1": 53,
+  "alpha_with_J1": 0.061,
+  "exact_with_J1": 0.434,
+  "rule_breaks": 0.0,
+  "q2_top_share": 0.807,
+  "q3_top_share": 0.667
+ },
+ "R17": {
+  "type": "prolific",
+  "labels": 57,
+  "pairs_with_J1": 54,
+  "alpha_with_J1": 0.561,
+  "exact_with_J1": 0.704,
+  "rule_breaks": 0.018,
+  "q2_top_share": 0.509,
+  "q3_top_share": 0.842
+ },
+ "R18": {
+  "type": "prolific",
+  "labels": 58,
+  "pairs_with_J1": 56,
+  "alpha_with_J1": 0.773,
+  "exact_with_J1": 0.821,
+  "rule_breaks": 0.017,
+  "q2_top_share": 0.69,
+  "q3_top_share": 0.707
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "sources": {
+  "results_primary_final_with_type_ci.json": "ef957e52d6fa232d76647f9a24f1fa94f74b244ca6398dd33b65cc06710f8b19",
+  "results_part2_final.json": "f2fabbc1104b3717a6dc41fb4c78a866438bc3f3a7066c5df58727795a2d9455",
+  "results_posthoc_drop_R09_R10.json": "3ecdce46dd0df05bf00cb90ea47313779caa410c2838052b211b9b6d0bc1e239"
+ },
+ "values": {
+  "A_HH": {
+   "display": "0.27",
+   "raw": 0.265,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.alpha_HH"
+  },
+  "A_HH_LO": {
+   "display": "0.17",
+   "raw": 0.1729,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.alpha_HH_ci[0]"
+  },
+  "A_HH_HI": {
+   "display": "0.34",
+   "raw": 0.3445,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.alpha_HH_ci[1]"
+  },
+  "N_HH": {
+   "display": "442",
+   "raw": 442,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.units_two_human_valences"
+  },
+  "A_JH": {
+   "display": "0.45",
+   "raw": 0.4484,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.alpha_JH"
+  },
+  "A_JH_LO": {
+   "display": "0.38",
+   "raw": 0.3844,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.alpha_JH_ci[0]"
+  },
+  "A_JH_HI": {
+   "display": "0.51",
+   "raw": 0.5066,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.alpha_JH_ci[1]"
+  },
+  "PAIRS": {
+   "display": "919",
+   "raw": 919,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.pairs_JH"
+  },
+  "DELTA": {
+   "display": "+0.17",
+   "raw": 0.1678,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.delta"
+  },
+  "DELTA_LO": {
+   "display": "+0.09",
+   "raw": 0.0924,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.delta_ci[0]"
+  },
+  "DELTA_HI": {
+   "display": "+0.24",
+   "raw": 0.2428,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.delta_ci[1]"
+  },
+  "B": {
+   "display": "−1.0",
+   "raw": -0.9674,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.B_points"
+  },
+  "B_LO": {
+   "display": "−2.4",
+   "raw": -2.4177,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.B_ci[0]"
+  },
+  "B_HI": {
+   "display": "+0.5",
+   "raw": 0.4837,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.B_ci[1]"
+  },
+  "A_EV": {
+   "display": "0.46",
+   "raw": 0.4641,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "primary_J1.alpha_evaluative_nominal"
+  },
+  "A_STU": {
+   "display": "0.42",
+   "raw": 0.4212,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "rater_type.alpha_HH_within.students"
+  },
+  "N_STU": {
+   "display": "68",
+   "raw": 68,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "rater_type.alpha_HH_within.units.students"
+  },
+  "A_PRO": {
+   "display": "0.03",
+   "raw": 0.0257,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "rater_type.alpha_HH_within.prolific"
+  },
+  "N_PRO": {
+   "display": "141",
+   "raw": 141,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "rater_type.alpha_HH_within.units.prolific"
+  },
+  "A_X": {
+   "display": "0.33",
+   "raw": 0.3329,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "rater_type.alpha_HH_within.across_types"
+  },
+  "A_JSTU": {
+   "display": "0.60",
+   "raw": 0.5974,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "rater_type.alpha_JH_students"
+  },
+  "A_JPRO": {
+   "display": "0.34",
+   "raw": 0.3375,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "rater_type.alpha_JH_prolific"
+  },
+  "N_LABELLERS": {
+   "display": "17",
+   "raw": 17,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "labellers.included (count)"
+  },
+  "N_STUDENTS": {
+   "display": "7",
+   "raw": 7,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "labellers.included (R01-R08)"
+  },
+  "N_PROLIFIC": {
+   "display": "10",
+   "raw": 10,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "labellers.included (R09-R18)"
+  },
+  "N_UNITS": {
+   "display": "518",
+   "raw": 518,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "units.total"
+  },
+  "N_LABELS": {
+   "display": "1,036",
+   "raw": 1036,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "inputs.labels_rows"
+  },
+  "N_SPLIT": {
+   "display": "48",
+   "raw": 48,
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "exploratory.units_split"
+  },
+  "GATE": {
+   "display": "0.667",
+   "raw": 0.667,
+   "source": "pre-registration r1 section 2",
+   "path": "rule"
+  },
+  "MARGIN": {
+   "display": "−0.10",
+   "raw": -0.1,
+   "source": "pre-registration r1 section 2",
+   "path": "rule"
+  },
+  "BIAS": {
+   "display": "5",
+   "raw": 5.0,
+   "source": "pre-registration r1 section 2",
+   "path": "rule"
+  },
+  "RHO": {
+   "display": "0.44",
+   "raw": 0.4403,
+   "source": "results_part2_final.json",
+   "path": "pooled.spearman_rho"
+  },
+  "RHO_P": {
+   "display": "0.034",
+   "raw": 0.0337,
+   "source": "results_part2_final.json",
+   "path": "pooled.perm_p"
+  },
+  "RHO_N": {
+   "display": "24",
+   "raw": 24,
+   "source": "results_part2_final.json",
+   "path": "pooled.brands_with_IL"
+  },
+  "A_HH_POST": {
+   "display": "0.34",
+   "raw": 0.3389,
+   "source": "results_posthoc_drop_R09_R10.json",
+   "path": "primary_J1.alpha_HH (R09, R10 removed; non-registered)"
+  },
+  "SHA_LABELS": {
+   "display": "844d900c",
+   "raw": "844d900c",
+   "source": "results_primary_final_with_type_ci.json",
+   "path": "inputs.labels_sha256[:8]"
+  }
+ },
+ "report_code": "TS-BR-v1.11B-r1",
+ "pdf": "reports/briefs/v1_11B/TS-BR-v1.11B-r1_people-did-not-agree-on-the-tone-of-ai-answers-so-the-ai.pdf",
+ "keys_used_in_text": [
+  "A_HH",
+  "A_HH_HI",
+  "A_HH_LO",
+  "A_HH_POST",
+  "A_JH",
+  "A_JH_HI",
+  "A_JH_LO",
+  "A_JPRO",
+  "A_JSTU",
+  "A_PRO",
+  "A_STU",
+  "B",
+  "BIAS",
+  "B_HI",
+  "B_LO",
+  "DELTA",
+  "DELTA_HI",
+  "DELTA_LO",
+  "GATE",
+  "N_HH",
+  "N_LABELLERS",
+  "N_LABELS",
+  "N_PROLIFIC",
+  "N_STUDENTS",
+  "N_UNITS",
+  "PAIRS",
+  "RHO",
+  "RHO_N",
+  "RHO_P"
+ ],
+ "digit_audit": {
+  "checked": 73,
+  "unknown": []
+ }
+}
