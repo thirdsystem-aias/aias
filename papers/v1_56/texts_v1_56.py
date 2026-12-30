@@ -321,10 +321,11 @@ AFTER = {
                "**{{x_other}}** give another value than the page. **{{x_old}}** give an older one. In **{{x_beside}}** the page's value is there too, beside another one.",
                "For {{x_six}} returns periods all six answers were flagged, and for {{x_same}} of them all six gave the same number. So AIs that agree can be wrong together. Of the {{x_returns}} flagged answers on returns, {{x_30}} said 30 days.",
                "The readers differ on {{x_differ}} answers. In {{x_strict}}, {TWO} was too strict, such as on 100 days for 100 nights."],
-    "so_what": "Start with your returns period: ask AI for it, and compare the answer with your page. AI can make the first check of the rest. Open your page before you act on a flag, and don't take \"no flags\" for \"no mistakes\".",
+    "so_what": "Start with your returns period: ask AI for it, and compare the answer with your page. Two AI models can make a first check of the rest. Open your page before you act on a flag, and don't take \"no flags\" for \"no mistakes\".",
     "site_line": "Two AI readers caught all {{c_n}} mistakes we planted. Real ones can be vaguer, so a person has the last word.",
     "found": "Two AI readers caught all {{c_n}} wrong brand facts we planted and flagged no right answer of ours. Real mistakes can be vaguer, so a person has the last word.",
     "ai": " A few were corrected or added after the result, and the study's log quotes them."}
+CLIENTS = "We didn't test the check that our clients get. Their answers are longer, they're read against a whole list of facts, and one of the two AI models can be another one. OpenAI switches GPT-4o off on January 14, 2027."      # Entry 7
 AFTER = {k: [x.replace("{TWO}", TWO).replace("{ONE}", ONE) for x in v] if isinstance(v, list) else v.replace("{TWO}", TWO).replace("{ONE}", ONE) for k, v in AFTER.items()}
 
 
@@ -402,9 +403,9 @@ def answer(res):
 def cant(res):
     return ["**How it goes with real mistakes.** We wrote the planted ones, and real ones may be harder to see. A kind of mistake that we didn't think of can get past both readers.",
             "**Who is right in the end.** No person checked a verdict, and no person read the flags. " + OPEN_PAGE.replace("Whatever our result is, open", "So open") + " That takes out mistaken flags. It doesn't find what both readers missed.",
-            "**What other facts would bring.** Every fact is one that a brand states plainly on a page. AI may do worse on facts that are hard to find.",
+            "**What other facts would bring.** " + ("Ours stand plainly on a page." if res.after else "Every fact is one that a brand states plainly on a page.") + " AI may do worse on facts that are hard to find.",
             "**Anything about one brand.** Each brand has two or three facts. The page itself can be out of date.",
-            "**What the apps say.** We asked with web search off. The apps often search, and they may answer otherwise."]
+            "**What the apps say.** We asked with web search off. The apps often search, and they may answer otherwise.", *(["**The check that our clients get.** We didn't test it. " + CLIENTS.split(". ", 1)[1]] if res.after else [])]
 
 
 def in_batch(res):
@@ -414,7 +415,7 @@ def in_batch(res):
 
 def how(res):
     return (f"The facts come from {N_BRANDS} brands of {N_FIRMS} companies in seven kinds of business. A second AI session opened every page again. Three AI models got one fixed question for each fact, twice, at least 20 hours apart. The two readers, {ONE} and {TWO}, gave none of those answers. "
-            "Every second planted answer was hedged, the way AI often talks. The hedges are in the table. " + in_batch(res) + NEWEST + " We made no full search of the literature.")
+            "Every second planted answer was hedged, the way AI often talks. " + ("" if res.after else "The hedges are in the table. ") + in_batch(res) + NEWEST + " We made no full search of the literature.")
 
 
 INTERESTS = ("The author is employed by a consumer-electronics company. Other companies in the corporate group that employs the author, including its ad agencies, work with many brands, and some may be in this study. "
@@ -452,7 +453,7 @@ def numbers(res):
            ("Lazy readers and luck.", lazy(res)), ("If one reader were enough.", "It would catch {{either_c}} of the wrong answers and accuse {{either_w}} of the right ones. That isn't our rule, and it has no test.")]
     if k == "ready":
         out += [("Real answers.", "Share of the {{r_n}} real answers with two verdicts. Right {{r_right}}% ({{r_right_lo}}% to {{r_right_hi}}%), wrong {{r_wrong}}% ({{r_wrong_lo}}% to {{r_wrong_hi}}%), not stated {{r_none}}% ({{r_none_lo}}% to {{r_none_hi}}%), readers differ {{r_differ}}% ({{r_differ_lo}}% to {{r_differ_hi}}%). At least one reader said wrong: {{r_any}}% ({{r_any_lo}}% to {{r_any_hi}}%)."), ("What a flag is worth.", AFTER["worth_long"] if res.after else flags_right(res)), ("Do flags come back?", back(res))]
-    return out + [("Agreement on real answers.", agreement(res)), asked, public]
+    return out + [("Agreement on real answers.", agreement(res) + (" " + AFTER["looked"][3] if res.after else "")), asked, public]
 
 
 def table(res):
@@ -476,7 +477,7 @@ def report(res):
     st = res.key == "few"
     left = [what_we_did(res), ("Why two readers", [AFTER["each"]])] if res.after else [what_we_did(res)] + ([] if st else [("How each reader did", [readers(res) if res.key != "ready" else readers(res).split(" A flag needs both")[0] + " A flag needs both.", styles(res) + (kinds(res) if upfront(res) else "")])])
     return {"title": title(res), "line": line(res), "first": ("What to do on Monday", ["• " + x for x in (AFTER["todo"] if res.after else TODO[res.key])]), "left": left, "right": answer(res),
-            "limits": [("What this study can't tell you", cant(res)), *([("What kind of mistakes we found", AFTER["looked"])] if res.after else []), ("How we worked", [how(res)])], "numbers": numbers(res), "table": table(res),
+            "limits": [("What this study can't tell you", cant(res)), *([("What kind of mistakes we found", AFTER["looked"][:3])] if res.after else []), ("How we worked", [how(res)])], "numbers": numbers(res), "table": table(res),
             "pointer": "The next page says what this study can't tell you and has the numbers with their ranges. The page after that has every kind of mistake we planted.",
             "must": [res.registered, "open the brand's page before you act on a flag", ALPHA, *([CANT_SAY] if res.key == "ready" and not res.sure else [])] if not (st and res.g["same_verdict"]["value"] is None) else [res.registered],
             "disc": {"conflicts_of_interest": INTERESTS, "held_out_brands": "We held back no result. Before the draw, a program took out the brands that carry a mark in the program's public list of ties. Consumer electronics and smart beds weren't among the kinds of business. One brand, Lee, left before the lock, because its new owner is on that list. The public files list every brand that we opened, kept or dropped.",
@@ -579,7 +580,7 @@ def site(res):
             "intro": "The facts, the planted answers, the rules and the scorer were public before any AI was asked. The words for every ending were written before the score." + (" We corrected and added a few after the result, and the study's log quotes them." if res.after else ""),
             "rows": [{"id": "1", "name": "Flags by two AI readers hold", "role": "Main test", "value": value, "bar": RULE, "verdict": VERDICT[k][0], "shown": VERDICT[k][1], "ask": ASK_YOU, "note": note}],
             "so_what": AFTER["so_what"] if res.after else SO_WHAT[k], "line": AFTER["site_line"] if res.after else line(res), "figure": figure(res), "more": more + " " + NEWEST,
-            "limits": "No person checked a verdict or read the flags. " + PLANTED + "A kind of mistake that we didn't think of can get past both readers. The facts are of a few kinds, and web search was off. " + OPEN_PAGE,
+            "limits": "No person checked a verdict or read the flags. " + PLANTED + "A kind of mistake that we didn't think of can get past both readers. The facts are of a few kinds, and web search was off. " + OPEN_PAGE + (" " + CLIENTS if res.after else ""),
             "caption": quote(F.question(next(r for r in FACTS if r["brand"] == "Saatva" and r["kind"] == "warranty")) if any(r["brand"] == "Saatva" and r["kind"] == "warranty" for r in FACTS) else F.question(FACTS[0])) + " One of {{n_facts}} questions, one for each fact.", "topic": "Whether two AI readers can check the facts in AI answers about brands"}
 
 

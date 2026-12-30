@@ -201,3 +201,26 @@ b311dbdcc3d00ce7c45813984d882505c14d2efbd9150cd14c974edd6d7e1bdd  papers/v1_56/v
 ```
 
 **Effect on the questions, the rules, the labels and the scorers:** none.
+
+## Entry 7 (December 30, 2026, after the score and after the paper): what the study says about the check that clients get
+
+**What.** The report and the site entry said that a READY helps to sell our fact check, and they didn't say that the check our clients get is another one. A reader could take the result for a test of it. The sentences below were added before the report and the site entry came out. The paper is public and stays as it is.
+
+| Where | Old | New |
+|---|---|---|
+| Report, What this study can't tell you | Nothing | The check that our clients get. We didn't test it. Their answers are longer, they're read against a whole list of facts, and one of the two AI models can be another one. OpenAI switches GPT-4o off on January 14, 2027. |
+| Site, what it can't show | Nothing | We didn't test the check that our clients get. Their answers are longer, they're read against a whole list of facts, and one of the two AI models can be another one. OpenAI switches GPT-4o off on January 14, 2027. |
+| Site, for your brand | AI can make the first check of the rest. | Two AI models can make a first check of the rest. |
+| Report, for room: other facts | Every fact is one that a brand states plainly on a page. | Ours stand plainly on a page. |
+| Report, for room: how we worked | The hedges are in the table. | The sentence went. The table is on the next page |
+| Report, for room: the 13 answers on which the readers differ | In the block What kind of mistakes we found | The same words, in the box The numbers |
+
+The date for GPT-4o is from OpenAI's page on deprecations (https://developers.openai.com/api/docs/deprecations, read on December 30, 2026).
+
+**SHA-256.** This takes the place of the sum of the same file in Entry 6. The paper's text and its figures come out the same with it.
+
+```
+2c2d41b6237179e7fa585dbe4fbcab3fda2a90646e583d4a5f40eb94e572aa2a  papers/v1_56/texts_v1_56.py
+```
+
+**Effect on the questions, the rules, the labels and the scorers:** none.
