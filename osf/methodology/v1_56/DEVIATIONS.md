@@ -59,3 +59,9 @@ After that, one session read all 274 planted answers beside the facts and looked
 The same session opened the pages behind the companies whose source had been seen by its title only. All companies stay as they were.
 
 The program that puts the lists together now refuses a fact without an id, one company written in two ways, and one fact listed with two companies, kinds or categories.
+
+## Entry 4. Newer models on the day of the answers (December 30, 2026, after the lock and before the readers and the score)
+
+This study asks GPT-6 Astra. It isn't OpenAI's newest: GPT-6.2 Astra came out on November 17, 2026, and GPT-6.3 Astra on December 11, 2026 (OpenAI's changelog, https://developers.openai.com/api/docs/changelog). The registration names the panel of v0.80 and doesn't mention this. One of the two readers, Claude Sonnet 5.5, also has a newer version, Claude Sonnet 5.6 (December 21, 2026). Nothing is swapped, as registered. No text of this study calls its models the newest.
+
+**Effect on the questions, the rules, the labels and the scorers:** none.
