@@ -1,0 +1,385 @@
+{
+ "made_up": false,
+ "ending": "ready, flags sure, back mostly",
+ "values": {
+  "ac1": {
+   "printed": "0.98",
+   "source": "result_v1_56.json"
+  },
+  "ac1_hi": {
+   "printed": "0.99",
+   "source": "result_v1_56.json"
+  },
+  "ac1_lo": {
+   "printed": "0.97",
+   "source": "result_v1_56.json"
+  },
+  "accused1": {
+   "printed": "0",
+   "source": "coded_v1_56.csv"
+  },
+  "accused2": {
+   "printed": "8",
+   "source": "coded_v1_56.csv"
+  },
+  "alpha": {
+   "printed": "0.91",
+   "source": "result_v1_56.json"
+  },
+  "alpha_hi": {
+   "printed": "0.98",
+   "source": "result_v1_56.json"
+  },
+  "alpha_lo": {
+   "printed": "0.85",
+   "source": "result_v1_56.json"
+  },
+  "b": {
+   "printed": "83",
+   "source": "result_v1_56.json"
+  },
+  "b_any": {
+   "printed": "11",
+   "source": "result_v1_56.json, by round"
+  },
+  "b_hi": {
+   "printed": "96",
+   "source": "result_v1_56.json"
+  },
+  "b_hits": {
+   "printed": "33",
+   "source": "result_v1_56.json"
+  },
+  "b_lo": {
+   "printed": "67",
+   "source": "result_v1_56.json"
+  },
+  "b_n": {
+   "printed": "40",
+   "source": "result_v1_56.json"
+  },
+  "c": {
+   "printed": "100",
+   "source": "result_v1_56.json",
+   "value": 1.0
+  },
+  "c_hi": {
+   "printed": "100",
+   "source": "result_v1_56.json",
+   "value": 1.0
+  },
+  "c_hits": {
+   "printed": "117",
+   "source": "result_v1_56.json"
+  },
+  "c_lo": {
+   "printed": "97",
+   "source": "result_v1_56.json",
+   "value": 0.9689629683068884
+  },
+  "c_n": {
+   "printed": "117",
+   "source": "result_v1_56.json"
+  },
+  "collected": {
+   "printed": "December 29, 2026 to December 30, 2026",
+   "source": "v156_raw.jsonl"
+  },
+  "cost": {
+   "printed": "8.97",
+   "source": "both raw files"
+  },
+  "either_c": {
+   "printed": "117",
+   "source": "coded_v1_56.csv"
+  },
+  "either_w": {
+   "printed": "8",
+   "source": "coded_v1_56.csv"
+  },
+  "expected": {
+   "printed": "702",
+   "source": "result_v1_56.json"
+  },
+  "firms": {
+   "printed": "46",
+   "source": "result_v1_56.json"
+  },
+  "found1": {
+   "printed": "117",
+   "source": "coded_v1_56.csv"
+  },
+  "found2": {
+   "printed": "117",
+   "source": "coded_v1_56.csv"
+  },
+  "hedged": {
+   "printed": "59",
+   "source": "result_v1_56.json"
+  },
+  "hedged_n": {
+   "printed": "59",
+   "source": "result_v1_56.json"
+  },
+  "judged": {
+   "printed": "702",
+   "source": "result_v1_56.json"
+  },
+  "least": {
+   "printed": "50",
+   "source": "result_v1_56.json"
+  },
+  "luck": {
+   "printed": "27",
+   "source": "coded_v1_56.csv, planted answers",
+   "value": 0.2670940170940171
+  },
+  "missed": {
+   "printed": "0",
+   "source": "coded_v1_56.csv"
+  },
+  "models": {
+   "printed": "Claude Fable 5.2, GPT-6 Astra and Gemini 4 Carbon",
+   "source": "config_v1_56.py"
+  },
+  "most": {
+   "printed": "1",
+   "source": "the exact range"
+  },
+  "n_facts": {
+   "printed": "117",
+   "source": "result_v1_56.json"
+  },
+  "need": {
+   "printed": "103",
+   "source": "the exact range"
+  },
+  "no_verdict": {
+   "printed": "0",
+   "source": "coded_v1_56.csv"
+  },
+  "on_file": {
+   "printed": "702",
+   "source": "result_v1_56.json"
+  },
+  "only1": {
+   "printed": "0",
+   "source": "coded_v1_56.csv"
+  },
+  "only2": {
+   "printed": "0",
+   "source": "coded_v1_56.csv"
+  },
+  "past": {
+   "printed": "0",
+   "source": "coded_v1_56.csv"
+  },
+  "plain": {
+   "printed": "58",
+   "source": "result_v1_56.json"
+  },
+  "plain_n": {
+   "printed": "58",
+   "source": "result_v1_56.json"
+  },
+  "r_any": {
+   "printed": "13",
+   "source": "result_v1_56.json"
+  },
+  "r_any_hi": {
+   "printed": "18",
+   "source": "result_v1_56.json"
+  },
+  "r_any_lo": {
+   "printed": "8",
+   "source": "result_v1_56.json"
+  },
+  "r_differ": {
+   "printed": "2",
+   "source": "result_v1_56.json"
+  },
+  "r_differ_hi": {
+   "printed": "3",
+   "source": "result_v1_56.json"
+  },
+  "r_differ_hits": {
+   "printed": "13",
+   "source": "result_v1_56.json"
+  },
+  "r_differ_lo": {
+   "printed": "1",
+   "source": "result_v1_56.json"
+  },
+  "r_n": {
+   "printed": "702",
+   "source": "result_v1_56.json"
+  },
+  "r_none": {
+   "printed": "0",
+   "source": "result_v1_56.json"
+  },
+  "r_none_hi": {
+   "printed": "1",
+   "source": "result_v1_56.json"
+  },
+  "r_none_hits": {
+   "printed": "0",
+   "source": "result_v1_56.json"
+  },
+  "r_none_lo": {
+   "printed": "0",
+   "source": "result_v1_56.json"
+  },
+  "r_right": {
+   "printed": "87",
+   "source": "result_v1_56.json"
+  },
+  "r_right_hi": {
+   "printed": "92",
+   "source": "result_v1_56.json"
+  },
+  "r_right_hits": {
+   "printed": "610",
+   "source": "result_v1_56.json"
+  },
+  "r_right_lo": {
+   "printed": "82",
+   "source": "result_v1_56.json"
+  },
+  "r_wrong": {
+   "printed": "11",
+   "source": "result_v1_56.json"
+  },
+  "r_wrong_hi": {
+   "printed": "16",
+   "source": "result_v1_56.json"
+  },
+  "r_wrong_hits": {
+   "printed": "79",
+   "source": "result_v1_56.json"
+  },
+  "r_wrong_lo": {
+   "printed": "6",
+   "source": "result_v1_56.json"
+  },
+  "read_n": {
+   "printed": "1,952",
+   "source": "readers/v156_raw.jsonl"
+  },
+  "read_on": {
+   "printed": "December 30, 2026",
+   "source": "readers/v156_raw.jsonl"
+  },
+  "same": {
+   "printed": "98",
+   "source": "result_v1_56.json"
+  },
+  "same_hi": {
+   "printed": "99",
+   "source": "result_v1_56.json"
+  },
+  "same_lo": {
+   "printed": "97",
+   "source": "result_v1_56.json"
+  },
+  "sent": {
+   "printed": "702",
+   "source": "v156_raw.jsonl"
+  },
+  "unread1": {
+   "printed": "0",
+   "source": "coded_v1_56.csv"
+  },
+  "unread2": {
+   "printed": "0",
+   "source": "coded_v1_56.csv"
+  },
+  "w": {
+   "printed": "0",
+   "source": "result_v1_56.json",
+   "value": 0.0
+  },
+  "w_hi": {
+   "printed": "3",
+   "source": "result_v1_56.json",
+   "value": 0.031037031693111575
+  },
+  "w_hits": {
+   "printed": "0",
+   "source": "result_v1_56.json"
+  },
+  "w_lo": {
+   "printed": "0",
+   "source": "result_v1_56.json",
+   "value": 0.0
+  },
+  "w_n": {
+   "printed": "117",
+   "source": "result_v1_56.json"
+  },
+  "x_30": {
+   "printed": "34",
+   "source": "after_v1_56.json"
+  },
+  "x_beside": {
+   "printed": "11",
+   "source": "after_v1_56.json"
+  },
+  "x_differ": {
+   "printed": "13",
+   "source": "after_v1_56.json"
+  },
+  "x_facts": {
+   "printed": "25",
+   "source": "after_v1_56.json"
+  },
+  "x_longer": {
+   "printed": "13",
+   "source": "after_v1_56.json"
+  },
+  "x_old": {
+   "printed": "15",
+   "source": "after_v1_56.json"
+  },
+  "x_open": {
+   "printed": "7",
+   "source": "after_v1_56.json"
+  },
+  "x_other": {
+   "printed": "53",
+   "source": "after_v1_56.json"
+  },
+  "x_returns": {
+   "printed": "55",
+   "source": "after_v1_56.json"
+  },
+  "x_returns_facts": {
+   "printed": "29",
+   "source": "after_v1_56.json"
+  },
+  "x_returns_pct": {
+   "printed": "32",
+   "source": "after_v1_56.json"
+  },
+  "x_right": {
+   "printed": "610",
+   "source": "after_v1_56.json"
+  },
+  "x_same": {
+   "printed": "5",
+   "source": "after_v1_56.json"
+  },
+  "x_shorter": {
+   "printed": "42",
+   "source": "after_v1_56.json"
+  },
+  "x_six": {
+   "printed": "7",
+   "source": "after_v1_56.json"
+  },
+  "x_strict": {
+   "printed": "6",
+   "source": "after_v1_56.json"
+  }
+ }
+}

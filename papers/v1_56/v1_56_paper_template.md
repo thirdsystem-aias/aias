@@ -77,7 +77,7 @@ All of this holds for made-up answers. Unless too much is missing, section 3 say
 
 The registration, the facts, the questions, the planted answers, the scorer and the second scoring program were locked at a public tag before any model was asked. Before the lock, reviews by other sessions had changed the main test, and the log has each change. {{>ORDER}}
 
-The words of this paper for every possible ending were written on December 30, 2026, after the lock and before the score, by a session that had seen no answer and no verdict. A second session, which had not seen any either, read them all and changed some, also before the score. A program chose among them and put in the figures.
+The words of this paper for every possible ending were written on December 30, 2026, after the lock and before the score, by a session that had seen no answer and no verdict. A second session, which had not seen any either, read them all and changed some, also before the score. A program chose among them and put in the figures.{{>CORRECTED}}
 
 {{>NOTE}}
 
@@ -98,8 +98,8 @@ The words of this paper for every possible ending were written on December 30, 2
 5. **Old facts.** An answer that gives a fact which held earlier counts as wrong. Invented facts and old ones are not told apart.
 6. **The page as the yardstick.** A page can be wrong or behind. It was read on one day, sometimes in a stored copy, by a session of an AI model.
 7. **Readers and models share makers.** One reader has the same maker as one of the three models, and the other the same maker as another. Each may be milder with its maker's model.
-8. **Setting.** Three models, a few days, US English, an interface for programs, web search off. The apps may answer otherwise.
-9. **The questions.** Nobody has checked that buyers ask them in these words.
+8. **Setting.** Three models, {{>DAYS}}, US English, an interface for programs, web search off. The apps may answer otherwise.
+9. **The questions.** Nobody has checked that buyers ask them in these words.{{>LIMIT10}}
 
 # 6. Future research
 

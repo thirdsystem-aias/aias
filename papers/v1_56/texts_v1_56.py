@@ -170,6 +170,15 @@ class Result(T.Base):
             self.back_range = y["lo"] is not None
             a("b_lo", "none" if y["lo"] is None else pct(y["lo"]), src), a("b_hi", "none" if y["hi"] is None else pct(y["hi"]), src)
             a("b_any", pct(s["by_round"]["2"]["wrong"], 0, 1), src + ", by round")
+        p = HERE / "after_v1_56.json"      # looked at after the score: Entry 6. Only for the real result
+        self.after = json.loads(p.read_text(encoding="utf-8")) if p.exists() and not self.madeup else None
+        if self.after:
+            x, src = self.after, "after_v1_56.json"
+            assert self.key == "ready" and c["hits"] == c["n"] and not w["hits"] and self.accused[0] == 0 and self.sure and self.back == "mostly"      # what the texts say in words
+            assert x["flags"] == s["all"]["wrong"]["hits"] and x["kinds of those"] == ["returns"] and x["their form"] == ["3"] and x["of those, without the page's value"] == 0 and x["right answers of ours that GPT-4o called wrong"] == self.accused[1]
+            for n, v_ in (("facts", x["facts with a flag"]), ("returns", x["flags by kind"]["returns"]), ("returns_facts", x["facts by kind"]["returns"]), ("other", x["sorts"]["other"]), ("old", x["sorts"]["old"]), ("beside", x["sorts"]["beside"]), ("six", x["facts wrong in all six answers"]), ("same", x["with the same value six times"]),
+                          ("30", x["returns: said 30 days"]), ("shorter", x["returns: shorter than the page"]), ("longer", x["returns: longer than the page"]), ("differ", x["differ"]), ("strict", x["differ: strict"]), ("open", x["differ"] - x["differ: strict"]), ("right", x["both called right"]), ("returns_pct", pct(x["flags by kind"]["returns"] / x["answers by kind"]["returns"]))):
+                a("x_" + n, v_, src)
         self.ending = self.key + ("" if not s else f", flags {'sure' if self.sure else 'not sure'}, back {self.back}" + ("" if s["all"]["wrong"]["hits"] else ", no flag at all"))
 
     def events(self):
@@ -296,6 +305,55 @@ SO_WHAT = {
     "few": "Don't change anything because of this study. Compare what AI says about you with your own page, and open it before you act on a flag."}
 
 
+# ---------------------------------------------------------------- corrected or added after the score: Entry 6 of the log quotes each sentence
+AFTER = {
+    "title": "AI can make a first check of what AI says about your brand",
+    "line": "Two AI readers caught all {{c_n}} mistakes we planted, and they flagged no right answer of ours. Real mistakes can be vaguer than ours.",
+    "todo": ["Check your returns period first. Both readers called {{x_returns_pct}}% of the AI answers about returns wrong.",
+             "Got a fact check made by AI, from us or from anyone else? Open your page before you act on a flag.",
+             "Don't read \"no flags\" as \"no mistakes\". A vague answer may slip past."],
+    "each": "Each reader found all {{c_n}} mistakes. But {TWO} alone also called {{accused2}} of our right answers wrong. With two readers, none of them became a flag.",
+    "bars": "Both readers flagged {{c_hits}} of {{c_n}} planted mistakes and {{w_hits}} of {{w_n}} right answers. They can still miss some. Each of ours was a clear mistake, about a fact that we picked.",
+    "real": "Both called {{r_wrong_hits}} of {{r_n}} real answers wrong, or {{r_wrong}}% ({{r_wrong_lo}}% to {{r_wrong_hi}}%). It's a share of the answers to our own questions. Others would give another figure.",
+    "worth": "At least {{least}} of 100 flags are right. That's a floor, set by the size of our test. It doesn't say that the other half are wrong.",
+    "worth_long": "Of 100 flags, at least {{least}} are right, if the readers accuse real answers that aren't wrong no more often than the right ones we planted. That's a floor and no estimate: with {{w_n}} right answers we can't rule out false flags on up to {{w_hi}}% of them. The registration prints no figure below 50, and ours is just at that line. Open the brand's page before you act on a flag.",
+    "looked": ["After the result, an AI session opened the {{r_wrong_hits}} flagged answers. That wasn't registered.",
+               "**{{x_other}}** give another value than the page. **{{x_old}}** give an older one. In **{{x_beside}}** the page's value is there too, beside another one.",
+               "For {{x_six}} returns periods all six answers were flagged, and for {{x_same}} of them all six gave the same number. So AIs that agree can be wrong together. Of the {{x_returns}} flagged answers on returns, {{x_30}} said 30 days.",
+               "The readers differ on {{x_differ}} answers. In {{x_strict}}, {TWO} was too strict, such as on 100 days for 100 nights."],
+    "so_what": "Start with your returns period: ask AI for it, and compare the answer with your page. AI can make the first check of the rest. Open your page before you act on a flag, and don't take \"no flags\" for \"no mistakes\".",
+    "site_line": "Two AI readers caught all {{c_n}} mistakes we planted. Real ones can be vaguer, so a person has the last word.",
+    "found": "Two AI readers caught all {{c_n}} wrong brand facts we planted and flagged no right answer of ours. Real mistakes can be vaguer, so a person has the last word.",
+    "ai": " A few were corrected or added after the result, and the study's log quotes them."}
+AFTER = {k: [x.replace("{TWO}", TWO).replace("{ONE}", ONE) for x in v] if isinstance(v, list) else v.replace("{TWO}", TWO).replace("{ONE}", ONE) for k, v in AFTER.items()}
+
+
+def after_kinds(res):
+    """Kinds of fact, most flagged first: (name, flagged, answers)."""
+    n, k = res.after["answers by kind"], res.after["flags by kind"]
+    none = [x for x in n if not k.get(x)]
+    return sorted(((cap(KIND[x]), k[x], n[x]) for x in n if x not in none), key=lambda y: (-y[1] / y[2], y[0])) + [(cap(words(KIND[x] for x in sorted(none))), 0, sum(n[x] for x in none))]
+
+
+def after_results(res):
+    """Section 3.6 of the paper."""
+    if not res.after:
+        return ""
+    return ("\n\n## 3.6 Looked at after the result {-}\n\nNothing in this section was registered or has a test. A session of Claude Opus 5.6 opened the {{r_wrong_hits}} flagged answers beside the words of the pages. No person did. The list is public (`flags_after_v1_56.csv`).\n\n"
+            "*What kind of mistakes.* {{x_other}} of the {{r_wrong_hits}} answers give another value than the page and nothing else. {{x_old}} give a value that held earlier or that stands on an older page, such as the former name of a frequent flyer program. In {{x_beside}} the value of the page is in the answer too, beside another one or as a former one, and a person could argue about those. Each of the {{r_wrong_hits}} says something else than the page, or more than it. The list describes AI answers of two days and is no statement about any company or its products.\n\n"
+            "*Which facts.* The flags fall on {{x_facts}} of the {{n_facts}} facts. {{x_returns}} of the {{r_wrong_hits}} are about the time to return goods, which is {{x_returns_pct}}% of the answers on that question. No answer about a founding year or an owner was flagged. For {{x_six}} of the {{x_returns_facts}} returns periods all six answers were flagged, and for {{x_same}} of these all six gave the same number. So AI systems can agree on a value that is not the page's. Of the {{x_returns}} answers, {{x_30}} said 30 days, {{x_shorter}} gave a shorter time than the page and {{x_longer}} a longer one.\n\n"
+            "*Where the readers differ.* They differ on {{x_differ}} answers. In {{x_strict}} of them " + TWO + " called an answer wrong that holds the value of the page: it took 100 days for something else than 100 nights, or minded the day from which the days are counted, or an older value beside the right one. The rule for the readers says that nights count as days. In the other {{x_open}} the answer itself can be read in two ways, such as one that names the founders of a company when asked for its owner.\n\n"
+            "*What both called right.* All {{x_right}} answers that both readers called right hold the value of the page, as a search by program for the value shows. So no plain mistake was found there. An answer with the right value and a wrong statement beside it would not show in such a search.")
+
+
+def after_discussion(res):
+    if not res.after:
+        return ""
+    return ("\n\nA count of {{c_hits}} out of {{c_n}} is easily read as \"it misses nothing\". Four things speak against that. Each planted mistake contradicts the page in plain words, while a real one can be vague, or wrong for some products only. The facts were chosen because a page states them in one sentence. Every question asked for one fact, so the answer had one place to look at. And the interval still allows a pair that misses 3 in 100 of such mistakes.\n\n"
+            "One reader can do worse than two. " + TWO + " alone called {{accused2}} of the {{w_n}} planted right answers wrong. " + ONE + " called none of them wrong, so no flag came of it.\n\n"
+            "For a brand the time to return goods is the place to start. That is a description of {{x_returns_facts}} such facts, and no test. A returns period changes more often than a founding year, which may be one reason, and this study cannot tell.")
+
+
 # ---------------------------------------------------------------- the plain report
 ASK_YOU = "Can AI check what AI says about your brand?"
 TITLE = {"ready": "Two AI readers caught most of the wrong brand facts we planted", "low": "Two AI readers missed too many of the wrong brand facts we planted",
@@ -309,13 +367,13 @@ LINE = {
     "near_accuse": "We can't tell yet. They caught enough of our planted mistakes, but they may accuse too many right answers.",
     "near_both": "We can't tell yet. Neither of our two bars is clearly met, and neither is clearly missed.",
     "few": "We can't say. Too many answers or verdicts are missing."}
-title = lambda res: TITLE.get(res.key, ASK_YOU)      # noqa: E731
-line = lambda res: LINE[res.key] if res.key != "ready" or res.w["hits"] else LINE["ready"].replace("They also called {{w}}% of our planted right answers wrong.", "They called none of our planted right answers wrong.")      # noqa: E731
+title = lambda res: AFTER["title"] if res.after else TITLE.get(res.key, ASK_YOU)      # noqa: E731
+line = lambda res: AFTER["line"] if res.after else LINE[res.key] if res.key != "ready" or res.w["hits"] else LINE["ready"].replace("They also called {{w}}% of our planted right answers wrong.", "They called none of our planted right answers wrong.")      # noqa: E731
 RULES_SAY = "So we give no share of wrong answers for the three AIs. Our rules, set before the first answer, don't allow one."
 
 
 def what_we_did(res):
-    return ("We planted mistakes on purpose", [f"We took {{{{n_facts}}}} facts from the pages of {N_BRANDS} brands, such as a warranty or a founding year. For each fact, a program wrote one wrong answer and one right answer.",
+    return ("We planted mistakes on purpose", [f"We took {{{{n_facts}}}} facts from the pages of {N_BRANDS} brands, such as a warranty" + ("" if res.after else " or a founding year") + ". " + ("For each, a program wrote a wrong and a right answer." if res.after else "For each fact, a program wrote one wrong answer and one right answer."),
                                               "Two AI readers compared each answer with the page. They weren't told which answers were ours. If both say \"wrong\", that's a flag. " + ("They also read {{judged}} real answers from three AI models." if res.key != "few" else "They were also to read {{expected}} real answers from three AI models.")])
 
 
@@ -327,6 +385,8 @@ def answer(res):
     if k == "few":
         return [("What is missing", ["Nine in ten facts needed verdicts from both readers. That holds for each AI in each round, for our wrong answers and for our right ones. Too few: " + words(res.gaps) + "."]),
                 ("The question stays open", ["We don't fill the gap with guesses. The counts we have are in the table, and nothing follows from them."])]
+    if res.after:
+        return [("Both bars are met", [AFTER["bars"]]), ("What they said about real answers", [AFTER["real"]]), ("What a flag is worth", [AFTER["worth"]])]
     if k == "ready":
         s = res.s["all"]["wrong"]["hits"]
         real = "Of {{r_n}} real answers, both readers called {{r_wrong}}% wrong ({{r_wrong_lo}}% to {{r_wrong_hi}}%) and {{r_right}}% right." if s else "Of {{r_n}} real answers, both readers called none wrong and {{r_right}}% right."
@@ -391,7 +451,7 @@ def numbers(res):
     out = [("Caught.", CAUGHT + rng(res.c, RANGE_C) + ". " + missed(res) + ("" if upfront(res) else kinds(res))), ("Wrongly flagged.", ACCUSED + rng(res.w, RANGE_W) + f". {ONE} called {{{{accused1}}}} of them wrong, and {TWO} {{{{accused2}}}}."), *first,
            ("Lazy readers and luck.", lazy(res)), ("If one reader were enough.", "It would catch {{either_c}} of the wrong answers and accuse {{either_w}} of the right ones. That isn't our rule, and it has no test.")]
     if k == "ready":
-        out += [("Real answers.", "Share of the {{r_n}} real answers with two verdicts. Right {{r_right}}% ({{r_right_lo}}% to {{r_right_hi}}%), wrong {{r_wrong}}% ({{r_wrong_lo}}% to {{r_wrong_hi}}%), not stated {{r_none}}% ({{r_none_lo}}% to {{r_none_hi}}%), readers differ {{r_differ}}% ({{r_differ_lo}}% to {{r_differ_hi}}%). At least one reader said wrong: {{r_any}}% ({{r_any_lo}}% to {{r_any_hi}}%)."), ("What a flag is worth.", flags_right(res)), ("Do flags come back?", back(res))]
+        out += [("Real answers.", "Share of the {{r_n}} real answers with two verdicts. Right {{r_right}}% ({{r_right_lo}}% to {{r_right_hi}}%), wrong {{r_wrong}}% ({{r_wrong_lo}}% to {{r_wrong_hi}}%), not stated {{r_none}}% ({{r_none_lo}}% to {{r_none_hi}}%), readers differ {{r_differ}}% ({{r_differ_lo}}% to {{r_differ_hi}}%). At least one reader said wrong: {{r_any}}% ({{r_any_lo}}% to {{r_any_hi}}%)."), ("What a flag is worth.", AFTER["worth_long"] if res.after else flags_right(res)), ("Do flags come back?", back(res))]
     return out + [("Agreement on real answers.", agreement(res)), asked, public]
 
 
@@ -414,19 +474,27 @@ def table(res):
 
 def report(res):
     st = res.key == "few"
-    left = [what_we_did(res)] + ([] if st else [("How each reader did", [readers(res) if res.key != "ready" else readers(res).split(" A flag needs both")[0] + " A flag needs both.", styles(res) + (kinds(res) if upfront(res) else "")])])
-    return {"title": title(res), "line": line(res), "first": ("What to do on Monday", ["• " + x for x in TODO[res.key]]), "left": left, "right": answer(res),
-            "limits": [("What this study can't tell you", cant(res)), ("How we worked", [how(res)])], "numbers": numbers(res), "table": table(res),
+    left = [what_we_did(res), ("Why two readers", [AFTER["each"]])] if res.after else [what_we_did(res)] + ([] if st else [("How each reader did", [readers(res) if res.key != "ready" else readers(res).split(" A flag needs both")[0] + " A flag needs both.", styles(res) + (kinds(res) if upfront(res) else "")])])
+    return {"title": title(res), "line": line(res), "first": ("What to do on Monday", ["• " + x for x in (AFTER["todo"] if res.after else TODO[res.key])]), "left": left, "right": answer(res),
+            "limits": [("What this study can't tell you", cant(res)), *([("What kind of mistakes we found", AFTER["looked"])] if res.after else []), ("How we worked", [how(res)])], "numbers": numbers(res), "table": table(res),
             "pointer": "The next page says what this study can't tell you and has the numbers with their ranges. The page after that has every kind of mistake we planted.",
             "must": [res.registered, "open the brand's page before you act on a flag", ALPHA, *([CANT_SAY] if res.key == "ready" and not res.sure else [])] if not (st and res.g["same_verdict"]["value"] is None) else [res.registered],
             "disc": {"conflicts_of_interest": INTERESTS, "held_out_brands": "We held back no result. Before the draw, a program took out the brands that carry a mark in the program's public list of ties. Consumer electronics and smart beds weren't among the kinds of business. One brand, Lee, left before the lock, because its new owner is on that list. The public files list every brand that we opened, kept or dropped.",
-                     "ai_use": "Anthropic's Claude (Claude Opus 5.6) proposed the study and wrote the rules, the code and this report. Sessions of the same model read the brands' pages and checked the planted answers. The words for every ending were written after the lock and before the score. One of the two readers and one of the three models that answered are also Claude models. " + T.AUTHOR_LINE, "independence": T.INDEPENDENCE}}
+                     "ai_use": "Anthropic's Claude (Claude Opus 5.6) proposed the study and wrote the rules, the code and this report. Sessions of the same model read the brands' pages and checked the planted answers. The words for every ending were written after the lock and before the score." + (AFTER["ai"] if res.after else "") + " One of the two readers and one of the three models that answered are also Claude models. " + T.AUTHOR_LINE, "independence": T.INDEPENDENCE}}
 
 
 def report_chart(res, P, out, f):
     """The chart of page 1, in several heights: the first that fits is used."""
     note = f(("MADE-UP TEST. " if res.madeup else "") + "Source: Third System™, AIAS™ v1.56." + (" Too much is missing, so there is no figure." if res.key == "few" else " Only the two rows \"both\" are tested."))
     d, files = res.form, []
+    if res.after:
+        note = "Source: Third System™, AIAS™ v1.56, web search off. No row is a test. The 4 flags on airline alliances are about one airline"
+        for i, h in enumerate((2.8, 2.65, 2.5, 2.35, 2.2, 2.1, 2.0, 1.92)):
+            p = out / f"figs/report_{i}.pdf"
+            p.parent.mkdir(parents=True, exist_ok=True)
+            P.bars(p, "Which real answers did both readers call wrong?", "Share of the answers about each kind of fact, for the 117 facts that we picked", [(f(n), x / y, f"{x} of {y}") for n, x, y in after_kinds(res)], note, right=.16, height=h, label_w=.24)
+            files.append(p)
+        return files
     c, w = res.c, res.w
     for i, h in enumerate((2.9, 2.6, 2.35, 2.15, 2.0, 1.85, 1.7, 1.6, 1.5)):
         p = out / f"figs/report_{i}.pdf"
@@ -483,6 +551,10 @@ def figure(res):
         return None
     bar = lambda n, iv, bars, strong: {"label": n, "w": round(100 * iv["value"], 2), "text": pct(iv["value"], *bars) + "%", "strong": strong}      # noqa: E731
     rows = [[re.sub("\"", "", cap(FORM[f])), f"{d['flagged']} of {d['n']}", f"{res.form['right'][f]['flagged']} of {res.form['right'][f]['n']}" if f in res.form["right"] else "none planted"] for f, d in sorted(res.form["wrong"].items())]
+    if res.after:
+        rows = [[{"I believe it's …": "Put as a belief", "As of my last update …": "Put as true at the last update", "… doesn't have one, as far as I know": "Says that there is none"}.get(r[0], r[0]), *r[1:]] for r in rows]      # the site never says I or my
+        return lambda f: {"id": "flags", "title": f("Which real answers did both readers call wrong?"), "sub": f("Share of the answers about each kind of fact, for the {{n_facts}} facts that we picked. A longer bar means more answers that don't match the brand's page."), "rows": [{"label": f(n), "w": round(100 * x / y, 2), "text": f"{x} of {y}", "strong": i == 0} for i, (n, x, y) in enumerate(after_kinds(res))],
+                          "note": f("No row has a test. The 4 flags on airline alliances are about one airline."), "table": {"title": f("Our planted answers, by the way they were put"), "head": ["The answer", "Wrong ones flagged", "Right ones flagged"], "rows": [[f(x) for x in r] for r in rows], "more": None, "note": f(lazy(res))}}
     return lambda f: {"id": "flags", "title": f("How many of our planted answers did both readers call wrong?"), "sub": f("Share of the answers of each sort. A long first bar is good, and a short second one is good."), "rows": [bar("Wrong answers", res.c, BARS, True), bar("Right answers", res.w, BARF, False)],
                       "note": f("The first could be anywhere from " + RANGE_C + ", the second from " + RANGE_W + ". " + lazy(res)),
                       "table": {"title": f("By the way the answer was put"), "head": ["The answer", "Wrong ones flagged", "Right ones flagged"], "rows": [[f(x) for x in r] for r in rows], "more": None, "note": f("No single row was tested by itself.")}}
@@ -499,12 +571,14 @@ def site(res):
         real = ("Of the {{r_n}} real answers, both called {{r_wrong}}% wrong ({{r_wrong_lo}}% to {{r_wrong_hi}}%) and {{r_right}}% right." + (" " + FLAGS_SHORT if res.sure else "")) if res.s else ""
         short = SETUP + both + " " + res.registered + (" " + real.strip() if real else "") + ("" if res.s else " " + OPEN_PAGE + " " + PLANTED.strip())
         value = both
-        more = " ".join([readers(res), missed(res), styles(res) + kinds(res), takes(res), *([flags_right(res), back(res)] if res.s else [cap(RULES_SAY[3:])]), agreement(res)])
-    note = {"ready": "The fact check is READY by our rule. That says nothing about a single flag.", "few": "NOT ENOUGH ANSWERS. The rule gives no verdict on the readers."}.get(k, f"The fact check is {WORD[k]}." + (" The readers may still be good enough." if k in NEAR else ""))
-    return {"title": title(res), "found": FOUND[k], "short": re.sub(r"\s+", " ", short), "ind": ["Mattresses", "Cookware", "Luggage", "Running shoes", "Jeans", "Airlines"], "table_title": "One test",
-            "intro": "The facts, the planted answers, the rules and the scorer were public before any AI was asked. The words for every ending were written before the score.",
+        if res.after:
+            short = SETUP + both + " " + res.registered + " Of the {{r_n}} real answers, both called {{r_wrong_hits}} wrong, or {{r_wrong}}% ({{r_wrong_lo}}% to {{r_wrong_hi}}%), and {{x_returns}} of those were about returns periods. Our mistakes were clear ones, and real ones can be vaguer."
+        more = " ".join([AFTER["each"], AFTER["worth_long"], *(x.replace("**", "") for x in AFTER["looked"]), back(res), agreement(res)]) if res.after else " ".join([readers(res), missed(res), styles(res) + kinds(res), takes(res), *([flags_right(res), back(res)] if res.s else [cap(RULES_SAY[3:])]), agreement(res)])
+    note = {"ready": "The fact check is READY by our rule. That says nothing about a single flag." + (" It's no sign that the readers miss nothing." if res.after else ""), "few": "NOT ENOUGH ANSWERS. The rule gives no verdict on the readers."}.get(k, f"The fact check is {WORD[k]}." + (" The readers may still be good enough." if k in NEAR else ""))
+    return {"title": title(res), "found": AFTER["found"] if res.after else FOUND[k], "short": re.sub(r"\s+", " ", short), "ind": ["Running shoes", "Clothing and department stores", "Kitchenware", "Household goods", "Airlines"], "table_title": "One test",
+            "intro": "The facts, the planted answers, the rules and the scorer were public before any AI was asked. The words for every ending were written before the score." + (" We corrected and added a few after the result, and the study's log quotes them." if res.after else ""),
             "rows": [{"id": "1", "name": "Flags by two AI readers hold", "role": "Main test", "value": value, "bar": RULE, "verdict": VERDICT[k][0], "shown": VERDICT[k][1], "ask": ASK_YOU, "note": note}],
-            "so_what": SO_WHAT[k], "line": line(res), "figure": figure(res), "more": more + " " + NEWEST,
+            "so_what": AFTER["so_what"] if res.after else SO_WHAT[k], "line": AFTER["site_line"] if res.after else line(res), "figure": figure(res), "more": more + " " + NEWEST,
             "limits": "No person checked a verdict or read the flags. " + PLANTED + "A kind of mistake that we didn't think of can get past both readers. The facts are of a few kinds, and web search was off. " + OPEN_PAGE,
             "caption": quote(F.question(next(r for r in FACTS if r["brand"] == "Saatva" and r["kind"] == "warranty")) if any(r["brand"] == "Saatva" and r["kind"] == "warranty" for r in FACTS) else F.question(FACTS[0])) + " One of {{n_facts}} questions, one for each fact.", "topic": "Whether two AI readers can check the facts in AI answers about brands"}
 
@@ -520,7 +594,7 @@ def abstract(res):
     if k == "few":
         return t + "Too few answers have a verdict from both readers, so the study gives no result under its own rule. " + P_PLANTED + P_OPEN
     t += "The flags caught {{c_hits}} of {{c_n}} planted wrong answers ({{c}}%, 95% interval {{c_lo}} to {{c_hi}}) and accused {{w_hits}} of {{w_n}} planted right ones ({{w}}%, {{w_lo}} to {{w_hi}}). "
-    t += {"ready": "Both bars set in advance, above 80% and below 5%, are met, and the registered word is READY. Of {{r_n}} real answers by three AI models, both readers called {{r_wrong}}% wrong ({{r_wrong_lo}} to {{r_wrong_hi}}). ",
+    t += {"ready": "Both bars set in advance, above 80% and below 5%, are met, and the registered word is READY. Of {{r_n}} real answers by three AI models, both readers called {{r_wrong}}% wrong ({{r_wrong_lo}} to {{r_wrong_hi}}). " + ("That is a share of the answers to these questions, and {{x_returns}} of the {{r_wrong_hits}} are about the time to return goods. Every planted mistake contradicts the page in plain words, so the count is no sign that the pair misses nothing. " if res.after else ""),
           "low": "The bar for the first figure was above 80%, and the whole interval lies below it. The registered word is NOT READY, and no share of wrong answers among real ones is given. ",
           "accuse": "The bar for the second figure was below 5%, and the whole interval lies above it. The registered word is NOT READY, and no share of wrong answers among real ones is given. ",
           "low_accuse": "The bars were above 80% and below 5%, and both are missed by the whole interval. The registered word is NOT READY, and no share of wrong answers among real ones is given. ",
@@ -556,16 +630,16 @@ def results(res):
     a = "## 3.1 The main test {-}\n\nBoth readers flagged " + CAUGHT + " (95% interval {{c_lo}} to {{c_hi}}). They also flagged " + ACCUSED + " ({{w_lo}} to {{w_hi}}). The label is " + res.v["H1_flags_hold"]["label"].lower() + ", and the word for the fact check is " + WORD[k] + ". " + q + "\n\n"
     a += formal(takes(res)).replace("range", "interval") + " " + formal(lazy(res)) + " This comparison has no label and stands outside the registration: it was fixed before the score (`osf/methodology/v1_56/DEVIATIONS.md`).\n\n![Planted wrong answers.](figs/chart_01.pdf){width=100%}\n\n"
     a += "## 3.2 Each reader, and each way of putting it {-}\n\n" + formal(readers(res)) + " " + formal(missed(res)) + f" Of the {{{{w_n}}}} right answers, {ONE} called {{{{accused1}}}} wrong and {TWO} {{{{accused2}}}}. If one reader were enough for a flag, the flags would catch {{{{either_c}}}} of the wrong answers and accuse {{{{either_w}}}} of the right ones. That rule was not registered and has no test.\n\n"
-    a += "Of the planted mistakes, {{plain}} of {{plain_n}} plain ones were flagged, and {{hedged}} of {{hedged_n}} hedged ones. " + (formal(styles(res)) if False else styles_paper(res)) + kinds(res).replace("it's", "it is") + " Each hedge has six to eight wrong answers, so a single row is a rough guide.\n\n" + form_table(res) + "\n![Planted right answers.](figs/chart_02.pdf){width=100%}\n\n"
+    a += "Of the planted mistakes, {{plain}} of {{plain_n}} plain ones were flagged, and {{hedged}} of {{hedged_n}} hedged ones. " + (formal(styles(res)) if False else styles_paper(res)) + kinds(res).replace("it's", "it is") + (" The {{accused2}} right answers that " + TWO + " called wrong were all put as \"It's typically around …, depending on the product\", of which there were " + str(res.after["planted right answers in that form"]) + "." if res.after else "") + " Each hedge has six to eight wrong answers, so a single row is a rough guide.\n\n" + form_table(res) + "\n![Planted right answers.](figs/chart_02.pdf){width=100%}\n\n"
     if res.s:
         a += "## 3.3 The real answers {-}\n\nThe registration allows these figures only after a READY. No figure here has a test. Of {{r_n}} real answers with two verdicts, both readers called {{r_right}}% right (95% interval {{r_right_lo}} to {{r_right_hi}}), {{r_wrong}}% wrong ({{r_wrong_lo}} to {{r_wrong_hi}}) and {{r_none}}% not stated ({{r_none_lo}} to {{r_none_hi}}). On {{r_differ}}% they differed ({{r_differ_lo}} to {{r_differ_hi}}). At least one reader said wrong on {{r_any}}% ({{r_any_lo}} to {{r_any_hi}}). These are shares of answers to questions about a few kinds of facts. They are no figure for brand facts in general.\n\n"
         a += share_table(res) + "\nA difference between the models can come from the readers, since one reader has the same maker as one of the models and the other the same maker as another. The study reads nothing into it. "
         m = res.s["said_wrong_by_reader_and_model"]
         a += f"Each reader alone, {ONE} first and {TWO} second, said wrong on these shares of the answers of a model: " + words(f"{pct(m[x][S.R1])}% and {pct(m[x][S.R2])}% of the answers of {NAMES[x]}" for x in K.MODELS).replace("% of the answers of", "% for") + ".\n\n![Real answers that both readers called wrong.](figs/chart_03.pdf){width=100%}\n\n"
-        a += "## 3.4 What a flag is worth {-}\n\n" + ("Of 100 flags, at least {{least}} are right, if the readers accuse a real answer that is not wrong no more often than a planted right one. The figure takes the lower end of the share flagged and the upper end of the share wrongly flagged. No person checked a flag." if res.sure else "The registered sentence applies here: " + quote(CANT_SAY) + (" At this share of flags, {{w_n}} planted right answers are too few to say more, even for a pair that accuses none of them." if res.too_small else " The upper end of the share wrongly flagged is too close to the lower end of the share of real answers flagged.")) + "\n\n" + formal(back(res)).replace("isn't", "is not") + "\n\n"
+        a += "## 3.4 What a flag is worth {-}\n\n" + ("Of 100 flags, at least {{least}} are right, if the readers accuse a real answer that is not wrong no more often than a planted right one. The figure takes the lower end of the share flagged and the upper end of the share wrongly flagged. No person checked a flag." + (" It is the lowest figure that this test allows, and no estimate. Not one of the {{w_n}} planted right answers was accused, and a rate of false flags of up to {{w_hi}}% still cannot be ruled out. Set against the lower end of the share flagged, {{r_wrong_lo}}%, that rate alone could make up half of the flags. The figure stands just at 50, the line under which the registration prints none." if res.after else "") if res.sure else "The registered sentence applies here: " + quote(CANT_SAY) + (" At this share of flags, {{w_n}} planted right answers are too few to say more, even for a pair that accuses none of them." if res.too_small else " The upper end of the share wrongly flagged is too close to the lower end of the share of real answers flagged.")) + "\n\n" + formal(back(res)).replace("isn't", "is not") + "\n\n"
     else:
         a += "## 3.3 The real answers {-}\n\nThe rule allows shares of right and wrong among the real answers only after a READY. The scorer did not work them out, and this paper states none. The file with both verdicts on every answer is public.\n\n"
-    return a + f"## {'3.5' if res.s else '3.4'} Do the readers agree? {{-}}\n\n" + formal(agreement(res))
+    return a + f"## {'3.5' if res.s else '3.4'} Do the readers agree? {{-}}\n\n" + formal(agreement(res)) + after_results(res)
 
 
 def styles_paper(res):
@@ -579,13 +653,14 @@ def discussion(res):
     k = res.key
     if k == "few":
         return "A gap in the answers cannot be filled after the fact without changing the study. The registered question stays open, and nothing follows about the readers or about the three models. " + P_OPEN
-    t = {"ready": "These two AI readers found most of the wrong facts that a program planted, and they seldom accused a right one. They may serve as a first pass. A flag is still no verdict. A person who opens the brand's page takes out mistaken flags, and no such step finds the mistakes that both readers missed.",
+    t = {"ready": ("These two AI readers found all the wrong facts that a program planted, and as a pair they accused no planted right answer." if res.after else "These two AI readers found most of the wrong facts that a program planted, and they seldom accused a right one.") + " They may serve as a first pass. A flag is still no verdict. A person who opens the brand's page takes out mistaken flags, and no such step finds the mistakes that both readers missed.",
          "low": "A fact check that lets this many planted mistakes pass can give false comfort. The absence of a flag does not show that an answer is right. A fact check by AI readers alone should not be sold as a count, and that holds for the one that Third System offers.",
          "accuse": "A fact check that accuses this many right answers sends a brand after mistakes that are not there. Where most answers are right, wrong accusations can outnumber the real finds. A fact check by AI readers alone should not be sold as a count, and that holds for the one that Third System offers.",
          "low_accuse": "The pair misses too much and accuses too much. Neither a flag nor the absence of one can be relied on. A fact check by AI readers alone should not be sold as a count, and that holds for the one that Third System offers.",
          "near_low": "The share caught may lie on either side of the bar. The result speaks neither for the readers nor against them. A longer list of facts could settle it.",
          "near_accuse": "The readers find enough of the planted mistakes. Whether they spare the right answers often enough stays open. With {{w_n}} planted right answers, very few wrong flags are enough to leave it open, so a longer list is needed.",
          "near_both": "Each figure may lie on either side of its bar. The result speaks neither for the readers nor against them. A longer list of facts could settle it."}[k]
+    t += after_discussion(res)
     t += "\n\nThe bars are a choice, and no source sets them. The planted mistakes may be easier than real ones. In the made-up worlds of the registration, readers that miss a style of mistake nobody planted still get a READY, and the share of wrong answers then comes out too low." + (" The figure of {{r_wrong}}% has to be read with that in mind." if res.s else "")
     return t + "\n\n" + P_OPEN + " The registration says so for every ending."
 
@@ -630,13 +705,15 @@ def batch_paper(res):
 
 def references():
     t = T.section(REG, "References")
-    return re.sub(r" Its two examples with two observers are among the tests of our program\.", "", re.sub(r" Read at (\S+) on (\w+ \d+, \d+)\.", r" \1 (read on \2).", t))
+    return re.sub(r" Its two examples with two observers are among the tests of our program\.", "", re.sub(r" Read at ([^\s/]+)\S* on (\w+ \d+, \d+)\.", r" Read at \1 on \2.", t))
 
 
 def blocks(res):
     return {"ABSTRACT": abstract(res), "RESULTS": results(res), "DISCUSSION": discussion(res), "WORLDS": worlds(), "QUESTIONS": questions(), "APPENDIX": appendix(), "REFERENCES": references(), "BATCH": batch_paper(res),
             "ORDER": "The models were asked {{sent}} questions ({{collected}}) and the readers judged {{read_n}} times ({{read_on}}). Answers and readings cost ${{cost}} together. " + scorers(res),
-            "DECLARATIONS": T.declarations(REG, "Another session of the same model wrote the texts of this paper for every possible ending on December 30, 2026, after the lock and before the score, without seeing an answer or a verdict. A program chose among them and put in the figures.")}
+            "DECLARATIONS": T.declarations(REG, "Another session of the same model wrote the texts of this paper for every possible ending on December 30, 2026, after the lock and before the score, without seeing an answer or a verdict. A program chose among them and put in the figures." + (" The first of these sessions corrected and added some after the score (Entry 6 of the log)." if res.after else "")),
+            "DAYS": "two days" if res.after else "a few days", "CORRECTED": " After the score some sentences were corrected or added, and Entry 6 of the log quotes each one, old and new. Section 3.6 and limit 10 are among them." if res.after else "",
+            "LIMIT10": "\n10. **Clear mistakes.** Every planted mistake contradicts the page in plain words, also the hedged ones. An answer that is vague, or right for some products only, is harder to judge. Neither kind was planted." if res.after else ""}
 
 
 if __name__ == "__main__":

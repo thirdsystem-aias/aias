@@ -1,0 +1,78 @@
+{
+ "note": "Looked at after the score by a session of Claude Opus 5.6. Not registered, no test, no label.",
+ "flags": 79,
+ "facts with a flag": 25,
+ "facts": 117,
+ "brands with a flag": 20,
+ "flags by kind": {
+  "returns": 55,
+  "warranty": 8,
+  "made": 5,
+  "program": 4,
+  "alliance": 4,
+  "home": 2,
+  "founder": 1
+ },
+ "answers by kind": {
+  "alliance": 18,
+  "program": 36,
+  "owner": 30,
+  "founded": 150,
+  "home": 66,
+  "made": 48,
+  "returns": 174,
+  "warranty": 126,
+  "founder": 54
+ },
+ "facts by kind": {
+  "alliance": 3,
+  "program": 6,
+  "owner": 5,
+  "founded": 25,
+  "home": 11,
+  "made": 8,
+  "returns": 29,
+  "warranty": 21,
+  "founder": 9
+ },
+ "facts with a flag by kind": {
+  "program": 3,
+  "alliance": 1,
+  "returns": 12,
+  "made": 2,
+  "warranty": 5,
+  "founder": 1,
+  "home": 1
+ },
+ "sorts": {
+  "old": 15,
+  "beside": 11,
+  "other": 53
+ },
+ "facts wrong in all six answers": 7,
+ "kinds of those": [
+  "returns"
+ ],
+ "with the same value six times": 5,
+ "returns: said 30 days": 34,
+ "returns: shorter than the page": 42,
+ "returns: longer than the page": 13,
+ "differ": 13,
+ "differ: why": {
+  "strict: nights and days": 3,
+  "strict: the day from which the days are counted": 2,
+  "strict: another length for some older models": 1,
+  "open: founders named, owners not clearly": 3,
+  "open: other lines have another value": 3,
+  "open: about to join": 1
+ },
+ "differ: strict": 6,
+ "right answers of ours that GPT-4o called wrong": 8,
+ "their form": [
+  "3"
+ ],
+ "planted right answers in that form": 11,
+ "both called right": 610,
+ "of those, without the page's value": 0,
+ "flags with the page's value in the words": 19
+}

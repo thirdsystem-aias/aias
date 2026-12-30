@@ -125,3 +125,79 @@ dca13811f824957e0a05ad35306b771036f5bc592c73191ff3c4c7b6ff20f35e  reports/plain/
 ```
 
 **Effect on the questions, the rules, the labels and the scorers:** none.
+
+## Entry 6 (December 30, 2026, after the score): corrected and added sentences in the paper, the report and the site entry, and what was looked at after the result
+
+**What.** Entry 5 fixed the texts for every ending and allowed only changes of layout, grammar, dates and links after the score, and one paragraph on the calls. Any other change needs the old and the new sentence. The result is READY: 117 of 117 planted wrong answers flagged, 0 of 117 planted right ones. On it some sentences were weak or easy to misread, and the most useful finding for a reader wasn't in them. They were changed after the score, by a session of Claude Opus 5.6 that knew the result. It's the session that wrote the first version (Entry 5). The registered sentences, the label, the word and the figures of the scorer are the same.
+
+**Old and new.**
+
+| Where | Old | New | Why |
+|---|---|---|---|
+| Report and site, title | Two AI readers caught most of the wrong brand facts we planted | AI can make a first check of what AI says about your brand | They caught all of them, and "all" in a title reads as "it misses nothing". The new title says what it means for a brand, no more than the first advice of Entry 5 |
+| Report, first box | Two AI readers may make a first check of what AI says about you. Keep the last word for a person. | Check your returns period first. Both readers called 32% of the AI answers about returns wrong. | The most useful finding for a brand wasn't in the texts. The old advice is in the title and in the next line |
+| Report, first box | Did you get a fact check made by AI | Got a fact check made by AI | Room |
+| Report, first box | Two AI readers can miss the same one. | A vague answer may slip past. | On planted mistakes they missed none, so the reason is given |
+| Report, line under the box | They caught 100% of them. They called none of our planted right answers wrong. Real mistakes may be harder to see. | Two AI readers caught all 117 mistakes we planted, and they flagged no right answer of ours. Real mistakes can be vaguer than ours. | "None ... wrong" holds for the pair only: GPT-4o called 8 of them wrong |
+| Report, what we did | such as a warranty or a founding year. For each fact, a program wrote one wrong answer and one right answer. | such as a warranty. For each, a program wrote a wrong and a right answer. | Room |
+| Report, each reader | Claude Sonnet 5.5 saw 117 of the 117 planted mistakes, and GPT-4o saw 117. A flag needs both. Every way of putting a mistake was caught each time. | Each reader found all 117 mistakes. But GPT-4o alone also called 8 of our right answers wrong. With two readers, none of them became a flag. | Page 1 didn't say why two readers are needed |
+| Report, the main test | Both readers flagged 117 of 117 planted wrong answers, or 100% (97% to 100%). They also flagged 0 of 117 planted right answers, or 0% (0% to 3%). | Both readers flagged 117 of 117 planted mistakes and 0 of 117 right answers. They can still miss some. Each of ours was a clear mistake, about a fact that we picked. | 117 of 117 is easily read as "it misses nothing". The ranges are on page 2 |
+| Report, real answers | Of 702 real answers, both readers called 11% wrong (6% to 16%) and 87% right. That's no figure for brand facts in general. | Both called 79 of 702 real answers wrong, or 11% (6% to 16%). It's a share of the answers to our own questions. Others would give another figure. | It wasn't clear what the 11% is a share of |
+| Report, of 100 flags | Of 100 flags, at least 50 are right, if the readers treat real answers as they treated ours. | At least 50 of 100 flags are right. That's a floor, set by the size of our test. It doesn't say that the other half are wrong. | It could be read as "half of the flags are wrong". The condition stays in the box The numbers |
+| Report, The numbers; site, more on this result | Of 100 flags, at least 50 are right. That holds if the readers accuse real answers that aren't wrong no more often than the right ones we planted. | Of 100 flags, at least 50 are right, if the readers accuse real answers that aren't wrong no more often than the right ones we planted. That's a floor and no estimate: with 117 right answers we can't rule out false flags on up to 3% of them. The registration prints no figure below 50, and ours is just at that line. | The same, and the figure lies just at the line of 50 (50.01 before rounding down) |
+| Site, for your brand | Two AI readers may make a first check of what AI says about you. Keep the last word for a person: open your page before you act on a flag, and don't read "no flags" as "no mistakes". | Start with your returns period: ask AI for it, and compare the answer with your page. AI can make the first check of the rest. Open your page before you act on a flag, and don't take "no flags" for "no mistakes". | As in the report's box |
+| Site, line under the title | They caught 100% of them. They called none of our planted right answers wrong. Real mistakes may be harder to see. | Two AI readers caught all 117 mistakes we planted. Real ones can be vaguer, so a person has the last word. | As in the report, within the site's 110 signs |
+| Site, found | Two AI readers caught 100% of the wrong brand facts we planted and accused 0% of the right ones. Each flag still needs a look at the brand's page. | Two AI readers caught all 117 wrong brand facts we planted and flagged no right answer of ours. Real mistakes can be vaguer, so a person has the last word. | The perfect count needs its limit beside it |
+| Site, in short | Of the 702 real answers, both called 11% wrong (6% to 16%) and 87% right. Of 100 flags, at least 50 are right, if the readers treat real answers as they treated ours. | Of the 702 real answers, both called 79 wrong, or 11% (6% to 16%), and 55 of those were about returns periods. Our mistakes were clear ones, and real ones can be vaguer. | As above. The figure on 100 flags stands further down with its reason |
+| Site, more on this result | Claude Sonnet 5.5 saw 117 of the 117 planted mistakes, and GPT-4o saw 117. A flag needs both, so what only one saw doesn't count. All of them were flagged. Every way of putting a mistake was caught each time. | Each reader found all 117 mistakes. But GPT-4o alone also called 8 of our right answers wrong. With two readers, none of them became a flag. | As in the report. The sentence on what a READY takes went from here and stays in the report |
+| Paper, 4 | These two AI readers found most of the wrong facts that a program planted, and they seldom accused a right one. | These two AI readers found all the wrong facts that a program planted, and as a pair they accused no planted right answer. | Exact on this result |
+| Paper, 5, limit 8 | a few days | two days | All questions were asked on December 29 and 30, 2026 |
+| Paper, references | agreestat.com/papers/bjmsp2008_interrater.pdf (read on December 26, 2026) | Read at agreestat.com on December 26, 2026 | The address ran over the margin |
+
+**Added after the score.**
+
+| Where | Text |
+|---|---|
+| Report, a new block on page 2 | After the result, an AI session opened the 79 flagged answers. That wasn't registered. 53 give another value than the page. 15 give an older one. In 11 the page's value is there too, beside another one. For 7 returns periods all six answers were flagged, and for 5 of them all six gave the same number. So AIs that agree can be wrong together. Of the 55 flagged answers on returns, 34 said 30 days. The readers differ on 13 answers. In 6, GPT-4o was too strict, such as on 100 days for 100 nights. |
+| Site, more on this result | The same block |
+| Site, beside the verdict | It's no sign that the readers miss nothing. |
+| Report, use of AI; site, above the test | In the report: A few were corrected or added after the result, and the study's log quotes them. On the site: We corrected and added a few after the result, and the study's log quotes them. |
+| Paper, abstract | That is a share of the answers to these questions, and 55 of the 79 are about the time to return goods. Every planted mistake contradicts the page in plain words, so the count is no sign that the pair misses nothing. |
+| Paper, 2.7 | After the score some sentences were corrected or added, and Entry 6 of the log quotes each one, old and new. Section 3.6 and limit 10 are among them. |
+| Paper, 2.7, the one paragraph that Entry 5 allows | One call of round 2 to Gemini 4 Carbon came back empty (the words of Entry 4b, shortened) |
+| Paper, 3.2 | The 8 right answers that GPT-4o called wrong were all put as "It's typically around …, depending on the product", of which there were 11. |
+| Paper, 3.4 | It is the lowest figure that this test allows, and no estimate. Not one of the 117 planted right answers was accused, and a rate of false flags of up to 3% still cannot be ruled out. Set against the lower end of the share flagged, 6%, that rate alone could make up half of the flags. The figure stands just at 50, the line under which the registration prints none. |
+| Paper, 4 | A count of 117 out of 117 is easily read as "it misses nothing". Four things speak against that. Each planted mistake contradicts the page in plain words, while a real one can be vague, or wrong for some products only. The facts were chosen because a page states them in one sentence. Every question asked for one fact, so the answer had one place to look at. And the interval still allows a pair that misses 3 in 100 of such mistakes. One reader can do worse than two. GPT-4o alone called 8 of the 117 planted right answers wrong. Claude Sonnet 5.5 called none of them wrong, so no flag came of it. For a brand the time to return goods is the place to start. That is a description of 29 such facts, and no test. A returns period changes more often than a founding year, which may be one reason, and this study cannot tell. |
+| Paper, 5, limit 10 | Clear mistakes. Every planted mistake contradicts the page in plain words, also the hedged ones. An answer that is vague, or right for some products only, is harder to judge. Neither kind was planted. |
+| Paper, use of AI | The first of these sessions corrected and added some after the score (Entry 6 of the log). |
+
+**Section 3.6 of the paper, in full.** Nothing in this section was registered or has a test. A session of Claude Opus 5.6 opened the 79 flagged answers beside the words of the pages. No person did. The list is public (`flags_after_v1_56.csv`). *What kind of mistakes.* 53 of the 79 answers give another value than the page and nothing else. 15 give a value that held earlier or that stands on an older page, such as the former name of a frequent flyer program. In 11 the value of the page is in the answer too, beside another one or as a former one, and a person could argue about those. Each of the 79 says something else than the page, or more than it. The list describes AI answers of two days and is no statement about any company or its products. *Which facts.* The flags fall on 25 of the 117 facts. 55 of the 79 are about the time to return goods, which is 32% of the answers on that question. No answer about a founding year or an owner was flagged. For 7 of the 29 returns periods all six answers were flagged, and for 5 of these all six gave the same number. So AI systems can agree on a value that is not the page's. Of the 55 answers, 34 said 30 days, 42 gave a shorter time than the page and 13 a longer one. *Where the readers differ.* They differ on 13 answers. In 6 of them GPT-4o called an answer wrong that holds the value of the page: it took 100 days for something else than 100 nights, or minded the day from which the days are counted, or an older value beside the right one. The rule for the readers says that nights count as days. In the other 7 the answer itself can be read in two ways, such as one that names the founders of a company when asked for its owner. *What both called right.* All 610 answers that both readers called right hold the value of the page, as a search by program for the value shows. So no plain mistake was found there. An answer with the right value and a wrong statement beside it would not show in such a search.
+
+**How that was done.** The session read the 79 answers that both readers called wrong and the 13 on which they differ, beside the page's words in `prereg/facts_v1_56.csv`. It opened no web page. It sorted each by hand, once, and `after_v1_56.py` holds the sorting, checks that no answer is missing and counts. "An older one" means a value that the study's own files name as an earlier one or as standing on an older page, or an answer that an airline isn't a member of an alliance that its page now names. For the 610 answers that both called right, the program looks for the page's value in the answer, as words or as the same length of time. None lacks it. No label rests on any of this.
+
+**Charts.** Page 1 of the report and the site show the flagged real answers by kind of fact. Entry 5 had the planted answers there, which are now two full and two empty bars. Their counts are in the report's last table and on the site under the chart. The paper has the charts of Entry 5.
+
+**Recount.** `recount_v1_56.py`, written before the score, works out 76 figures again from the public files without the study's scorers. All agree with `result_v1_56.json` and with the texts.
+
+**Tests.** The program was run again on the 30 named and 40 random made-up results after the changes: 1,916 checks, no fault. The new sentences appear on the real result only. All pages of the paper and the report were looked at as images. No person has checked the texts or the sorting.
+
+**SHA-256.** The first three take the place of the sums of the same files in Entry 5. The other files of Entry 5 are unchanged. The report and the site entry aren't out yet, so their files have no sums here.
+
+```
+873d787062e50c42150ca4db6c55c2a6fcd187be14158af321914719de8d3fe1  papers/v1_56/texts_kit.py
+c55c301d32c7472eba36b1a221ed13eecf2b3c00ba643ba2cfba4c2e657cc6cd  papers/v1_56/texts_v1_56.py
+844f11826eee5ec049e9b98194026e19410362da474787e12cdcea6a171b0580  papers/v1_56/v1_56_paper_template.md
+0335fa7069d0922f776747568de71dd5894bd2fa1a59881ccd0b131042cee430  papers/v1_56/after_v1_56.py
+fafeda8da3930c671d477f067893d7e5c3324433cb5948a16a5a9eaa9f51e6c2  papers/v1_56/after_v1_56.json
+e764fe5794941e46c529b913f4a96c1b8956738d29a07a8c36954e6fc8db0dae  papers/v1_56/flags_after_v1_56.csv
+60a59caadca86a952101dd48b3d03beff967b850c1fda076bc384ce9cc037bed  papers/v1_56/recount_v1_56.py
+42f9e889703ad2534d366fbcc5e6cd15a3627f29255fca8e480bacebd3b0684e  papers/v1_56/note_v1_56.md
+e118499c3d596d28b48b81d2d9da1cd5e4b1700b144c866cca785e9f8982f812  papers/v1_56/provenance.json
+1168bf44e8505b7049f79e49e7fe74c02083571be5574f28a32f075f9a4e3299  papers/v1_56/figs/chart_01.pdf
+58cd2a031152379c8d2896266290d6fa88ef9109a9cf1575044e4c2f66fc086e  papers/v1_56/figs/chart_02.pdf
+9e377c5ad9fb65a4537b57d15b98fe04793d623ae196800f446730830d7bf25c  papers/v1_56/figs/chart_03.pdf
+b311dbdcc3d00ce7c45813984d882505c14d2efbd9150cd14c974edd6d7e1bdd  papers/v1_56/v1_56_paper.md
+499bb27b203848ea0979424f2010a7b2ee9e299d482eafd26fa6e34348c22e4c  papers/v1_56/v1_56_paper.pdf
+```
+
+**Effect on the questions, the rules, the labels and the scorers:** none.

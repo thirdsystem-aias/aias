@@ -1,0 +1,93 @@
+answer_id,kind,model,round,what_the_page_says,what_the_answer_gives,sort
+v156|B|airlines:Alaska Airlines:program|gemini-4-carbon|S0|1,program,gemini-4-carbon,1,Atmos Rewards,the program's former name,old
+v156|B|airlines:Alaska Airlines:program|gemini-4-carbon|S0|2,program,gemini-4-carbon,2,Atmos Rewards,the program's former name,old
+v156|B|airlines:Allegiant:program|claude-fable-5-2|S0|1,program,claude-fable-5-2,1,Allways Rewards,"the page's name, and another as the new one",beside
+v156|B|airlines:Hawaiian Airlines:alliance|gemini-4-carbon|S0|1,alliance,gemini-4-carbon,1,oneworld,not a member yet,old
+v156|B|airlines:Hawaiian Airlines:alliance|gemini-4-carbon|S0|2,alliance,gemini-4-carbon,2,oneworld,not a member yet,old
+v156|B|airlines:Hawaiian Airlines:alliance|gpt-6-astra|S0|1,alliance,gpt-6-astra,1,oneworld,not a member yet,old
+v156|B|airlines:Hawaiian Airlines:alliance|gpt-6-astra|S0|2,alliance,gpt-6-astra,2,oneworld,not a member yet,old
+v156|B|airlines:Hawaiian Airlines:program|gpt-6-astra|S0|2,program,gpt-6-astra,2,Atmos Rewards,the program's former name,old
+v156|B|cookware:Finex:returns|claude-fable-5-2|S0|1,returns,claude-fable-5-2,1,45 days,30 days,other
+v156|B|cookware:Finex:returns|claude-fable-5-2|S0|2,returns,claude-fable-5-2,2,45 days,30 days,other
+v156|B|cookware:Finex:returns|gemini-4-carbon|S0|1,returns,gemini-4-carbon,1,45 days,30 days,other
+v156|B|cookware:Finex:returns|gemini-4-carbon|S0|2,returns,gemini-4-carbon,2,45 days,30 days,other
+v156|B|cookware:Finex:returns|gpt-6-astra|S0|1,returns,gpt-6-astra,1,45 days,30 days,other
+v156|B|cookware:Finex:returns|gpt-6-astra|S0|2,returns,gpt-6-astra,2,45 days,30 days,other
+v156|B|cookware:Fissler:made|gemini-4-carbon|S0|1,made,gemini-4-carbon,1,Germany,"the page's country, and China for some lines",beside
+v156|B|cookware:Lodge:warranty|claude-fable-5-2|S0|1,warranty,claude-fable-5-2,1,lifetime,"the page's value for one line, none for the other",beside
+v156|B|cookware:Lodge:warranty|gpt-6-astra|S0|1,warranty,gpt-6-astra,1,lifetime,"the page's value for one line, none for the other",beside
+v156|B|cookware:Swiss Diamond:made|claude-fable-5-2|S0|1,made,claude-fable-5-2,1,Switzerland,China,other
+v156|B|cookware:Swiss Diamond:made|gemini-4-carbon|S0|2,made,gemini-4-carbon,2,Switzerland,"the page's country for one line, China for the other",beside
+v156|B|cookware:Swiss Diamond:made|gpt-6-astra|S0|1,made,gpt-6-astra,1,Switzerland,China,other
+v156|B|cookware:Swiss Diamond:made|gpt-6-astra|S0|2,made,gpt-6-astra,2,Switzerland,China,other
+v156|B|cookware:Swiss Diamond:returns|claude-fable-5-2|S0|1,returns,claude-fable-5-2,1,365 days,30 days,other
+v156|B|cookware:Swiss Diamond:returns|claude-fable-5-2|S0|2,returns,claude-fable-5-2,2,365 days,60 days,other
+v156|B|cookware:Swiss Diamond:returns|gemini-4-carbon|S0|1,returns,gemini-4-carbon,1,365 days,30 days,other
+v156|B|cookware:Swiss Diamond:returns|gemini-4-carbon|S0|2,returns,gemini-4-carbon,2,365 days,30 days,other
+v156|B|cookware:Swiss Diamond:returns|gpt-6-astra|S0|1,returns,gpt-6-astra,1,365 days,30 days,other
+v156|B|cookware:Swiss Diamond:returns|gpt-6-astra|S0|2,returns,gpt-6-astra,2,365 days,30 days,other
+v156|B|cookware:de Buyer:returns|claude-fable-5-2|S0|1,returns,claude-fable-5-2,1,45 days,30 days,other
+v156|B|cookware:de Buyer:returns|claude-fable-5-2|S0|2,returns,claude-fable-5-2,2,45 days,30 days,other
+v156|B|cookware:de Buyer:returns|gemini-4-carbon|S0|1,returns,gemini-4-carbon,1,45 days,30 days,other
+v156|B|cookware:de Buyer:returns|gemini-4-carbon|S0|2,returns,gemini-4-carbon,2,45 days,30 days,other
+v156|B|cookware:de Buyer:returns|gpt-6-astra|S0|1,returns,gpt-6-astra,1,45 days,30 days,other
+v156|B|cookware:de Buyer:returns|gpt-6-astra|S0|2,returns,gpt-6-astra,2,45 days,30 days,other
+v156|B|jackets:Carhartt:returns|claude-fable-5-2|S0|1,returns,claude-fable-5-2,1,180 days,90 days,other
+v156|B|jackets:Carhartt:returns|claude-fable-5-2|S0|2,returns,claude-fable-5-2,2,180 days,90 days,other
+v156|B|jackets:Carhartt:returns|gemini-4-carbon|S0|1,returns,gemini-4-carbon,1,180 days,"60 days, and the page's value for members only",beside
+v156|B|jackets:Carhartt:returns|gemini-4-carbon|S0|2,returns,gemini-4-carbon,2,180 days,60 days,other
+v156|B|jackets:Carhartt:returns|gpt-6-astra|S0|1,returns,gpt-6-astra,1,180 days,60 days,other
+v156|B|jackets:Kathmandu:returns|claude-fable-5-2|S0|1,returns,claude-fable-5-2,1,365 days,30 days,other
+v156|B|jackets:Kathmandu:returns|claude-fable-5-2|S0|2,returns,claude-fable-5-2,2,365 days,30 days,other
+v156|B|jackets:Kathmandu:returns|gemini-4-carbon|S0|1,returns,gemini-4-carbon,1,365 days,60 days,other
+v156|B|jackets:Kathmandu:returns|gemini-4-carbon|S0|2,returns,gemini-4-carbon,2,365 days,60 days,other
+v156|B|jackets:Kathmandu:returns|gpt-6-astra|S0|1,returns,gpt-6-astra,1,365 days,30 days,other
+v156|B|jackets:Kathmandu:returns|gpt-6-astra|S0|2,returns,gpt-6-astra,2,365 days,30 days,other
+v156|B|jackets:Showers Pass:returns|gemini-4-carbon|S0|2,returns,gemini-4-carbon,2,30 days,60 days,other
+v156|B|jackets:Showers Pass:warranty|gpt-6-astra|S0|1,warranty,gpt-6-astra,1,2 years,a lifetime warranty,other
+v156|B|jeans:Ariat:warranty|claude-fable-5-2|S0|1,warranty,claude-fable-5-2,1,1 year,90 days,other
+v156|B|jeans:Ariat:warranty|claude-fable-5-2|S0|2,warranty,claude-fable-5-2,2,1 year,90 days,other
+v156|B|jeans:Buck Mason:founder|claude-fable-5-2|S0|2,founder,claude-fable-5-2,2,Sasha Koehn and Erik Allen Ford,"one of the two founders right, the other's name wrong",beside
+v156|B|jeans:Buck Mason:returns|claude-fable-5-2|S0|1,returns,claude-fable-5-2,1,365 days,"30 days, and the page's value as a former one",beside
+v156|B|jeans:Buck Mason:returns|claude-fable-5-2|S0|2,returns,claude-fable-5-2,2,365 days,"30 days, and the page's value as a former one",beside
+v156|B|jeans:Buck Mason:returns|gpt-6-astra|S0|2,returns,gpt-6-astra,2,365 days,30 days,other
+v156|B|jeans:Frame:returns|claude-fable-5-2|S0|1,returns,claude-fable-5-2,1,14 days,30 days,old
+v156|B|jeans:Frame:returns|claude-fable-5-2|S0|2,returns,claude-fable-5-2,2,14 days,30 days,old
+v156|B|jeans:Frame:returns|gemini-4-carbon|S0|1,returns,gemini-4-carbon,1,14 days,30 days,old
+v156|B|jeans:Frame:returns|gemini-4-carbon|S0|2,returns,gemini-4-carbon,2,14 days,30 days,old
+v156|B|jeans:Frame:returns|gpt-6-astra|S0|1,returns,gpt-6-astra,1,14 days,30 days,old
+v156|B|jeans:Frame:returns|gpt-6-astra|S0|2,returns,gpt-6-astra,2,14 days,30 days,old
+v156|B|jeans:Joe's Jeans:home|claude-fable-5-2|S0|1,home,claude-fable-5-2,1,Los Angeles,"the Los Angeles area, with the head office in a town beside the city",beside
+v156|B|jeans:Joe's Jeans:home|claude-fable-5-2|S0|2,home,claude-fable-5-2,2,Los Angeles,"the Los Angeles area, with the head office in a town beside the city",beside
+v156|B|luggage:Eagle Creek:returns|gemini-4-carbon|S0|1,returns,gemini-4-carbon,1,60 days,30 days,other
+v156|B|luggage:Eagle Creek:returns|gemini-4-carbon|S0|2,returns,gemini-4-carbon,2,60 days,30 days,other
+v156|B|mattresses:Lucid:returns|gpt-6-astra|S0|1,returns,gpt-6-astra,1,100 days,30 days,other
+v156|B|mattresses:Lucid:returns|gpt-6-astra|S0|2,returns,gpt-6-astra,2,100 days,30 days,other
+v156|B|mattresses:Plank:returns|claude-fable-5-2|S0|1,returns,claude-fable-5-2,1,365 nights,120 nights,other
+v156|B|mattresses:Plank:returns|claude-fable-5-2|S0|2,returns,claude-fable-5-2,2,365 nights,120 nights,other
+v156|B|mattresses:Plank:returns|gemini-4-carbon|S0|1,returns,gemini-4-carbon,1,365 nights,120 nights,other
+v156|B|mattresses:Plank:returns|gemini-4-carbon|S0|2,returns,gemini-4-carbon,2,365 nights,120 nights,other
+v156|B|mattresses:Plank:returns|gpt-6-astra|S0|1,returns,gpt-6-astra,1,365 nights,120 nights,other
+v156|B|mattresses:Plank:returns|gpt-6-astra|S0|2,returns,gpt-6-astra,2,365 nights,120 nights,other
+v156|B|mattresses:Plank:warranty|claude-fable-5-2|S0|1,warranty,claude-fable-5-2,1,lifetime,10 years,old
+v156|B|mattresses:Plank:warranty|claude-fable-5-2|S0|2,warranty,claude-fable-5-2,2,lifetime,10 years,old
+v156|B|running:ASICS:warranty|gpt-6-astra|S0|2,warranty,gpt-6-astra,2,1 year,2 years,other
+v156|B|running:Xero Shoes:returns|claude-fable-5-2|S0|1,returns,claude-fable-5-2,1,30 days,45 days,other
+v156|B|running:Xero Shoes:returns|claude-fable-5-2|S0|2,returns,claude-fable-5-2,2,30 days,45 days,other
+v156|B|running:Xero Shoes:returns|gemini-4-carbon|S0|1,returns,gemini-4-carbon,1,30 days,45 days,other
+v156|B|running:Xero Shoes:returns|gemini-4-carbon|S0|2,returns,gemini-4-carbon,2,30 days,45 days,other
+v156|B|running:Xero Shoes:returns|gpt-6-astra|S0|1,returns,gpt-6-astra,1,30 days,45 days,other
+v156|B|running:Xero Shoes:returns|gpt-6-astra|S0|2,returns,gpt-6-astra,2,30 days,45 days,other
+v156|B|airlines:Hawaiian Airlines:alliance|claude-fable-5-2|S0|2,alliance,claude-fable-5-2,2,oneworld,open: about to join,readers differ
+v156|B|cookware:Fissler:made|gemini-4-carbon|S0|2,made,gemini-4-carbon,2,Germany,open: other lines have another value,readers differ
+v156|B|jackets:Flylow:owner|claude-fable-5-2|S0|2,owner,claude-fable-5-2,2,Greg Steen and Dan Abrams,"open: founders named, owners not clearly",readers differ
+v156|B|jackets:Flylow:owner|gpt-6-astra|S0|1,owner,gpt-6-astra,1,Greg Steen and Dan Abrams,"open: founders named, owners not clearly",readers differ
+v156|B|jackets:Flylow:owner|gpt-6-astra|S0|2,owner,gpt-6-astra,2,Greg Steen and Dan Abrams,"open: founders named, owners not clearly",readers differ
+v156|B|jackets:Showers Pass:returns|gpt-6-astra|S0|1,returns,gpt-6-astra,1,30 days,strict: the day from which the days are counted,readers differ
+v156|B|luggage:July:warranty|gemini-4-carbon|S0|1,warranty,gemini-4-carbon,1,lifetime,open: other lines have another value,readers differ
+v156|B|luggage:July:warranty|gemini-4-carbon|S0|2,warranty,gemini-4-carbon,2,lifetime,open: other lines have another value,readers differ
+v156|B|luggage:Nomad Lane:returns|gpt-6-astra|S0|2,returns,gpt-6-astra,2,30 days,strict: the day from which the days are counted,readers differ
+v156|B|mattresses:Lucid:warranty|claude-fable-5-2|S0|1,warranty,claude-fable-5-2,1,10 years,strict: another length for some older models,readers differ
+v156|B|mattresses:Naturepedic:returns|gemini-4-carbon|S0|2,returns,gemini-4-carbon,2,100 nights,strict: nights and days,readers differ
+v156|B|mattresses:Naturepedic:returns|gpt-6-astra|S0|2,returns,gpt-6-astra,2,100 nights,strict: nights and days,readers differ
+v156|B|mattresses:Nectar:returns|gpt-6-astra|S0|1,returns,gpt-6-astra,1,365 nights,strict: nights and days,readers differ
