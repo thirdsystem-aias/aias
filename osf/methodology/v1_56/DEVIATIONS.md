@@ -65,3 +65,11 @@ The program that puts the lists together now refuses a fact without an id, one c
 This study asks GPT-6 Astra. It isn't OpenAI's newest: GPT-6.2 Astra came out on November 17, 2026, and GPT-6.3 Astra on December 11, 2026 (OpenAI's changelog, https://developers.openai.com/api/docs/changelog). The registration names the panel of v0.80 and doesn't mention this. One of the two readers, Claude Sonnet 5.5, also has a newer version, Claude Sonnet 5.6 (December 21, 2026). Nothing is swapped, as registered. No text of this study calls its models the newest.
 
 **Effect on the questions, the rules, the labels and the scorers:** none.
+
+## Entry 4b. One answer came in after the tag of the answers (December 30, 2026, before the readers and the score)
+
+One call of round 2 to Gemini 4 Carbon (Swiss Diamond, where it is made) came back empty at 13:58 UTC. The collector asked again, as its rules say, and the answer came at 14:03 UTC. By then the control program had already committed and tagged the answers, because it didn't wait long enough. So the tag `v1.56-acquisition-locked` holds 701 of the 702 answers, and the commit after it adds the last one. The tag stays where it is.
+
+The list of requests for the readers had been written without that answer (975 in place of 976). It was made again from all 702 before any reader was asked. The first list was never sent, and no line of the other answers changed.
+
+**Effect on the questions, the rules, the labels and the scorers:** none.
