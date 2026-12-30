@@ -4,11 +4,12 @@ Every number is a {KEY} placeholder filled by reports/build_brief_v1_11B.py from
 -> KeyError). Note markers are {N1}, {N2}, ... (small_print.NoteSeq, numbered per page).
 """
 
-TITLE = "People did not agree on the tone of AI answers, so the AI judge is not yet validated"
+TITLE = "Does AI read a brand’s tone the way people do?"
+LINE = "People didn’t agree with each other enough to tell, so the AI’s reading stays unchecked."
 KICKER = "BRIEF · SENTIMENT PAPER B"
 RUNNING_LABEL = "AIAS™ v1.11 Sentiment Paper B · December 2026"
 
-STANDFIRST = ("{N_LABELLERS} people rated the tone of {N_UNITS} AI answers about brands, each answer twice{N1}. "
+STANDFIRST = ("<b>" + LINE + "</b> {N_LABELLERS} people rated the tone of {N_UNITS} AI answers about brands, each answer twice{N1}. "
               "They agreed with each other too little to serve as a benchmark{N2}, so the study cannot confirm the "
               "AI judge. The judge sat closer to each person than people sat to each other{N3}.")
 
