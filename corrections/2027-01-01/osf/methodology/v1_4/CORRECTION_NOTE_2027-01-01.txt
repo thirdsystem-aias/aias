@@ -1,0 +1,44 @@
+CORRECTION NOTE
+Protocol v1.4
+SSRN 6799479 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The paper stays as published. Section
+numbers are the paper’s.
+
+WHAT WAS WRONG
+- Section 4.5: “cell sizes of at least 6” for 12 brands at 30 to 50% attrition. Three cells
+  of six leave 9 at 50%. The figure should be 8, which v0.18 then used.
+- Section 5.3: All-Clad is in v0.17’s American cell. The four brands named have 17 or 18
+  mentions of 18; the 15 belongs to Demeyere. v0.17 measured recognition for four brands
+  only (Le Creuset, All-Clad, Vermicular and Iwachu), so nothing stands behind the statement
+  for Mauviel, Staub, Field Company and Smithey.
+- Sections 1.1, 1.2, 2.3 and 4.1 describe v1.3 as an LLM procedure with a 5 of 6 threshold.
+  That rule comes from v0.17’s pre-registration. v1.3 runs on Google Trends and the
+  Knowledge Graph.
+- Abstract: “robustly dissociable ... across category substrates”. Section 5.1 names one,
+  v0.17.
+- References: SSRN 6659000 is “AI Availability: Extending Mental and Physical Availability
+  into Algorithmic Retrieval”. The script cited in section 3.3 is
+  scripts/classify_phase_a_v17.py.
+
+SINCE WHEN
+The paper has had this since May 2026, when it was posted. We found it on December 3, 2026,
+a month before posting it.
+
+WHAT STILL STANDS
+The split into recognition and recall, which the Presence score still uses, and the values
+for Iwachu, Vermicular, Fissler and Le Creuset.
+
+HOW THIS WAS CHECKED
+The groups and mentions were read again in v0.17’s topic-ID log. The other items come from
+the audit of December 3, 2026, which read the paper against v1.2, v1.3 and v0.17. The check
+was done with AI assistance.
+
+ON THE FOUR REGIMES
+The four regimes of Protocol v1.2 have been retired, because the confirmations claimed for
+them didn’t hold up. This paper calls the scheme canonical and limits it to v0.13 to v0.15.
+The split into recognition and recall doesn’t depend on it.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v1-4/.

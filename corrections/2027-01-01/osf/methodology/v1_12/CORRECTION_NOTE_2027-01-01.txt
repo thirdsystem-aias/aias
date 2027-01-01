@@ -1,0 +1,35 @@
+CORRECTION NOTE
+v1.12, Coverage: paper and brief
+OSF methodology/v1_12 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The published files stay as they are.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- The rule that finds brand names missed “Paula’s Choice” and “L’Oréal Paris” when a model
+  typed the curved apostrophe (entry 2 of the corrections log). It happened 41 times in this
+  study.
+- The link of Coverage with Presence goes from 0.055 to 0.130, with Consistency from −0.060
+  to −0.016 and with the naming rate from 0.046 to 0.136.
+- Coverage goes from 38.9 to 20.2 for Paula’s Choice and from 45.4 to 27.8 for L’Oréal
+  Paris. Fifteen other skincare and cosmetics brands move by 2 points at most.
+- Five secondary checks that the paper prints change their word. With a floor of 6 mentions
+  the naming-rate test goes from CONFIRMED to MARGINAL. With a floor of 28 three tests go
+  from UNDETERMINED to CONFIRMED. The reliability check on room to vary goes from MARGINAL
+  to CONFIRMED. Secondary checks never change a verdict.
+
+SINCE WHEN
+The corrected values were known on November 28, 2026, and the study’s record promised this
+note at that time. It is a month late.
+
+WHAT STILL STANDS
+Every registered verdict and the gate. Coverage was withdrawn as a score on December 22,
+2026, for another reason (entry 38).
+
+HOW THIS WAS CHECKED
+The links and the brand scores were recounted from the stored tables with separate code. The
+check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v1-12/.

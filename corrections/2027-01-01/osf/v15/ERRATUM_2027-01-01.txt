@@ -1,0 +1,63 @@
+CORRECTION NOTE
+Panel Expansion Robustness of Regime 4: A Pre-Registered Replication in Premium Tea
+Study v0.15 · SSRN 6768059 · published 14 May 2026 · note dated 1 January 2027
+Pablo Ulpiano González Castro, School of Visual Arts, MPS Branding Program (primary academic affiliation)
+Third System™ (research entity) · ORCID 0009-0003-8968-9990
+
+IN SHORT
+One day of answers was described as two waves, two models as six, and the regimes were given
+the wrong names.
+
+WHAT WAS WRONG AND WHAT IS RIGHT
+1. The paper says: 288 answers were collected at each of two waves.
+   The records show: There were 288 in total, all from May 14, 2026, between 14:09 and 15:35
+   (EDT). They were split by run number.
+
+2. The paper says: The results use six models.
+   The records show: They use two, Claude Sonnet 4.6 and gpt-5.4-mini: 48 answers per half.
+
+3. The paper says: Mariage Frères 51.7%, White2Tea 33.7%, In Pursuit of Tea 22.6%.
+   The records show: Those are for six models. For the two: 40.6%, 19.8% and 5.2%.
+
+4. The paper says: The link between AI naming and search moved further below zero, so the
+pattern grew stronger.
+   The records show: None of the values can be told apart from zero (p from 0.29 to 0.49).
+
+5. The paper says: Regime 1 is running shoes and 2 is software; Regime 3 is a “saturated
+strong” pattern.
+   The records show: Regime 1 was software and 2 running shoes. Regime 3 was olive oil,
+   where too few brands had searches to compare.
+
+6. The paper says: Skincare was confirmed in v0.6. Protocol v1.2 is from March 2026.
+   The records show: The skincare result is from v0.13. The protocol is from May 13, 2026.
+
+7. The paper says: The scoring script was locked with the plan.
+   The records show: The commit holds the plan and the brand list. The script isn’t in it.
+
+8. The paper says: Reviewers are thanked. The figures say “[TBD post-acquisition]”.
+   The records show: No record of a review was found. The search data were downloaded on May
+   14, 2026.
+
+WHAT IT CHANGES
+The statements that the pattern grew stronger, that Regime 4 has three confirmations and
+that the result was stable over time are withdrawn. The first version of the report repeats
+most of these errors, and a corrected report went up with this note. The classification into
+four regimes has been retired (see the erratum to Protocol v1.2, SSRN 6761698).
+
+WHAT STILL STANDS
+Both registered verdicts stand for the two models. The conditions also hold with all six
+(computed afterwards). The ranking of the original brands barely moved when brands were
+added (0.94 and 0.95).
+
+WHEN THE PLAN WAS WRITTEN DOWN
+The plan was saved in the author’s own version history at 22:02 (EDT) on May 13, before the
+search download (13:58 on May 14) and the first answer (14:09). It went on OSF that evening,
+after the data. No record outside the program shows the date.
+
+A corrected version of the paper goes to SSRN after this note.
+
+The errors were found in December 2026, when the author had the papers checked again against
+the raw answers, the search data and the plans, with the help of AI tools (Claude).
+“Computed afterwards” marks figures the plan didn’t ask for. Third System is independent of
+the School of Visual Arts.
+Data: osf.io/ec6wh. Contact: pablou@pablou.com.

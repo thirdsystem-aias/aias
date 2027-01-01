@@ -1,0 +1,33 @@
+CORRECTION NOTE
+v0.27, a commercial visibility score: paper and report
+SSRN 6854758 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The published files stay as they are.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Section 3.1 says that live brands score between 5.67 and 8.33 on Share of Voice. Linear
+  has 4.67, as the paper’s own table shows.
+- The report gives v0.25’s 0.74 as a correlation of the recall measure used here. It belongs
+  to the Presence score. For recall it is 0.67. The paper was corrected on November 11,
+  2026, and the report wasn’t.
+- The main hypothesis, as registered, names the tool’s overall score. The study tested Share
+  of Voice, under a rule fixed before the tool’s data were collected. The paper lists the
+  overall score as exploratory and doesn’t say what the registered words would give.
+- On the overall score the correlation is 0.443 (p = 0.030, 24 brands). The registered
+  limits would call that partial. Without Stride it is 0.392 (p = 0.065).
+
+SINCE WHEN
+We found this on December 3, 2026, a month before this note.
+
+WHAT STILL STANDS
+The published test: 0.294 (p = 0.16), FALSIFIED. On Market Competition, the other measure
+the rule allows, it is 0.297.
+
+HOW THIS WAS CHECKED
+All four correlations were recounted from the stored scores. The check was done with AI
+assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-27/.

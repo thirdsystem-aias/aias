@@ -1,0 +1,77 @@
+CORRECTION NOTE
+AIAS Presence Measurement Protocol, Version 1.1
+Protocol v1.1 · SSRN 6722319 · published 4 May 2026 · note dated 1 January 2027
+Pablo Ulpiano González Castro, School of Visual Arts, MPS Branding Program (primary academic affiliation)
+Third System™ (research entity) · ORCID 0009-0003-8968-9990
+
+IN SHORT
+Sections 6.4 to 6.6 present study v0.7 as the model to follow. That study didn’t meet two of
+the protocol’s own rules, and its subject wasn’t a closed brand.
+
+WHAT WAS WRONG AND WHAT IS RIGHT
+1. The paper says: Section 6.4: the v0.7 plan was “locked … before any data collection”.
+   The records show: The plan’s file is dated 09:07 (EDT) on May 4, 2026, two hours before
+   the first answer. It was first saved in version history at 22:07, after the last one
+   (15:46). The protocol asks for a plan “committed before measurement begins”, and the
+   records don’t show that it was.
+
+2. The paper says: Section 6.5: every mention gets a manual review, and a sample gets an
+independent check, as in v0.7.
+   The records show: An AI model classified all 110 mentions of v0.7. Claude read the sample
+   of 25 before anyone else, and the saved file has no verdict on any row. The 88% agreement
+   isn’t a result between two people.
+
+3. The paper says: Section 6.6: Bed Bath & Beyond is the example of a “phantom” subject.
+   The records show: The name was trading again when the answers were collected, online
+   since August 2023 (NPR, 1 August 2023) and in stores since August 2025 (CoStar News, 18
+   September 2025).
+
+4. The paper says: Section 4.1 and the change log: newer models mention such a brand
+“better, not less”, within Anthropic and within OpenAI.
+   The records show: It doesn’t hold for OpenAI. gpt-5.5 named the brand in 14.6% of answers
+   and gpt-5.4-mini in 50.0%; they acknowledged the change in 5 of 7 and 23 of 24 mentions.
+
+5. The paper says: Section 6.5: 88% of mentions show that the model knew of the change.
+   The records show: 95% (104 of 110).
+
+6. The paper says: Sections 3.2, 3.3 and 8.5: v0.6 has 75 answers for olive oil and 86 for
+skincare, because of errors and refusals. Two brand lists were revised.
+   The records show: Each of the five categories has 96 complete answers. Three lists were
+   revised.
+
+7. The paper says: Section 8.1: AI Presence has a “strong correlation” with how coherent a
+category’s coverage is.
+   The records show: Coverage was never measured, so no correlation was computed.
+
+8. The paper says: Section 8.3: Spanish brands at 0, 23 and 5%, and Tatcha at 18%, suggest
+that marketing language is what matters.
+   The records show: Goya (0%) is a U.S. company. Tatcha is at 13.5%. Marketing language
+   wasn’t measured. The study that tested the idea (v0.8) disconfirmed its main hypothesis.
+
+9. The paper says: Section 3.4: 95% of the skincare answers on fine lines, and 62% of the
+olive oil ones, named ingredients or types.
+   The records show: No record of those counts was found. Counted again on December 24: none
+   of the 16 fine-lines answers names a brand on the list, and 8 of the 16 olive oil ones
+   don’t.
+
+WHAT IT CHANGES
+Study v0.7 shouldn’t be used as the example for sections 6.4 to 6.6. A plan has to be saved
+in version history before the first answer, and a study that claims an outside date needs an
+outside record from before the data. A review counts as manual only when a person’s verdicts
+are saved. Before a brand is used as a closed one, its trading status is checked on the day
+of the answers.
+
+WHAT STILL STANDS
+The definition of AI Presence, the six question types, the scoring rule, and the two lists
+used to describe a mention. Later versions of the protocol (v1.2 to v1.6) replaced parts of
+this one.
+
+WHAT THIS NOTE DOESN’T COVER
+The reference sections and appendices were checked only where v0.6 or v0.7 is quoted. The
+correction notes on those two studies give the details.
+
+The errors were found in December 2026, when the author had the papers checked again against
+the raw answers, the search data and the plans, with the help of AI tools (Claude).
+“Computed afterwards” marks figures the plan didn’t ask for. Third System is independent of
+the School of Visual Arts.
+Data: osf.io/ec6wh. Contact: pablou@pablou.com.

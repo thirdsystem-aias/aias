@@ -1,0 +1,38 @@
+CORRECTION NOTE
+v0.46, from named to chosen: paper and brief
+OSF v46-stage2 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The published files stay as they are.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- The fourth test fits its model again on each of 2,000 shuffled versions of the data. The
+  script didn’t check that each fit had settled. In some smaller samples many ran off to
+  huge values, and each counted against the result.
+- With fits that settle, GPT-6.2 Astra alone goes from p = 0.0835 to 0.0035, and the run
+  without skincare from 0.0670 to 0.0170. Both would read CONFIRMED on the study’s rule.
+  Without cosmetics it goes from 0.0700 to 0.0605 and stays MARGINAL.
+- So the abstract, sections 11.2, 11.3 and 14 and the first brief say too much when they
+  give “every single model and three of the four” runs. It is two of three models and two of
+  four runs.
+- The report calls sections 1 to 9 the accepted Stage 1 text. The journal had declined to
+  review it on November 26, 2026. Those sections are the text as locked before the data.
+- The declarations leave out that the author plans to form a company, Third System, that
+  would offer paid brand diagnostics from 2027. An appendix of the same PDF says that this
+  is declared.
+
+SINCE WHEN
+We found this on December 3, 2026, a month before this note.
+
+WHAT STILL STANDS
+The main result (0.849) and every registered verdict. The fourth test is CONFIRMED at p =
+0.0165 either way, and it stays weak evidence, as the plan said before the data.
+
+HOW THIS WAS CHECKED
+All ten versions of the test were run again on the locked draws. The published p values came
+out the same, and then each fit was repeated with a method that checks that it has settled.
+Table and method: DEVIATIONS Entry 11. The check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-46/.

@@ -1,0 +1,47 @@
+CORRECTION NOTE
+v0.19, headphones: paper, as revised on December 14, 2026, and report
+SSRN 6809182 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. A corrected report went up with this note,
+and the paper stays as published. Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Mention counts. Two answers name ZMF Headphones only as “ZMF”, and our script looked for
+  the full name (found on December 25, 2026). ZMF has 3 of 18 category mentions, where the
+  paper has 1. So two brands are known but rarely named, Spirit Torino and Final Audio,
+  where the paper has three. The result stays PARTIAL.
+- Rule 6. The pre-registration says that the analysis without Stax and HiFiMan “is required
+  regardless of full-cell C3 outcome”. The paper says that it applies only when a flagged
+  brand is an Iwachu case, and reports it as not applicable. It was never run, and no
+  deviation says so.
+- Run now. Cell A, Heritage: 0.754 with all eight brands and 0.759 without Stax. Cell B,
+  Boutique: 0.498 and 0.515 without HiFiMan (0.501 and 0.520 with the two missed mentions).
+  The registered level for a documented limit is a change of 0.10.
+- Cut-off answers. The revised paper already says that Gemini 2.5 Flash was cut off in all
+  six open questions. What that does, computed afterwards on five models with the same
+  shares as limits: Spirit Torino and Final Audio stay known but rarely named, the two
+  correlations don’t move, and Audeze leaves the list of brands named mostly for quality
+  (from three to two).
+- The paper says that Cell B Boutique repeats the ceiling of v0.18’s Cell B at a comparable
+  share of 0.875. v0.18’s Cell B had 0.375. The 0.875 belongs to its Cell A.
+- The paper says that its thresholds “are not lifted from prior phases”. The registration
+  says that the 0.50 correlation bar “carries forward from v0.18 unchanged”.
+- The report, first version. It gives the check as not applicable (page 11) and doesn’t
+  mention the cut-off answers. It has v0.18’s 0.875 with the right group.
+
+SINCE WHEN
+The paper and the report have had this since May 2026, when they were posted. We found it on
+December 22, 2026.
+
+WHAT STILL STANDS
+Every other recognition and mention count in the revised paper, and every verdict. The main
+one is UNDETERMINED.
+
+HOW THIS WAS CHECKED
+Both correlations were computed twice, by separate code, from the deposited recognition and
+mention files. The rules were read in the pre-registration (tag v0.19-prereg-r1). The check
+was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-19/.

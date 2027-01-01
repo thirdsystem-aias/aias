@@ -1,0 +1,71 @@
+CORRECTION NOTE
+A Designed-for-Test Measurement of Phantom-Brand Presence in Large Language Model Outputs
+Study v0.7 · SSRN 6721779 · published 4 May 2026 · note dated 1 January 2027
+Pablo Ulpiano González Castro, School of Visual Arts, MPS Branding Program (primary academic affiliation)
+Third System™ (research entity) · ORCID 0009-0003-8968-9990
+
+IN SHORT
+The paper treats Bed Bath & Beyond as a brand that was gone. When the answers were collected
+the name was trading again. That weakens the study’s premise.
+
+WHAT WAS WRONG AND WHAT IS RIGHT
+1. The paper says: Bed Bath & Beyond is a “phantom”: online only, and not a physical
+retailer for 37 months.
+   The records show: The name was back online from August 2023 (NPR, 1 August 2023) and in
+   stores from August 2025 (CoStar News, 18 September 2025), nine months before the answers
+   of May 4, 2026.
+
+2. The paper says: 1.7% of answers wrongly present it as live; the rest show that the model
+knows the truth.
+   The records show: An answer that treats the name as live isn’t wrong for that reason
+   alone, and one that says the stores are closed may be out of date.
+
+3. The paper says: Six of eight hypotheses were confirmed (abstract).
+   The records show: Five were.
+
+4. The paper says: In 88% of the 110 mentions the model showed it knew of the change.
+   The records show: 95% (104 of 110). The first count left out 7 answers.
+
+5. The paper says: The review of mentions was manual and the check of 25 was independent.
+   The records show: An AI model classified all 110. Claude read the 25 before anyone else,
+   so the check wasn’t independent. The saved file has no verdict on any of the 25 rows.
+
+6. The paper says: Two models were well above the 25% floor. The brand ranked above 13 of 21
+retailers.
+   The records show: At 16.7% and 14.6% they were below it. It ranked above 10.
+
+7. The paper says: Newer models mention the brand better, and no less often, within both
+Anthropic and OpenAI.
+   The records show: It doesn’t hold for OpenAI. gpt-5.5 named it in 14.6% of answers and
+   gpt-5.4-mini in 50.0%; they acknowledged the change in 5 of 7 and 23 of 24 mentions.
+
+8. The paper says: The plan was “locked prior to any data collection”.
+   The records show: See below.
+
+9. The paper says: BBB’s 38.2 percent is within four percentage points of Mint’s 44 percent
+in v0.6 (Sections 1 and 3.1).
+   The records show: It is 5.6 points away (38.2 and 43.8 percent).
+
+WHAT IT CHANGES
+The study doesn’t show AI models naming a closed brand. It shows how they describe one that
+closed its stores, changed owner and came back. The evidence for “phantom” brands in the
+early studies rests on Mint alone.
+
+WHAT STILL STANDS
+The counts: named in 38.2% of answers (110 of 288), and Pier 1 in none. The registered
+thresholds were met or missed as scored.
+
+WHEN THE PLAN WAS WRITTEN DOWN
+A short plan is dated 09:07 (EDT) on May 4, two hours before the first answer (11:10), and
+wasn’t saved in version history until 22:07 that night, after the last answer (15:46). The
+longer document on OSF was written on May 5, says so, and words the six questions
+differently from the ones asked. The file date is the only evidence that the plan came
+first.
+
+A corrected version of the paper will follow on SSRN.
+
+The errors were found in December 2026, when the author had the papers checked again against
+the raw answers, the search data and the plans, with the help of AI tools (Claude).
+“Computed afterwards” marks figures the plan didn’t ask for. Third System is independent of
+the School of Visual Arts.
+Data: osf.io/ec6wh. Contact: pablou@pablou.com.

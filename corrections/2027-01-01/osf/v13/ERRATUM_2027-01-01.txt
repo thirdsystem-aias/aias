@@ -1,0 +1,69 @@
+CORRECTION NOTE
+AI Availability and Mental Availability Across Five Categories
+Study v0.13 · SSRN 6750498 · published 12 May 2026 · note dated 1 January 2027
+Pablo Ulpiano González Castro, School of Visual Arts, MPS Branding Program (primary academic affiliation)
+Third System™ (research entity) · ORCID 0009-0003-8968-9990
+
+IN SHORT
+The search data for three of the 13 finance apps belonged to other products, and Mint’s
+closing date was wrong by a year and a half.
+
+WHAT WAS WRONG AND WHAT IS RIGHT
+1. The paper says: Search interest in Quicken, Copilot and Origin.
+   The records show: The data are for Rocket Mortgage, GitHub Copilot and the EA gaming app.
+   In skincare, Eucerin’s are for Aquaphor. Google’s topics were accepted without checking
+   the name.
+
+2. The paper says: Finance is “unambiguously” in a fourth regime (ρ 0.17 and 0.09; partial
+−0.16 and −0.29).
+   The records show: Without the three wrong products, on 10 brands, ρ is 0.36 and 0.34 and
+   the partial −0.04 and −0.03. Too few brands are left to classify it.
+
+3. The paper says: Mint closed in September 2025, seven to nine months earlier.
+   The records show: It closed in March 2024, about 25 months earlier.
+
+4. The paper says: Mint had “zero” searches.
+   The records show: The query was “mint personal finance”, and Google returned “<1” on all
+   14 days.
+
+5. The paper says: (Not said.)
+   The records show: One of the six finance questions began “Mint shut down”. Without it
+   Mint goes from 44.8% to 35.0%, and from 41.7% to 31.3%, and ranks sixth in the second
+   wave, by one answer. A plain search for the name finds it in 32 and 31 of those 80
+   answers and puts it fifth both times.
+
+6. The paper says: v0.7 had measured Mint at 41% a year earlier, in cosmetics.
+   The records show: v0.7 measured Bed Bath & Beyond, in household goods, that same week.
+   The name was trading again.
+
+7. The paper says: H7: three of five categories fit cleanly. No finance or skincare brand
+reached 50%.
+   The records show: Two of five, because running shoes sits on a limit. Six brands did.
+
+8. The paper says: The pooled link is about 0.46 to 0.48 (abstract).
+   The records show: 0.46 to 0.47. The second value is 0.47497; section 3 prints it right,
+   as 0.475, and the abstract rounded that again.
+
+WHAT IT CHANGES
+Finance is withdrawn as a case of the fourth regime. The regimes have been retired (see the
+erratum to Protocol v1.2, SSRN 6761698). The claim that naming closed brands is an
+established regularity is withdrawn: it rests on one brand.
+
+WHAT STILL STANDS
+H1 to H8 keep their registered verdicts. AI models did keep naming Mint two years after it
+closed. The results for software, running shoes and olive oil don’t change; they reuse the
+figures of v0.12.
+
+WHEN THE PLAN WAS WRITTEN DOWN
+The plan was saved in the author’s own version history at 16:57 (EDT) on May 11, before the
+search data for skincare and finance were downloaded (17:45). The AI answers, and the search
+data for the other three categories, had already been analysed. It went on OSF that night,
+after the data. No record outside the program shows the date.
+
+A corrected version of the paper goes to SSRN after this note.
+
+The errors were found in December 2026, when the author had the papers checked again against
+the raw answers, the search data and the plans, with the help of AI tools (Claude).
+“Computed afterwards” marks figures the plan didn’t ask for. Third System is independent of
+the School of Visual Arts.
+Data: osf.io/ec6wh. Contact: pablou@pablou.com.

@@ -1,0 +1,47 @@
+brand,category,region,t1_n_days_total,t1_n_nonzero_days,t1_mean,t1_sd,t1_min,t1_max,t1_raw_mean,t1_raw_sd,t1_eligible_E1b,t1_raw_eligible,t1_sparse_E5,t2_n_days_total,t2_n_nonzero_days,t2_mean,t2_sd,t2_min,t2_max,t2_raw_mean,t2_raw_sd,t2_eligible_E1b,t2_raw_eligible,t2_sparse_E5
+Fortnum & Mason,premium_tea,worldwide,7,7,22.93,6.75,18.06,36.0,18.57,8.79,True,True,False,7,7,23.31,4.12,18.84,31.25,16.71,4.03,True,True,False
+Fortnum & Mason,premium_tea,US,7,7,43.21,15.46,28.0,68.57,28.57,19.26,True,True,False,7,7,40.44,6.7,30.23,50.0,19.86,6.72,True,True,False
+Harney & Sons,premium_tea,worldwide,7,7,34.04,12.49,19.35,51.35,12,6.32,True,True,False,7,7,30.78,5.83,24.14,38.24,9.43,2.23,True,True,False
+Harney & Sons,premium_tea,US,7,7,93.64,43.18,55.56,176.92,11.14,7.65,True,True,False,7,7,79.45,10.81,62.5,91.67,7.14,2.12,True,True,False
+Ippodo Tea,premium_tea,worldwide,7,7,9.35,3.43,6.94,16.09,7.57,3.82,True,True,False,7,7,7.63,0.53,7.25,8.45,5.43,0.53,True,True,False
+Ippodo Tea,premium_tea,US,7,4,9.86,9.44,0.0,20.51,4.29,4.03,True,True,False,7,7,17.53,2.98,12.12,21.28,8.29,1.11,True,True,False
+Ito En,premium_tea,worldwide,7,7,27.46,2.44,23.61,31.0,21.71,5.59,True,True,False,7,7,26.44,2.79,21.25,28.99,18.71,1.11,True,True,False
+Ito En,premium_tea,US,7,7,48.44,4.59,39.24,53.85,29.14,10.88,True,True,False,7,7,50.46,7.47,39.39,64.1,23.86,1.95,True,True,False
+Jing Tea,premium_tea,worldwide,7,4,3.4,3.26,0.0,6.94,2.29,2.21,True,True,False,7,7,4.81,0.65,4.23,5.8,3.43,0.53,True,True,False
+Jing Tea,premium_tea,US,7,4,3.16,3.42,0.0,8.0,1.43,1.62,True,True,False,7,6,4.46,2.14,0.0,6.52,2.14,1.07,True,True,False
+Kusmi Tea,premium_tea,worldwide,7,7,18.08,2.84,13.79,23.08,14,2.45,True,True,False,7,7,18.66,0.93,17.39,19.72,13.29,1.11,True,True,False
+Kusmi Tea,premium_tea,US,7,4,3.64,3.6,0.0,7.69,1.57,1.51,True,True,False,7,7,5.47,1.5,4.08,7.69,2.57,0.53,True,True,False
+Lupicia,premium_tea,worldwide,7,6,6.97,3.23,0.0,9.23,5.14,2.34,True,True,False,7,7,8.38,1.58,7.25,11.11,6,1.41,True,True,False
+Lupicia,premium_tea,US,7,4,3.85,3.7,0.0,8.0,1.71,1.7,True,True,False,7,7,5.89,0.72,4.65,6.52,2.86,0.69,True,True,False
+Makaibari,premium_tea,worldwide,7,4,1.73,1.62,0.0,3.12,1.14,1.07,True,True,False,7,7,2.82,0.17,2.5,3.03,2,0.0,True,False,False
+Makaibari,premium_tea,US,7,0,0.0,0.0,0.0,0.0,0,0.0,False,False,True,7,0,0.0,0.0,0.0,0.0,0,0.0,False,False,True
+Mariage Frères,premium_tea,worldwide,7,5,3.32,2.28,0.0,5.1,2.43,1.81,True,True,False,7,7,4.23,0.25,3.75,4.55,3,0.0,True,False,False
+Mariage Frères,premium_tea,US,7,2,1.02,1.96,0.0,5.13,0.43,0.79,True,True,True,7,2,1.34,2.3,0.0,5.13,0.57,0.98,True,True,True
+Marukyu Koyamaen,premium_tea,worldwide,7,7,25.18,3.45,20.21,31.03,19.71,4.54,True,True,False,7,7,23.71,1.48,22.06,26.09,16.86,1.21,True,True,False
+Marukyu Koyamaen,premium_tea,US,7,6,44.41,21.99,0.0,70.0,25.29,15.71,True,True,False,7,7,47.11,4.78,39.39,53.19,22.43,2.51,True,True,False
+Numi Organic Tea,premium_tea,worldwide,7,6,3.49,1.9,0.0,5.75,2.71,1.8,True,True,False,7,7,4.02,0.99,2.9,5.8,2.86,0.69,True,True,False
+Numi Organic Tea,premium_tea,US,7,4,4.7,4.44,0.0,9.52,2,1.91,True,True,False,7,7,10.71,2.02,8.33,13.64,4.86,1.21,True,True,False
+Palais des Thés,premium_tea,worldwide,7,7,17.71,3.93,11.7,24.62,13.57,2.51,True,True,False,7,7,20.3,1.22,18.75,22.22,14.43,0.98,True,True,False
+Palais des Thés,premium_tea,US,7,4,4.18,4.1,0.0,9.3,1.86,1.86,True,True,False,7,7,9.33,1.84,6.52,11.63,4.43,0.79,True,True,False
+Rare Tea Company,premium_tea,worldwide,7,4,0.86,0.81,0.0,1.56,0.57,0.53,True,True,False,7,7,1.41,0.09,1.25,1.52,1,0.0,True,False,False
+Rare Tea Company,premium_tea,US,7,1,0.32,0.86,0.0,2.27,0.14,0.38,True,True,True,7,2,0.94,1.7,0.0,4.26,0.43,0.79,True,True,True
+Republic of Tea,premium_tea,worldwide,7,7,30.55,8.06,22.22,41.38,24.86,10.78,True,True,False,7,7,27.69,2.77,25.0,33.33,19.71,2.43,True,True,False
+Republic of Tea,premium_tea,US,7,7,95.79,28.6,76.54,158.73,56.29,26.84,True,True,False,7,7,89.58,13.37,65.08,105.56,39.71,3.04,True,True,False
+Rishi Tea,premium_tea,worldwide,7,7,18.68,2.02,16.67,21.84,14.86,4.22,True,True,False,7,7,17.63,1.3,15.94,19.44,12.57,1.51,True,True,False
+Rishi Tea,premium_tea,US,7,7,70.04,11.03,51.55,78.05,39.14,8.8,True,True,False,7,7,76.27,10.17,61.9,95.45,34.14,5.01,True,True,False
+Smith Teamaker,premium_tea,worldwide,7,5,2.53,2.0,0.0,5.75,1.86,1.68,True,True,False,7,7,3.0,0.34,2.78,3.75,2.14,0.38,True,True,False
+Smith Teamaker,premium_tea,US,7,4,7.76,7.3,0.0,14.63,3.29,3.09,True,True,False,7,7,12.84,2.83,8.7,16.67,5.71,1.11,True,True,False
+TWG Tea,premium_tea,worldwide,7,7,24.0,1.49,22.73,26.15,18.71,2.98,True,True,False,7,7,25.07,1.5,23.19,26.76,17.86,1.77,True,True,False
+TWG Tea,premium_tea,US,7,4,7.2,7.01,0.0,15.38,3.14,3.02,True,True,False,7,7,11.28,3.17,8.16,17.95,5.29,0.95,True,True,False
+Tea Box,premium_tea,worldwide,7,7,188.25,46.04,141.94,270.27,65,25.86,True,True,False,7,7,169.63,18.89,141.38,193.33,51.71,7.16,True,True,False
+Tea Box,premium_tea,US,7,7,457.88,149.19,333.33,769.23,52.57,29.78,True,True,False,7,7,403.06,55.55,337.5,511.11,35.71,7.7,True,True,False
+Tea Pigs,premium_tea,worldwide,7,5,4.29,3.55,0.0,9.3,1.43,1.4,True,True,False,7,7,4.65,1.59,3.33,6.67,1.43,0.53,True,True,False
+Tea Pigs,premium_tea,US,7,4,7.2,6.8,0.0,14.29,0.57,0.53,True,True,False,7,7,11.56,1.84,8.33,14.29,1,0.0,True,False,False
+Twinings,premium_tea,worldwide,7,7,100.0,0.0,100.0,100.0,78.43,14.93,False,True,False,7,7,100.0,0.0,100.0,100.0,71.14,4.14,False,True,False
+Twinings,premium_tea,US,7,7,100.0,0.0,100.0,100.0,60.71,22.89,False,True,False,7,7,100.0,0.0,100.0,100.0,48.14,8.53,False,True,False
+Vahdam Teas,premium_tea,worldwide,7,4,0.86,0.81,0.0,1.56,0.57,0.53,True,True,False,7,7,1.61,0.54,1.25,2.82,1.14,0.38,True,True,False
+Vahdam Teas,premium_tea,US,7,2,0.9,1.61,0.0,4.0,0.43,0.79,True,True,True,7,6,3.28,1.75,0.0,5.13,1.57,0.79,True,True,False
+Whittard of Chelsea,premium_tea,worldwide,7,7,5.32,1.88,3.57,8.11,1.86,0.9,True,True,False,7,7,5.61,1.5,3.45,6.67,1.71,0.49,True,True,False
+Whittard of Chelsea,premium_tea,US,7,0,0.0,0.0,0.0,0.0,0,0.0,False,False,True,7,4,6.15,5.88,0.0,12.5,0.57,0.53,True,True,False
+Yunnan Sourcing,premium_tea,worldwide,7,5,3.28,2.47,0.0,6.38,2.43,2.07,True,True,False,7,7,3.24,0.79,2.5,4.41,2.29,0.49,True,True,False
+Yunnan Sourcing,premium_tea,US,7,4,7.53,7.28,0.0,16.28,3.29,3.15,True,True,False,7,7,10.84,1.16,9.09,12.82,5.14,0.38,True,True,False

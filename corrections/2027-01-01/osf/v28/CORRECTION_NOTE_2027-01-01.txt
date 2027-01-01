@@ -1,0 +1,32 @@
+CORRECTION NOTE
+v0.28, technology brands: paper and report
+SSRN 6865478 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. A corrected report went up with this note,
+and the paper stays as published. Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Recognition, upper bound of the 95% interval. The stored value is 0.7135 and the exact one
+  0.71349, so 0.713. It is printed as 0.714 in the abstract, twice in section 3, in Table 1
+  and in the report’s table.
+- Section 3: NetApp at +1.07. The value is 1.0648, so +1.06.
+- Section 2.5: “36-frame Phase B”. v0.24, whose answers v0.25 used, had 12 questions, six of
+  each kind. Six questions to six models give the maximum of 36.
+- Section 2.3: “a fixed six-model panel held constant across the program since v0.17”. v0.24
+  used Claude Opus 4.7 and Sonnet 4.6 in place of Opus 4.5 and Sonnet 4.5.
+
+SINCE WHEN
+The paper and the report have had this since June 2026, when they were posted. We found it
+on December 3, 2026, a month before posting it.
+
+WHAT STILL STANDS
+Both correlations (0.379 with recognition and 0.593 with familiarity) and both verdicts. The
+bound is under the 0.74 line either way.
+
+HOW THIS WAS CHECKED
+The values were read in the deposited verdict file. The exact bound and NetApp’s value come
+from the reproduction of December 3, 2026. The check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-28/.

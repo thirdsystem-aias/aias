@@ -1,0 +1,40 @@
+CORRECTION NOTE
+Protocol v1.6: paper
+SSRN 6816340 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The paper stays as published. Section
+numbers are the paper’s.
+
+WHAT WAS WRONG
+- Figures carried from v0.21. Our count missed 14 mentions that used a short name, such as
+  “MAC” (found on December 25, 2026). The Cell A gap goes from −3.13 to −3.63 (95% interval
+  −6.50 to −0.88), and from −3.57 to −4.14 without the brand never named. Eight outside
+  brands pass the threshold, with Dior (15) and Chanel (11), where the paper has six.
+  H_IdentityLoad_Direct and H_PhantomBrandPersistence stay CONFIRMED.
+- Table 1 (section 2.4) and Table 4 classify kitchen knives (v0.16) and premium kitchenware
+  (v0.17) as “differential”. The rule counts how many recognition values each group has.
+  Neither study had them.
+- v0.17 put the recognition question for four of its 16 brands, the ones it needed as
+  references. v0.16 didn’t put it. The 22 knife brands were asked about on May 28, 2026, for
+  v0.26, six days after v1.6 was posted.
+- For v0.18 the table gives 0.69 as the worst share. That is the share of mentions that the
+  top two brands of Cell C hold. The largest share of brands with the same recognition is
+  0.875, in Cells A and C.
+
+SINCE WHEN
+In the paper since May 2026, when it was posted. We found it on December 22, 2026.
+
+WHAT STILL STANDS
+v0.18 stays “differential”, with four recognition values in Cell B. The rule itself, and its
+two applications with numbers, v0.20 and v0.21.
+
+HOW THIS WAS CHECKED
+Recognition was counted again from v0.18’s stored answers. The dates and the four brands
+were read in the repository. The check was done with AI assistance.
+
+NOT COVERED HERE
+v0.20’s Identity Load result, which has its own erratum of November 30, 2026.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v1-6/.

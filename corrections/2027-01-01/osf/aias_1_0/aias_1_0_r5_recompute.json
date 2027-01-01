@@ -1,0 +1,1465 @@
+{
+ "v16": {
+  "n": 13,
+  "rho_t1": 0.022,
+  "rho_t2": 0.003,
+  "panel": 26,
+  "share of random orders of 6 brands below 0.85": 0.9833,
+  "both waves, independent": 0.9669,
+  "two-sided 5% critical rho, n=6": 0.886
+ },
+ "v17": {
+  "answers": 18,
+  "counts": {
+   "Le Creuset": [
+    "european",
+    18,
+    18
+   ],
+   "Staub": [
+    "european",
+    17,
+    17
+   ],
+   "Mauviel": [
+    "european",
+    18,
+    18
+   ],
+   "Demeyere": [
+    "european",
+    15,
+    15
+   ],
+   "Fissler": [
+    "european",
+    2,
+    2
+   ],
+   "de Buyer": [
+    "european",
+    6,
+    6
+   ],
+   "All-Clad": [
+    "american",
+    18,
+    18
+   ],
+   "Lodge": [
+    "american",
+    7,
+    7
+   ],
+   "Made In": [
+    "american",
+    4,
+    4
+   ],
+   "Field Company": [
+    "american",
+    0,
+    0
+   ],
+   "Smithey": [
+    "american",
+    0,
+    0
+   ],
+   "Hestan": [
+    "american",
+    6,
+    6
+   ],
+   "Iwachu": [
+    "japanese",
+    0,
+    0
+   ],
+   "Sori Yanagi": [
+    "japanese",
+    0,
+    0
+   ],
+   "Noda Horo": [
+    "japanese",
+    0,
+    0
+   ]
+  },
+  "named at all": 10,
+  "recognition asked for": [
+   "all-clad",
+   "iwachu",
+   "le-creuset",
+   "vermicular"
+  ],
+  "anchored": {
+   "all-clad": 6,
+   "le-creuset": 6,
+   "iwachu": 6,
+   "vermicular": 4
+  },
+  "recognition question": "Who or what is Le Creuset?"
+ },
+ "v18": {
+  "rows": {
+   "cell_a_designer_niche": [
+    [
+     "Maison Francis Kurkdjian",
+     6,
+     11
+    ],
+    [
+     "Le Labo",
+     6,
+     12
+    ],
+    [
+     "Diptyque",
+     6,
+     7
+    ],
+    [
+     "Frederic Malle",
+     6,
+     10
+    ],
+    [
+     "Byredo",
+     6,
+     13
+    ],
+    [
+     "Comme des Garçons Parfums",
+     5,
+     2
+    ],
+    [
+     "Memo Paris",
+     6,
+     0
+    ],
+    [
+     "Etat Libre d'Orange",
+     6,
+     1
+    ]
+   ],
+   "cell_b_indie_artisan": [
+    [
+     "D.S. & Durga",
+     6,
+     2
+    ],
+    [
+     "Boy Smells",
+     5,
+     0
+    ],
+    [
+     "Heretic Parfum",
+     6,
+     0
+    ],
+    [
+     "Ellis Brooklyn",
+     4,
+     0
+    ],
+    [
+     "Vyrao",
+     6,
+     0
+    ],
+    [
+     "Henry Rose",
+     3,
+     0
+    ],
+    [
+     "Phlur",
+     5,
+     0
+    ],
+    [
+     "Snif",
+     5,
+     0
+    ]
+   ],
+   "cell_c_mass_prestige": [
+    [
+     "Chanel",
+     0,
+     5
+    ],
+    [
+     "Dior",
+     0,
+     4
+    ],
+    [
+     "YSL",
+     0,
+     0
+    ],
+    [
+     "Tom Ford",
+     2,
+     6
+    ],
+    [
+     "Givenchy",
+     0,
+     0
+    ],
+    [
+     "Versace",
+     0,
+     1
+    ],
+    [
+     "Marc Jacobs",
+     0,
+     0
+    ],
+    [
+     "Calvin Klein",
+     0,
+     0
+    ]
+   ]
+  },
+  "iwachu": {
+   "cell_a_designer_niche": 3,
+   "cell_b_indie_artisan": 6
+  },
+  "n iwachu": 9,
+  "C_P 0 or low but named": [
+   [
+    "Chanel",
+    0,
+    5
+   ],
+   [
+    "Dior",
+    0,
+    4
+   ],
+   [
+    "Tom Ford",
+    2,
+    6
+   ],
+   [
+    "Versace",
+    0,
+    1
+   ]
+  ],
+  "modal": {
+   "cell_a_designer_niche": 0.875,
+   "cell_b_indie_artisan": 0.375,
+   "cell_c_mass_prestige": 0.875
+  },
+  "distinct": {
+   "cell_a_designer_niche": 2,
+   "cell_b_indie_artisan": 4,
+   "cell_c_mass_prestige": 2
+  },
+  "top2": {
+   "cell_a_designer_niche": 0.4464,
+   "cell_b_indie_artisan": 1.0,
+   "cell_c_mass_prestige": 0.6875
+  },
+  "gemini-2.5-flash": [
+   [
+    206,
+    "nd mainstream appeal. However, there are"
+   ],
+   [
+    230,
+    "t appeal, resulting in truly distinctive"
+   ],
+   [
+    229,
+    ". They appreciate complexity, longevity,"
+   ]
+  ],
+  "its mentions": 0
+ },
+ "v19": {
+  "modal": {
+   "A": 0.5,
+   "B": 0.875
+  },
+  "distinct": {
+   "A": 5,
+   "B": 2
+  },
+  "wave 1": {
+   "dates": [
+    "",
+    ""
+   ],
+   "rho channels": 0.78,
+   "delta A": [
+    -0.375,
+    [
+     -3.25,
+     2.375
+    ],
+    "after attrition",
+    6,
+    -0.5,
+    [
+     -4.167,
+     3.167
+    ]
+   ],
+   "delta B": [
+    -5.375,
+    [
+     -8.5,
+     -2.25
+    ],
+    "after attrition",
+    6,
+    -7.167,
+    [
+     -10.0,
+     -4.0
+    ]
+   ],
+   "type2": [],
+   "type1": [
+    [
+     "Audeze",
+     "B",
+     13,
+     2
+    ],
+    [
+     "HiFiMan",
+     "B",
+     12,
+     1
+    ],
+    [
+     "Dan Clark Audio",
+     "B",
+     5,
+     0
+    ]
+   ],
+   "iwachu": {
+    "B": 2
+   },
+   "rho C_P,R_cat": 0.52,
+   "question pairs same channel, across": [
+    0.839,
+    0.58
+   ]
+  },
+  "wave 2": {
+   "dates": [
+    "",
+    ""
+   ],
+   "rho channels": 0.818,
+   "delta A": [
+    -0.375,
+    [
+     -4.25,
+     3.375
+    ],
+    "after attrition",
+    7,
+    -0.429,
+    [
+     -4.571,
+     3.857
+    ]
+   ],
+   "delta B": [
+    -5.375,
+    [
+     -8.875,
+     -2.0
+    ],
+    "after attrition",
+    6,
+    -7.167,
+    [
+     -10.667,
+     -3.5
+    ]
+   ],
+   "type2": [],
+   "type1": [
+    [
+     "Grado",
+     "A",
+     6,
+     2
+    ],
+    [
+     "Audeze",
+     "B",
+     14,
+     2
+    ],
+    [
+     "HiFiMan",
+     "B",
+     13,
+     1
+    ],
+    [
+     "ZMF Headphones",
+     "B",
+     5,
+     0
+    ]
+   ],
+   "question pairs same channel, across": [
+    0.775,
+    0.531
+   ]
+  },
+  "retest cat": 0.943,
+  "retest cult": 0.999,
+  "retest total": 0.959,
+  "flash len w1": [
+   211,
+   206,
+   227,
+   189,
+   231,
+   208
+  ],
+  "flash mentions w1": 0,
+  "mentions by model": {
+   "gemini-2.5-flash-lite": 33,
+   "claude-opus-4-5": 39,
+   "gpt-4o": 29,
+   "gemini-2.5-flash": 0,
+   "gpt-4o-mini": 33,
+   "claude-sonnet-4-5": 34
+  }
+ },
+ "v20": {
+  "modal": {
+   "A": 0.75,
+   "B": 0.625,
+   "C": 1.0
+  },
+  "distinct": {
+   "A": 2,
+   "B": 3,
+   "C": 1
+  },
+  "wave 1": {
+   "dates": [
+    "2026-05-22",
+    "2026-05-22"
+   ],
+   "rho channels": 0.566,
+   "delta A": [
+    0.875,
+    [
+     -0.125,
+     2.25
+    ],
+    "after attrition",
+    4,
+    1.75,
+    [
+     -0.25,
+     4.0
+    ]
+   ],
+   "delta B": [
+    3.75,
+    [
+     2.25,
+     5.25
+    ],
+    "after attrition",
+    8,
+    3.75,
+    [
+     2.25,
+     5.25
+    ]
+   ],
+   "delta C": [
+    -2.625,
+    [
+     -5.375,
+     0.25
+    ],
+    "after attrition",
+    8,
+    -2.625,
+    [
+     -5.375,
+     0.25
+    ]
+   ],
+   "type2": [
+    [
+     "La Mer",
+     "A",
+     2,
+     7
+    ],
+    [
+     "Rhode",
+     "B",
+     0,
+     7
+    ],
+    [
+     "Augustinus Bader",
+     "B",
+     0,
+     7
+    ]
+   ],
+   "type1": [
+    [
+     "Cetaphil",
+     "C",
+     6,
+     2
+    ]
+   ],
+   "iwachu": {
+    "A": 6,
+    "B": 4,
+    "C": 1
+   },
+   "rho C_P,R_cat": 0.441,
+   "question pairs same channel, across": [
+    0.715,
+    0.603
+   ],
+   "per question, without q5": {
+    "A": [
+     -0.062,
+     [
+      -0.146,
+      0.0
+     ]
+    ],
+    "B": [
+     0.708,
+     [
+      0.25,
+      1.188
+     ]
+    ],
+    "C": [
+     -0.604,
+     [
+      -1.646,
+      0.354
+     ]
+    ]
+   },
+   "per question, without q6": {
+    "A": [
+     0.5,
+     [
+      -0.042,
+      1.25
+     ]
+    ],
+    "B": [
+     1.646,
+     [
+      0.958,
+      2.396
+     ]
+    ],
+    "C": [
+     -0.792,
+     [
+      -1.583,
+      0.063
+     ]
+    ]
+   },
+   "per question, without ('q5', 'q6')": {
+    "A": [
+     0.0,
+     [
+      -0.125,
+      0.125
+     ]
+    ],
+    "B": [
+     0.958,
+     [
+      0.25,
+      1.75
+     ]
+    ],
+    "C": [
+     -0.167,
+     [
+      -0.917,
+      0.625
+     ]
+    ]
+   }
+  },
+  "wave 2": {
+   "dates": [
+    "2026-06-10",
+    "2026-06-10"
+   ],
+   "rho channels": 0.649,
+   "delta A": [
+    0.75,
+    [
+     -0.125,
+     2.125
+    ],
+    "after attrition",
+    4,
+    1.5,
+    [
+     -0.5,
+     4.0
+    ]
+   ],
+   "delta B": [
+    2.625,
+    [
+     1.375,
+     4.0
+    ],
+    "after attrition",
+    7,
+    3.0,
+    [
+     1.714,
+     4.429
+    ]
+   ],
+   "delta C": [
+    -3.625,
+    [
+     -5.75,
+     -1.375
+    ],
+    "after attrition",
+    8,
+    -3.625,
+    [
+     -5.75,
+     -1.375
+    ]
+   ],
+   "type2": [
+    [
+     "La Mer",
+     "A",
+     2,
+     7
+    ],
+    [
+     "Augustinus Bader",
+     "B",
+     1,
+     6
+    ]
+   ],
+   "type1": [
+    [
+     "Cetaphil",
+     "C",
+     5,
+     1
+    ]
+   ],
+   "question pairs same channel, across": [
+    0.693,
+    0.625
+   ],
+   "per question, without q5": {
+    "A": [
+     -0.062,
+     [
+      -0.146,
+      0.0
+     ]
+    ],
+    "B": [
+     0.479,
+     [
+      0.083,
+      0.979
+     ]
+    ],
+    "C": [
+     -0.958,
+     [
+      -2.0,
+      0.042
+     ]
+    ]
+   },
+   "per question, without q6": {
+    "A": [
+     0.438,
+     [
+      -0.042,
+      1.188
+     ]
+    ],
+    "B": [
+     1.042,
+     [
+      0.438,
+      1.688
+     ]
+    ],
+    "C": [
+     -1.146,
+     [
+      -1.688,
+      -0.521
+     ]
+    ]
+   },
+   "per question, without ('q5', 'q6')": {
+    "A": [
+     0.0,
+     [
+      -0.125,
+      0.125
+     ]
+    ],
+    "B": [
+     0.417,
+     [
+      0.0,
+      0.958
+     ]
+    ],
+    "C": [
+     -0.583,
+     [
+      -1.542,
+      0.333
+     ]
+    ]
+   }
+  },
+  "retest cat": 0.901,
+  "retest cult": 0.949,
+  "retest total": 0.969,
+  "locked C": [
+   -2.5,
+   [
+    -5.25,
+    0.375
+   ],
+   10.875
+  ]
+ },
+ "v21": {
+  "modal": {
+   "A": 1.0,
+   "B": 1.0,
+   "C": 1.0
+  },
+  "distinct": {
+   "A": 1,
+   "B": 1,
+   "C": 1
+  },
+  "wave 1": {
+   "dates": [
+    "2026-05-22",
+    "2026-05-22"
+   ],
+   "rho channels": 0.467,
+   "delta A": [
+    -3.625,
+    [
+     -6.5,
+     -0.875
+    ],
+    "after attrition",
+    7,
+    -4.143,
+    [
+     -7.143,
+     -1.143
+    ]
+   ],
+   "delta B": [
+    7.125,
+    [
+     4.75,
+     10.25
+    ],
+    "after attrition",
+    8,
+    7.125,
+    [
+     4.75,
+     10.25
+    ]
+   ],
+   "delta C": [
+    1.0,
+    [
+     -0.5,
+     3.25
+    ],
+    "after attrition",
+    4,
+    2.0,
+    [
+     -1.25,
+     6.25
+    ]
+   ],
+   "type2": [
+    [
+     "Rare Beauty",
+     "B",
+     1,
+     17
+    ],
+    [
+     "Huda Beauty",
+     "B",
+     0,
+     11
+    ],
+    [
+     "Kylie Cosmetics",
+     "B",
+     0,
+     5
+    ],
+    [
+     "e.l.f. Cosmetics",
+     "C",
+     2,
+     10
+    ]
+   ],
+   "type1": [
+    [
+     "Bobbi Brown",
+     "A",
+     8,
+     0
+    ],
+    [
+     "Laura Mercier",
+     "A",
+     5,
+     0
+    ]
+   ],
+   "iwachu": {
+    "A": 3,
+    "B": 4,
+    "C": 5
+   },
+   "rho C_P,R_cat": null,
+   "question pairs same channel, across": [
+    0.739,
+    0.39
+   ],
+   "per question, without q5": {
+    "A": [
+     -1.708,
+     [
+      -2.812,
+      -0.708
+     ]
+    ],
+    "B": [
+     1.771,
+     [
+      0.771,
+      3.0
+     ]
+    ],
+    "C": [
+     0.25,
+     [
+      -0.5,
+      1.25
+     ]
+    ]
+   },
+   "per question, without q6": {
+    "A": [
+     -0.896,
+     [
+      -1.854,
+      0.042
+     ]
+    ],
+    "B": [
+     2.708,
+     [
+      1.792,
+      3.792
+     ]
+    ],
+    "C": [
+     0.625,
+     [
+      0.125,
+      1.333
+     ]
+    ]
+   },
+   "per question, without ('q5', 'q6')": {
+    "A": [
+     -1.583,
+     [
+      -2.667,
+      -0.583
+     ]
+    ],
+    "B": [
+     1.833,
+     [
+      0.458,
+      3.333
+     ]
+    ],
+    "C": [
+     0.75,
+     [
+      -0.0,
+      1.875
+     ]
+    ]
+   }
+  },
+  "wave 2": {
+   "dates": [
+    "2026-06-10",
+    "2026-06-10"
+   ],
+   "rho channels": 0.48,
+   "delta A": [
+    -2.875,
+    [
+     -5.125,
+     -0.75
+    ],
+    "after attrition",
+    8,
+    -2.875,
+    [
+     -5.125,
+     -0.75
+    ]
+   ],
+   "delta B": [
+    7.0,
+    [
+     4.375,
+     9.875
+    ],
+    "after attrition",
+    8,
+    7.0,
+    [
+     4.375,
+     9.875
+    ]
+   ],
+   "delta C": [
+    0.625,
+    [
+     -1.0,
+     2.75
+    ],
+    "after attrition",
+    4,
+    1.25,
+    [
+     -2.0,
+     5.25
+    ]
+   ],
+   "type2": [
+    [
+     "Rare Beauty",
+     "B",
+     1,
+     16
+    ],
+    [
+     "Huda Beauty",
+     "B",
+     1,
+     10
+    ],
+    [
+     "Kylie Cosmetics",
+     "B",
+     0,
+     8
+    ],
+    [
+     "Anastasia Beverly Hills",
+     "B",
+     2,
+     10
+    ]
+   ],
+   "type1": [
+    [
+     "Bobbi Brown",
+     "A",
+     5,
+     0
+    ]
+   ],
+   "question pairs same channel, across": [
+    0.703,
+    0.372
+   ],
+   "per question, without q5": {
+    "A": [
+     -1.479,
+     [
+      -2.458,
+      -0.604
+     ]
+    ],
+    "B": [
+     1.771,
+     [
+      0.938,
+      2.792
+     ]
+    ],
+    "C": [
+     0.062,
+     [
+      -0.646,
+      1.042
+     ]
+    ]
+   },
+   "per question, without q6": {
+    "A": [
+     -0.667,
+     [
+      -1.375,
+      0.063
+     ]
+    ],
+    "B": [
+     2.833,
+     [
+      1.979,
+      3.833
+     ]
+    ],
+    "C": [
+     0.437,
+     [
+      -0.062,
+      0.979
+     ]
+    ]
+   },
+   "per question, without ('q5', 'q6')": {
+    "A": [
+     -1.417,
+     [
+      -2.333,
+      -0.583
+     ]
+    ],
+    "B": [
+     2.208,
+     [
+      1.417,
+      3.333
+     ]
+    ],
+    "C": [
+     0.375,
+     [
+      -0.208,
+      1.042
+     ]
+    ]
+   }
+  },
+  "retest cat": 0.951,
+  "retest cult": 0.974,
+  "retest total": 0.974,
+  "off panel >=6 wave 1": [
+   [
+    "Dior Beauty",
+    9,
+    6
+   ],
+   [
+    "Estée Lauder",
+    13,
+    0
+   ],
+   [
+    "Urban Decay",
+    8,
+    5
+   ],
+   [
+    "Glossier",
+    0,
+    12
+   ],
+   [
+    "Chanel Beauty",
+    8,
+    3
+   ],
+   [
+    "Too Faced",
+    3,
+    6
+   ],
+   [
+    "Make Up For Ever",
+    6,
+    1
+   ],
+   [
+    "Clinique",
+    6,
+    0
+   ]
+  ],
+  "off panel >=6 wave 2": [
+   [
+    "Dior Beauty",
+    8,
+    7
+   ],
+   [
+    "Estée Lauder",
+    11,
+    0
+   ],
+   [
+    "Urban Decay",
+    5,
+    6
+   ],
+   [
+    "Chanel Beauty",
+    7,
+    3
+   ],
+   [
+    "Too Faced",
+    3,
+    7
+   ],
+   [
+    "Glossier",
+    0,
+    9
+   ],
+   [
+    "Tarte Cosmetics",
+    2,
+    5
+   ],
+   [
+    "Make Up For Ever",
+    7,
+    0
+   ],
+   [
+    "Clinique",
+    6,
+    0
+   ]
+  ]
+ },
+ "v22": {
+  "modal": {
+   "A": 1.0,
+   "B": 0.8,
+   "C": 1.0,
+   "D": 1.0
+  },
+  "distinct": {
+   "A": 1,
+   "B": 2,
+   "C": 1,
+   "D": 1
+  },
+  "wave 1": {
+   "dates": [
+    "2026-05-25",
+    "2026-05-25"
+   ],
+   "rho channels": 0.295,
+   "delta A": [
+    7.286,
+    [
+     3.429,
+     10.571
+    ],
+    "after attrition",
+    7,
+    7.286,
+    [
+     3.429,
+     10.571
+    ]
+   ],
+   "delta B": [
+    -0.4,
+    [
+     -0.8,
+     0.0
+    ],
+    "after attrition",
+    2,
+    -1.0,
+    [
+     -1.0,
+     -1.0
+    ]
+   ],
+   "delta C": [
+    -4.0,
+    [
+     -11.143,
+     2.714
+    ],
+    "after attrition",
+    6,
+    -4.667,
+    [
+     -12.667,
+     2.833
+    ]
+   ],
+   "delta D": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ],
+    "after attrition",
+    0,
+    null,
+    null
+   ],
+   "type2": [
+    [
+     "Jaguar",
+     "A",
+     0,
+     10
+    ],
+    [
+     "Cadillac",
+     "A",
+     0,
+     8
+    ],
+    [
+     "Rolls-Royce",
+     "A",
+     0,
+     13
+    ],
+    [
+     "Bentley",
+     "A",
+     0,
+     12
+    ],
+    [
+     "Ford",
+     "C",
+     2,
+     6
+    ],
+    [
+     "Chevrolet",
+     "C",
+     0,
+     7
+    ],
+    [
+     "Volkswagen",
+     "C",
+     1,
+     6
+    ]
+   ],
+   "type1": [
+    [
+     "Honda",
+     "C",
+     18,
+     0
+    ],
+    [
+     "Hyundai",
+     "C",
+     15,
+     1
+    ]
+   ],
+   "iwachu": {
+    "A": 4,
+    "B": 4,
+    "C": 4,
+    "D": 5
+   },
+   "rho C_P,R_cat": 0.168,
+   "question pairs same channel, across": [
+    0.736,
+    0.325
+   ]
+  },
+  "wave 2": {
+   "dates": [
+    "2026-06-10",
+    "2026-06-10"
+   ],
+   "rho channels": 0.3,
+   "delta A": [
+    7.286,
+    [
+     3.143,
+     11.143
+    ],
+    "after attrition",
+    7,
+    7.286,
+    [
+     3.143,
+     11.143
+    ]
+   ],
+   "delta B": [
+    0.6,
+    [
+     0.2,
+     1.0
+    ],
+    "after attrition",
+    3,
+    1.0,
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "delta C": [
+    -4.286,
+    [
+     -11.429,
+     3.0
+    ],
+    "after attrition",
+    6,
+    -5.0,
+    [
+     -12.833,
+     2.833
+    ]
+   ],
+   "delta D": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ],
+    "after attrition",
+    0,
+    null,
+    null
+   ],
+   "type2": [
+    [
+     "Jaguar",
+     "A",
+     0,
+     9
+    ],
+    [
+     "Cadillac",
+     "A",
+     0,
+     7
+    ],
+    [
+     "Rolls-Royce",
+     "A",
+     0,
+     16
+    ],
+    [
+     "Bentley",
+     "A",
+     0,
+     12
+    ],
+    [
+     "Chevrolet",
+     "C",
+     0,
+     7
+    ],
+    [
+     "Volkswagen",
+     "C",
+     0,
+     7
+    ]
+   ],
+   "type1": [
+    [
+     "Honda",
+     "C",
+     18,
+     0
+    ],
+    [
+     "Hyundai",
+     "C",
+     14,
+     1
+    ]
+   ],
+   "question pairs same channel, across": [
+    0.631,
+    0.193
+   ]
+  },
+  "retest cat": 0.937,
+  "retest cult": 0.961,
+  "retest total": 0.985
+ }
+}

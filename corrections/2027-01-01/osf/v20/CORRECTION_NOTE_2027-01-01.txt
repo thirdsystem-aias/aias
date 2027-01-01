@@ -1,0 +1,50 @@
+CORRECTION NOTE
+v0.20, skincare: paper and report
+SSRN 6811441 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. A corrected report went up with this note,
+and a corrected version of the paper goes to SSRN after it. Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Type 2 cases (rule: category mentions 2 or fewer, culture mentions 5 or more). The text
+  names Glossier, Rhode and Augustinus Bader. The data give La Mer (2 and 7), Rhode (0 and
+  7) and Augustinus Bader (0 and 7). Glossier has 0 and 3, and the paper prints 0 and 9.
+- Type 1 case. The text names SkinCeuticals at 12 and 4; the data give it 18 and 9, which
+  isn’t Type 1. The case is Cetaphil, at 6 and 2.
+- Other counts: Rhode’s culture count 8 should be 7; Augustinus Bader’s category count 2
+  should be 0; La Roche-Posay’s category count 18 should be 17; CeraVe’s culture count 18
+  should be 17; The Ordinary’s culture count 14 should be 18. Eucerin is at 3 category
+  mentions and isn’t an Iwachu case.
+- Section 3.2 leaves out Drunk Elephant, the Cell B brand named most in the culture
+  questions (17). Section 4.1 says that Glossier is an AI’s answer to what’s popular now,
+  and no model named it there.
+- Section 6 says that the two kinds of question bring up different brands. The three brands
+  that all six models name for dermatologists, CeraVe, La Roche-Posay and SkinCeuticals, are
+  also named as popular by 6, 5 and 4 models. The report says the same of “best” and
+  “popular” (page 9), and those lists overlap even more.
+- Where: sections 3.2, 3.4, 3.6, 4.1, 4.3, 4.5 and 6, the Figure 3 caption, and pages 2, 3,
+  9, 11 and 13 of the report.
+- One missed mention (found on December 25, 2026). An answer to the celebrity question says
+  “Dior Skincare”, and our script looked for “Dior Beauty”. With it four Cell A brands are
+  named, where the paper has three, and the Cell A culture average is 1.25 (1.12). The
+  direct Identity Load test needs five, so it stays INDETERMINATE.
+
+SINCE WHEN
+The paper and the report have had this since May 2026, when they were posted. We found it on
+December 3, 2026, a month before posting it.
+
+WHAT STILL STANDS
+The deposited data, Figures 2 and 3, the other group averages and the main verdict.
+H_Type2_emergence counts Cell B cases: two is PARTIAL, three would be EMERGED. AIAS 1.0 and
+Protocol v1.6 cite the right brands.
+
+HOW THIS WAS CHECKED
+All 144 recognition answers and 36 open answers were recounted from the deposited files. The
+check was done with AI assistance.
+
+NOT COVERED HERE
+The coding note of November 25, 2026 stands.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-20/.

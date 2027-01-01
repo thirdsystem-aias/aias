@@ -1,0 +1,37 @@
+CORRECTION NOTE
+v0.30, consistency pilot: paper and report
+SSRN 6875319 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The paper and the report stay as published.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Skincare, corrected correlation with recognition: −0.13 (p = 0.59) should be −0.16 (p =
+  0.52), with 19 brands. The uncorrected −0.47 (p = 0.04) stands.
+- The reduction of 72% should be 67%.
+- Kruskal-Wallis test across the three categories: H = 14.24 should be 14.31 (p = 0.0008).
+- Section 2 says that the correlations carry BCa 95% intervals. None is printed, and the
+  verdict file holds none.
+- F2 and F3 are reported as UNDETERMINED, “per the pre-registered rule”. The registration
+  (tag v0.30-prereg-r2) gives them CONFIRM and FALSIFIED only. It doesn’t say what follows
+  when a category can’t be tested.
+- Two registered predictions aren’t reported. Cars were to have the largest gap between
+  recall and recognition coverage: it is 58 points in cars and 79 in cosmetics. Cars were
+  also to have the highest uncorrected scores: their mean, 0.39, is the lowest (cosmetics
+  0.77, skincare 0.91).
+
+SINCE WHEN
+The paper and the report have had this since June 2026, when they were posted. We found it
+on December 3 and 13, 2026, three weeks to a month before posting it, and the rest on
+December 22.
+
+WHAT STILL STANDS
+Coverage, the uncorrected correlation, and all the conclusions.
+
+HOW THIS WAS CHECKED
+The scores were recomputed as exact fractions from the deposited answers of v0.20, v0.21 and
+v0.22, by separate code. The check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-30/.

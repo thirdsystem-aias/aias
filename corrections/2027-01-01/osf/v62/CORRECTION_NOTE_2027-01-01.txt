@@ -1,0 +1,55 @@
+CORRECTION NOTE
+v0.62, other languages: coded answers and brief
+OSF v62 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. A corrected brief went up with this note.
+The coded tables and the paper stay as published. Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- The rule that finds brand names in answers about spirits accepts Patrón and Rémy Martin
+  with and without their accents. It accepts Bacardi only without one, so an answer that
+  wrote “Bacardí” and nothing else was counted as not naming the brand. The registration
+  says that the coder removes accents. For spirits it didn’t.
+- Spanish. The table has Bacardi in 1 of 54 answers, and it was named in 9. Korean and
+  Chinese: no answer was missed.
+- With the accent counted in every language, English included, the agreement with English on
+  Presence goes from 0.931 to 0.929 in Spanish, and in Korean and Chinese it moves by less
+  than 0.001.
+- On the ratio behind Consistency, the Spanish agreement goes from 0.623 (75 brands) to
+  0.624 (76). The two-page brief and the site’s summary give 0.623, 0.343 (Korean) and 0.330
+  (Chinese) as Consistency’s. They are the ratio’s. The published score leaves out brands
+  named fewer than six times. On the score the values are 0.626 (68 brands), 0.338 (57) and
+  0.188 (56), computed afterwards on the published coding.
+- The independent check of the translations raised three points in Chinese. One is on a
+  spirits question that enters the main test (“bottle hunting”). The plan promised to list
+  them, and the paper lists none. The translator had also asked for a native check on eight
+  items, and none was made.
+- The paper says that the v0.42 erratum came after this study’s scoring. It came 8.4 hours
+  before, during collection. The paper says that its data are planned for OSF, and they were
+  already there.
+- “Without the units with a disclosed tie” leaves out six brands. At least twelve have one.
+  The other six have only a supply tie and stay in that check.
+- The study page said that the models were asked first if they knew each brand. That
+  question came last, and the 24 spirits brands weren’t asked.
+- Short names, such as “MAC” (counted on December 25, 2026, after the result). The
+  registered count reads full brand names only. With short names the Consistency order in
+  Chinese goes from 0.330 (MARGINAL) to 0.288 (FALSIFIED, bar 0.30), and back to MARGINAL
+  (0.3003) without Mezcal Vago’s added names. Presence is 0.935, 0.882 and 0.808 in Spanish,
+  Korean and Chinese, CONFIRMED in all three.
+
+SINCE WHEN
+In the coded answers and the brief since November 2026, when the study was published. Four
+of these points were found on December 3, 2026, a month before this note. The accent and the
+name of the ratio were found on December 22.
+
+WHAT STILL STANDS
+The reading that the brand order carries across the three languages. The registered verdicts
+stand, and the second count stands beside them.
+
+HOW THIS WAS CHECKED
+The deposited answers were read again by separate code, with the accent and without it. The
+check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-62/.

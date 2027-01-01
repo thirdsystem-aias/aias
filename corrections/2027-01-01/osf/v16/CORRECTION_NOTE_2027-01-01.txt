@@ -1,0 +1,67 @@
+CORRECTION NOTE
+v0.16, kitchen knives: paper and report
+SSRN 6791999 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. A corrected report went up with this note,
+and a corrected version of the paper goes to SSRN after it. Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Brands left out. 13 of 22 brands were scored, and the paper doesn’t explain the other
+  nine. Wüsthof, the reference, rounded to 0 on every day of bundles 1 and 5, so Shun,
+  Global, Miyabi, Mac, Misen, New West KnifeWorks and Made In had nothing to be divided by.
+  Friedr. Dick had zero searches. Hengtai passed the checks and was dropped because its
+  founding date was blank.
+- Dates (abstract, 4.2, report). Printed: April 27 to May 3 and May 4 to 10, 2026,
+  “separated by 14 days”. The data cover May 3 to 9 and May 10 to 16, two adjacent weeks,
+  set in a commit after the pre-registration.
+- Models. “AI Presence is computed across six LLM slots”. The scorer used two, Claude Sonnet
+  4.6 and GPT-5.4 mini. The pre-registration names a panel of 14. The xAI model was
+  grok-4-1-fast.
+- H_Discourse_Language_carryforward is CONFIRMED if the order of six Japanese brands in
+  English and in Japanese correlates below 0.85. Of the 720 possible orders, 708 do (98.3%).
+  The values, +0.197 and −0.149, are what unrelated orders would give, and also what two
+  noisy readings of the same order could give. The paper calls this a documented
+  carryforward. The levels go against the registered statement, that these brands do worse
+  in English: 85% and 67% of the English answers name them, and 21% and 25% of the Japanese
+  ones.
+- The two waves. The AI side of t1 and t2 is runs 1 to 4 and 5 to 8 of one collection, so
+  the two are halves of one reading. The search side has two real weeks.
+- The United States result (−0.88 and −0.81) rests on ten brands. The same ten give −0.40
+  and −0.50 on worldwide searches, so part of the contrast is the choice of brands.
+- Section 4.3 says Victorinox failed for low search volume. It failed on topic: Swiss Army
+  searches took 90.7%.
+- Search names. Google was asked for plain names. ZHEN, Güde and Sunlong are probably mostly
+  searches for other things (a judgment). Without them 10 brands remain, below the
+  registered 12, and PARTIAL would not hold.
+- Section 4.4 says that 960 answers were extracted with zero errors. The completed answer
+  file isn’t in the repository, so this is unconfirmed.
+- The report’s Figure 1 caption says CONFIRMED (the verdict file and the paper say PARTIAL),
+  and figure notes and the running header carry text from other studies.
+
+SINCE WHEN
+The paper and the report have had this since May 2026, when they were posted. We found most
+of it on December 3, 2026, a month before posting it, and the rest on December 22 and 23.
+
+WHAT STILL STANDS
+The published correlations for the 13 brands (+0.022 and +0.003) match the deposited files.
+With Hengtai they are 0.17 and 0.18 (n = 14). With Mac, Global and Made In as well, 0.18 to
+0.25 (n = 17); the place of Made In against the other two isn’t known. With Shun and Miyabi
+at every place they could take, 0.08 to 0.37 (n = 19), which already passes the registered
+0.35. Mac, Global and Made In rank high as everyday words, so this range doesn’t repair the
+missing data. With Misen and New West KnifeWorks, whose place is unknown, −0.11 to 0.47 (n =
+21). All of these were computed afterwards.
+
+HOW THIS WAS CHECKED
+The search values were read again from the 12 raw Google Trends files. AI naming couldn’t be
+recomputed, because the answers aren’t on file. The check was done with AI assistance.
+
+ON THE FOUR REGIMES
+The four regimes of Protocol v1.2 have been retired, because the confirmations claimed for
+them didn’t hold up. This paper says that Regime 4 had three confirmed categories, and
+reports knives as PARTIAL, with two of its three conditions met. That is a record of what
+was tested. The paper puts the third condition’s failure down to Identity Load, and 13
+brands can’t show why it failed.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-16/.

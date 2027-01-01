@@ -1,0 +1,60 @@
+CORRECTION NOTE
+Naive-Phantom Rate Longitudinal Stability
+Study v0.10 · SSRN 6741163 · published 9 May 2026 · note dated 1 January 2027
+Pablo Ulpiano González Castro, School of Visual Arts, MPS Branding Program (primary academic affiliation)
+Third System™ (research entity) · ORCID 0009-0003-8968-9990
+
+IN SHORT
+Figures for another brand were given to Mint, and two rates on different bases were
+compared.
+
+WHAT WAS WRONG AND WHAT IS RIGHT
+1. The paper says: v0.7 found Mint presented as open in 1.7% of answers and named in 38.2%
+(abstract and introduction).
+   The records show: Both figures are for Bed Bath & Beyond. v0.7 didn’t measure Mint.
+   Section 4.4 has it right.
+
+2. The paper says: 1.7% for Bed Bath & Beyond compares with 1.20% for Mint.
+   The records show: The first is a share of all answers and the second of mentions. On one
+   base: 4.5% of mentions (5 of 110) against 1.2% (1 of 83).
+
+3. The paper says: The two brands together suggest a low rate for “phantom” brands.
+   The records show: Bed Bath & Beyond was trading again by then, online since 2023 and in
+   stores since 2025, so it isn’t a second case. The evidence is one brand.
+
+4. The paper says: (Not said.)
+   The records show: One of the six questions began “Mint shut down”. It brought 15 of the
+   43 mentions and 15 of the 40. Without it Mint is named in 35.0% and 31.3% of answers,
+   against 44.8% and 41.7%. The brands were listed by an AI step, which left out 12 answers
+   where Mint appears only as the app being replaced. A plain search for the name finds it
+   in 48 and 47 of 96.
+
+5. The paper says: At the first wave every Mint mention carried some form of caveat.
+   The records show: An AI model read the 83 mentions again on December 24, 2026. No person
+   checked it. First wave and a week later: says that Mint had closed, 24 and 24; says that
+   it is closing, 10 and 5; answers the question that said it, and offers replacements, 8
+   and 8; only names alternatives to Mint, 0 and 2; lists “Mint (or its successor Credit
+   Karma)” as free, 1 and 0; presents Mint as open, 0 and 1. The plan counts an answer as
+   caveated when it names the move to Credit Karma in the same paragraph, so 0 of 43 follows
+   the plan and H2 stays FALSIFIED. On a stricter reading the first wave has 1 of 43 and H2
+   would meet its condition, more than zero in both waves (computed afterwards).
+
+WHAT IT CHANGES
+The comparison between the two brands is withdrawn.
+
+WHAT STILL STANDS
+Every result on Mint: presented as still open in 0 of 43 mentions, then 1 of 40. H1 stays
+INDETERMINATE and H2 FALSIFIED.
+
+WHEN THE PLAN WAS WRITTEN DOWN
+The plan was saved in the author’s own version history at 17:11 (EDT) on May 9, before the
+classification was saved (18:14). The answers had been collected in April and on May 7. The
+paper says that four changes to the plan were found before the first run; they were first
+saved with the results, so no record shows it. The plan went on OSF that evening, after the
+results. No record outside the program shows the date.
+
+The errors were found in December 2026, when the author had the papers checked again against
+the raw answers, the search data and the plans, with the help of AI tools (Claude).
+“Computed afterwards” marks figures the plan didn’t ask for. Third System is independent of
+the School of Visual Arts.
+Data: osf.io/ec6wh. Contact: pablou@pablou.com.

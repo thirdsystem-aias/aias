@@ -1,0 +1,44 @@
+CORRECTION NOTE
+v0.48, the panel overlap: paper
+OSF v48 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The paper stays as published. Section
+numbers are the paper’s.
+
+WHAT WAS WRONG
+- Equal values. In the Consistency test some brands have exactly the same value. The script
+  ranked them by rounding noise. Ranked as ties, the agreement is 0.213, where the paper has
+  0.215. The paper’s p = 0.048 (one-sided) becomes 0.047 with a million random draws. With
+  the 10,000 that were registered it lands between 0.042 and 0.051, depending on the seed.
+  It’s too close to 0.05 to carry a conclusion.
+- What was tested. The abstract calls φ the Consistency score. The Consistency score is
+  built on a ratio, called φ in the papers, that measures how unevenly the models name a
+  brand. The ratio exists for every brand named at least once and short of every time. The
+  score is given only to brands named at least six times. The 73 brands of the test have the
+  ratio on both panels, as section 3.4 says. The score exists on both for 37 of them, and
+  there the agreement is 0.353 (computed afterwards, on the published coding). The caption
+  of Figure 4 has the same slip.
+- Bacardi. The rule that finds brand names in answers about spirits accepts Patrón and Rémy
+  Martin with and without their accents. It accepts Bacardi only without one, so an answer
+  that wrote “Bacardí” and nothing else was counted as not naming the brand. On the newest
+  models of December 3, 2026, 3 of its 6 mentions were missed. Its Presence goes from 37.0
+  to 40.7, and the agreement of the panels from 0.833 to 0.832.
+- The typographic apostrophe was also uncounted in this paper’s main coding. With it and the
+  ties corrected, the Consistency test gives 0.183.
+
+SINCE WHEN
+In the paper since December 2026, when it was published. We found it on December 22, 2026.
+
+WHAT STILL STANDS
+All the verdicts. The Consistency test stays FALSIFIED, since its bar for failing is 0.30.
+The Presence results, 0.833 and 0.959, have no ties fault, so the series still carries
+across by place.
+
+HOW THIS WAS CHECKED
+The values were recomputed from the deposited brand table and answers, as exact fractions,
+with 20 different seeds and then a million draws for the p value. The check was done with AI
+assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-48/.

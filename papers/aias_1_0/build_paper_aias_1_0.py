@@ -21,6 +21,10 @@ Usage:
   python build_paper_aias_1_0.py
   python build_paper_aias_1_0.py --keep-temp
   python build_paper_aias_1_0.py --source <path> --output <path>
+  python build_paper_aias_1_0.py --regimes retired   (r5; or: review)
+
+r5 has two wordings about the four regimes of Protocol v1.2, because the author has
+not decided between them. The source holds tokens and REGIMES holds both texts.
 """
 
 from __future__ import annotations
@@ -30,7 +34,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-AIAS_ROOT = Path.home() / "aias"
+AIAS_ROOT = Path(__file__).resolve().parents[2]  # repo root of this checkout (was Path.home() / "aias")
 PAPER_DIR = AIAS_ROOT / "papers" / "aias_1_0"
 FIGS_DIR  = AIAS_ROOT / "reports" / "figs" / "aias_1_0"
 
@@ -39,6 +43,9 @@ DEFAULT_OUTPUT = PAPER_DIR / "aias_1_0_synthesis_paper.pdf"
 DEFAULT_TEMP   = PAPER_DIR / "_aias_1_0_synthesis_paper_pre.md"
 
 RESOURCE_PATH = f"{PAPER_DIR}:{FIGS_DIR}"
+
+# Plain name for the PDF Author field (the YAML author: block carries LaTeX).
+AUTHOR_META_FILTER = AIAS_ROOT / "scripts" / "pandoc" / "plain_author_meta.lua"
 
 
 # --- Unicode → LaTeX substitutions (Carlito glyph-gap defense) --------------
@@ -70,6 +77,18 @@ UNICODE_SUBS = {
 }
 
 
+REGIMES = {
+    "retired": {
+        "@@REGIME_NOTICE@@": "The four regimes of Protocol v1.2 have been retired, because the confirmations claimed for them did not hold up when they were checked. No claim in this revision rests on them. Verdicts that carry the name are reported as history.",
+        "@@REGIME_41@@": "That protocol sorted categories into four regimes. The scheme has since been retired, and the verdict is given here as a record of what was tested.",
+    },
+    "review": {
+        "@@REGIME_NOTICE@@": "The four regimes of Protocol v1.2 are under review, because the confirmations claimed for them are being checked again. No claim in this revision rests on them. Their labels should not be cited until that is settled.",
+        "@@REGIME_41@@": "That protocol sorted categories into four regimes. The scheme is now under review, and the verdict is given here as a record of what was tested.",
+    },
+}
+
+
 def apply_unicode_subs(text: str) -> tuple[str, dict]:
     report = {}
     for ch, replacement in UNICODE_SUBS.items():
@@ -85,6 +104,7 @@ def run_pandoc(source: Path, output: Path, resource_path: str) -> int:
         "pandoc",
         "--pdf-engine=xelatex",
         f"--resource-path={resource_path}",
+        f"--lua-filter={AUTHOR_META_FILTER}",
         str(source),
         "-o", str(output),
     ]
@@ -101,6 +121,7 @@ def main() -> int:
     parser.add_argument("--source", default=str(DEFAULT_SOURCE))
     parser.add_argument("--output", default=str(DEFAULT_OUTPUT))
     parser.add_argument("--temp",   default=str(DEFAULT_TEMP))
+    parser.add_argument("--regimes", choices=sorted(REGIMES), default="review")
     parser.add_argument("--keep-temp", action="store_true")
     args = parser.parse_args()
 
@@ -117,6 +138,11 @@ def main() -> int:
     print(f"[build_paper_aias_1_0] resource path: {RESOURCE_PATH}")
 
     text = source.read_text(encoding="utf-8")
+    for token, words in REGIMES[args.regimes].items():
+        text = text.replace(token, words)
+    if "@@" in text:
+        print("ERROR: unfilled token in source", file=sys.stderr)
+        return 2
     text, sub_report = apply_unicode_subs(text)
     if sub_report:
         print("[build_paper_aias_1_0] Unicode → LaTeX substitutions applied:")

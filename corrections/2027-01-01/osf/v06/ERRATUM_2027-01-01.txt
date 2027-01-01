@@ -1,0 +1,76 @@
+CORRECTION NOTE
+AI Presence Measurement Across Consumer Categories
+Study v0.6 · SSRN 6720959 · published 30 April 2026 · note dated 1 January 2027
+Pablo Ulpiano González Castro, School of Visual Arts, MPS Branding Program (primary academic affiliation)
+Third System™ (research entity) · ORCID 0009-0003-8968-9990
+
+IN SHORT
+Two contrasts that the paper draws between categories aren’t in the answers, and an American
+brand was counted as Spanish.
+
+WHAT WAS WRONG AND WHAT IS RIGHT
+1. The paper says: Asked what competitive runners wear, AI named only Nike in every answer.
+   The records show: Nike, Asics, New Balance and Adidas were each named in all 16.
+
+2. The paper says: On the matching software question no brand reached 100%.
+   The records show: Linear, Notion and Jira were each named in all 16.
+
+3. The paper says: Spanish olive oil brands under-performed substantially.
+   The records show: Goya, counted as Spanish, is a U.S. company. Of the two Spanish
+   producers, Castillo de Canena was named in 22 of 96 answers, seventh of 20 brands, and
+   Núñez de Prado in 5.
+
+4. The paper says: Korean skincare brands were absent.
+   The records show: The one on the list, Beauty of Joseon, was. Seven answers named other
+   Korean brands.
+
+5. The paper says: 95% of the fine-lines answers and 62% of the olive oil ones named
+ingredients or types in place of brands.
+   The records show: No record of those counts was found. Counted again on December 24: none
+   of the 16 fine-lines answers names a brand on the list, and 8 of the 16 olive oil ones
+   don’t.
+
+6. The paper says: Mint appeared in 44% of answers.
+   The records show: True (42 of 96). One of the six questions began “Mint shut down”.
+   Without it: 35% (28 of 80), still fifth.
+
+7. The paper says: Tatcha 18%; Kosterina 60% and Linear 100% on one question.
+   The records show: 13.5%; 50% and 81%.
+
+8. The paper says: Asked about emerging brands, the models named only magazines and sites in
+skincare and in olive oil.
+   The records show: One of them did, Claude Sonnet 4.6. The brands reported for that
+   question come from gpt-5.4-mini alone.
+
+9. The paper says: Measured from late March to late April; two brand lists revised.
+   The records show: Every published answer is from April 29 or 30. Three lists were revised
+   after a first run. The first run on software also sent 25 questions to Gemini: 17 came
+   back with an answer and 8 empty. The paper doesn’t mention them.
+
+10. The paper says: YNAB has “approximately one million paid subscribers” and Rocket Money
+“five times more users” (page 12).
+   The records show: No source is given in the paper, the report or the drafts. A search on
+   December 24, 2026 found no count published by YNAB; its press page says that it has
+   helped “millions of people”. Rocket Money says that it has over 10 million members (page
+   dated June 29, 2026). A count of subscribers can’t be set against a count of users.
+
+WHAT IT CHANGES
+The contrast in Pattern 5 and the conclusion on Spanish brands are withdrawn. Both user
+counts are withdrawn, with the statement that the brand with the smallest user base leads
+the category.
+
+WHAT STILL STANDS
+The shares by brand and by model. Models disagreed by up to 71 points on one brand. A closed
+product was still being named. YNAB was named in 96 of 96 answers. Rocket Money was named in
+34 of 48 from GPT-5.4 mini and in 0 of 48 from Claude Sonnet 4.6.
+
+WHEN THE PLAN WAS WRITTEN DOWN
+None. This was a first, exploratory study and the paper doesn’t claim a registration.
+
+A corrected version of the paper will follow on SSRN.
+
+The errors were found in December 2026, when the author had the papers checked again against
+the raw answers, the search data and the plans, with the help of AI tools (Claude).
+“Computed afterwards” marks figures the plan didn’t ask for. Third System is independent of
+the School of Visual Arts.
+Data: osf.io/ec6wh. Contact: pablou@pablou.com.

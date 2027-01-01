@@ -1,0 +1,89 @@
+{
+ "note": "Second count with short brand names, made after the results (December 25, 2026), under each study's locked tests. The registered verdicts stand.",
+ "tests": [
+  {
+   "study": "v0.62",
+   "test": "H_Lang_Phi_zh",
+   "registered": "MARGINAL",
+   "second": "FALSIFIED",
+   "value": 0.2878501135503406
+  },
+  {
+   "study": "v0.65",
+   "test": "H1_IL_Order_ko",
+   "registered": "UNDETERMINED",
+   "second": "CONFIRMED",
+   "value": 0.886562448313739
+  },
+  {
+   "study": "v0.65",
+   "test": "H2_IL_Moderates_Language_ko",
+   "registered": "MARGINAL",
+   "second": "CONFIRMED",
+   "value": -0.340403806067092
+  },
+  {
+   "study": "v0.65",
+   "test": "H3_IL_Shift_ko",
+   "registered": "UNDETERMINED",
+   "second": "MARGINAL",
+   "value": -0.07326892109500806
+  },
+  {
+   "study": "v0.65",
+   "test": "H2_IL_Moderates_Language_zh",
+   "registered": "CONFIRMED",
+   "second": "MARGINAL",
+   "value": -0.2937056010193285
+  },
+  {
+   "study": "v0.64",
+   "test": "H_Muse_Ranking_Choice_List",
+   "registered": "MARGINAL",
+   "second": "CONFIRMED",
+   "value": 0.7669811320754716
+  },
+  {
+   "study": "v1.14 + v1.16",
+   "test": "v1.14_Sep_Presence",
+   "registered": "MARGINAL",
+   "second": "CONFIRMED",
+   "value": 0.2970123717183906
+  },
+  {
+   "study": "v1.14 + v1.16",
+   "test": "v1.14_Sep_Presence_S1",
+   "registered": "MARGINAL",
+   "second": "FALSIFIED",
+   "value": 0.5027638146812564
+  },
+  {
+   "study": "v1.22",
+   "test": "HB3",
+   "registered": "UNDETERMINED",
+   "second": "CONFIRMED",
+   "value": 0.5450400940831668
+  },
+  {
+   "study": "v1.26",
+   "test": "H33_NF_W1",
+   "registered": "FALSIFIED",
+   "second": "MARGINAL",
+   "value": 0.34
+  },
+  {
+   "study": "v1.26",
+   "test": "H33_NF_W2",
+   "registered": "CONFIRMED",
+   "second": "MARGINAL",
+   "value": 0.42642924086223055
+  },
+  {
+   "study": "v1.29",
+   "test": "H32b_Sep_Presence",
+   "registered": "MARGINAL",
+   "second": "FALSIFIED",
+   "value": 0.6121
+  }
+ ]
+}

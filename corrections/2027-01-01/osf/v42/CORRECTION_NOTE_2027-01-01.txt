@@ -1,0 +1,41 @@
+CORRECTION NOTE
+v0.42, the newest models: coded answers and report
+OSF v42 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The coded tables and the paper stay as
+published. A corrected report is on thirdsystem.ai. Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Bacardi. The rule that finds brand names in answers about spirits accepts Patrón and Rémy
+  Martin with and without their accents. It accepts Bacardi only without one, so an answer
+  that wrote “Bacardí” and nothing else was counted as not naming the brand. In the answers
+  of November 11, 2026 without web search the table has 4 mentions in 54, and with the
+  accent there are 6. Its Presence goes from 38.3 to 40.7. With web search it goes from 42.0
+  to 43.2.
+- The report’s name for one figure. Its correction line gives 0.304 (0.31 before the
+  correction) as the “Consistency order”. The Consistency score is built on a ratio, called
+  φ in the papers, that measures how unevenly the models name a brand. The ratio exists for
+  every brand named at least once and short of every time. The score is given only to brands
+  named at least six times. The 0.304 is the correlation of the ratio, over 73 brands. The
+  paper names it correctly, as the Consistency instrument φ.
+- On the score itself, the same comparison gives 0.452 over the 50 brands rated on both
+  panels. The AIAS 3.0 paper prints that value. It wasn’t a registered test.
+- Short names, such as “MAC” (found on December 25, 2026 in the older models’ answers too).
+  With them the brand order on Presence agrees at 0.815 (112 brands; 0.827 as corrected
+  before), on the ratio at 0.339 (74 brands; 0.306) and on the score at 0.459 (50 brands;
+  0.452). H_Gen_Presence stays CONFIRMED and H_Gen_Phi stays MARGINAL.
+
+SINCE WHEN
+In the coded answers and the report since November 2026, when the study was published. The
+older models’ answers were not affected by the accent. We found it on December 22, 2026.
+
+WHAT STILL STANDS
+Every verdict. The accent touches one brand of 112.
+
+HOW THIS WAS CHECKED
+The deposited answers were read again by separate code, with the accent and without it. The
+check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-42/.

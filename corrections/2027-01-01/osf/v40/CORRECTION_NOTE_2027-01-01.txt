@@ -1,0 +1,61 @@
+CORRECTION NOTE
+v0.40, airlines and banks: paper and report
+OSF v40 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The published files stay as they are.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- A sentence on ties that was wrong. The report says that no brand in the registry has a
+  recorded tie to the author’s employer. The program had recorded three on November 24,
+  2026: TD Bank, Chase and American Express. The plan promised that a tie found later would
+  be recorded, with every result given with and without the brand. DEVIATIONS Entry 5 now
+  does that.
+- The report repeats three statements that the note of November 30 corrected for the paper:
+  collection over three days (it was one session), the reason given for the rate of the
+  control brands, and two departures from the plan (there are three).
+- The note of November 30 says that leaving out a bare “TD” changes nothing. That holds for
+  the verdict file. In appendix Table 8, with search on, TD Bank goes from 1.0% to 0.3%,
+  Chase from 19.5% to 19.7%, Capital One from 17.1% to 17.2%, Charles Schwab from 9.9% to
+  10.0% and Ally from 12.1% to 12.2%. The two slopes go from 0.787 to 0.800 and from 0.830
+  to 0.845.
+- The departed brand named most is Spirit Airlines, and the text never says so. Spirit
+  closed on May 2, 2026, after the training cutoff listed for eight of the nine models.
+  (Claude Fable 5.2, the ninth, uses the cutoff of Claude Opus 5.5, as the plan says.) With
+  search off, departed brands are named 138 times in 120 answers, and 89 of those times it’s
+  Spirit, never with a sign that it had gone. With search on it’s 5 of 9. The plan left
+  those models out of the tests on Spirit, and Table 9 marks them with a dagger.
+- The abstract gives 5.5% and 6.3% of ghost-model pairs. They cover only brands that left
+  before the model’s cutoff (55 and 142 pairs). The abstract doesn’t say it.
+- Three of the five post-cutoff cells in the search test are Silicon Valley Bank. It failed
+  in March 2023, and the registry dates its exit by the change of name in October 2026.
+- Without Spirit, computed after publication with the study’s locked scorer on the stored
+  answers, and not in the plan: H_Reinforce 0.612 for airlines and 0.679 for banks, the same
+  (CONFIRMED). H_Amplify 0.599 and 0.887, the same (FALSIFIED). H_Afterlife for airlines 3
+  of 54 pairs (5.6%), published 3 of 55 (5.5%), still UNDETERMINED. H_Decay −0.291 on 196
+  pairs, published −0.286 on 197, still PARTIAL. H_Flag 576 of 588 (98.0%), published 579 of
+  591 (98.0%), still CONFIRMED. H_Search 3 of 3 late exits, all Silicon Valley Bank,
+  published 5 of 5, still PARTIAL.
+- Other readings, also after the result. With Silicon Valley Bank dated from 2023 and
+  without Spirit, no late exit is left and H_Search would be UNDETERMINED. H_Decay sits
+  close to its line of −0.30: counting only brands that left at least 6 or 12 months before
+  the cutoff gives −0.312 and −0.333, which would pass. With the vendors’ second cutoff
+  dates every verdict is the same. If the cutoffs were ignored, airlines would show 10 of 63
+  pairs (15.9%) in place of 3 of 55, and Spirit would supply 7 of the 10.
+
+SINCE WHEN
+We found the first three points on December 3, 2026, a month before this note, and the
+others on December 24, 2026.
+
+WHAT STILL STANDS
+All six verdicts without Spirit Airlines; and all six without TD Bank and without American
+Express, one at a time (computed afterwards). Without Chase the test on the leaders can’t be
+evaluated, because the plan defines its bank half on Chase.
+
+HOW THIS WAS CHECKED
+The bank results were run again with the study’s own locked scorer, on the stored answers.
+The check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-40/.

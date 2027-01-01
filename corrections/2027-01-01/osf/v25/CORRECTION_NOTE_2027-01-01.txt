@@ -1,0 +1,29 @@
+CORRECTION NOTE
+v0.25, business software: paper
+OSF v25 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The published files stay as they are.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- The paper says that Notion and Linear were searched as plain words because Google had no
+  topic for them. That is true for Linear. For Notion, the stored suggestions list “Notion,
+  Productivity software” first.
+- The script took the first suggestion of an accepted type. For nine brands it passed over
+  the company’s own entry. That worked for eight and failed for MongoDB, which entry 33 of
+  the corrections log covers.
+
+SINCE WHEN
+We found this on December 23, 2026.
+
+WHAT STILL STANDS
+The result. It is 0.741 across 24 brands, and 0.793 across 21 without the three searches
+that are probably wrong (SAP, MongoDB and Linear), computed afterwards.
+
+HOW THIS WAS CHECKED
+The stored suggestions and search values were read again. The check was done with AI
+assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-25/.

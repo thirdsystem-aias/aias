@@ -1,0 +1,59 @@
+CORRECTION NOTE
+v0.23, premium spirits: paper and report
+SSRN 6834298 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. A corrected report went up with this note,
+and a corrected version of the paper goes to SSRN after it. Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Place in the answer. The registration defines it as the “ordinal rank of first mention
+  within the response (1 = first brand named)”. The scorer ranked the 24 registry brands
+  only. On the registered rule Jack Daniel’s enters the top level; Rémy Martin and Fortaleza
+  drop to the second, and Clase Azul rises to it; Del Maguey drops to the third, and Jameson
+  rises to it; Mezcal Vago falls to the lowest. The sixth top place goes to Nikka (63.2) or
+  Lagavulin (63.1): the two readings differ on whether Pappy Van Winkle counts apart from
+  its distillery.
+- “Consistently the first brand named” (text, Figure 3, report). Lagavulin was first in 1 of
+  its 4 answers, Redbreast in 2 of 4.
+- One “patron of contemporary art” was matched as Patrón, which moves its score from 71.19
+  to 71.04 on the published method.
+- Elaboration (Figure 3). The AI judge saw the first 3,000 characters of each answer. All 18
+  mentions after that point were set to 0. The paper doesn’t say so.
+- Cut-off answers. All six open answers of Gemini 2.5 Flash stop mid-sentence, after 429 to
+  2,927 characters, and four name no brand of the 24. The paper doesn’t say so; a note of
+  November 13, 2026 on OSF says it for many of them. Without that model there are 106
+  mentions in place of 110, the same 19 brands are named, and the overlap stays at 0.80.
+- Abstract: 0.80 is not the highest overlap (headphones 1.00, cosmetics 0.88), and cosmetics
+  had full recognition first, on a yes or no question.
+- Section 3.2: three of the six top brands as published are independent (Rémy Martin is the
+  third), and Patrón, a Bacardi brand, outranks Fortaleza. Section 3.4: the two strongest
+  profiles sit in the upper right of Figure 3. Prediction P5, a gap of 10 to 25% for
+  group-owned brands, failed at 4.6% and isn’t reported.
+- One missed mention (found on December 25, 2026). An answer says only “Vago”, and our
+  script looked for “Mezcal Vago”. With it there are 111 mentions, Mezcal Vago has 5 and
+  scores 51.3 on the registered rule (47.7), and the ownership gap is 6.9% (p = 0.18). No
+  level changes.
+
+SINCE WHEN
+The paper and the report have had this since May 2026, when they were posted. We found part
+of it on December 3, 2026, a month before posting it, and the rest on December 22.
+
+WHAT STILL STANDS
+The 110 published mentions (71 and 39), full recognition of the 24 brands, the five brands
+never named, and the overlap of 0.80. The ownership test still doesn’t hold: on the
+published mentions the gap is 7.6%, p = 0.16 (0.13 to 0.16 across the ways of counting).
+
+HOW THIS WAS CHECKED
+The brands named in each of the 36 answers were listed twice, in separate readings. In each
+reading eight brands change level. Seven are the same, and the eighth is Nikka in one and
+Lagavulin in the other. The check was done with AI assistance.
+
+ON THE FOUR REGIMES
+The four regimes of Protocol v1.2 have been retired, because the confirmations claimed for
+them didn’t hold up. This paper presents its four levels as that scheme. The levels are
+quartile cuts of one score, so four equal groups appear with almost any data, and the test
+reported as supported could hardly fail.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/premium-spirits/.

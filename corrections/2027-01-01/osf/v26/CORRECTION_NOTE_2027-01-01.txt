@@ -1,0 +1,41 @@
+# Correction: v0.26, Amazon sales rank (SSRN 6847678)
+
+Posted January 1, 2027. The data and the verdict file stay as published. A corrected report went up with this note, and a corrected version of the paper goes to SSRN after it.
+
+**What went wrong.** The plan takes, for each brand, the best Amazon sales rank among that brand's own products. The script opened the first three search results and kept the best rank among them. It never checked whose product it was. For 21 of the 88 brands the recorded product isn't the brand's own: 19 of those titles name another maker, and two name none. The rank given for Dan Clark Audio, 56, is that of a pair of Bose headphones.
+
+**What it means.** The study can't say whether brands that AI models recognize sell better on Amazon. The paper and the report read the lack of a correlation as proof that AI recognition is separate from sales. That reading is withdrawn. The registered verdicts (three FALSIFIED, one UNDETERMINED) stay in the record as first scored. They can't be relied on, in either direction.
+
+| Spearman correlation | As published | Without the 21 | Without the 21 and 4 doubtful |
+|---|---|---|---|
+| Kitchen knives | +0.05 (n 25) | −0.34 (n 18) | −0.30 (n 16) |
+| Headphones | −0.12 (n 16) | −0.06 (n 12) | +0.09 (n 11) |
+| Skincare | +0.05 (n 23) | +0.02 (n 19) | +0.02 (n 19) |
+| Cosmetics | every brand scored 6 | the same | the same |
+| Pooled | 0.00 (n 88), interval −0.21 to 0.21 | −0.12 (n 67), −0.35 to 0.12 | −0.07 (n 63), −0.31 to 0.18 |
+
+The last two columns were computed afterwards (post hoc). They aren't corrected results, because the script looked at only three products for each brand.
+
+**The 21.** Knives: Shun, Hengtai and CCK Chan Chi Kee (imarku), Sabatier (Amazon Basics), New West KnifeWorks (HOSHANHO), Sunlong (Sunnecko), Au Nain (PAUDIN). Headphones: Grado (beyerdynamic), ZMF (CMF by Nothing), Spirit Torino (TuneFlux), Dan Clark Audio (Bose). Skincare: Dior Beauty (Lancôme), Rare Beauty (Summer Fridays), SkinCeuticals (La Roche-Posay), Cetaphil (Neutrogena). Cosmetics: Tom Ford Beauty (Lancôme), Chantecaille and Kylie Cosmetics (IT Cosmetics), Fenty Beauty (BS-MALL), Haus Labs and Pat McGrath Labs (no maker named). **Doubtful:** Laguiole, Stax, Zwilling J.A. Henckels, Huda Beauty.
+
+**How it was checked.** AI sessions read the product titles three times, on December 3 and 23, 2026, each under its own rule. No person coded them. The three readings reject 22, 23 and 21 ranks, and all three reject these 21.
+
+**Other errors in the paper**
+
+- No rank comes from the planned category. All come from top-level lists, and headphones mix two of them.
+- The two brands coded absent, Nogent and Clé de Peau Beauté, are pages where no rank could be read.
+- Section 1.4 says that no relation was expected. The plan predicted one in every category.
+- The change of threshold (from 3 of 5 categories to 2 of 3) was saved 60 minutes after the first scores.
+- Section 5 says that months passed between the AI answers and the ranks. It was 8 days for headphones and 6 for skincare.
+- Section 3.5: the two groups have 74 and 14 brands, where the paper gives 78 and 10.
+- Section 3.6: all six models recognized Clé de Peau Beauté, where the paper says none.
+- Section 3.1: at full recognition there are 19 skincare brands and 11 headphone brands (the paper gives 14 and 10). Three averages and three spreads are also wrong.
+- Section 4.2: four categories were pooled, where the paper says three.
+- The 0.74 of v0.25 belongs to the Presence score. The paper gives it to recognition.
+
+**Next.** The program no longer collects from Amazon's pages, because its conditions of use prohibit automated access. A repeat needs a licensed source and a list of each brand's own products, fixed beforehand. Details: DEVIATIONS Entry 1.
+
+
+We found the error on December 3, 2026, a month before this note.
+
+Pablo Ulpiano González Castro, School of Visual Arts, MPS Branding Program (primary academic affiliation) · Third System™ (research entity) · ORCID 0009-0003-8968-9990

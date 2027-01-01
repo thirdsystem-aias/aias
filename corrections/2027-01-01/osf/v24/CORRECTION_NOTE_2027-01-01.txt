@@ -1,0 +1,73 @@
+CORRECTION NOTE
+v0.24, business software: paper and report
+SSRN 6838802 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. A corrected report went up with this note,
+and a corrected version of the paper goes to SSRN after it. Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Recognition (abstract, sections 3.1 and 3.7). The paper counts every brand at 6 of 6 and
+  says that the closed products were described accurately. The stored answers show other
+  companies. Quip: five models describe an electric toothbrush, one the software. Linear:
+  one describes garage door openers, one a chip maker, one lists several companies, and
+  three the software. The paper gave this caveat for Stride only (chewing gum, all six).
+  Read as the products meant, Quip has 1 of 6 and Stride 0.
+- “Inbound marketing” (abstract, sections 3.3 and 5). The paper reads it as a category
+  descriptor that models used “without attributing it to HubSpot”. All 23 uses, in 21
+  answers, describe HubSpot: in 22 the name is on the same line, and the other sits in
+  HubSpot’s own bullet. “No-code” does fit the reading: nine of its 10 uses are for
+  something other than Airtable, and one is the heading of a group that Airtable leads.
+  “Workflow automation” is mixed: 8 of its 18 uses describe ServiceNow.
+- The model panel. The paper says it was pre-registered and fixed from v0.17 with Claude
+  Opus 4.7 and Sonnet 4.6. The registration locks Opus 4.5 and Sonnet 4.5, which v0.17 used.
+  The answers came from 4.7 and 4.6, and no deviation was logged. This note serves as that
+  record.
+- H_Discourse_Language_SaaS is reported as PARTIAL. The registration defines a comparison
+  with the rate in v0.16 to v0.22 and no PARTIAL outcome. That rate was never measured, so
+  the test is not evaluated.
+- H_Regime4_saas is reported as FALSIFIED. The registration predicted Regime 1 or 2, and the
+  paper finds Regime 1. The only failure it names is fewer than 12 responding brands. On the
+  registered wording the prediction held.
+- “Slack is the sole dual-channel brand”. Salesforce was named in 36 and 25 of 36 answers in
+  the two channels, HubSpot in 33 and 21, Slack in 33 and 30.
+- The dictionary has 18 terms (19 in the paper). The gap between cells is 27.76 points, so
+  27.8 (27.7). The paper calls this the third category in a row with every brand at 6 of 6;
+  in cars Fisker had 5.
+- “The steepest recall gradient observed in the program” (section 5). The ratio is 21 to 1
+  here (63 and 3 mentions), and 35 and 32 to 1 in v0.20 and v0.22. In v0.21 it is 29 to 2,
+  with its short names counted. “Three substrate families” for closed brands: there are two,
+  cars and software. v0.23 had none.
+- Identity Load. The registered bootstrap has no interval in the paper. Computed afterwards:
+  +12.3 for Cell B (95% interval 5.0 to 19.5) and −15.4 for Cell A (−19.9 to −11.7). It
+  agrees with CONFIRMED.
+- Closed brands (section 5). “Not observed” in the program’s framework is too wide. Mint, a
+  finance app that closed in March 2024, was still named in 31% to 35% of the answers to
+  questions that didn’t mention its closing (v0.13).
+- Iwachu cases (section 3.6). The paper says that any brand below the maximum counts. The
+  rule counts brands named in at most 48 of 72 answers, 16 of 19. On the rule of the earlier
+  studies there are nine.
+
+SINCE WHEN
+The paper and the report have had this since May 2026, when they were posted. This site
+repeated the first claim from the time the study went up. We found part of it on December 3,
+2026, a month before posting it, and the rest on December 22 and 24.
+
+WHAT STILL STANDS
+The mention counts for all 24 brands, the 40 of 72 answers with a term from the dictionary
+(55.6%), the Identity Load result, and the five closed products that were never named.
+
+HOW THIS WAS CHECKED
+The 72 stored answers were recounted, and each use of the three terms was read in its line.
+The stored openings of the 144 recognition answers were read for the closed brands and
+Linear. The panel and the tests were read in the pre-registration (tag v0.24-prereg-r1). The
+check was done with AI assistance.
+
+ON THE FOUR REGIMES
+The four regimes of Protocol v1.2 have been retired, because the confirmations claimed for
+them didn’t hold up. This paper sorts business software into “Regime 1 (uniform
+saturation)”, a meaning that v1.2 doesn’t give it. What the data show is that every model
+knew every brand name.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-24/.

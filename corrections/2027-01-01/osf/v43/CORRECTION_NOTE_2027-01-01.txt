@@ -1,0 +1,39 @@
+CORRECTION NOTE
+v0.43, does AI Presence lead search interest: paper and brief
+OSF v43 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The published files stay as they are.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Eight of the 112 search series measure something else. Six topics that the registered rule
+  picked are wrong: a record company for Stax, a beauty salon for Dior Beauty, one product
+  each for Rare Beauty (in two categories) and Laura Mercier, and one car model for Mercury.
+  Two plain words, Rhode and Fortaleza, mostly catch a US state and a Brazilian city. Which
+  series are wrong is one reader’s judgment.
+- Without them the main test goes from −0.186 to −0.184 and stays FALSIFIED. The test that
+  adds the earlier trend goes from −0.219 (p = 0.031) to −0.201 (p = 0.064), so its
+  “reversed” label depends on those eight.
+- The paper says twice that the data “exclude even a small positive partial association”.
+  The rule excludes 0.10. The 95% interval reaches 0.008.
+- One of the six older models, Gemini 2.5 Flash, reached its limit of length in headphones
+  and premium spirits. It named no headphone brand and very few spirits. This study counted
+  those answers as if the model had chosen not to name the brands. That touches 15 of the 52
+  brands in the Consistency test. With those answers treated as missing, no verdict changes.
+- The paper lists scripts and figure sources as deposited. On December 3 they weren’t on
+  OSF. The scripts go up with this note.
+
+SINCE WHEN
+We found the wording and the missing files on December 3, 2026, a month before this note,
+and the wrong searches on December 23.
+
+WHAT STILL STANDS
+Both verdicts: the Presence test is FALSIFIED and the Consistency test UNDETERMINED.
+
+HOW THIS WAS CHECKED
+The stored search terms and titles were read one by one, and the tests run again without the
+eight series. The check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-43/.

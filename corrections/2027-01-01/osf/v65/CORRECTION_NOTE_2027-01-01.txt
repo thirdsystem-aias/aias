@@ -1,0 +1,43 @@
+CORRECTION NOTE
+v0.65, identity load in other languages: paper and brief
+OSF v65 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The published files stay as they are.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Korean has no verdict. The first brief says in its title that AI models tied the same
+  brands to culture in Spanish, Korean and Chinese. In Korean 44 brands could be scored and
+  the plan asks for 45. The study’s own reading is “partly portable”.
+- Eight questions, where the paper says nine. The check on equivalent questions used 8 in
+  Chinese. Cosmetics drops out there, and its one equivalent question goes with it. The
+  value printed (0.791, 17 brands) was computed on the 8.
+- The English side. The rule that finds brand names missed “Paula’s Choice” and “L’Oréal
+  Paris” when a model typed the curved apostrophe (entry 2 of the corrections log). Counted,
+  the second test goes from −0.174 to −0.219 in Spanish, from −0.297 to −0.294 in Korean and
+  from −0.305 to −0.303 in Chinese.
+- The paper’s discussion states the second test for every language. Only Chinese is
+  confirmed, and Spanish and Korean are marginal.
+- The intervals of the exploratory analysis were drawn with seed 650131. The plan’s list can
+  also be read as asking for 650141. The intervals differ by 0.011 at most.
+- Short names, such as “MAC” (counted on December 25, 2026, after the result). The
+  registered count reads full brand names only. With short names Korean has 46 brands where
+  the plan asks for 45, so its order reads CONFIRMED (0.887). Its second test goes from
+  MARGINAL to CONFIRMED (−0.340) and its third from UNDETERMINED to MARGINAL. In Chinese the
+  second test goes from CONFIRMED to MARGINAL (−0.294, bar −0.30). Only the first of the
+  four holds when any one brand’s added names are left out.
+
+SINCE WHEN
+We found this on December 3, 2026, a month before this note.
+
+WHAT STILL STANDS
+Every statistic in the paper, on the registered count. The registered verdicts stand, and
+the second count stands beside them.
+
+HOW THIS WAS CHECKED
+An independent run matched 205 of 205 values, and the locked scorer was run again with the
+apostrophe counted. The check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-65/.

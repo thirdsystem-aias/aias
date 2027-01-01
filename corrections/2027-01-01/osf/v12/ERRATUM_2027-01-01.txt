@@ -1,0 +1,61 @@
+CORRECTION NOTE
+AI Availability and Mental Availability Across Three Categories
+Study v0.12 · SSRN 6748341 · published 11 May 2026 · note dated 1 January 2027
+Pablo Ulpiano González Castro, School of Visual Arts, MPS Branding Program (primary academic affiliation)
+Third System™ (research entity) · ORCID 0009-0003-8968-9990
+
+IN SHORT
+The software “replication” used the same answers and the same calendar days as the study it
+was meant to repeat.
+
+WHAT WAS WRONG AND WHAT IS RIGHT
+1. The paper says: v0.11’s software result was reproduced seven days later.
+   The records show: The search data were downloaded about 22 and a half hours later, for
+   the same 14 days, and set against the same AI answers. It shows that Google returned
+   nearly the same numbers twice.
+
+2. The paper says: Brooks has 56% AI Presence and Hoka 51%.
+   The records show: 80.2% and 71.9%.
+
+3. The paper says: In the second wave Hoka is in the search top five and Brooks isn’t.
+   The records show: Brooks is fifth and Hoka seventh. The count of 2 of 3 doesn’t change.
+
+4. The paper says: (Not said.)
+   The records show: Saucony, named in 78% of answers, was left out because its search came
+   back as “<1” every day.
+
+5. The paper says: (Not said.)
+   The records show: Five running brands were searched by Google’s topic for the brand and
+   eight as “X running shoes”. The figures aren’t on one footing.
+
+6. The paper says: The pooled correlation and the “raw-strict” check were pre-registered.
+   The records show: The pooled one was registered with olive oil included (0.62 and 0.55,
+   against 0.62 and 0.58 printed). The check wasn’t registered.
+
+7. The paper says: (Not said.)
+   The records show: The registration said that no olive oil correlation would be computed.
+   The paper reports them.
+
+WHAT IT CHANGES
+The claim that the software result was replicated over time is withdrawn. The three
+“regimes” were named after the results were seen. The classification has been retired (see
+the erratum to Protocol v1.2, SSRN 6761698).
+
+WHAT STILL STANDS
+Every correlation and every registered verdict. AI naming and search moved together strongly
+in running shoes and moderately in software, on small samples.
+
+WHEN THE PLAN WAS WRITTEN DOWN
+The plan was saved in the author’s own version history at 22:55 (EDT) on May 10, before the
+search download (06:33 on May 11). The paper says that it came before any search request for
+those weeks. For software it didn’t: v0.11 had downloaded the same days on May 10. The AI
+answers existed too. The plan went on OSF after the data. No record outside the program
+shows the date.
+
+A corrected version of the paper will follow on SSRN.
+
+The errors were found in December 2026, when the author had the papers checked again against
+the raw answers, the search data and the plans, with the help of AI tools (Claude).
+“Computed afterwards” marks figures the plan didn’t ask for. Third System is independent of
+the School of Visual Arts.
+Data: osf.io/ec6wh. Contact: pablou@pablou.com.

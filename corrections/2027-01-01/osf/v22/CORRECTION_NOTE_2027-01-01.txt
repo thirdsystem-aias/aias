@@ -1,0 +1,64 @@
+CORRECTION NOTE
+v0.22, cars: paper and report
+SSRN 6829118 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. A corrected report went up with this note,
+and a corrected version of the paper goes to SSRN after it. Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Identity Load. The pre-registration names “v1.6 Inc2 R4-independent IL Direct bootstrap”.
+  The scorer compared two ratios with no interval, and the paper discloses this as interim
+  (sections 5.3, 6.4 and 7). It also says that v1.6 doesn’t pin the procedure. v1.6 does:
+  10,000 resamples per group, a percentile interval, brands never named dropped, and
+  INDETERMINATE when fewer than five remain in Cell A or Cell B. In Cell B two of five
+  remain (Tesla, Rivian). The registration’s own table lists only CONFIRMED and FALSIFIED;
+  INDETERMINATE comes from the v1.6 rule it names.
+- Recognition. The paper reports UNIFORM SATURATION under v1.6. That rule asks for one
+  recognition value in every cell. Cell B has two: Fisker was recognized by 5 of 6 models.
+  The result is differential.
+- Section 2.5 counts 72 open questions. There were 36, six questions to six models.
+- Section 3.3 and the report call the 12 Iwachu cases outside Cell D the program’s largest
+  substantive count. v0.21 has 13 as published, and 12 once its missed short names are
+  counted (December 25, 2026).
+- Section 3.2 and Table 1 say that Porsche’s 14 matches the v0.21 Glossier benchmark of 12.
+  This study counts canonical questions only, and the benchmark adds both channels. On this
+  study’s measure Glossier has 0.
+- “The strongest R4-independent IL signature in the program” (abstract, sections 1, 3.5 and
+  5.3, Table 1, report). v0.21 is stronger on both measures. With its short names counted it
+  has a ratio of 6.3 (2.84 against 0.45) and this study 3.2. As a difference it has 10.75
+  mentions and this study 7.69.
+- The line under Figure 4 reads “H_Type2_emergence EMERGED”. This study registered no such
+  hypothesis. The seven Type 2 cases stand as a description.
+- Section 2.6 and Table 1 give the recognition rule as “all cells modal C_P ≥ 5”. The rule
+  in v1.6 is one value in every cell. The looser one is in neither v1.6 nor the
+  pre-registration.
+- The boundary (abstract, sections 1, 3.2, 4, 5.1 and 5.4, title of the report). The paper
+  says that phantom persistence stops at brand death, as a sharp and established boundary.
+  Five car brands closed for 16 to 25 years can’t show that for brands in general. Mint, a
+  finance app that closed in March 2024, was named in 31% to 35% of the answers to questions
+  that didn’t mention its closing (v0.13). The corrected report has a new title.
+
+SINCE WHEN
+The paper and the report have had this since May 2026, when they were posted. We found part
+of it on December 3, 2026, a month before posting it, and the rest on December 22 and 24.
+
+WHAT STILL STANDS
+Every mention count, both ratios (2.42 and 0.75) and the finding that the five closed brands
+were recognized and never named. The direction of the Identity Load comparison also stands:
+the difference between Cell A and Cell B is 7.7 mentions, 95% interval 3.9 to 11.0, computed
+afterwards.
+
+HOW THIS WAS CHECKED
+All 144 recognition answers and 36 open answers were recounted from the deposited files, and
+the rule was read in the pre-registration (tag v0.22-prereg-r2) and in Protocol v1.6. The
+check was done with AI assistance.
+
+ON THE FOUR REGIMES
+The four regimes of Protocol v1.2 have been retired, because the confirmations claimed for
+them didn’t hold up. The report says that the study carries them forward. The study’s own
+Regime 4 test uses a later rule, about how much recognition varies, and its result stands
+under that rule.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-22/.

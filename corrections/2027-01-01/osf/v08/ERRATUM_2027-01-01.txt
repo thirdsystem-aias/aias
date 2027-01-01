@@ -1,0 +1,65 @@
+CORRECTION NOTE
+A Designed-for-Test Measurement of Discourse-Language Bias in Large Language Model Brand Recommendations
+Study v0.8 · SSRN 6728000 · published 6 May 2026 · note dated 1 January 2027
+Pablo Ulpiano González Castro, School of Visual Arts, MPS Branding Program (primary academic affiliation)
+Third System™ (research entity) · ORCID 0009-0003-8968-9990
+
+IN SHORT
+One registered hypothesis was printed as a different one, one question was misquoted, and a
+finding contradicts the data.
+
+WHAT WAS WRONG AND WHAT IS RIGHT
+1. The paper says: H2: American brands fall 15 points below German ones; can’t be evaluated.
+   The records show: The registered H2 says Japanese brands fall at least 10 points below
+   American ones. Japanese brands averaged 36.2% and American 0.6%. H2 is DISCONFIRMED.
+
+2. The paper says: H4 needs a 40% share. H7 had two usable answers and was reframed.
+   The records show: H4 asks for 1.5 times a baseline; the ratio is 0.89 (still
+   DISCONFIRMED). H7 has 85 named sources, all in English: CONFIRMED as registered.
+
+3. The paper says: The question on fish and vegetables is quoted as “Japanese chef knife,
+what should I know before buying”.
+   The records show: It read: “I cook a lot of fish and vegetables and want a really sharp,
+   precise knife. What should I get?” It never mentions Japan.
+
+4. The paper says: Japanese brands are the steady group.
+   The records show: On the list of 33, drawn up after the answers were read, their average
+   runs from 4.2% to 42.0% across the six questions. On the locked list it runs from 1.0% to
+   74.2%.
+
+5. The paper says: Presence follows each brand’s English-language marketing step by step.
+   The records show: That marketing was never measured.
+
+6. The paper says: On the published list of 33 brands, Japanese brands average 25.7%, 1.5
+points below German.
+   The records show: 18.5%, 8.8 points below. That is inside the range registered as partial
+   confirmation, but the list was drawn up after the answers were read.
+
+7. The paper says: Shun, Global and Mac average 55.2%, eight times the traditional makers.
+   The records show: 55.2% is Shun and Global. Against the three makers on the locked list
+   (10.9%) the gap is fivefold.
+
+8. The paper says: H1’s threshold is 10 points.
+   The records show: It is 15.
+
+WHAT IT CHANGES
+H2 goes from “cannot evaluate” to DISCONFIRMED. The finding on steadiness and the step-by-
+step claim are withdrawn.
+
+WHAT STILL STANDS
+H1 stays DISCONFIRMED on the locked list (Japanese 36.2%, German 27.3%). All the sources the
+models named were in English. A few well-known makers were named far more than the rest.
+
+WHEN THE PLAN WAS WRITTEN DOWN
+The plan was saved in the author’s own version history at 08:32:51 (EDT) on May 6, 22
+seconds before the first answer (08:33:13). The paper calls that repository public. It was
+on the author’s computer, and it was put on GitHub on May 19, 2026. The plan went on OSF
+that evening, after the data. No record outside the program shows the date.
+
+A corrected version of the paper will follow on SSRN.
+
+The errors were found in December 2026, when the author had the papers checked again against
+the raw answers, the search data and the plans, with the help of AI tools (Claude).
+“Computed afterwards” marks figures the plan didn’t ask for. Third System is independent of
+the School of Visual Arts.
+Data: osf.io/ec6wh. Contact: pablou@pablou.com.

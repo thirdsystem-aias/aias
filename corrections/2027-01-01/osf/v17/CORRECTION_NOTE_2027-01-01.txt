@@ -1,0 +1,69 @@
+CORRECTION NOTE
+v0.17, premium kitchenware: paper and report
+SSRN 6802261 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. A corrected report went up with this note,
+and a corrected version of the paper goes to SSRN after it. Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Recognition. The question was put for four brands of the 16: Le Creuset, All-Clad,
+  Vermicular and Iwachu. The paper’s split between knowing and naming rests on Iwachu alone,
+  and it doesn’t say that the other twelve were never asked about.
+- The screening. The registration (tag v0.17-prereg-r1, section 2.1) asks for at least 12
+  brands “surviving the 14-day Trends floor and Phase A pivot validation”. The Trends floor
+  was never run. Deviation entry 7 replaced it with a count of mentions in 18 AI answers,
+  and entered the repository in the same commit as those answers. The step took the panel
+  from 15 brands to 10. The registration had expected 13 to 15 after the floor.
+- The verdicts. FALSIFIED (too few brands) and the joint AMBIGUOUS come from the replacement
+  step. The registered test wasn’t run, so the registered rule gives no verdict.
+- The rules as quoted (section 2). Registered: C2 is a worldwide correlation between −0.35
+  and 0.35 at both waves; C3 is a partial correlation below zero at both. The paper gives C2
+  at the first wave only and neither number. It says that the pattern should “weaken or
+  invert as Identity Load decreases”. The registration has it clear at low Identity Load and
+  weaker at medium.
+- What the paper says about it. “No protocol amendment or verdict reframing was required”,
+  verdicts that “follow mechanically from the pre-registered decision rules”, and “no
+  post-acquisition decision rule modification”. These are wrong. The replacement itself is
+  described in the methods, the results and the limitations.
+- Section 5.1, “European cell intact at 6/6 eligible (all PASS)”: the log has 5 PASS and 1
+  PASS_E5. Fissler was named in 2 of 18 answers, below the PASS line of 3. Section 7.1 has
+  All-Clad and de Buyer in each other’s group.
+- Section 3.2 says that three Google models were replaced “before any pivot-validation data
+  acquisition”. Twelve of the 18 calls had completed.
+- Section 6.1: one of the six Phase A answers on Iwachu opens with “a Japanese word”, then
+  names the cookware maker. 6 of 6 stands. The attrition called “approximately twice” the
+  worst case was 1.7 times (5 brands against 3). An AI model did the recognition coding that
+  the registration gives to a person (deviation entry 4). The separate results by group and
+  for the United States (section 2.3) aren’t reported.
+- The report, first version. It gives the same verdicts (pages 2, 3, 7, 8 and 13), says that
+  no rule was changed (3, 4 and 14) and that models were replaced before any data (4), and
+  has six matching openings for Iwachu (9). It puts de Buyer with the American brands (5).
+  It says that the pattern “generalises across the Japanese cell” (2 and 10). Of the three
+  Japanese brands left in the test, only Iwachu was asked about.
+
+SINCE WHEN
+The paper and the report have had this since May 2026, when they were posted. We found part
+of it on December 3, 2026, a month before posting it, and the rest on December 22.
+
+WHAT STILL STANDS
+The answers and their counts. Iwachu was recognized by all six models and named in none of
+the 18 answers.
+
+HOW THIS WAS CHECKED
+The rule, the deviation log and the commits were read in the repository. The tiers and
+groups were read again in the deposited log and registry. The check was done with AI
+assistance.
+
+ON THE FOUR REGIMES
+The four regimes of Protocol v1.2 have been retired, because the confirmations claimed for
+them didn’t hold up. This paper tests a pattern that it calls established in skincare and
+other categories. Its own result doesn’t depend on that: too few brands passed, so the
+pattern was never tested.
+
+NOT COVERED HERE
+The word “pre-registered” for this step, and the README on OSF. They have their own entry in
+the corrections log, 34.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-17/.

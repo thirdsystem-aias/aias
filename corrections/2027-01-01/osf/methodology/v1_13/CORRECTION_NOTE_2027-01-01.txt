@@ -1,0 +1,39 @@
+CORRECTION NOTE
+v1.13, Grounding: paper
+OSF methodology/v1_13 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The published files stay as they are.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- The rule that finds brand names missed “Paula’s Choice” and “L’Oréal Paris” when a model
+  typed the curved apostrophe (entry 2 of the corrections log). In this study that is 16
+  answers with web search. Paula’s Choice was left unrated.
+- Counted, it was named in 23 of those answers, 10 of them with sources and 6 citing its own
+  site. Its Grounding is 60.0, level with the highest in the study. Rated brands go from 42
+  to 43.
+- The link with Coverage goes from −0.304 (33 brands) to −0.276 (34). The first is MARGINAL
+  on the registered rule, and the second would be CONFIRMED. The 90% interval runs from
+  −0.605 to 0.075, so neither reading is firm.
+- The link with Presence goes from 0.307 to 0.287 with search on, and from 0.395 to 0.405
+  with search off.
+- Section 3.2 gives 0.5 to 78.6 as the mean number of sources in grounded answers. That
+  range covers every category answer. For answers with a source it is 3.3 to 78.6.
+
+SINCE WHEN
+We found this on December 3, 2026, a month before this note.
+
+WHAT STILL STANDS
+The registered verdicts. The gate is MARGINAL on both counts.
+
+HOW THIS WAS CHECKED
+Grounding was rebuilt from the stored answers with separate code. The counts, the two links
+with Coverage and the link with Presence without search came out as given here. The check
+was done with AI assistance.
+
+NOT COVERED HERE
+The link with Ranking, and the v1.18 figures in section 3.8.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v1-13/.

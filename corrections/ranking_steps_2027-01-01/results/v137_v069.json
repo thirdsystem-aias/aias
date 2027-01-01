@@ -1,0 +1,350 @@
+{
+ "categories, brands, pairs": [
+  13,
+  126,
+  576
+ ],
+ "registered departures (brand tendency out) | all": {
+  "as scored: ranks divided by the number of pairs": {
+   "rho": 0.4109,
+   "reliability": 0.5825,
+   "p": 0.001
+  },
+  "ranks not divided": {
+   "rho": 0.4212,
+   "reliability": 0.5927,
+   "p": 0.001
+  },
+  "mean of category correlations, weighted by pairs; plain; both stepped up": [
+   0.4109,
+   0.4088,
+   0.5825,
+   0.5803
+  ]
+ },
+ "registered departures (brand tendency out) | products": {
+  "as scored: ranks divided by the number of pairs": {
+   "rho": 0.5284,
+   "reliability": 0.6914,
+   "p": 0.001
+  },
+  "ranks not divided": {
+   "rho": 0.6087,
+   "reliability": 0.7567,
+   "p": 0.001
+  },
+  "mean of category correlations, weighted by pairs; plain; both stepped up": [
+   0.5283,
+   0.4738,
+   0.6913,
+   0.6429
+  ]
+ },
+ "registered departures (brand tendency out) | services": {
+  "as scored: ranks divided by the number of pairs": {
+   "rho": 0.3508,
+   "reliability": 0.5194,
+   "p": 0.001
+  },
+  "ranks not divided": {
+   "rho": 0.3237,
+   "reliability": 0.489,
+   "p": 0.001
+  },
+  "mean of category correlations, weighted by pairs; plain; both stepped up": [
+   0.3509,
+   0.3682,
+   0.5195,
+   0.5382
+  ]
+ },
+ "plain log ratio (brand tendency in; the measure of the rival table) | all": {
+  "as scored: ranks divided by the number of pairs": {
+   "rho": 0.3643,
+   "reliability": 0.534,
+   "p": 0.001
+  },
+  "ranks not divided": {
+   "rho": 0.4092,
+   "reliability": 0.5808,
+   "p": 0.001
+  },
+  "mean of category correlations, weighted by pairs; plain; both stepped up": [
+   0.3642,
+   0.3253,
+   0.5339,
+   0.4909
+  ]
+ },
+ "plain log ratio (brand tendency in; the measure of the rival table) | products": {
+  "as scored: ranks divided by the number of pairs": {
+   "rho": 0.4124,
+   "reliability": 0.584,
+   "p": 0.001
+  },
+  "ranks not divided": {
+   "rho": 0.5525,
+   "reliability": 0.7117,
+   "p": 0.001
+  },
+  "mean of category correlations, weighted by pairs; plain; both stepped up": [
+   0.4122,
+   0.3023,
+   0.5837,
+   0.4642
+  ]
+ },
+ "plain log ratio (brand tendency in; the measure of the rival table) | services": {
+  "as scored: ranks divided by the number of pairs": {
+   "rho": 0.3396,
+   "reliability": 0.5071,
+   "p": 0.001
+  },
+  "ranks not divided": {
+   "rho": 0.3347,
+   "reliability": 0.5016,
+   "p": 0.001
+  },
+  "mean of category correlations, weighted by pairs; plain; both stepped up": [
+   0.3397,
+   0.3397,
+   0.5071,
+   0.5072
+  ]
+ },
+ "left once question and model are fixed | all": {
+  "as scored: ranks divided by the number of pairs": {
+   "rho": 0.0884,
+   "reliability": 0.1624,
+   "p": 0.027
+  },
+  "ranks not divided": {
+   "rho": -0.009,
+   "reliability": -0.0182,
+   "p": 0.5624
+  },
+  "mean of category correlations, weighted by pairs; plain; both stepped up": [
+   0.0892,
+   0.175,
+   0.1637,
+   0.2979
+  ]
+ },
+ "left inside a question, by category (rho, pairs)": {
+  "v0.19": [
+   0.491,
+   45
+  ],
+  "v0.22": [
+   0.869,
+   15
+  ],
+  "v0.20": [
+   0.613,
+   21
+  ],
+  "v0.21": [
+   0.23,
+   36
+  ],
+  "v0.23": [
+   -0.033,
+   78
+  ],
+  "INS": [
+   0.214,
+   45
+  ],
+  "HOT": [
+   0.209,
+   28
+  ],
+  "GRO": [
+   0.037,
+   28
+  ],
+  "QSR": [
+   -0.131,
+   78
+  ],
+  "APR": [
+   -0.194,
+   66
+  ],
+  "PHA": [
+   0.271,
+   45
+  ],
+  "CVF": [
+   0.147,
+   55
+  ],
+  "FAS": [
+   -0.448,
+   36
+  ]
+ },
+ "left once question and model are fixed | products": {
+  "as scored: ranks divided by the number of pairs": {
+   "rho": 0.2735,
+   "reliability": 0.4296,
+   "p": 0.002
+  },
+  "ranks not divided": {
+   "rho": 0.0771,
+   "reliability": 0.1432,
+   "p": 0.1928
+  },
+  "mean of category correlations, weighted by pairs; plain; both stepped up": [
+   0.2754,
+   0.434,
+   0.4318,
+   0.6053
+  ]
+ },
+ "left once question and model are fixed | services": {
+  "as scored: ranks divided by the number of pairs": {
+   "rho": -0.0062,
+   "reliability": -0.0124,
+   "p": 0.5445
+  },
+  "ranks not divided": {
+   "rho": -0.0538,
+   "reliability": -0.1138,
+   "p": 0.7902
+  },
+  "mean of category correlations, weighted by pairs; plain; both stepped up": [
+   -0.0061,
+   0.0132,
+   -0.0123,
+   0.026
+  ]
+ },
+ "v0.69: brands asked, answers": [
+  115,
+  1380
+ ],
+ "frozen partners": {
+  "brands": 99,
+  "partner": 16.25,
+  "elsewhere": 3.77,
+  "most_named": 20.62,
+  "beside": 29.29,
+  "gain": [
+   12.48,
+   6.35,
+   19.1
+  ],
+  "against_most_named": [
+   -4.38,
+   -12.04,
+   3.79
+  ],
+  "against_beside": [
+   -13.05,
+   -21.21,
+   -4.8
+  ],
+  "against_most_named_categories_resampled": [
+   -21.69,
+   9.46
+  ],
+  "never": 72
+ },
+ "partners by the plain ratio, rebuilt": [
+  99,
+  99,
+  99
+ ],
+ "partners by the departures": {
+  "brands": 115,
+  "partner": 12.61,
+  "elsewhere": 3.01,
+  "most_named": 20.87,
+  "beside": 29.93,
+  "gain": [
+   9.59,
+   4.86,
+   14.62
+  ],
+  "against_most_named": [
+   -8.26,
+   -15.72,
+   -1.09
+  ],
+  "against_beside": [
+   -17.32,
+   -25.51,
+   -9.13
+  ],
+  "against_most_named_categories_resampled": [
+   -25.38,
+   6.69
+  ],
+  "never": 89
+ },
+ "brands with a partner under both rules; same partner; only departures; only frozen": [
+  99,
+  55,
+  16,
+  0
+ ],
+ "frozen, brands with both": {
+  "brands": 99,
+  "partner": 16.25,
+  "elsewhere": 3.77,
+  "most_named": 20.62,
+  "beside": 29.29,
+  "gain": [
+   12.48,
+   6.3,
+   18.97
+  ],
+  "against_most_named": [
+   -4.38,
+   -12.12,
+   3.45
+  ],
+  "against_beside": [
+   -13.05,
+   -21.13,
+   -5.05
+  ],
+  "against_most_named_categories_resampled": [
+   -22.02,
+   9.55
+  ],
+  "never": 72
+ },
+ "departures, brands with both": {
+  "brands": 99,
+  "partner": 13.3,
+  "elsewhere": 3.13,
+  "most_named": 20.62,
+  "beside": 29.29,
+  "gain": [
+   10.17,
+   5.23,
+   15.54
+  ],
+  "against_most_named": [
+   -7.32,
+   -14.73,
+   -0.0
+  ],
+  "against_beside": [
+   -15.99,
+   -24.49,
+   -7.58
+  ],
+  "against_most_named_categories_resampled": [
+   -26.85,
+   9.65
+  ],
+  "never": 76
+ },
+ "partner is the most-named brand: frozen, departures": [
+  6,
+  4
+ ]
+}

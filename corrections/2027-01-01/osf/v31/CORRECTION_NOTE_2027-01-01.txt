@@ -1,0 +1,30 @@
+CORRECTION NOTE
+v0.31, consistency in five categories: paper
+OSF v31 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The published files stay as they are.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- One of the six older models, Gemini 2.5 Flash, reached its limit of length in headphones
+  and premium spirits. It named no headphone brand and very few spirits. This study counted
+  those answers as if the model had chosen not to name the brands.
+- With those answers treated as missing, consistency is still lowest in premium spirits.
+  With the model left out of those two categories alone, headphones move from second lowest
+  to highest. With the model left out of all five, skincare stays highest. So “highest in
+  skincare” depends on how the cut answers are treated.
+
+SINCE WHEN
+We found this on December 23, 2026. The fault in the answers had been known since November
+12, 2026.
+
+WHAT STILL STANDS
+The registered verdicts.
+
+HOW THIS WAS CHECKED
+The study’s script was run again with those answers treated as missing. This was computed
+afterwards. The check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-31/.

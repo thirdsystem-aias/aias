@@ -1,0 +1,29 @@
+CORRECTION NOTE
+v0.44, eight industries: paper
+OSF v44 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The published files stay as they are.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Gap is ranked on $13.4 billion, the sales of the whole company, Old Navy and Banana
+  Republic included. Gap alone sold $2.7 billion in the US in fiscal 2025.
+- Without Gap the link between naming and market tier goes from 0.558 to 0.555 (155 brands).
+  With Gap in the lowest tier it is 0.545.
+- Two clock times are off. The lock is of 02:59 UTC, where section 2.6 has 03:02. The last
+  call that timed out ended at 01:10, where section 3.1 has 01:09.
+
+SINCE WHEN
+We found the clock times on December 3, 2026, a month before this note, and the sales figure
+on December 23.
+
+WHAT STILL STANDS
+Every verdict. The bar for that test is 0.40.
+
+HOW THIS WAS CHECKED
+The rankings behind the 156 brands were read one by one, and the test was run again. The
+check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-44/.

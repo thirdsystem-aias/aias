@@ -1,0 +1,25 @@
+# Correction: v0.29, "The Presence Component Is Construct-Valid" (SSRN 6870778)
+
+Posted January 1, 2027. The report and the verdict file stay as published. A corrected version of the paper goes to SSRN after this note.
+
+**What went wrong.** This study joined two results: Presence goes with search interest (v0.25), and AI recognition doesn't go with Amazon sales rank (v0.26). The second can't be used. For 21 of its 88 brands the recorded rank isn't from the brand's own product.
+
+**What it means.** The title's claim, that Presence is construct-valid, is withdrawn. The registered verdict, CONFIRMED, stays in the record as first scored. It can't be relied on. What remains is the first half, and it is one category of 24 software brands: 0.74 for all of them, and 0.49 among the 19 still on the market (computed afterwards, 95% interval −0.03 to 0.78).
+
+**A second error.** The plan lists v0.17, v0.19, v0.20 and v0.21 as "explicitly OUT of the baseline claim". Read as written, only the kitchen knives count in the sales half. The script used all four categories, and no deviation was recorded. Other lines of the plan are less clear, so this is one reading of a plan that isn't consistent with itself.
+
+| Sales half | Correlation | What the registered rule returns |
+|---|---|---|
+| Kitchen knives, as recorded | +0.05 (n 25) | CONFIRMED |
+| Kitchen knives, without 7 wrong ranks (post hoc) | −0.34 (n 18) | PARTIAL |
+| Four categories, as recorded and published | 0.00 (n 88) | CONFIRMED |
+| Four categories, without 21 wrong ranks (post hoc) | −0.12 (n 67) | CONFIRMED |
+
+**Also:** the plan was registered after both results were known, and the two halves use different measures (the Presence score in one, recognition alone in the other). The paper says neither clearly.
+
+**Next.** The sales half has to be repeated with sound data. Until then, please cite this study for the search half only. Details: DEVIATIONS Entry 1, and the note on v0.26.
+
+
+We found the error on December 3, 2026, a month before this note.
+
+Pablo Ulpiano González Castro, School of Visual Arts, MPS Branding Program (primary academic affiliation) · Third System™ (research entity) · ORCID 0009-0003-8968-9990

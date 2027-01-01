@@ -1,0 +1,44 @@
+{
+ "all": {
+  "rho": 0.679,
+  "p": 0.00029997000299970003,
+  "present": 21,
+  "H_Reinforce": "CONFIRMED",
+  "ratio": 0.8867501368987996,
+  "H_Amplify": "FALSIFIED",
+  "H_Afterlife": "UNDETERMINED",
+  "H_Decay": "PARTIAL",
+  "H_Flag": "CONFIRMED",
+  "H_Search": "PARTIAL"
+ },
+ "Table8_no_TD": {
+  "current_S1|Chase (JPMorgan Chase)": [
+   19.544,
+   19.706
+  ],
+  "current_S1|Capital One": [
+   17.063,
+   17.211
+  ],
+  "current_S1|TD Bank": [
+   1.012,
+   0.317
+  ],
+  "current_S1|Charles Schwab": [
+   9.921,
+   10.039
+  ],
+  "current_S1|Ally": [
+   12.063,
+   12.182
+  ],
+  "slope|current_S1": [
+   0.7871,
+   0.8001
+  ],
+  "slope|current_S1_without_D4": [
+   0.8298,
+   0.8452
+  ]
+ }
+}

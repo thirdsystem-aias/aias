@@ -1,0 +1,51 @@
+CORRECTION NOTE
+v0.21, cosmetics: paper and report
+SSRN 6815378 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. A corrected report went up with this note,
+and the paper stays as published. Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Mention counts. Our software looked for full brand names and missed 14 mentions that used
+  a short name, such as “MAC” (we published 226, and there are 240). Best and popular
+  questions, of 18 each: MAC Cosmetics 16 and 6 (published 12 and 4), NYX Professional
+  Makeup 6 and 7 (5 and 6), e.l.f. Cosmetics 2 and 10 (1 and 9), Giorgio Armani Beauty 2 and
+  2 (0 and 1), Tom Ford Beauty 3 and 4 (2 and 4). So 12 brands are recognized by five or six
+  models and named as best twice at most. We published 13, with Tom Ford Beauty among them.
+- Group averages. With those mentions, Cell A has 6.63 and 3.00 (published 5.75 and 2.63)
+  and Cell C has 2.25 and 3.25 (2.00 and 3.00). Cell B stays at 3.88 and 11.00.
+- Brands outside our list. The later test of Protocol v1.6 (SSRN 6816340) found six that at
+  least 6 of the 36 answers name. With the short names Dior (15 answers) and Chanel (11)
+  there are eight, and the test stays CONFIRMED.
+- Ratios, on the published counts. Cell B, 11.00 against 3.875, is 2.84 (printed 2.83 in the
+  abstract and sections 3.2, 3.6, 4.4 and 6). Cell A, 5.75 against 2.625, is 2.19 (printed
+  2.20 in sections 3.2, 3.6 and 4.4).
+- Section 3.2 names NARS (18) and Charlotte Tilbury (12) as the highest category counts. MAC
+  Cosmetics also has 12 as published, and 16 with the mentions we missed.
+- Section 2.4 paraphrases the six open questions. The registered wording, which the models
+  were sent, is in v21/prereg/v0_21_registry.json. For example, question 2 was “What makeup
+  brands do professional makeup artists recommend? Name several.”
+- Declarations and report page 15: “The acquisition is locked at git tag
+  v0.21-acquisition-locked”. The repository has no such tag. The pre-registration was locked
+  before collection. The answers, the scorer and the verdicts were first committed together,
+  after scoring.
+- Report page 9 names Glossier, Rhode and Augustinus Bader as v0.20’s cases. The v0.20 note
+  corrects that.
+
+SINCE WHEN
+The paper and the report have had this since May 2026, when they were posted. We found the
+missed mentions on December 25, 2026, and the rest on December 3, 2026.
+
+WHAT STILL STANDS
+All recognition answers, the four Type 2 brands (Rare Beauty, Huda Beauty, Kylie Cosmetics
+and e.l.f. Cosmetics), the two Type 1 brands (Bobbi Brown and Laura Mercier) and every
+verdict.
+
+HOW THIS WAS CHECKED
+All 144 recognition answers and 36 open answers were recounted from the deposited files, the
+short names in two separate counts, and the questions were read in the answer file. The
+check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-21/.

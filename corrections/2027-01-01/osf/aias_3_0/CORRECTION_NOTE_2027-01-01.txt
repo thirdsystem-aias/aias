@@ -1,0 +1,38 @@
+CORRECTION NOTE
+AIAS 3.0: paper and report
+OSF aias_3_0 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. Revision r3 of the paper and a corrected
+report went up with this note. The earlier versions stay posted. Section numbers are the
+earlier versions’.
+
+WHAT WAS WRONG
+- The paper says that when the models changed “the order by Consistency held only partly
+  (0.310, n = 73)”, and later gives 0.310 and 0.304. The report says the same.
+- The Consistency score is built on a ratio, called φ in the papers, that measures how
+  unevenly the models name a brand. The ratio exists for every brand named at least once and
+  short of every time. The score is given only to brands named at least six times. Those
+  figures are the correlation of the ratio, over the 73 brands that have it on both panels.
+- On the score itself, the agreement is 0.452 over the 50 brands rated on both panels. The
+  paper prints that value too, as a check. It wasn’t a registered test.
+- Bacardi. The answers behind these scores missed “Bacardí” written with an accent. With it
+  counted, the brand’s Presence goes from 38.3 to 40.7. It then has six mentions, so it
+  would be rated on Consistency, at 94.0.
+- Short names, such as “MAC” (counted on December 25, 2026). Coverage agrees with Presence
+  at 0.120 (0.055 as published) and with Consistency at 0.032 (−0.060). The Presence order
+  on the newest models is 0.815 (0.827). No label of this release changes.
+
+SINCE WHEN
+In the paper and the report since December 2026, in both earlier versions. We found it on
+December 22, 2026.
+
+WHAT STILL STANDS
+Every verdict, and the scores as computed on the coding the study registered.
+
+HOW THIS WAS CHECKED
+The sentences were read in both versions of the paper and the report. The rule for rating a
+brand was read in the scoring script. The check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/aias-3-0/.

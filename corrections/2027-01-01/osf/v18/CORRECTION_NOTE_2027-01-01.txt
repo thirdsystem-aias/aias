@@ -1,0 +1,48 @@
+CORRECTION NOTE
+v0.18, indie fragrance: paper and report
+SSRN 6806558 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. A corrected report went up with this note,
+and a corrected version of the paper goes to SSRN after it. Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Cell A, mentions in 18 answers. Le Labo 17 should be 12; Maison Francis Kurkdjian 16
+  should be 11; Diptyque 15 should be 7; Frederic Malle 12 should be 10; Byredo 10 should be
+  13. The cell’s highest count is 13 (Byredo), where the paper has 17 (Le Labo).
+- Cell C. Tom Ford 4 should be 6; Chanel 3 should be 5; Dior 1 should be 4. The rest of the
+  cell runs from 0 to 5, where the paper has 0 to 3.
+- Cut-off answers. Gemini 2.5 Flash stopped after 206 to 230 characters in all three open
+  questions and named no brand. The limit was 1,024 tokens, and most of it seems to have
+  gone to the model’s hidden reasoning. Its zeros say nothing about the brands. On the other
+  five models, with the limit kept at one answer in nine, Comme des Garçons Parfums and D.S.
+  & Durga (2 of 15) leave the list of brands known but rarely named, which goes from nine to
+  seven. If Gemini 2.5 Flash had answered like its smaller sibling, the list would have
+  eight. Both groups keep cases, so that verdict stays PARTIAL.
+- Section 2.2 says that the panel “from v0.16/v0.17 is reused without modification”. It is
+  v0.17’s. v0.16 scored Claude Sonnet 4.6 and GPT-5.4 mini.
+- Where they are printed: sections 3.2, 3.3 and 4.3, the Figure 1 caption, and pages 5, 6
+  and 12 of the report.
+- Rule C2. Section 4.0 of the pre-registration says that C2 fails “when the IL-gradient
+  monotonicity (C → A → B) is not respected”, and that a C2 failure means FALSIFIED. Its
+  threshold line, and the scorer, ask only that Cell B exceed Cell C by 0.10. The shares
+  were C 0.69, A 0.45 and B 1.00. The paper follows the threshold line, discusses the
+  inverted order, and doesn’t say that the other clause exists. On that clause
+  H_Regime4_indie_fragrance and the joint Identity Load test would both be FALSIFIED.
+
+SINCE WHEN
+The paper and the report have had this since May 2026, when they were posted. We found most
+of it on December 3, 2026, a month before posting it, and the rest on December 22.
+
+WHAT STILL STANDS
+The three figures, the shares of the top two brands (0.446 in Cell A and 0.688 in Cell C),
+the correlations and the list of brands that were known but rarely named all use the
+deposited counts. Tom Ford still leads Cell C.
+
+HOW THIS WAS CHECKED
+Every brand was counted again in the 18 stored answers. The deposited counts match, with one
+alias: Comme des Garçons Parfums is counted under its short name. The check was done with AI
+assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-18/.

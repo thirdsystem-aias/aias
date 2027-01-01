@@ -1,0 +1,30 @@
+CORRECTION NOTE
+v1.7, the first Consistency measure: note of November 30, corrected
+SSRN 6878818 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The published files stay as they are.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- The note of November 30, 2026 says that 34% of in-market brands are fully recognized and
+  never recalled. It is 16%: 11 of 67. The 34% (23 of 67) are fully recognized and left
+  without a score. The 43% (29 of 67) is every brand left without one.
+- The same note calls the plot of the Poisson curve Figure 4. In the paper it is Figure 3.
+- The report says that Chanel and Dior were recognized by all six models. Three of six
+  recognized each.
+- Brands with equal scores were ranked by tiny rounding differences. With ties shared, the
+  link in cosmetics is 0.84 where the paper prints 0.85. The pooled 0.77 stays. We found
+  this on December 24, 2026.
+
+SINCE WHEN
+We found this on December 3, 2026, a month before this note.
+
+WHAT STILL STANDS
+Every verdict.
+
+HOW THIS WAS CHECKED
+The counts were taken again from the study’s table. The check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v1-7/.

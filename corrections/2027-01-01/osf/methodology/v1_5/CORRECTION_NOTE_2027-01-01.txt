@@ -1,0 +1,42 @@
+CORRECTION NOTE
+Protocol v1.5: paper and report
+SSRN 6810758 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The paper and the report stay as published.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- Where the old C2 rule comes from (sections 1, 2, 2.5 and 7, Table 1, Figure 1). Printed:
+  v1.2, v1.3 and v1.4. It was new in the v0.19 pre-registration, section 4.2. Read “v1.4 C2”
+  as the rule registered for v0.19.
+- v0.18 counts (sections 1 and 3.2): Tom Ford 4, Chanel 3 and Dior 1 should be 6, 5 and 4.
+- Section 2.3: the “~0.750” floor. The three cells are at 0.875.
+- Section 5: twelve Iwachu cases, 75% in the highest tier. There are thirteen, so 69%.
+- Sections 1, 6 and 7 say that the rule was calibrated on v0.16 to v0.19. It used v0.18 and
+  v0.19.
+- Unfilled: “[this paper]” in the abstract and section 2.5 is 6810758. In Table 2 ZMF,
+  Spirit Torino and Final Audio have 0 of 18.
+- Report, pages 2, 4, 5, 6 and 11: the old limit was 0.50, printed as 0.625. v0.19’s Cell A
+  Heritage has the values 2, 3, 4, 5, 6, 6, 6 and 6. It failed the old rule and passes the
+  new one; the report says the reverse.
+
+SINCE WHEN
+The paper and the report have had this since May 2026, when they were posted. We found it on
+December 3, 2026, a month before posting it.
+
+WHAT STILL STANDS
+The limits set for v0.20 onward (at least three distinct values and a largest share of 0.625
+or less; the cuts for Type 1, Type 2 and Iwachu cases) and the shares in Table 1.
+
+HOW THIS WAS CHECKED
+The v0.18 counts and v0.19’s values were recounted from the answers. The other items come
+from the audit of December 3, 2026. The check was done with AI assistance.
+
+ON THE FOUR REGIMES
+The four regimes of Protocol v1.2 have been retired, because the confirmations claimed for
+them didn’t hold up. This paper says that the scheme carries forward unchanged. The limits
+it sets don’t depend on it.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v1-5/.

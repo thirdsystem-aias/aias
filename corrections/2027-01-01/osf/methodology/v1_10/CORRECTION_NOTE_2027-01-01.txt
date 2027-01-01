@@ -1,0 +1,29 @@
+CORRECTION NOTE
+v1.10, Ranking: paper
+OSF methodology/v1_10 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The published files stay as they are.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- One of the six older models, Gemini 2.5 Flash, reached its limit of length in headphones
+  and premium spirits. It named no headphone brand and very few spirits. This study counted
+  those answers as if the model had chosen not to name the brands.
+- With those answers treated as missing, the link between Ranking and Consistency in May
+  goes from 0.252 to 0.305, just over the bar of 0.30. The test H2_Sep_Consistency would
+  read MARGINAL in place of CONFIRMED. June and November stay under the bar.
+
+SINCE WHEN
+We found this on December 23, 2026. The fault in the answers had been known since November
+12, 2026.
+
+WHAT STILL STANDS
+The decision not to add Ranking to the score. The published verdict stays on record.
+
+HOW THIS WAS CHECKED
+The study’s script was run again with those answers treated as missing. This was computed
+afterwards. The check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v1-10/.

@@ -1,0 +1,74 @@
+CORRECTION NOTE
+AI Presence Drift: A Longitudinal Re-Baseline of Five Brand Categories
+Study v0.9 · SSRN 6736878 · published 8 May 2026 · note dated 1 January 2027
+Pablo Ulpiano González Castro, School of Visual Arts, MPS Branding Program (primary academic affiliation)
+Third System™ (research entity) · ORCID 0009-0003-8968-9990
+
+IN SHORT
+H5 was called CONFIRMED on choices made after the answers were in.
+
+WHAT WAS WRONG AND WHAT IS RIGHT
+1. The paper says: H5 (Spanish olive oil and Korean skincare are under-named) is CONFIRMED.
+   The records show: The registration names no Spanish brands and no production share. The
+   first scoring run said “cannot evaluate”. Both were chosen that night. With them, two
+   brands average 11.46% against a limit of 12.5%. With the 45% share v0.6 printed, the
+   limit is 11.25% and they miss it.
+
+2. The paper says: (Not said.)
+   The records show: In the first wave the same two brands averaged 14.1%, over the limit.
+
+3. The paper says: Paula’s Choice was named in 10 and 11 answers.
+   The records show: In 31 and 27 of 96. The recount missed the name when it had a curly
+   apostrophe. No verdict changes.
+
+4. The paper says: v0.8 confirmed the mechanism in a third category.
+   The records show: v0.8’s main hypothesis was DISCONFIRMED.
+
+5. The paper says: The order of categories in v0.6 puts skincare wider than running.
+   The records show: v0.6 calls skincare the most convergent. With that order, and the right
+   count of Paula’s Choice, the rank correlations are 0.70 and 0.90, printed as 0.60 and
+   0.90. Between the two waves it is 0.90, printed as 0.80.
+
+6. The paper says: Tatcha 18% in v0.6. The deposit is at “osf.io/[id-pending]”.
+   The records show: 13.5%. The deposit is osf.io/ec6wh.
+
+7. The paper says: Section 3.8 and Figure 8: the shares of answers by kind (brand, mixed,
+component, authority, refusal) moved by up to 8.3 points between the waves.
+   The records show: Withdrawn. An AI model sorted the answers with instructions written for
+   v0.8, on premium kitchen knives. In software and personal finance it filed 307 of 384
+   answers as “authority”, the label for answers that name publications or shops in place of
+   brands. All 307 name brands on the list.
+
+8. The paper says: Report, page 4: the text and bottom row on brand-mode share (22, 67, 27,
+50 and 16%). Page 5: the second-stage mode classifier. Page 16: the row “Mode dist.”
+   The records show: Withdrawn for the same reason. Read the figure on page 4 without its
+   bottom row, and page 16 without that row.
+
+9. The paper says: The report says (page 5) that the four models added to the second wave
+were Claude Opus 4.7, GPT-5.4, Gemini 2.5 Pro and Grok 4. README.md in the study’s OSF
+folder says the same.
+   The records show: Claude Opus 4.7, GPT-5.5, Gemini 2.5 Flash and Grok 4.1 Fast, 48
+   answers each in every category. The paper has them right. No hypothesis uses these four
+   models.
+
+WHAT IT CHANGES
+H5 goes from CONFIRMED to not decided by its registration.
+
+WHAT STILL STANDS
+H1, H2, H3, H4 and H6. A week later 88% of brands had moved by 5 points or less, and Mint, a
+closed product, was still named in 42% of finance answers (31% without the question that
+said it had closed).
+
+WHEN THE PLAN WAS WRITTEN DOWN
+The plan was saved in the author’s own version history at 00:20 (EDT) on May 7, 13 minutes
+before the first new answer (00:33); the paper says May 6. The first-wave answers were from
+April. It went on OSF on May 8, after the data. No record outside the program shows the
+date.
+
+A corrected version of the paper will follow on SSRN.
+
+The errors were found in December 2026, when the author had the papers checked again against
+the raw answers, the search data and the plans, with the help of AI tools (Claude).
+“Computed afterwards” marks figures the plan didn’t ask for. Third System is independent of
+the School of Visual Arts.
+Data: osf.io/ec6wh. Contact: pablou@pablou.com.

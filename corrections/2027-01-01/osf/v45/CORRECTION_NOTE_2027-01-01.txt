@@ -1,0 +1,51 @@
+CORRECTION NOTE
+v0.45, three weeks later: coded answers
+OSF v45 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The coded tables and the paper stay as
+published. Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- The rule that finds brand names in answers about spirits accepts Patrón and Rémy Martin
+  with and without their accents. It accepts Bacardi only without one, so an answer that
+  wrote “Bacardí” and nothing else was counted as not naming the brand.
+- In the answers of December 3, 2026 without web search the table has 3 mentions in 54, and
+  with the accent there are 6. Bacardi’s Presence goes from 37.0 to 40.7. With web search
+  the table has 5, and nothing is missed.
+- The agreement over three weeks on the ratio behind Consistency goes from 0.687 to 0.719,
+  over 78 brands, with the accent counted in both waves. On Presence it goes from 0.968 to
+  0.967.
+- Section 3.7 says that Gemini 4 Argon cited the same 20 sources in both rounds (1.00). Its
+  links all pass through one Google address, and the script compared that address with
+  itself. The plan asks for the overlap of the 20 most-cited domains. Counting every
+  citation once, by the site named in its title, it is 0.21: 7 of the 33 sites on the two
+  lists. That figure doesn’t depend on how ties are broken, and the same count gives the
+  paper’s 0.43 for the other two models. A count of the lists of sources, in place of
+  citations, gives 0.14 or 0.21, because 21 sites tie for the last five places.
+- The plan asks for a warning beside every search-on result when a model searches in fewer
+  than 25% of answers. Gemini 4 Argon searched in 14 of 90 (16 of 90 three weeks before).
+  The warning appears nowhere.
+- The plan asks for values by model and by category for every test, and the paper gives them
+  for one. With search on: Claude Fable 5.2 0.871, GPT-6 Astra 0.934, Gemini 4 Argon 0.955.
+- The first brief says that the check on curved apostrophes left every result as it was. It
+  left every verdict, and three values moved in the third decimal.
+
+SINCE WHEN
+In the coded answers since December 2026, when the study was published. The source overlap
+and the missing flag were found on December 3, 2026, a month before this note. The accent
+was found on December 22.
+
+WHAT STILL STANDS
+Every verdict. The v1.36 note on this study already gives Bacardi’s share as 6% as published
+and 11% with the accent. The change in the ratio is new here.
+
+HOW THIS WAS CHECKED
+The deposited answers were read again by separate code, with the accent and without it. The
+check was done with AI assistance.
+
+NOT COVERED HERE
+The effect of the other brand names v1.36 found missing, on this ratio.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-45/.

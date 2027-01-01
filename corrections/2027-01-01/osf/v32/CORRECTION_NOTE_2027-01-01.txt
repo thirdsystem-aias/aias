@@ -1,0 +1,36 @@
+CORRECTION NOTE
+v0.32, two versions of each model: paper
+SSRN 6898581 | Pablo Ulpiano González Castro | Third System™ | January 1, 2027
+
+This note sits beside the study’s files on OSF. The published files stay as they are.
+Section numbers are the paper’s.
+
+WHAT WAS WRONG
+- The paper says that the answers were gathered without error. In each version, three of the
+  six open answers of the Gemini Flash model stop in mid-sentence, at a bare heading or at
+  an empty list item. One more in each version probably stops early.
+- The study limited each open answer to 2,048 tokens and didn’t record why an answer ended,
+  so the cut-offs and their cause are inferred from the text. Brands that a cut answer never
+  reached count as not named.
+- The registered result is a rank correlation of 0.708, against a bar of 0.70. It is 0.617
+  with the six answers treated as missing, 0.818 with the two probable ones missing as well,
+  0.931 with the same questions dropped from both versions for that model, and 0.657 without
+  the model.
+- Section 2 gives 235 full-name mentions in the newer version and 220 in the older one for
+  the brands with short names. Those are the totals for all 24 brands.
+
+SINCE WHEN
+We found the count of names on December 3, 2026, a month before this note, and the cut
+answers on December 23.
+
+WHAT STILL STANDS
+The registered values and verdicts, as first scored. These answers can’t settle whether the
+order of brands clears the bar.
+
+HOW THIS WAS CHECKED
+The stored answers were read, and the correlation was run again. All four checks were made
+after the results were known. The check was done with AI assistance.
+
+WHERE THIS IS RECORDED
+The corrections log at thirdsystem.ai/corrections/ and the study’s page,
+thirdsystem.ai/studies/v0-32/.

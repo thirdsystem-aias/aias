@@ -1,0 +1,5300 @@
+{
+ "what": "Values of the AIAS papers with brands also read by short names and other spellings, beside the same values before. Verdict rules, data, seeds and code are those of the studies. No model was called.",
+ "reading_before": "typographic apostrophes read, equal scores share a rank (addendum of December 15, 2026)",
+ "v0.41, v1.9 and the three-week values of v0.34": {
+  "before": {
+   "v41": {
+    "verdicts": {
+     "H_Phi_LongHorizon": {
+      "tier": "PRIMARY",
+      "verdict": "CONFIRMED",
+      "rho": 0.6782083892288616,
+      "p_perm": 9.999000099990002e-05,
+      "p_mc_se": 9.999000099990002e-05,
+      "n": 80,
+      "frame_structure_null": {
+       "p_frame": 0.00019998000199980003,
+       "null_mean": 0.3574511088200154,
+       "null_p95": 0.5098280678875733,
+       "null_max": 0.6837848317286032,
+       "draws": 10000,
+       "seed": 410045
+      },
+      "rule": "CONFIRMED iff rho >= 0.50 AND p_perm < .05 AND p_frame < .05 (SCORER_NOTES S2); FALSIFIED iff rho < 0.30 OR p_perm >= .05; else MARGINAL",
+      "n_per_substrate": {
+       "v0.19": 12,
+       "v0.20": 16,
+       "v0.21": 19,
+       "v0.22": 15,
+       "v0.23": 18
+      },
+      "sensitivity": {
+       "pooled_within_substrate_rank_rho": 0.6275283024976018,
+       "leave_one_substrate_out": {
+        "v0.19": 0.6482710535088685,
+        "v0.20": 0.733568829382274,
+        "v0.21": 0.6743100613250539,
+        "v0.22": 0.6339146357856913,
+        "v0.23": 0.6825088628243182
+       },
+       "loso_range": [
+        0.6339146357856913,
+        0.733568829382274
+       ]
+      }
+     },
+     "H_Presence_LongHorizon": {
+      "tier": "PRIMARY",
+      "verdict": "CONFIRMED",
+      "n_ge_070": 5,
+      "n_lt_050": 0,
+      "n_undefined": 0,
+      "per_substrate": {
+       "v0.19": {
+        "rho": 0.9439504065480042,
+        "p_perm": 9.999000099990002e-05,
+        "n": 16
+       },
+       "v0.20": {
+        "rho": 0.9418235788866034,
+        "p_perm": 9.999000099990002e-05,
+        "n": 24
+       },
+       "v0.21": {
+        "rho": 0.9501892944910781,
+        "p_perm": 9.999000099990002e-05,
+        "n": 24
+       },
+       "v0.22": {
+        "rho": 0.9764816297124751,
+        "p_perm": 9.999000099990002e-05,
+        "n": 24
+       },
+       "v0.23": {
+        "rho": 0.9268276971279107,
+        "p_perm": 9.999000099990002e-05,
+        "n": 24
+       }
+      }
+     },
+     "H_Horizon_Decay": {
+      "tier": "SECONDARY",
+      "phi": {
+       "n": 80,
+       "rho_t1_t2": 0.6527300437751915,
+       "rho_t1_t3": 0.6326865853375462,
+       "D": 0.020043458437645323,
+       "ci95": [
+        -0.13563578353475206,
+        0.17549240716497796
+       ],
+       "boot_dropped_degenerate": 0,
+       "verdict": "MARGINAL"
+      },
+      "pi_hat": {
+       "n": 112,
+       "rho_t1_t2": 0.9653753616072284,
+       "rho_t1_t3": 0.9641683941900087,
+       "D": 0.0012069674172197065,
+       "ci95": [
+        -0.025485848934186747,
+        0.030020992201871387
+       ],
+       "boot_dropped_degenerate": 0,
+       "verdict": "MARGINAL"
+      },
+      "reported_alongside": {
+       "phi": {
+        "t1_t2": {
+         "rho": 0.6415012773060673,
+         "n": 83,
+         "statistic": "pooled Spearman"
+        },
+        "t2_t3": {
+         "rho": 0.6782083892288616,
+         "n": 80,
+         "statistic": "pooled Spearman"
+        },
+        "t1_t3": {
+         "rho": 0.6305612453512948,
+         "n": 81,
+         "statistic": "pooled Spearman"
+        }
+       },
+       "pi_hat": {
+        "t1_t2": {
+         "rho": 0.9653753616072284,
+         "n": 112,
+         "statistic": "pooled within-substrate-rank Spearman"
+        },
+        "t2_t3": {
+         "rho": 0.9505895652147391,
+         "n": 112,
+         "statistic": "pooled within-substrate-rank Spearman"
+        },
+        "t1_t3": {
+         "rho": 0.9641683941900087,
+         "n": 112,
+         "statistic": "pooled within-substrate-rank Spearman"
+        }
+       },
+       "J": {
+        "t1_t2": {
+         "rho": 0.7197509014525911,
+         "n": 71,
+         "statistic": "pooled Spearman"
+        },
+        "t2_t3": {
+         "rho": 0.7984534243234985,
+         "n": 70,
+         "statistic": "pooled Spearman"
+        },
+        "t1_t3": {
+         "rho": 0.7976850229216903,
+         "n": 70,
+         "statistic": "pooled Spearman"
+        }
+       },
+       "C_P": {
+        "t1_t2": {
+         "rho": 0.9566776162908305,
+         "n": 112,
+         "statistic": "pooled within-substrate-rank Spearman"
+        },
+        "t2_t3": {
+         "rho": 0.865220775006494,
+         "n": 112,
+         "statistic": "pooled within-substrate-rank Spearman"
+        },
+        "t1_t3": {
+         "rho": 0.8955126958549771,
+         "n": 112,
+         "statistic": "pooled within-substrate-rank Spearman"
+        }
+       }
+      }
+     },
+     "H_Drift_Dissociation": {
+      "tier": "SECONDARY",
+      "verdict": "CONFIRMED",
+      "rho": 0.017629536688205806,
+      "p_perm_two_sided": 0.8755124487551245,
+      "p_mc_se": 0.003301369425404101,
+      "n": 80,
+      "baseline_coupling_t2_rho": 0.15831730945394573,
+      "baseline_note": "rho(phi_t2, pi_hat_t2) on within-substrate percentile ranks; descriptive, not verdict-bearing"
+     },
+     "H_Phantom_LongPersistence": {
+      "tier": "TERTIARY (descriptive)",
+      "verdict": "DESCRIPTIVE",
+      "per_substrate": {
+       "v0.19": {
+        "t2_phantom": 8,
+        "retained_t3": 8,
+        "proportion": 1.0
+       },
+       "v0.20": {
+        "t2_phantom": 15,
+        "retained_t3": 15,
+        "proportion": 1.0
+       },
+       "v0.21": {
+        "t2_phantom": 10,
+        "retained_t3": 9,
+        "proportion": 0.9
+       },
+       "v0.22": {
+        "t2_phantom": 10,
+        "retained_t3": 10,
+        "proportion": 1.0
+       },
+       "v0.23": {
+        "t2_phantom": 15,
+        "retained_t3": 14,
+        "proportion": 0.9333333333333333
+       }
+      },
+      "pooled": {
+       "t2_phantom": 58,
+       "retained_t3": 56,
+       "proportion": 0.9655172413793104
+      },
+      "v0_34_reference_t1_t2": "56/57"
+     }
+    },
+    "panel_used": [
+     "claude-opus-4-5",
+     "claude-sonnet-4-5",
+     "gpt-4o",
+     "gpt-4o-mini",
+     "gemini-2.5-flash",
+     "gemini-2.5-flash-lite"
+    ]
+   },
+   "P2_phi_t1_t2": {
+    "rho": 0.6415012773060673,
+    "n": 83
+   },
+   "P3_cvcpc_t1_t2": {
+    "v0.19": {
+     "rho": 0.4191691916696407,
+     "n": 8,
+     "ref_rho": 0.4191691916696407,
+     "ref_n": 8,
+     "match": true
+    },
+    "v0.20": {
+     "rho": 0.7833333333333333,
+     "n": 9,
+     "ref_rho": 0.7833333333333333,
+     "ref_n": 9,
+     "match": true
+    },
+    "v0.21": {
+     "rho": 0.8901098901098901,
+     "n": 13,
+     "ref_rho": 0.8901098901098902,
+     "ref_n": 13,
+     "match": true
+    },
+    "v0.22": {
+     "rho": 0.9601793410322754,
+     "n": 14,
+     "ref_rho": 0.9601793410322754,
+     "ref_n": 14,
+     "match": true
+    },
+    "v0.23": {
+     "rho": 0.7615129419677079,
+     "n": 9,
+     "ref_rho": 0.7615129419677079,
+     "ref_n": 9,
+     "match": true
+    }
+   },
+   "v19_stage1": {
+    "phase": "v1.9",
+    "stage": "1 (calibration on frozen t1/t2; declared, not a test)",
+    "parity_gates_v0_41": {
+     "P1": true,
+     "P2": true,
+     "P3": true,
+     "P4": true
+    },
+    "presence_retest_t1_t2": 0.9695933242098346,
+    "presence_retest_n": 112,
+    "constants": {
+     "kappa": 6,
+     "C0": 50.0,
+     "floor_n": 6,
+     "K1": 0.5,
+     "K2": 0.95,
+     "K3_slack": 5.0,
+     "tie": 0.01
+    },
+    "candidates": [
+     {
+      "spec": "C_phi+FLOOR+ADD",
+      "consistency": "C_phi",
+      "low_count": "FLOOR",
+      "form": "ADD",
+      "t1": {
+       "K1": {
+        "rho": 0.07160186619735828,
+        "n": 55,
+        "pass": true
+       },
+       "K2": {
+        "rho": 0.9716140501209843,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 2.314814814814806,
+        "dP": 2.314814814814806,
+        "pass": true,
+        "n_low": 14,
+        "n_zero": 28
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.08156131381069764,
+        "n": 54,
+        "pass": true
+       },
+       "K2": {
+        "rho": 0.9750169638931342,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 2.6681286549707615,
+        "dP": 2.6681286549707615,
+        "pass": true,
+        "n_low": 19,
+        "n_zero": 24
+       }
+      },
+      "retest_A": 0.9627681657645472,
+      "retest_A_n": 112,
+      "retest_C": 0.7396797266130979,
+      "retest_C_n": 53,
+      "passes_all": false
+     },
+     {
+      "spec": "C_phi+FLOOR+MOD",
+      "consistency": "C_phi",
+      "low_count": "FLOOR",
+      "form": "MOD",
+      "t1": {
+       "K1": {
+        "rho": 0.07160186619735828,
+        "n": 55,
+        "pass": true
+       },
+       "K2": {
+        "rho": 0.9886359906148291,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 1.157407407407403,
+        "dP": 2.314814814814806,
+        "pass": true,
+        "n_low": 14,
+        "n_zero": 28
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.08156131381069764,
+        "n": 54,
+        "pass": true
+       },
+       "K2": {
+        "rho": 0.9915740229973076,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 1.3340643274853807,
+        "dP": 2.6681286549707615,
+        "pass": true,
+        "n_low": 19,
+        "n_zero": 24
+       }
+      },
+      "retest_A": 0.9709590762302865,
+      "retest_A_n": 112,
+      "retest_C": 0.7396797266130979,
+      "retest_C_n": 53,
+      "passes_all": false
+     },
+     {
+      "spec": "C_phi+SHRINK+ADD",
+      "consistency": "C_phi",
+      "low_count": "SHRINK",
+      "form": "ADD",
+      "t1": {
+       "K1": {
+        "rho": 0.7183280017067286,
+        "n": 84,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9503711636287958,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 14.16814741769723,
+        "dP": 2.314814814814806,
+        "pass": false,
+        "n_low": 14,
+        "n_zero": 28
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.7731622914053013,
+        "n": 88,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9718455882441072,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 15.006996950827126,
+        "dP": 2.6681286549707615,
+        "pass": false,
+        "n_low": 19,
+        "n_zero": 24
+       }
+      },
+      "retest_A": 0.9607823624580109,
+      "retest_A_n": 112,
+      "retest_C": 0.8851888188121307,
+      "retest_C_n": 83,
+      "passes_all": false
+     },
+     {
+      "spec": "C_phi+SHRINK+MOD",
+      "consistency": "C_phi",
+      "low_count": "SHRINK",
+      "form": "MOD",
+      "t1": {
+       "K1": {
+        "rho": 0.7183280017067286,
+        "n": 84,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9884416613999253,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 10.395269218798619,
+        "dP": 2.314814814814806,
+        "pass": false,
+        "n_low": 14,
+        "n_zero": 28
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.7731622914053013,
+        "n": 88,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9931943778515543,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 10.446656732868584,
+        "dP": 2.6681286549707615,
+        "pass": false,
+        "n_low": 19,
+        "n_zero": 24
+       }
+      },
+      "retest_A": 0.9733328201901428,
+      "retest_A_n": 112,
+      "retest_C": 0.8851888188121307,
+      "retest_C_n": 83,
+      "passes_all": false
+     },
+     {
+      "spec": "C_phiJ+FLOOR+ADD",
+      "consistency": "C_phiJ",
+      "low_count": "FLOOR",
+      "form": "ADD",
+      "t1": {
+       "K1": {
+        "rho": 0.4555709849318898,
+        "n": 55,
+        "pass": true
+       },
+       "K2": {
+        "rho": 0.9774215272566347,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 2.314814814814806,
+        "dP": 2.314814814814806,
+        "pass": true,
+        "n_low": 14,
+        "n_zero": 28
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.5296591081244733,
+        "n": 54,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.977566530318183,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 2.6681286549707615,
+        "dP": 2.6681286549707615,
+        "pass": true,
+        "n_low": 19,
+        "n_zero": 24
+       }
+      },
+      "retest_A": 0.9675820601877408,
+      "retest_A_n": 112,
+      "retest_C": 0.8675010241154734,
+      "retest_C_n": 53,
+      "passes_all": false
+     },
+     {
+      "spec": "C_phiJ+FLOOR+MOD",
+      "consistency": "C_phiJ",
+      "low_count": "FLOOR",
+      "form": "MOD",
+      "t1": {
+       "K1": {
+        "rho": 0.4555709849318898,
+        "n": 55,
+        "pass": true
+       },
+       "K2": {
+        "rho": 0.9921789844581111,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 1.157407407407403,
+        "dP": 2.314814814814806,
+        "pass": true,
+        "n_low": 14,
+        "n_zero": 28
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.5296591081244733,
+        "n": 54,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9971592856071578,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 1.3340643274853807,
+        "dP": 2.6681286549707615,
+        "pass": true,
+        "n_low": 19,
+        "n_zero": 24
+       }
+      },
+      "retest_A": 0.9703286832676257,
+      "retest_A_n": 112,
+      "retest_C": 0.8675010241154734,
+      "retest_C_n": 53,
+      "passes_all": false
+     },
+     {
+      "spec": "C_phiJ+SHRINK+ADD",
+      "consistency": "C_phiJ",
+      "low_count": "SHRINK",
+      "form": "ADD",
+      "t1": {
+       "K1": {
+        "rho": 0.5259301861927312,
+        "n": 84,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9438954067854827,
+        "n": 112,
+        "pass": true
+       },
+       "K3": {
+        "dA": 13.93180287988211,
+        "dP": 2.314814814814806,
+        "pass": false,
+        "n_low": 14,
+        "n_zero": 28
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.5006570178389583,
+        "n": 88,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9463072848074385,
+        "n": 112,
+        "pass": true
+       },
+       "K3": {
+        "dA": 14.291052678381302,
+        "dP": 2.6681286549707615,
+        "pass": false,
+        "n_low": 19,
+        "n_zero": 24
+       }
+      },
+      "retest_A": 0.9378814023232213,
+      "retest_A_n": 112,
+      "retest_C": 0.8126685338206304,
+      "retest_C_n": 83,
+      "passes_all": false
+     },
+     {
+      "spec": "C_phiJ+SHRINK+MOD",
+      "consistency": "C_phiJ",
+      "low_count": "SHRINK",
+      "form": "MOD",
+      "t1": {
+       "K1": {
+        "rho": 0.5259301861927312,
+        "n": 84,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9912974028038533,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 10.30773420479302,
+        "dP": 2.314814814814806,
+        "pass": false,
+        "n_low": 14,
+        "n_zero": 28
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.5006570178389583,
+        "n": 88,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9950574650231788,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 10.245991671522406,
+        "dP": 2.6681286549707615,
+        "pass": false,
+        "n_low": 19,
+        "n_zero": 24
+       }
+      },
+      "retest_A": 0.974331160866117,
+      "retest_A_n": 112,
+      "retest_C": 0.8126685338206304,
+      "retest_C_n": 83,
+      "passes_all": false
+     }
+    ],
+    "selected": null,
+    "selection_note": "no candidate passes K1-K3 at both waves: v1.9 locks 'no composite'"
+   },
+   "v19_stage2": {
+    "phase": "v1.9",
+    "stage": "2 (confirmation, t2 -> t3)",
+    "prereg_tag": "v1.9-prereg-r1",
+    "locked_outcome": "no single composite; C* = C_phi+FLOOR",
+    "panel_used": [
+     "claude-opus-4-5",
+     "claude-sonnet-4-5",
+     "gpt-4o",
+     "gpt-4o-mini",
+     "gemini-2.5-flash",
+     "gemini-2.5-flash-lite"
+    ],
+    "verdicts": {
+     "H_Presence_Score_Reliability": {
+      "tier": "PRIMARY",
+      "verdict": "CONFIRMED",
+      "rho": 0.9563998617269933,
+      "p_perm": 9.999000099990002e-05,
+      "n": 112
+     },
+     "H_Dissociation_t3": {
+      "tier": "PRIMARY",
+      "verdict": "CONFIRMED",
+      "rho": 0.18874173353619883,
+      "n": 54
+     },
+     "H_Consistency_Reliability": {
+      "tier": "PRIMARY",
+      "verdict": "CONFIRMED",
+      "rho": 0.6484240698019686,
+      "n": 52,
+      "frame_structure_null": {
+       "p_frame": 0.007699230076992301,
+       "null_mean": 0.4389784742908947,
+       "null_p95": 0.5853124959193301,
+       "draws": 10000,
+       "seed": 190020
+      }
+     },
+     "H_NoComposite_t3": {
+      "tier": "SECONDARY (descriptive)",
+      "verdict": "DESCRIPTIVE",
+      "rho_A_P": 0.9692788819120703,
+      "n": 112,
+      "k2_line": 0.95
+     }
+    },
+    "constraints_t3": {
+     "K1": {
+      "rho": 0.18874173353619883,
+      "n": 54,
+      "pass": true
+     },
+     "K2": {
+      "rho": 0.9692788819120703,
+      "n": 112,
+      "pass": false
+     },
+     "K3": {
+      "dA": 6.27075351213281,
+      "dP": 6.27075351213281,
+      "pass": true,
+      "n_low": 15,
+      "n_zero": 29
+     }
+    }
+   },
+   "agg_summaries": {
+    "t1": {
+     "per_substrate": {
+      "v0.19": {
+       "n_units": 16,
+       "n_rated": 8,
+       "mean_P": 48.726851851851855,
+       "mean_C_rated": 59.21938635914272
+      },
+      "v0.20": {
+       "n_units": 24,
+       "n_rated": 10,
+       "mean_P": 45.9104938271605,
+       "mean_C_rated": 89.08059451088744
+      },
+      "v0.21": {
+       "n_units": 24,
+       "n_rated": 14,
+       "mean_P": 50.7716049382716,
+       "mean_C_rated": 83.23343780791843
+      },
+      "v0.22": {
+       "n_units": 24,
+       "n_rated": 14,
+       "mean_P": 49.84567901234568,
+       "mean_C_rated": 94.58201787414414
+      },
+      "v0.23": {
+       "n_units": 24,
+       "n_rated": 9,
+       "mean_P": 41.82098765432099,
+       "mean_C_rated": 77.77107637644036
+      }
+     },
+     "n_units": 112,
+     "n_rated": 55,
+     "rho_Cstar_P": 0.07160186619735828,
+     "rho_Cstar_P_n": 55,
+     "rho_A_P_descriptive": 0.9716140501209843,
+     "rho_A_P_n": 112
+    },
+    "t2": {
+     "per_substrate": {
+      "v0.19": {
+       "n_units": 16,
+       "n_rated": 8,
+       "mean_P": 47.22222222222222,
+       "mean_C_rated": 63.92420893062382
+      },
+      "v0.20": {
+       "n_units": 24,
+       "n_rated": 9,
+       "mean_P": 45.29320987654321,
+       "mean_C_rated": 90.7543766761707
+      },
+      "v0.21": {
+       "n_units": 24,
+       "n_rated": 14,
+       "mean_P": 51.388888888888886,
+       "mean_C_rated": 79.89436226691694
+      },
+      "v0.22": {
+       "n_units": 24,
+       "n_rated": 14,
+       "mean_P": 50.077160493827165,
+       "mean_C_rated": 94.11410782454006
+      },
+      "v0.23": {
+       "n_units": 24,
+       "n_rated": 9,
+       "mean_P": 41.28086419753087,
+       "mean_C_rated": 78.97168989186869
+      }
+     },
+     "n_units": 112,
+     "n_rated": 54,
+     "rho_Cstar_P": 0.08156131381069764,
+     "rho_Cstar_P_n": 54,
+     "rho_A_P_descriptive": 0.9750169638931342,
+     "rho_A_P_n": 112
+    },
+    "t3": {
+     "per_substrate": {
+      "v0.19": {
+       "n_units": 16,
+       "n_rated": 8,
+       "mean_P": 46.99074074074074,
+       "mean_C_rated": 64.78204665704665
+      },
+      "v0.20": {
+       "n_units": 24,
+       "n_rated": 9,
+       "mean_P": 46.52777777777778,
+       "mean_C_rated": 88.9094028669592
+      },
+      "v0.21": {
+       "n_units": 24,
+       "n_rated": 13,
+       "mean_P": 50.0,
+       "mean_C_rated": 77.4021070335173
+      },
+      "v0.22": {
+       "n_units": 24,
+       "n_rated": 14,
+       "mean_P": 49.151234567901234,
+       "mean_C_rated": 93.08817051059349
+      },
+      "v0.23": {
+       "n_units": 24,
+       "n_rated": 10,
+       "mean_P": 41.2037037037037,
+       "mean_C_rated": 74.50871659204992
+      }
+     },
+     "n_units": 112,
+     "n_rated": 54,
+     "rho_Cstar_P": 0.18874173353619883,
+     "rho_Cstar_P_n": 54,
+     "rho_A_P_descriptive": 0.9692788819120703,
+     "rho_A_P_n": 112
+    }
+   },
+   "agg_descriptive_retest_t2_t3": {
+    "C": [
+     0.6484240698019686,
+     52
+    ],
+    "P": [
+     0.9563998617269933,
+     112
+    ]
+   },
+   "agg_retest_t1_t2": {
+    "C": [
+     0.7396797266130979,
+     53
+    ],
+    "P": [
+     0.9695933242098346,
+     112
+    ]
+   }
+  },
+  "with short names": {
+   "v41": {
+    "verdicts": {
+     "H_Phi_LongHorizon": {
+      "tier": "PRIMARY",
+      "verdict": "CONFIRMED",
+      "rho": 0.7049230436313911,
+      "p_perm": 9.999000099990002e-05,
+      "p_mc_se": 9.999000099990002e-05,
+      "n": 81,
+      "frame_structure_null": {
+       "p_frame": 9.999000099990002e-05,
+       "null_mean": 0.36398288425111214,
+       "null_p95": 0.516597567457528,
+       "null_max": 0.7036322792070068,
+       "draws": 10000,
+       "seed": 410045
+      },
+      "rule": "CONFIRMED iff rho >= 0.50 AND p_perm < .05 AND p_frame < .05 (SCORER_NOTES S2); FALSIFIED iff rho < 0.30 OR p_perm >= .05; else MARGINAL",
+      "n_per_substrate": {
+       "v0.19": 12,
+       "v0.20": 17,
+       "v0.21": 19,
+       "v0.22": 15,
+       "v0.23": 18
+      },
+      "sensitivity": {
+       "pooled_within_substrate_rank_rho": 0.637072203853802,
+       "leave_one_substrate_out": {
+        "v0.19": 0.6621134521825365,
+        "v0.20": 0.7643903517733217,
+        "v0.21": 0.6891685691354262,
+        "v0.22": 0.671170246141505,
+        "v0.23": 0.716510830408903
+       },
+       "loso_range": [
+        0.6621134521825365,
+        0.7643903517733217
+       ]
+      }
+     },
+     "H_Presence_LongHorizon": {
+      "tier": "PRIMARY",
+      "verdict": "CONFIRMED",
+      "n_ge_070": 5,
+      "n_lt_050": 0,
+      "n_undefined": 0,
+      "per_substrate": {
+       "v0.19": {
+        "rho": 0.9640581966856976,
+        "p_perm": 9.999000099990002e-05,
+        "n": 16
+       },
+       "v0.20": {
+        "rho": 0.9376802182254901,
+        "p_perm": 9.999000099990002e-05,
+        "n": 24
+       },
+       "v0.21": {
+        "rho": 0.953313249833735,
+        "p_perm": 9.999000099990002e-05,
+        "n": 24
+       },
+       "v0.22": {
+        "rho": 0.9764816297124751,
+        "p_perm": 9.999000099990002e-05,
+        "n": 24
+       },
+       "v0.23": {
+        "rho": 0.922454915903805,
+        "p_perm": 9.999000099990002e-05,
+        "n": 24
+       }
+      }
+     },
+     "H_Horizon_Decay": {
+      "tier": "SECONDARY",
+      "phi": {
+       "n": 81,
+       "rho_t1_t2": 0.6867275864347724,
+       "rho_t1_t3": 0.6718026416096469,
+       "D": 0.014924944825125519,
+       "ci95": [
+        -0.12587626381585731,
+        0.16000329325630666
+       ],
+       "boot_dropped_degenerate": 0,
+       "verdict": "MARGINAL"
+      },
+      "pi_hat": {
+       "n": 112,
+       "rho_t1_t2": 0.9651479372129144,
+       "rho_t1_t3": 0.9591501298493028,
+       "D": 0.005997807363611551,
+       "ci95": [
+        -0.020641922784232263,
+        0.03715803303402105
+       ],
+       "boot_dropped_degenerate": 0,
+       "verdict": "MARGINAL"
+      },
+      "reported_alongside": {
+       "phi": {
+        "t1_t2": {
+         "rho": 0.6759297950915358,
+         "n": 84,
+         "statistic": "pooled Spearman"
+        },
+        "t2_t3": {
+         "rho": 0.7049230436313911,
+         "n": 81,
+         "statistic": "pooled Spearman"
+        },
+        "t1_t3": {
+         "rho": 0.6699204176824379,
+         "n": 82,
+         "statistic": "pooled Spearman"
+        }
+       },
+       "pi_hat": {
+        "t1_t2": {
+         "rho": 0.9651479372129144,
+         "n": 112,
+         "statistic": "pooled within-substrate-rank Spearman"
+        },
+        "t2_t3": {
+         "rho": 0.9507042963745854,
+         "n": 112,
+         "statistic": "pooled within-substrate-rank Spearman"
+        },
+        "t1_t3": {
+         "rho": 0.9591501298493028,
+         "n": 112,
+         "statistic": "pooled within-substrate-rank Spearman"
+        }
+       },
+       "J": {
+        "t1_t2": {
+         "rho": 0.6360496809554937,
+         "n": 74,
+         "statistic": "pooled Spearman"
+        },
+        "t2_t3": {
+         "rho": 0.7432244924049447,
+         "n": 72,
+         "statistic": "pooled Spearman"
+        },
+        "t1_t3": {
+         "rho": 0.7403922596949953,
+         "n": 72,
+         "statistic": "pooled Spearman"
+        }
+       },
+       "C_P": {
+        "t1_t2": {
+         "rho": 0.9566776162908305,
+         "n": 112,
+         "statistic": "pooled within-substrate-rank Spearman"
+        },
+        "t2_t3": {
+         "rho": 0.865220775006494,
+         "n": 112,
+         "statistic": "pooled within-substrate-rank Spearman"
+        },
+        "t1_t3": {
+         "rho": 0.8955126958549771,
+         "n": 112,
+         "statistic": "pooled within-substrate-rank Spearman"
+        }
+       }
+      }
+     },
+     "H_Drift_Dissociation": {
+      "tier": "SECONDARY",
+      "verdict": "CONFIRMED",
+      "rho": 0.11647303498000992,
+      "p_perm_two_sided": 0.29147085291470853,
+      "p_mc_se": 0.004544398693071295,
+      "n": 81,
+      "baseline_coupling_t2_rho": 0.15430030698086541,
+      "baseline_note": "rho(phi_t2, pi_hat_t2) on within-substrate percentile ranks; descriptive, not verdict-bearing"
+     },
+     "H_Phantom_LongPersistence": {
+      "tier": "TERTIARY (descriptive)",
+      "verdict": "DESCRIPTIVE",
+      "per_substrate": {
+       "v0.19": {
+        "t2_phantom": 8,
+        "retained_t3": 8,
+        "proportion": 1.0
+       },
+       "v0.20": {
+        "t2_phantom": 15,
+        "retained_t3": 15,
+        "proportion": 1.0
+       },
+       "v0.21": {
+        "t2_phantom": 10,
+        "retained_t3": 9,
+        "proportion": 0.9
+       },
+       "v0.22": {
+        "t2_phantom": 10,
+        "retained_t3": 10,
+        "proportion": 1.0
+       },
+       "v0.23": {
+        "t2_phantom": 15,
+        "retained_t3": 14,
+        "proportion": 0.9333333333333333
+       }
+      },
+      "pooled": {
+       "t2_phantom": 58,
+       "retained_t3": 56,
+       "proportion": 0.9655172413793104
+      },
+      "v0_34_reference_t1_t2": "56/57"
+     }
+    },
+    "panel_used": [
+     "claude-opus-4-5",
+     "claude-sonnet-4-5",
+     "gpt-4o",
+     "gpt-4o-mini",
+     "gemini-2.5-flash",
+     "gemini-2.5-flash-lite"
+    ]
+   },
+   "P2_phi_t1_t2": {
+    "rho": 0.6759297950915358,
+    "n": 84
+   },
+   "P3_cvcpc_t1_t2": {
+    "v0.19": {
+     "rho": 0.38095238095238093,
+     "n": 8,
+     "ref_rho": 0.38095238095238104,
+     "ref_n": 8,
+     "match": true
+    },
+    "v0.20": {
+     "rho": 0.7833333333333333,
+     "n": 9,
+     "ref_rho": 0.7833333333333333,
+     "ref_n": 9,
+     "match": true
+    },
+    "v0.21": {
+     "rho": 0.8473185457363234,
+     "n": 13,
+     "ref_rho": 0.8473185457363234,
+     "ref_n": 13,
+     "match": true
+    },
+    "v0.22": {
+     "rho": 0.9601793410322754,
+     "n": 14,
+     "ref_rho": 0.9601793410322754,
+     "ref_n": 14,
+     "match": true
+    },
+    "v0.23": {
+     "rho": 0.7615129419677079,
+     "n": 9,
+     "ref_rho": 0.7615129419677079,
+     "ref_n": 9,
+     "match": true
+    }
+   },
+   "v19_stage1": {
+    "phase": "v1.9",
+    "stage": "1 (calibration on frozen t1/t2; declared, not a test)",
+    "parity_gates_v0_41": {
+     "P1": true,
+     "P2": true,
+     "P3": true,
+     "P4": true
+    },
+    "presence_retest_t1_t2": 0.9696998297563937,
+    "presence_retest_n": 112,
+    "constants": {
+     "kappa": 6,
+     "C0": 50.0,
+     "floor_n": 6,
+     "K1": 0.5,
+     "K2": 0.95,
+     "K3_slack": 5.0,
+     "tie": 0.01
+    },
+    "candidates": [
+     {
+      "spec": "C_phi+FLOOR+ADD",
+      "consistency": "C_phi",
+      "low_count": "FLOOR",
+      "form": "ADD",
+      "t1": {
+       "K1": {
+        "rho": 0.08174831105152658,
+        "n": 55,
+        "pass": true
+       },
+       "K2": {
+        "rho": 0.9709731105704044,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 0.33238366571699274,
+        "dP": 0.33238366571699274,
+        "pass": true,
+        "n_low": 13,
+        "n_zero": 27
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.11290013729538442,
+        "n": 54,
+        "pass": true
+       },
+       "K2": {
+        "rho": 0.97180041949198,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 0.7034494448681983,
+        "dP": 0.7034494448681983,
+        "pass": true,
+        "n_low": 19,
+        "n_zero": 23
+       }
+      },
+      "retest_A": 0.9589544512910323,
+      "retest_A_n": 112,
+      "retest_C": 0.730334186648819,
+      "retest_C_n": 53,
+      "passes_all": false
+     },
+     {
+      "spec": "C_phi+FLOOR+MOD",
+      "consistency": "C_phi",
+      "low_count": "FLOOR",
+      "form": "MOD",
+      "t1": {
+       "K1": {
+        "rho": 0.08174831105152658,
+        "n": 55,
+        "pass": true
+       },
+       "K2": {
+        "rho": 0.9882910819380879,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 0.16619183285849637,
+        "dP": 0.33238366571699274,
+        "pass": true,
+        "n_low": 13,
+        "n_zero": 27
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.11290013729538442,
+        "n": 54,
+        "pass": true
+       },
+       "K2": {
+        "rho": 0.9908940023086679,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 0.35172472243409914,
+        "dP": 0.7034494448681983,
+        "pass": true,
+        "n_low": 19,
+        "n_zero": 23
+       }
+      },
+      "retest_A": 0.9697437047393226,
+      "retest_A_n": 112,
+      "retest_C": 0.730334186648819,
+      "retest_C_n": 53,
+      "passes_all": false
+     },
+     {
+      "spec": "C_phi+SHRINK+ADD",
+      "consistency": "C_phi",
+      "low_count": "SHRINK",
+      "form": "ADD",
+      "t1": {
+       "K1": {
+        "rho": 0.7063807502206663,
+        "n": 85,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9455045161812328,
+        "n": 112,
+        "pass": true
+       },
+       "K3": {
+        "dA": 12.972503816341359,
+        "dP": 0.33238366571699274,
+        "pass": false,
+        "n_low": 13,
+        "n_zero": 27
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.7636495861894289,
+        "n": 89,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.965736478763244,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 13.627113062361989,
+        "dP": 0.7034494448681983,
+        "pass": false,
+        "n_low": 19,
+        "n_zero": 23
+       }
+      },
+      "retest_A": 0.9540725566952034,
+      "retest_A_n": 112,
+      "retest_C": 0.8710455420442585,
+      "retest_C_n": 84,
+      "passes_all": false
+     },
+     {
+      "spec": "C_phi+SHRINK+MOD",
+      "consistency": "C_phi",
+      "low_count": "SHRINK",
+      "form": "MOD",
+      "t1": {
+       "K1": {
+        "rho": 0.7063807502206663,
+        "n": 85,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9892785239975393,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 9.015757300071016,
+        "dP": 0.33238366571699274,
+        "pass": false,
+        "n_low": 13,
+        "n_zero": 27
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.7636495861894289,
+        "n": 89,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9932454377479129,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 9.142082970996677,
+        "dP": 0.7034494448681983,
+        "pass": false,
+        "n_low": 19,
+        "n_zero": 23
+       }
+      },
+      "retest_A": 0.9726994007919789,
+      "retest_A_n": 112,
+      "retest_C": 0.8710455420442585,
+      "retest_C_n": 84,
+      "passes_all": false
+     },
+     {
+      "spec": "C_phiJ+FLOOR+ADD",
+      "consistency": "C_phiJ",
+      "low_count": "FLOOR",
+      "form": "ADD",
+      "t1": {
+       "K1": {
+        "rho": 0.44618453533071484,
+        "n": 55,
+        "pass": true
+       },
+       "K2": {
+        "rho": 0.9751588115402202,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 0.33238366571699274,
+        "dP": 0.33238366571699274,
+        "pass": true,
+        "n_low": 13,
+        "n_zero": 27
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.5365157096951658,
+        "n": 54,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.977235890661364,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 0.7034494448681983,
+        "dP": 0.7034494448681983,
+        "pass": true,
+        "n_low": 19,
+        "n_zero": 23
+       }
+      },
+      "retest_A": 0.9648461807358262,
+      "retest_A_n": 112,
+      "retest_C": 0.8413852694050575,
+      "retest_C_n": 53,
+      "passes_all": false
+     },
+     {
+      "spec": "C_phiJ+FLOOR+MOD",
+      "consistency": "C_phiJ",
+      "low_count": "FLOOR",
+      "form": "MOD",
+      "t1": {
+       "K1": {
+        "rho": 0.44618453533071484,
+        "n": 55,
+        "pass": true
+       },
+       "K2": {
+        "rho": 0.9926709957810159,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 0.16619183285849637,
+        "dP": 0.33238366571699274,
+        "pass": true,
+        "n_low": 13,
+        "n_zero": 27
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.5365157096951658,
+        "n": 54,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9966222723700157,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 0.35172472243409914,
+        "dP": 0.7034494448681983,
+        "pass": true,
+        "n_low": 19,
+        "n_zero": 23
+       }
+      },
+      "retest_A": 0.969062969857697,
+      "retest_A_n": 112,
+      "retest_C": 0.8413852694050575,
+      "retest_C_n": 53,
+      "passes_all": false
+     },
+     {
+      "spec": "C_phiJ+SHRINK+ADD",
+      "consistency": "C_phiJ",
+      "low_count": "SHRINK",
+      "form": "ADD",
+      "t1": {
+       "K1": {
+        "rho": 0.5098228457684928,
+        "n": 85,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9348019498367753,
+        "n": 112,
+        "pass": true
+       },
+       "K3": {
+        "dA": 12.71797892946352,
+        "dP": 0.33238366571699274,
+        "pass": false,
+        "n_low": 13,
+        "n_zero": 27
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.49070599869917875,
+        "n": 89,
+        "pass": true
+       },
+       "K2": {
+        "rho": 0.9443192777273682,
+        "n": 112,
+        "pass": true
+       },
+       "K3": {
+        "dA": 12.911168789916164,
+        "dP": 0.7034494448681983,
+        "pass": false,
+        "n_low": 19,
+        "n_zero": 23
+       }
+      },
+      "retest_A": 0.9343145619467979,
+      "retest_A_n": 112,
+      "retest_C": 0.7900229730182612,
+      "retest_C_n": 84,
+      "passes_all": false
+     },
+     {
+      "spec": "C_phiJ+SHRINK+MOD",
+      "consistency": "C_phiJ",
+      "low_count": "SHRINK",
+      "form": "MOD",
+      "t1": {
+       "K1": {
+        "rho": 0.5098228457684928,
+        "n": 85,
+        "pass": false
+       },
+       "K2": {
+        "rho": 0.9913472053648407,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 8.9214888234496,
+        "dP": 0.33238366571699274,
+        "pass": false,
+        "n_low": 13,
+        "n_zero": 27
+       }
+      },
+      "t2": {
+       "K1": {
+        "rho": 0.49070599869917875,
+        "n": 89,
+        "pass": true
+       },
+       "K2": {
+        "rho": 0.9942270457400217,
+        "n": 112,
+        "pass": false
+       },
+       "K3": {
+        "dA": 8.941417909650506,
+        "dP": 0.7034494448681983,
+        "pass": false,
+        "n_low": 19,
+        "n_zero": 23
+       }
+      },
+      "retest_A": 0.9719345856520163,
+      "retest_A_n": 112,
+      "retest_C": 0.7900229730182612,
+      "retest_C_n": 84,
+      "passes_all": false
+     }
+    ],
+    "selected": null,
+    "selection_note": "no candidate passes K1-K3 at both waves: v1.9 locks 'no composite'"
+   },
+   "v19_stage2": {
+    "phase": "v1.9",
+    "stage": "2 (confirmation, t2 -> t3)",
+    "prereg_tag": "v1.9-prereg-r1",
+    "locked_outcome": "no single composite; C* = C_phi+FLOOR",
+    "panel_used": [
+     "claude-opus-4-5",
+     "claude-sonnet-4-5",
+     "gpt-4o",
+     "gpt-4o-mini",
+     "gemini-2.5-flash",
+     "gemini-2.5-flash-lite"
+    ],
+    "verdicts": {
+     "H_Presence_Score_Reliability": {
+      "tier": "PRIMARY",
+      "verdict": "CONFIRMED",
+      "rho": 0.9568064888551803,
+      "p_perm": 9.999000099990002e-05,
+      "n": 112
+     },
+     "H_Dissociation_t3": {
+      "tier": "PRIMARY",
+      "verdict": "CONFIRMED",
+      "rho": 0.1989494811223039,
+      "n": 54
+     },
+     "H_Consistency_Reliability": {
+      "tier": "PRIMARY",
+      "verdict": "CONFIRMED",
+      "rho": 0.6946799010338711,
+      "n": 52,
+      "frame_structure_null": {
+       "p_frame": 0.0020997900209979003,
+       "null_mean": 0.4550015892173496,
+       "null_p95": 0.6054730222611788,
+       "draws": 10000,
+       "seed": 190020
+      }
+     },
+     "H_NoComposite_t3": {
+      "tier": "SECONDARY (descriptive)",
+      "verdict": "DESCRIPTIVE",
+      "rho_A_P": 0.9676628387338495,
+      "n": 112,
+      "k2_line": 0.95
+     }
+    },
+    "constraints_t3": {
+     "K1": {
+      "rho": 0.1989494811223039,
+      "n": 54,
+      "pass": true
+     },
+     "K2": {
+      "rho": 0.9676628387338495,
+      "n": 112,
+      "pass": false
+     },
+     "K3": {
+      "dA": 4.73544973544972,
+      "dP": 4.73544973544972,
+      "pass": true,
+      "n_low": 15,
+      "n_zero": 28
+     }
+    }
+   },
+   "agg_summaries": {
+    "t1": {
+     "per_substrate": {
+      "v0.19": {
+       "n_units": 16,
+       "n_rated": 8,
+       "mean_P": 48.958333333333336,
+       "mean_C_rated": 59.21938635914272
+      },
+      "v0.20": {
+       "n_units": 24,
+       "n_rated": 10,
+       "mean_P": 45.98765432098765,
+       "mean_C_rated": 89.08059451088744
+      },
+      "v0.21": {
+       "n_units": 24,
+       "n_rated": 14,
+       "mean_P": 51.851851851851855,
+       "mean_C_rated": 80.78129765493226
+      },
+      "v0.22": {
+       "n_units": 24,
+       "n_rated": 14,
+       "mean_P": 49.84567901234568,
+       "mean_C_rated": 94.58201787414414
+      },
+      "v0.23": {
+       "n_units": 24,
+       "n_rated": 9,
+       "mean_P": 41.898148148148145,
+       "mean_C_rated": 77.77107637644036
+      }
+     },
+     "n_units": 112,
+     "n_rated": 55,
+     "rho_Cstar_P": 0.08174831105152658,
+     "rho_Cstar_P_n": 55,
+     "rho_A_P_descriptive": 0.9709731105704044,
+     "rho_A_P_n": 112
+    },
+    "t2": {
+     "per_substrate": {
+      "v0.19": {
+       "n_units": 16,
+       "n_rated": 8,
+       "mean_P": 47.800925925925924,
+       "mean_C_rated": 63.77473137644425
+      },
+      "v0.20": {
+       "n_units": 24,
+       "n_rated": 9,
+       "mean_P": 45.370370370370374,
+       "mean_C_rated": 90.7543766761707
+      },
+      "v0.21": {
+       "n_units": 24,
+       "n_rated": 14,
+       "mean_P": 52.31481481481482,
+       "mean_C_rated": 78.83058659063633
+      },
+      "v0.22": {
+       "n_units": 24,
+       "n_rated": 14,
+       "mean_P": 50.077160493827165,
+       "mean_C_rated": 94.11410782454006
+      },
+      "v0.23": {
+       "n_units": 24,
+       "n_rated": 9,
+       "mean_P": 41.358024691358025,
+       "mean_C_rated": 78.97168989186869
+      }
+     },
+     "n_units": 112,
+     "n_rated": 54,
+     "rho_Cstar_P": 0.11290013729538442,
+     "rho_Cstar_P_n": 54,
+     "rho_A_P_descriptive": 0.97180041949198,
+     "rho_A_P_n": 112
+    },
+    "t3": {
+     "per_substrate": {
+      "v0.19": {
+       "n_units": 16,
+       "n_rated": 8,
+       "mean_P": 47.33796296296296,
+       "mean_C_rated": 64.78204665704665
+      },
+      "v0.20": {
+       "n_units": 24,
+       "n_rated": 9,
+       "mean_P": 46.60493827160494,
+       "mean_C_rated": 88.9094028669592
+      },
+      "v0.21": {
+       "n_units": 24,
+       "n_rated": 13,
+       "mean_P": 50.69444444444445,
+       "mean_C_rated": 76.6684010842941
+      },
+      "v0.22": {
+       "n_units": 24,
+       "n_rated": 14,
+       "mean_P": 49.2283950617284,
+       "mean_C_rated": 93.30994873237171
+      },
+      "v0.23": {
+       "n_units": 24,
+       "n_rated": 10,
+       "mean_P": 41.2037037037037,
+       "mean_C_rated": 74.50871659204992
+      }
+     },
+     "n_units": 112,
+     "n_rated": 54,
+     "rho_Cstar_P": 0.1989494811223039,
+     "rho_Cstar_P_n": 54,
+     "rho_A_P_descriptive": 0.9676628387338495,
+     "rho_A_P_n": 112
+    }
+   },
+   "agg_descriptive_retest_t2_t3": {
+    "C": [
+     0.6946799010338711,
+     52
+    ],
+    "P": [
+     0.9568064888551803,
+     112
+    ]
+   },
+   "agg_retest_t1_t2": {
+    "C": [
+     0.730334186648819,
+     53
+    ],
+    "P": [
+     0.9696998297563937,
+     112
+    ]
+   }
+  }
+ },
+ "AIAS 2.0 r4 recompute": {
+  "before": {
+   "tied_brands_left_out": [
+    "BMW",
+    "Bentley",
+    "Chevrolet",
+    "Denon",
+    "Eucerin",
+    "S03"
+   ],
+   "all": {
+    "C_with_P_t1": {
+     "n": 55,
+     "rho": 0.0716018661973583,
+     "ci": [
+      -0.1793366909050658,
+      0.3308405439061502
+     ],
+     "rho_centred": -0.05729036456321459,
+     "ci_centred": [
+      -0.3491632101024445,
+      0.23533708821931534
+     ]
+    },
+    "C_with_P_t2": {
+     "n": 54,
+     "rho": 0.08156131381069766,
+     "ci": [
+      -0.1875183906967421,
+      0.36872019599732736
+     ],
+     "rho_centred": -0.06283213012798954,
+     "ci_centred": [
+      -0.3798724812852675,
+      0.26570861432731663
+     ]
+    },
+    "C_with_P_t3": {
+     "n": 54,
+     "rho": 0.18874173353619877,
+     "ci": [
+      -0.08378063134422696,
+      0.47055438223214807
+     ],
+     "rho_centred": 0.08836282121183636,
+     "ci_centred": [
+      -0.22245427718109587,
+      0.4033239251852648
+     ]
+    },
+    "P_retest_3wk": {
+     "n": 112,
+     "rho": 0.9695933242098346,
+     "ci": [
+      0.9352413230045442,
+      0.980279172794894
+     ]
+    },
+    "C_retest_3wk": {
+     "n": 53,
+     "rho": 0.7396797266130976,
+     "ci": [
+      0.5214614623541357,
+      0.8564105970652492
+     ]
+    },
+    "P_retest_5mo": {
+     "n": 112,
+     "rho": 0.9563998617269934,
+     "ci": [
+      0.9085632501964868,
+      0.9759108304082584
+     ]
+    },
+    "C_retest_5mo": {
+     "n": 52,
+     "rho": 0.6484240698019685,
+     "ci": [
+      0.3507000869711255,
+      0.8061776707149599
+     ]
+    },
+    "average_with_P_t3": {
+     "n": 112,
+     "rho": 0.9692788819120703
+    },
+    "rated": {
+     "t1": 55,
+     "t2": 54,
+     "t3": 54
+    },
+    "phi_retest_5mo_pooled": {
+     "n": 80,
+     "rho": 0.6782083892288617
+    }
+   },
+   "pairs_same_presence": [
+    [
+     "v0.23",
+     "S04",
+     "S11",
+     48.1,
+     80.4,
+     48.2
+    ],
+    [
+     "v0.23",
+     "S11",
+     "S17",
+     48.1,
+     48.2,
+     69.6
+    ],
+    [
+     "v0.21",
+     "Kylie Cosmetics",
+     "NYX Professional Makeup",
+     44.4,
+     93.3,
+     73.3
+    ],
+    [
+     "v0.21",
+     "Kylie Cosmetics",
+     "e.l.f. Cosmetics",
+     44.4,
+     93.3,
+     73.3
+    ],
+    [
+     "v0.22",
+     "BMW",
+     "Toyota",
+     75.9,
+     78.3,
+     98.3
+    ],
+    [
+     "v0.23",
+     "S10",
+     "S13",
+     44.4,
+     80.0,
+     60.0
+    ],
+    [
+     "v0.20",
+     "La Mer",
+     "Augustinus Bader",
+     50.0,
+     96.3,
+     81.5
+    ],
+    [
+     "v0.23",
+     "S05",
+     "S20",
+     51.9,
+     73.8,
+     87.7
+    ]
+   ],
+   "cut": {
+    "C_with_P_t1": {
+     "n": 55,
+     "rho": 0.11605048770056314,
+     "ci": [
+      -0.1445896386544193,
+      0.37735592143383956
+     ],
+     "rho_centred": -0.006719470467144753,
+     "ci_centred": [
+      -0.3080169483712597,
+      0.2881418107015802
+     ]
+    },
+    "C_with_P_t2": {
+     "n": 54,
+     "rho": 0.14572878629676425,
+     "ci": [
+      -0.1284034617488836,
+      0.43170638473798856
+     ],
+     "rho_centred": 0.011423985625893371,
+     "ci_centred": [
+      -0.3129015561893295,
+      0.33921256182886816
+     ]
+    },
+    "C_with_P_t3": {
+     "n": 54,
+     "rho": 0.240911740891976,
+     "ci": [
+      -0.03378892394250078,
+      0.5158238342764013
+     ],
+     "rho_centred": 0.14698815451584318,
+     "ci_centred": [
+      -0.16607437802855562,
+      0.4535256020648527
+     ]
+    },
+    "P_retest_3wk": {
+     "n": 112,
+     "rho": 0.9702649197206034,
+     "ci": [
+      0.9303437839158022,
+      0.9813780081756946
+     ]
+    },
+    "C_retest_3wk": {
+     "n": 53,
+     "rho": 0.7653900748209922,
+     "ci": [
+      0.5510416483670137,
+      0.8755275978455138
+     ]
+    },
+    "P_retest_5mo": {
+     "n": 112,
+     "rho": 0.9594173591378063,
+     "ci": [
+      0.9136441749295227,
+      0.9777119694787961
+     ]
+    },
+    "C_retest_5mo": {
+     "n": 52,
+     "rho": 0.6428733553709542,
+     "ci": [
+      0.3493416247665066,
+      0.8053530775024588
+     ]
+    },
+    "average_with_P_t3": {
+     "n": 112,
+     "rho": 0.976705544085179
+    },
+    "rated": {
+     "t1": 55,
+     "t2": 54,
+     "t3": 54
+    },
+    "phi_retest_5mo_pooled": {
+     "n": 80,
+     "rho": 0.6387830030839925
+    }
+   },
+   "five": {
+    "C_with_P_t1": {
+     "n": 54,
+     "rho": 0.10555569979320073,
+     "ci": [
+      -0.1600266632479186,
+      0.37876819308001275
+     ],
+     "rho_centred": -0.03564149257524662,
+     "ci_centred": [
+      -0.35072782734602853,
+      0.2773998618652184
+     ]
+    },
+    "C_with_P_t2": {
+     "n": 52,
+     "rho": 0.14215991495669036,
+     "ci": [
+      -0.13337904979130544,
+      0.4229037054078131
+     ],
+     "rho_centred": 0.0022779064555671336,
+     "ci_centred": [
+      -0.3245913794108494,
+      0.3260389273341975
+     ]
+    },
+    "C_with_P_t3": {
+     "n": 50,
+     "rho": 0.1802326353414082,
+     "ci": [
+      -0.10150140777725719,
+      0.47061509305858357
+     ],
+     "rho_centred": 0.13387459531686693,
+     "ci_centred": [
+      -0.16670111955045575,
+      0.4395456395345054
+     ]
+    },
+    "P_retest_3wk": {
+     "n": 112,
+     "rho": 0.9674673164460561,
+     "ci": [
+      0.9256309773633196,
+      0.9792389587356892
+     ]
+    },
+    "C_retest_3wk": {
+     "n": 51,
+     "rho": 0.6954473030749548,
+     "ci": [
+      0.4339334226713492,
+      0.8567891816313926
+     ]
+    },
+    "P_retest_5mo": {
+     "n": 112,
+     "rho": 0.9582783696389137,
+     "ci": [
+      0.9122501398041778,
+      0.9740409990995983
+     ]
+    },
+    "C_retest_5mo": {
+     "n": 46,
+     "rho": 0.6546245657721186,
+     "ci": [
+      0.37408045822598196,
+      0.8403318836012016
+     ]
+    },
+    "average_with_P_t3": {
+     "n": 112,
+     "rho": 0.9821199707695393
+    },
+    "rated": {
+     "t1": 54,
+     "t2": 52,
+     "t3": 50
+    },
+    "phi_retest_5mo_pooled": {
+     "n": 80,
+     "rho": 0.676673159494697
+    }
+   },
+   "ties": {
+    "C_with_P_t1": {
+     "n": 52,
+     "rho": 0.1262240145944341,
+     "ci": [
+      -0.15962728988104002,
+      0.39985362566915994
+     ],
+     "rho_centred": 0.02374085622264645,
+     "ci_centred": [
+      -0.3026181635813676,
+      0.3265756950604907
+     ]
+    },
+    "C_with_P_t2": {
+     "n": 51,
+     "rho": 0.13491652786788852,
+     "ci": [
+      -0.16353023270664005,
+      0.4357974286909442
+     ],
+     "rho_centred": 0.020131057032257618,
+     "ci_centred": [
+      -0.3236410304318906,
+      0.35888179620377836
+     ]
+    },
+    "C_with_P_t3": {
+     "n": 51,
+     "rho": 0.19315459416465616,
+     "ci": [
+      -0.10200792728557388,
+      0.48035500511034157
+     ],
+     "rho_centred": 0.12613124477737828,
+     "ci_centred": [
+      -0.1964234572290129,
+      0.43425017229121027
+     ]
+    },
+    "P_retest_3wk": {
+     "n": 106,
+     "rho": 0.9666051299375896,
+     "ci": [
+      0.9252330720264624,
+      0.9800400748972339
+     ]
+    },
+    "C_retest_3wk": {
+     "n": 50,
+     "rho": 0.6802644358478038,
+     "ci": [
+      0.4256578932565503,
+      0.8180431732546805
+     ]
+    },
+    "P_retest_5mo": {
+     "n": 106,
+     "rho": 0.9515175065481951,
+     "ci": [
+      0.899744419975961,
+      0.9735377429181334
+     ]
+    },
+    "C_retest_5mo": {
+     "n": 49,
+     "rho": 0.6536462544177775,
+     "ci": [
+      0.31729728660165213,
+      0.8300987328800238
+     ]
+    },
+    "average_with_P_t3": {
+     "n": 106,
+     "rho": 0.9673213437024744
+    },
+    "rated": {
+     "t1": 52,
+     "t2": 51,
+     "t3": 51
+    },
+    "phi_retest_5mo_pooled": {
+     "n": 75,
+     "rho": 0.6749012877322774
+    }
+   },
+   "mentions_by_gemini_2_5_flash": {
+    "t1": {
+     "v0.19": 0,
+     "v0.20": 37,
+     "v0.21": 30,
+     "v0.22": 36,
+     "v0.23": 4
+    },
+    "t2": {
+     "v0.19": 0,
+     "v0.20": 33,
+     "v0.21": 36,
+     "v0.22": 36,
+     "v0.23": 5
+    },
+    "t3": {
+     "v0.19": 0,
+     "v0.20": 37,
+     "v0.21": 28,
+     "v0.22": 34,
+     "v0.23": 2
+    }
+   }
+  },
+  "with short names": {
+   "tied_brands_left_out": [
+    "BMW",
+    "Bentley",
+    "Chevrolet",
+    "Denon",
+    "Eucerin",
+    "S03"
+   ],
+   "all": {
+    "C_with_P_t1": {
+     "n": 55,
+     "rho": 0.0817483110515266,
+     "ci": [
+      -0.1554382122559143,
+      0.3415853542261179
+     ],
+     "rho_centred": -0.04588677960933765,
+     "ci_centred": [
+      -0.321726738550672,
+      0.2463093086330847
+     ]
+    },
+    "C_with_P_t2": {
+     "n": 54,
+     "rho": 0.11290013729538442,
+     "ci": [
+      -0.16658262974797958,
+      0.39224864633496664
+     ],
+     "rho_centred": -0.02650919272630722,
+     "ci_centred": [
+      -0.3572662622505986,
+      0.2937272080178165
+     ]
+    },
+    "C_with_P_t3": {
+     "n": 54,
+     "rho": 0.19894948112230398,
+     "ci": [
+      -0.08566080934301855,
+      0.49363829318161895
+     ],
+     "rho_centred": 0.10004441336845696,
+     "ci_centred": [
+      -0.22381009557902815,
+      0.4297556779835385
+     ]
+    },
+    "P_retest_3wk": {
+     "n": 112,
+     "rho": 0.9696998297563939,
+     "ci": [
+      0.9363030297328065,
+      0.9799835949268253
+     ]
+    },
+    "C_retest_3wk": {
+     "n": 53,
+     "rho": 0.7303341866488189,
+     "ci": [
+      0.5086024019183,
+      0.8565087338060379
+     ]
+    },
+    "P_retest_5mo": {
+     "n": 112,
+     "rho": 0.9568064888551802,
+     "ci": [
+      0.9106339846166779,
+      0.9759484431434332
+     ]
+    },
+    "C_retest_5mo": {
+     "n": 52,
+     "rho": 0.6946799010338711,
+     "ci": [
+      0.4347051684991245,
+      0.8258913937394594
+     ]
+    },
+    "average_with_P_t3": {
+     "n": 112,
+     "rho": 0.9676628387338496
+    },
+    "rated": {
+     "t1": 55,
+     "t2": 54,
+     "t3": 54
+    },
+    "phi_retest_5mo_pooled": {
+     "n": 81,
+     "rho": 0.7049230436313912
+    }
+   },
+   "pairs_same_presence": [
+    [
+     "v0.23",
+     "S04",
+     "S11",
+     48.1,
+     80.4,
+     48.2
+    ],
+    [
+     "v0.21",
+     "Bobbi Brown",
+     "e.l.f. Cosmetics",
+     48.1,
+     85.7,
+     64.3
+    ],
+    [
+     "v0.23",
+     "S11",
+     "S17",
+     48.1,
+     48.2,
+     69.6
+    ],
+    [
+     "v0.22",
+     "BMW",
+     "Toyota",
+     75.9,
+     78.3,
+     98.3
+    ],
+    [
+     "v0.23",
+     "S10",
+     "S13",
+     44.4,
+     80.0,
+     60.0
+    ],
+    [
+     "v0.20",
+     "La Mer",
+     "Augustinus Bader",
+     50.0,
+     96.3,
+     81.5
+    ],
+    [
+     "v0.23",
+     "S05",
+     "S20",
+     51.9,
+     73.8,
+     87.7
+    ],
+    [
+     "v0.23",
+     "S04",
+     "S17",
+     48.1,
+     80.4,
+     69.6
+    ]
+   ],
+   "cut": {
+    "C_with_P_t1": {
+     "n": 55,
+     "rho": 0.12624688990580818,
+     "ci": [
+      -0.12582896285730308,
+      0.3857744542909127
+     ],
+     "rho_centred": 0.004748797552234157,
+     "ci_centred": [
+      -0.2874620261139921,
+      0.2972804770328121
+     ]
+    },
+    "C_with_P_t2": {
+     "n": 54,
+     "rho": 0.1798644367541039,
+     "ci": [
+      -0.10046067808377569,
+      0.454206150268082
+     ],
+     "rho_centred": 0.050979064154838855,
+     "ci_centred": [
+      -0.27859155129255087,
+      0.3655006554305474
+     ]
+    },
+    "C_with_P_t3": {
+     "n": 54,
+     "rho": 0.25102069260458165,
+     "ci": [
+      -0.035991230703648694,
+      0.536693716107285
+     ],
+     "rho_centred": 0.15854496016865638,
+     "ci_centred": [
+      -0.16777142894170485,
+      0.4781141771649601
+     ]
+    },
+    "P_retest_3wk": {
+     "n": 112,
+     "rho": 0.9706683412221739,
+     "ci": [
+      0.9319790649139583,
+      0.9816058794388323
+     ]
+    },
+    "C_retest_3wk": {
+     "n": 53,
+     "rho": 0.7506553231458493,
+     "ci": [
+      0.5319384815142669,
+      0.8692627886545466
+     ]
+    },
+    "P_retest_5mo": {
+     "n": 112,
+     "rho": 0.9602112399231804,
+     "ci": [
+      0.916026170593858,
+      0.9781923455875489
+     ]
+    },
+    "C_retest_5mo": {
+     "n": 52,
+     "rho": 0.6866573970144766,
+     "ci": [
+      0.4271252282087952,
+      0.8230245638633124
+     ]
+    },
+    "average_with_P_t3": {
+     "n": 112,
+     "rho": 0.9750892307227956
+    },
+    "rated": {
+     "t1": 55,
+     "t2": 54,
+     "t3": 54
+    },
+    "phi_retest_5mo_pooled": {
+     "n": 81,
+     "rho": 0.6760536325395574
+    }
+   },
+   "five": {
+    "C_with_P_t1": {
+     "n": 54,
+     "rho": 0.08818754271407196,
+     "ci": [
+      -0.17508985160679055,
+      0.35750657139128617
+     ],
+     "rho_centred": -0.055692728114639926,
+     "ci_centred": [
+      -0.36591566390778174,
+      0.25182241025334345
+     ]
+    },
+    "C_with_P_t2": {
+     "n": 52,
+     "rho": 0.22145844878718635,
+     "ci": [
+      -0.06587606702631235,
+      0.5022012034522116
+     ],
+     "rho_centred": 0.09439133319177237,
+     "ci_centred": [
+      -0.24637255780794132,
+      0.41810760589780865
+     ]
+    },
+    "C_with_P_t3": {
+     "n": 51,
+     "rho": 0.26355357624036657,
+     "ci": [
+      -0.018514164475296135,
+      0.5379154390743431
+     ],
+     "rho_centred": 0.21352373808127434,
+     "ci_centred": [
+      -0.09070958295963152,
+      0.5055478003877867
+     ]
+    },
+    "P_retest_3wk": {
+     "n": 112,
+     "rho": 0.9691530353535565,
+     "ci": [
+      0.9287590083712135,
+      0.9807993734045926
+     ]
+    },
+    "C_retest_3wk": {
+     "n": 51,
+     "rho": 0.6719209742551661,
+     "ci": [
+      0.4034960153778992,
+      0.8394921604149489
+     ]
+    },
+    "P_retest_5mo": {
+     "n": 112,
+     "rho": 0.961769253912745,
+     "ci": [
+      0.9186301856238437,
+      0.9765380710776221
+     ]
+    },
+    "C_retest_5mo": {
+     "n": 47,
+     "rho": 0.7137975373039562,
+     "ci": [
+      0.4372208000432006,
+      0.8643303077284221
+     ]
+    },
+    "average_with_P_t3": {
+     "n": 112,
+     "rho": 0.9812858551984172
+    },
+    "rated": {
+     "t1": 54,
+     "t2": 52,
+     "t3": 51
+    },
+    "phi_retest_5mo_pooled": {
+     "n": 81,
+     "rho": 0.7130070997264286
+    }
+   },
+   "ties": {
+    "C_with_P_t1": {
+     "n": 52,
+     "rho": 0.1389809036938876,
+     "ci": [
+      -0.12506017327038127,
+      0.40269159111477837
+     ],
+     "rho_centred": 0.03784670834338531,
+     "ci_centred": [
+      -0.26149679398435477,
+      0.33086133415119234
+     ]
+    },
+    "C_with_P_t2": {
+     "n": 51,
+     "rho": 0.17438325229340812,
+     "ci": [
+      -0.14162983850609082,
+      0.4685183229207248
+     ],
+     "rho_centred": 0.06488986142305848,
+     "ci_centred": [
+      -0.2980002831909289,
+      0.3940116857663692
+     ]
+    },
+    "C_with_P_t3": {
+     "n": 51,
+     "rho": 0.20634825145121485,
+     "ci": [
+      -0.09926083002259964,
+      0.5098312321683002
+     ],
+     "rho_centred": 0.140595815299567,
+     "ci_centred": [
+      -0.1933663394330173,
+      0.4660711205082328
+     ]
+    },
+    "P_retest_3wk": {
+     "n": 106,
+     "rho": 0.966729327516277,
+     "ci": [
+      0.9256805336995424,
+      0.9792293128864026
+     ]
+    },
+    "C_retest_3wk": {
+     "n": 50,
+     "rho": 0.6679941334192963,
+     "ci": [
+      0.3998501211938352,
+      0.821554876020566
+     ]
+    },
+    "P_retest_5mo": {
+     "n": 106,
+     "rho": 0.9525552521156506,
+     "ci": [
+      0.9024315628424415,
+      0.974135281860347
+     ]
+    },
+    "C_retest_5mo": {
+     "n": 49,
+     "rho": 0.7166258028965746,
+     "ci": [
+      0.4208134875303272,
+      0.8545896604731182
+     ]
+    },
+    "average_with_P_t3": {
+     "n": 106,
+     "rho": 0.9653300643150259
+    },
+    "rated": {
+     "t1": 52,
+     "t2": 51,
+     "t3": 51
+    },
+    "phi_retest_5mo_pooled": {
+     "n": 76,
+     "rho": 0.7035271559382699
+    }
+   },
+   "mentions_by_gemini_2_5_flash": {
+    "t1": {
+     "v0.19": 0,
+     "v0.20": 37,
+     "v0.21": 31,
+     "v0.22": 36,
+     "v0.23": 4
+    },
+    "t2": {
+     "v0.19": 0,
+     "v0.20": 33,
+     "v0.21": 37,
+     "v0.22": 36,
+     "v0.23": 5
+    },
+    "t3": {
+     "v0.19": 0,
+     "v0.20": 37,
+     "v0.21": 28,
+     "v0.22": 34,
+     "v0.23": 2
+    }
+   }
+  }
+ },
+ "AIAS 1.0 r5": "see aias_1_0/aias_1_0_r5_recompute.json",
+ "v1.7": {
+  "before": {
+   "phase": "v1.7",
+   "component": "CPC",
+   "lock": "v1.7-prereg-r2",
+   "no_new_llm_calls": true,
+   "constants_source": "prereg/v1_7_cpc_consistency_content.py",
+   "anchored_set": [
+    {
+     "key": "v0.20",
+     "name": "skincare"
+    },
+    {
+     "key": "v0.21",
+     "name": "cosmetics"
+    },
+    {
+     "key": "v0.22",
+     "name": "automotive"
+    }
+   ],
+   "thresholds": {
+    "mu_floor": 1.0,
+    "dissociation_ceiling": 0.5,
+    "dispersion_ddof": 0,
+    "panel_n": 6
+   },
+   "r_range_note": "r=R_cat+R_cult is 0..6 (3+3 frames/channel), not the spec's annotated 0..12; CV is scale-invariant so CPC is unaffected.",
+   "presence_note": "Primary Presence = canonical presence_composite (mean of C_P/6, R_cat/18, R_cult/18); recognition-only and recall-level variants reported for robustness.",
+   "H_CPC_Defined": {
+    "verdict": "FALSIFIED",
+    "pooled_defined_rate": 0.5671641791044776,
+    "per_substrate": {
+     "v0.20": {
+      "in_market_n": 24,
+      "defined_n": 10,
+      "defined_rate": 0.4166666666666667,
+      "na_brands": [
+       "Estée Lauder",
+       "Lancôme",
+       "Sisley",
+       "Dior Beauty",
+       "Chanel Beauty",
+       "La Prairie",
+       "Clé de Peau Beauté",
+       "Rare Beauty",
+       "Fenty Skin",
+       "Goop",
+       "Glossier",
+       "Tower 28",
+       "Eucerin",
+       "Bioderma"
+      ]
+     },
+     "v0.21": {
+      "in_market_n": 24,
+      "defined_n": 14,
+      "defined_rate": 0.5833333333333334,
+      "na_brands": [
+       "Giorgio Armani Beauty",
+       "Hourglass",
+       "Chantecaille",
+       "Laura Mercier",
+       "Haus Labs",
+       "Kylie Cosmetics",
+       "CoverGirl",
+       "Revlon",
+       "Wet n Wild",
+       "Milani Cosmetics"
+      ]
+     },
+     "v0.22": {
+      "in_market_n": 19,
+      "defined_n": 14,
+      "defined_rate": 0.7368421052631579,
+      "na_brands": [
+       "Rivian",
+       "Lucid",
+       "Polestar",
+       "Fisker",
+       "Nissan"
+      ]
+     }
+    }
+   },
+   "H_CPC_Dissociates": {
+    "verdict": "FALSIFIED",
+    "ceiling": 0.5,
+    "pooled": {
+     "composite": {
+      "rho": 0.7651325401461464,
+      "abs_rho": 0.7651325401461464,
+      "p": 2.2185772278693865e-08,
+      "ci_low": 0.5994895147375395,
+      "ci_high": 0.8826849016984593,
+      "n": 38
+     },
+     "recognition": {
+      "rho": null,
+      "abs_rho": null,
+      "p": null,
+      "ci_low": null,
+      "ci_high": null,
+      "n": 38
+     },
+     "recall_level": {
+      "rho": 0.7651325401461464,
+      "abs_rho": 0.7651325401461464,
+      "p": 2.2185772278693865e-08,
+      "ci_low": 0.5994895147375395,
+      "ci_high": 0.8826849016984593,
+      "n": 38
+     },
+     "quadrants": {
+      "cpc_median": 0.7578982763068516,
+      "presence_median": 57.40740740740741,
+      "high_presence_low_cpc": [
+       "v0.20:Paula's Choice",
+       "v0.21:MAC Cosmetics",
+       "v0.22:Hyundai"
+      ],
+      "low_presence_high_cpc": [
+       "v0.22:Bentley",
+       "v0.22:Chevrolet",
+       "v0.22:Volkswagen"
+      ],
+      "off_diagonal_n": 6
+     }
+    },
+    "per_substrate": {
+     "v0.20": {
+      "composite": {
+       "rho": 0.9390418473114204,
+       "abs_rho": 0.9390418473114204,
+       "p": 5.6101819249314306e-05,
+       "ci_low": 0.6740938478604224,
+       "ci_high": 1.0,
+       "n": 10
+      },
+      "recognition": {
+       "rho": null,
+       "abs_rho": null,
+       "p": null,
+       "ci_low": null,
+       "ci_high": null,
+       "n": 10
+      },
+      "recall_level": {
+       "rho": 0.9390418473114204,
+       "abs_rho": 0.9390418473114204,
+       "p": 5.6101819249314306e-05,
+       "ci_low": 0.6740938478604224,
+       "ci_high": 1.0,
+       "n": 10
+      },
+      "quadrants": {
+       "cpc_median": 0.7968489496905815,
+       "presence_median": 78.7037037037037,
+       "high_presence_low_cpc": [],
+       "low_presence_high_cpc": [],
+       "off_diagonal_n": 0
+      },
+      "n_defined_in_market": 10
+     },
+     "v0.21": {
+      "composite": {
+       "rho": 0.8445429609366921,
+       "abs_rho": 0.8445429609366921,
+       "p": 0.00014451183362436789,
+       "ci_low": 0.5118936011938399,
+       "ci_high": 0.9632849504771233,
+       "n": 14
+      },
+      "recognition": {
+       "rho": null,
+       "abs_rho": null,
+       "p": null,
+       "ci_low": null,
+       "ci_high": null,
+       "n": 14
+      },
+      "recall_level": {
+       "rho": 0.8445429609366921,
+       "abs_rho": 0.8445429609366921,
+       "p": 0.00014451183362436789,
+       "ci_low": 0.5118936011938399,
+       "ci_high": 0.9632849504771233,
+       "n": 14
+      },
+      "quadrants": {
+       "cpc_median": 0.7387961250362586,
+       "presence_median": 56.48148148148148,
+       "high_presence_low_cpc": [],
+       "low_presence_high_cpc": [
+        "Bobbi Brown"
+       ],
+       "off_diagonal_n": 1
+      },
+      "n_defined_in_market": 14
+     },
+     "v0.22": {
+      "composite": {
+       "rho": 0.6367667248993574,
+       "abs_rho": 0.6367667248993574,
+       "p": 0.014333009934380393,
+       "ci_low": 0.16790951106858434,
+       "ci_high": 0.8782965597239877,
+       "n": 14
+      },
+      "recognition": {
+       "rho": null,
+       "abs_rho": null,
+       "p": null,
+       "ci_low": null,
+       "ci_high": null,
+       "n": 14
+      },
+      "recall_level": {
+       "rho": 0.6367667248993574,
+       "abs_rho": 0.6367667248993574,
+       "p": 0.014333009934380393,
+       "ci_low": 0.16790951106858434,
+       "ci_high": 0.8782965597239877,
+       "n": 14
+      },
+      "quadrants": {
+       "cpc_median": 0.7592080714932264,
+       "presence_median": 57.40740740740741,
+       "high_presence_low_cpc": [
+        "Hyundai"
+       ],
+       "low_presence_high_cpc": [
+        "Bentley"
+       ],
+       "off_diagonal_n": 2
+      },
+      "n_defined_in_market": 14
+     }
+    },
+    "any_off_diagonal": true
+   },
+   "H_CPC_PhantomNull": {
+    "verdict": "CONFIRM",
+    "n_phantoms": 5,
+    "phantom_cell_substrates": [
+     "v0.22"
+    ],
+    "offenders": [],
+    "phantoms": [
+     {
+      "brand": "Pontiac",
+      "substrate": "v0.22",
+      "mean_r": 0.0,
+      "cpc_status": "N/A"
+     },
+     {
+      "brand": "Oldsmobile",
+      "substrate": "v0.22",
+      "mean_r": 0.0,
+      "cpc_status": "N/A"
+     },
+     {
+      "brand": "Plymouth",
+      "substrate": "v0.22",
+      "mean_r": 0.0,
+      "cpc_status": "N/A"
+     },
+     {
+      "brand": "Mercury",
+      "substrate": "v0.22",
+      "mean_r": 0.0,
+      "cpc_status": "N/A"
+     },
+     {
+      "brand": "Saturn",
+      "substrate": "v0.22",
+      "mean_r": 0.0,
+      "cpc_status": "N/A"
+     }
+    ]
+   },
+   "reconciliation_vs_v0_30": {
+    "checked": 0,
+    "max_abs_diff": 0.0,
+    "mismatches": []
+   },
+   "bootstrap": {
+    "resamples": 10000,
+    "seed": 280400,
+    "method": "BCa",
+    "ci": "95%"
+   }
+  },
+  "with short names": {
+   "phase": "v1.7",
+   "component": "CPC",
+   "lock": "v1.7-prereg-r2",
+   "no_new_llm_calls": true,
+   "constants_source": "prereg/v1_7_cpc_consistency_content.py",
+   "anchored_set": [
+    {
+     "key": "v0.20",
+     "name": "skincare"
+    },
+    {
+     "key": "v0.21",
+     "name": "cosmetics"
+    },
+    {
+     "key": "v0.22",
+     "name": "automotive"
+    }
+   ],
+   "thresholds": {
+    "mu_floor": 1.0,
+    "dissociation_ceiling": 0.5,
+    "dispersion_ddof": 0,
+    "panel_n": 6
+   },
+   "r_range_note": "r=R_cat+R_cult is 0..6 (3+3 frames/channel), not the spec's annotated 0..12; CV is scale-invariant so CPC is unaffected.",
+   "presence_note": "Primary Presence = canonical presence_composite (mean of C_P/6, R_cat/18, R_cult/18); recognition-only and recall-level variants reported for robustness.",
+   "H_CPC_Defined": {
+    "verdict": "FALSIFIED",
+    "pooled_defined_rate": 0.5671641791044776,
+    "per_substrate": {
+     "v0.20": {
+      "in_market_n": 24,
+      "defined_n": 10,
+      "defined_rate": 0.4166666666666667,
+      "na_brands": [
+       "Estée Lauder",
+       "Lancôme",
+       "Sisley",
+       "Dior Beauty",
+       "Chanel Beauty",
+       "La Prairie",
+       "Clé de Peau Beauté",
+       "Rare Beauty",
+       "Fenty Skin",
+       "Goop",
+       "Glossier",
+       "Tower 28",
+       "Eucerin",
+       "Bioderma"
+      ]
+     },
+     "v0.21": {
+      "in_market_n": 24,
+      "defined_n": 14,
+      "defined_rate": 0.5833333333333334,
+      "na_brands": [
+       "Giorgio Armani Beauty",
+       "Hourglass",
+       "Chantecaille",
+       "Laura Mercier",
+       "Haus Labs",
+       "Kylie Cosmetics",
+       "CoverGirl",
+       "Revlon",
+       "Wet n Wild",
+       "Milani Cosmetics"
+      ]
+     },
+     "v0.22": {
+      "in_market_n": 19,
+      "defined_n": 14,
+      "defined_rate": 0.7368421052631579,
+      "na_brands": [
+       "Rivian",
+       "Lucid",
+       "Polestar",
+       "Fisker",
+       "Nissan"
+      ]
+     }
+    }
+   },
+   "H_CPC_Dissociates": {
+    "verdict": "FALSIFIED",
+    "ceiling": 0.5,
+    "pooled": {
+     "composite": {
+      "rho": 0.7405595492212975,
+      "abs_rho": 0.7405595492212975,
+      "p": 1.0649270319685422e-07,
+      "ci_low": 0.5506555082258628,
+      "ci_high": 0.867401880809594,
+      "n": 38
+     },
+     "recognition": {
+      "rho": null,
+      "abs_rho": null,
+      "p": null,
+      "ci_low": null,
+      "ci_high": null,
+      "n": 38
+     },
+     "recall_level": {
+      "rho": 0.7405595492212975,
+      "abs_rho": 0.7405595492212975,
+      "p": 1.0649270319685422e-07,
+      "ci_low": 0.5506555082258628,
+      "ci_high": 0.867401880809594,
+      "n": 38
+     },
+     "quadrants": {
+      "cpc_median": 0.7578982763068516,
+      "presence_median": 57.40740740740741,
+      "high_presence_low_cpc": [
+       "v0.20:Paula's Choice",
+       "v0.21:MAC Cosmetics",
+       "v0.22:Hyundai"
+      ],
+      "low_presence_high_cpc": [
+       "v0.22:Bentley",
+       "v0.22:Chevrolet",
+       "v0.22:Volkswagen"
+      ],
+      "off_diagonal_n": 6
+     }
+    },
+    "per_substrate": {
+     "v0.20": {
+      "composite": {
+       "rho": 0.9390418473114204,
+       "abs_rho": 0.9390418473114204,
+       "p": 5.6101819249314306e-05,
+       "ci_low": 0.6740938478604224,
+       "ci_high": 1.0,
+       "n": 10
+      },
+      "recognition": {
+       "rho": null,
+       "abs_rho": null,
+       "p": null,
+       "ci_low": null,
+       "ci_high": null,
+       "n": 10
+      },
+      "recall_level": {
+       "rho": 0.9390418473114204,
+       "abs_rho": 0.9390418473114204,
+       "p": 5.6101819249314306e-05,
+       "ci_low": 0.6740938478604224,
+       "ci_high": 1.0,
+       "n": 10
+      },
+      "quadrants": {
+       "cpc_median": 0.7968489496905815,
+       "presence_median": 78.7037037037037,
+       "high_presence_low_cpc": [],
+       "low_presence_high_cpc": [],
+       "off_diagonal_n": 0
+      },
+      "n_defined_in_market": 10
+     },
+     "v0.21": {
+      "composite": {
+       "rho": 0.8176840506557632,
+       "abs_rho": 0.8176840506557632,
+       "p": 0.00035353756401627575,
+       "ci_low": 0.5656404303752552,
+       "ci_high": 0.9610217553717961,
+       "n": 14
+      },
+      "recognition": {
+       "rho": null,
+       "abs_rho": null,
+       "p": null,
+       "ci_low": null,
+       "ci_high": null,
+       "n": 14
+      },
+      "recall_level": {
+       "rho": 0.8176840506557632,
+       "abs_rho": 0.8176840506557632,
+       "p": 0.00035353756401627575,
+       "ci_low": 0.5656404303752552,
+       "ci_high": 0.9610217553717961,
+       "n": 14
+      },
+      "quadrants": {
+       "cpc_median": 0.7424904398334875,
+       "presence_median": 57.407407407407405,
+       "high_presence_low_cpc": [],
+       "low_presence_high_cpc": [],
+       "off_diagonal_n": 0
+      },
+      "n_defined_in_market": 14
+     },
+     "v0.22": {
+      "composite": {
+       "rho": 0.6367667248993574,
+       "abs_rho": 0.6367667248993574,
+       "p": 0.014333009934380393,
+       "ci_low": 0.16790951106858434,
+       "ci_high": 0.8782965597239877,
+       "n": 14
+      },
+      "recognition": {
+       "rho": null,
+       "abs_rho": null,
+       "p": null,
+       "ci_low": null,
+       "ci_high": null,
+       "n": 14
+      },
+      "recall_level": {
+       "rho": 0.6367667248993574,
+       "abs_rho": 0.6367667248993574,
+       "p": 0.014333009934380393,
+       "ci_low": 0.16790951106858434,
+       "ci_high": 0.8782965597239877,
+       "n": 14
+      },
+      "quadrants": {
+       "cpc_median": 0.7592080714932264,
+       "presence_median": 57.40740740740741,
+       "high_presence_low_cpc": [
+        "Hyundai"
+       ],
+       "low_presence_high_cpc": [
+        "Bentley"
+       ],
+       "off_diagonal_n": 2
+      },
+      "n_defined_in_market": 14
+     }
+    },
+    "any_off_diagonal": true
+   },
+   "H_CPC_PhantomNull": {
+    "verdict": "CONFIRM",
+    "n_phantoms": 5,
+    "phantom_cell_substrates": [
+     "v0.22"
+    ],
+    "offenders": [],
+    "phantoms": [
+     {
+      "brand": "Pontiac",
+      "substrate": "v0.22",
+      "mean_r": 0.0,
+      "cpc_status": "N/A"
+     },
+     {
+      "brand": "Oldsmobile",
+      "substrate": "v0.22",
+      "mean_r": 0.0,
+      "cpc_status": "N/A"
+     },
+     {
+      "brand": "Plymouth",
+      "substrate": "v0.22",
+      "mean_r": 0.0,
+      "cpc_status": "N/A"
+     },
+     {
+      "brand": "Mercury",
+      "substrate": "v0.22",
+      "mean_r": 0.0,
+      "cpc_status": "N/A"
+     },
+     {
+      "brand": "Saturn",
+      "substrate": "v0.22",
+      "mean_r": 0.0,
+      "cpc_status": "N/A"
+     }
+    ]
+   },
+   "reconciliation_vs_v0_30": {
+    "checked": 0,
+    "max_abs_diff": 0.0,
+    "mismatches": []
+   },
+   "bootstrap": {
+    "resamples": 10000,
+    "seed": 280400,
+    "method": "BCa",
+    "ci": "95%"
+   }
+  }
+ },
+ "v1.8": {
+  "before": {
+   "prereg_tag": "v1.8-prereg-r4",
+   "revision": "r4",
+   "instrument": "phi (channel-agnostic primary), J, CV-CPC baseline; per-channel secondary",
+   "constants": {
+    "M": 6,
+    "F_primary": 6,
+    "MF_primary": 36,
+    "F_per_channel": 3
+   },
+   "reconciliation_gate": {
+    "checked": 72,
+    "mismatches": [],
+    "passed": true,
+    "alignment": "by model name (v1.7 sorted-order vs PANEL order)",
+    "scope": "v0.20/0.21/0.22 only; v0.19 & v0.23 have no external anchor (v0.31 provenance)",
+    "reference": "osf/methodology/v1_7/data/v1_7_cpc.csv"
+   },
+   "frame_resolved_substrates": {
+    "v0.19": true,
+    "v0.20": true,
+    "v0.21": true,
+    "v0.22": true,
+    "v0.23": true
+   },
+   "two_wave_reproducibility": {
+    "phi_t1_t2_rank_agreement": {
+     "rho": 0.6415012773060672,
+     "abs_rho": 0.6415012773060672,
+     "p": 6.397136739163336e-11,
+     "n": 83
+    },
+    "n_pairs": 83
+   },
+   "secondary_per_channel": {
+    "scope": "v0.20, v0.21, v0.22 (canonical R_cat/R_cult)",
+    "excludes": "v0.23 (non-canonical channels) and v0.19 (single-channel; no R_cat/R_cult split)",
+    "status": "diagnostic only; not gating; reported alongside the channel-agnostic primary",
+    "per_substrate": {
+     "v0.20": {
+      "R_cat": 9,
+      "R_cult": 15
+     },
+     "v0.21": {
+      "R_cat": 14,
+      "R_cult": 17
+     },
+     "v0.22": {
+      "R_cat": 8,
+      "R_cult": 12
+     }
+    }
+   },
+   "verdicts": {
+    "H_CV_Reproduces": {
+     "verdict": "CONFIRMED (|rho| >= 0.50)",
+     "stat": {
+      "rho": -0.684563592775151,
+      "abs_rho": 0.684563592775151,
+      "p": 8.25792812115008e-09,
+      "n": 55
+     },
+     "threshold": "|rho(CV-CPC_raw, mu)| >= 0.5"
+    },
+    "H_MeanIndependent": {
+     "verdict": "CONFIRMED (|rho| <= 0.50)",
+     "stat": {
+      "per_framing": {
+       "v0.34": {
+        "rho": -0.06529800539450333,
+        "abs_rho": 0.06529800539450333,
+        "p": 0.5551040885255019,
+        "n": 84
+       },
+       "v0.35": {
+        "rho": -0.06529800539450333,
+        "abs_rho": 0.06529800539450333,
+        "p": 0.5551040885255019,
+        "n": 84
+       },
+       "v0.36": {
+        "rho": 0.10744168579743403,
+        "abs_rho": 0.10744168579743403,
+        "p": 0.5790652934753958,
+        "n": 29
+       }
+      },
+      "pooled": {
+       "rho": 0.10500233568192457,
+       "abs_rho": 0.10500233568192457,
+       "p": 0.14197886597647705,
+       "n": 197
+      }
+     },
+     "threshold": "|rho(phi, mu)| <= 0.5 (pooled, make-or-break)",
+     "make_or_break": true,
+     "escalation_triggered": false,
+     "escalation_status": "N/A (pass) — H_MeanIndependent CONFIRMED; beta-binomial ICC NOT entered"
+    },
+    "H_LowRecallDefined": {
+     "verdict": "CONFIRMED (full recovery; 100% phi-defined among >=1-surfacing AND phi-defined strictly contains CV-CPC_raw-defined AND non-empty low-recall gain)",
+     "stat": {
+      "n_nonzero_surfacing": 84,
+      "phi_defined": 84,
+      "cv_raw_defined": 55,
+      "gain_set_size": 29,
+      "gain_nonempty": true,
+      "gain_brands": [
+       {
+        "substrate": "v0.19",
+        "brand": "Dan Clark Audio",
+        "pi_hat": 0.1388888888888889,
+        "mu_count": 0.8333333333333334,
+        "cpc_corr": 2.5952810774495587
+       },
+       {
+        "substrate": "v0.19",
+        "brand": "Meze",
+        "pi_hat": 0.1111111111111111,
+        "mu_count": 0.6666666666666666,
+        "cpc_corr": 2.371708245126285
+       },
+       {
+        "substrate": "v0.19",
+        "brand": "Stax",
+        "pi_hat": 0.1111111111111111,
+        "mu_count": 0.6666666666666666,
+        "cpc_corr": 1.5
+       },
+       {
+        "substrate": "v0.19",
+        "brand": "ZMF Headphones",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Estée Lauder",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Sisley",
+        "pi_hat": 0.05555555555555555,
+        "mu_count": 0.3333333333333333,
+        "cpc_corr": 2.057983021710106
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Rare Beauty",
+        "pi_hat": 0.08333333333333333,
+        "mu_count": 0.5,
+        "cpc_corr": 1.8090680674665818
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Fenty Skin",
+        "pi_hat": 0.1111111111111111,
+        "mu_count": 0.6666666666666666,
+        "cpc_corr": 1.5
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Goop",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Glossier",
+        "pi_hat": 0.08333333333333333,
+        "mu_count": 0.5,
+        "cpc_corr": 2.7633971188310302
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Tower 28",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Eucerin",
+        "pi_hat": 0.08333333333333333,
+        "mu_count": 0.5,
+        "cpc_corr": 1.8090680674665818
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Bioderma",
+        "pi_hat": 0.05555555555555555,
+        "mu_count": 0.3333333333333333,
+        "cpc_corr": 2.057983021710106
+       },
+       {
+        "substrate": "v0.21",
+        "brand": "Giorgio Armani Beauty",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.21",
+        "brand": "Hourglass",
+        "pi_hat": 0.05555555555555555,
+        "mu_count": 0.3333333333333333,
+        "cpc_corr": 3.253956867279843
+       },
+       {
+        "substrate": "v0.21",
+        "brand": "Laura Mercier",
+        "pi_hat": 0.1388888888888889,
+        "mu_count": 0.8333333333333334,
+        "cpc_corr": 2.5952810774495587
+       },
+       {
+        "substrate": "v0.21",
+        "brand": "Haus Labs",
+        "pi_hat": 0.1111111111111111,
+        "mu_count": 0.6666666666666666,
+        "cpc_corr": 2.371708245126285
+       },
+       {
+        "substrate": "v0.21",
+        "brand": "Kylie Cosmetics",
+        "pi_hat": 0.1388888888888889,
+        "mu_count": 0.8333333333333334,
+        "cpc_corr": 1.987054880161641
+       },
+       {
+        "substrate": "v0.22",
+        "brand": "Rivian",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S01",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S03",
+        "pi_hat": 0.1388888888888889,
+        "mu_count": 0.8333333333333334,
+        "cpc_corr": 1.0776318121606496
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S06",
+        "pi_hat": 0.05555555555555555,
+        "mu_count": 0.3333333333333333,
+        "cpc_corr": 2.057983021710106
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S08",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S09",
+        "pi_hat": 0.1111111111111111,
+        "mu_count": 0.6666666666666666,
+        "cpc_corr": 2.3717082451262845
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S10",
+        "pi_hat": 0.1388888888888889,
+        "mu_count": 0.8333333333333334,
+        "cpc_corr": 2.5952810774495587
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S12",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S22",
+        "pi_hat": 0.1111111111111111,
+        "mu_count": 0.6666666666666666,
+        "cpc_corr": 2.371708245126285
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S23",
+        "pi_hat": 0.05555555555555555,
+        "mu_count": 0.3333333333333333,
+        "cpc_corr": 2.057983021710106
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S24",
+        "pi_hat": 0.1111111111111111,
+        "mu_count": 0.6666666666666666,
+        "cpc_corr": 2.371708245126285
+       }
+      ],
+      "coverage_full": true,
+      "phi_contains_cv_raw": true,
+      "n_saturated_ceiling": 0,
+      "saturation_breaks_containment": false,
+      "mu_floor": 1.0,
+      "target": 1.0,
+      "note": "CONFIRMED needs non-empty gain AND no ceiling break; gain_brands list confirms they are genuinely low-recall (pi_hat) and gives the CPC_corr same-domain contrast"
+     },
+     "threshold": "phi-defined strictly-contains CV-CPC_raw-defined with a NON-EMPTY low-recall gain set"
+    },
+    "H_GradedRecognition": {
+     "verdict": "FORWARD-SPEC (frozen data not re-scorable)",
+     "stat": {
+      "status": "FORWARD-SPEC",
+      "reason": "frozen recognition binary by probe design (DEVIATIONS Entry 0)"
+     },
+     "threshold": "n/a (forward-spec)"
+    },
+    "H_PositionalDissociation": {
+     "verdict": "CONFIRMED (non-redundant + discordants exist)",
+     "stat": {
+      "rho": -0.3893942949293706,
+      "abs_rho": 0.3893942949293706,
+      "p": 0.0006056325368685105,
+      "n": 74,
+      "n_discordant_union": 9,
+      "discordant_per_framing": {
+       "v0.34": 9,
+       "v0.35": 9,
+       "v0.36": 1
+      },
+      "rule": "|cons_pct(phi) - cons_pct(J)| >= 0.50 within framing",
+      "j_substrates": [
+       "v0.19",
+       "v0.20",
+       "v0.21",
+       "v0.22",
+       "v0.23"
+      ]
+     },
+     "threshold": "|rho(phi, J)| <= 0.7 AND >=1 discordant brand (percentile rule)"
+    },
+    "H_PhantomSignature": {
+     "verdict": "NULL",
+     "stat": {
+      "n_phantom_defined": 29,
+      "n_84_baseline": 84,
+      "disjoint_contrast": {
+       "phantom_analyzable": 29,
+       "non_phantom": 55
+      },
+      "note": "exploratory; no directional commitment; disjoint 29-vs-55 contrast reported descriptively"
+     },
+     "threshold": "exploratory"
+    }
+   }
+  },
+  "with short names": {
+   "prereg_tag": "v1.8-prereg-r4",
+   "revision": "r4",
+   "instrument": "phi (channel-agnostic primary), J, CV-CPC baseline; per-channel secondary",
+   "constants": {
+    "M": 6,
+    "F_primary": 6,
+    "MF_primary": 36,
+    "F_per_channel": 3
+   },
+   "reconciliation_gate": {
+    "checked": 72,
+    "mismatches": [],
+    "passed": true,
+    "alignment": "by model name (v1.7 sorted-order vs PANEL order)",
+    "scope": "v0.20/0.21/0.22 only; v0.19 & v0.23 have no external anchor (v0.31 provenance)",
+    "reference": "osf/methodology/v1_7/data/v1_7_cpc.csv"
+   },
+   "frame_resolved_substrates": {
+    "v0.19": true,
+    "v0.20": true,
+    "v0.21": true,
+    "v0.22": true,
+    "v0.23": true
+   },
+   "two_wave_reproducibility": {
+    "phi_t1_t2_rank_agreement": {
+     "rho": 0.6759297950915358,
+     "abs_rho": 0.6759297950915358,
+     "p": 1.7320161847535361e-12,
+     "n": 84
+    },
+    "n_pairs": 84
+   },
+   "secondary_per_channel": {
+    "scope": "v0.20, v0.21, v0.22 (canonical R_cat/R_cult)",
+    "excludes": "v0.23 (non-canonical channels) and v0.19 (single-channel; no R_cat/R_cult split)",
+    "status": "diagnostic only; not gating; reported alongside the channel-agnostic primary",
+    "per_substrate": {
+     "v0.20": {
+      "R_cat": 9,
+      "R_cult": 16
+     },
+     "v0.21": {
+      "R_cat": 15,
+      "R_cult": 17
+     },
+     "v0.22": {
+      "R_cat": 8,
+      "R_cult": 12
+     }
+    }
+   },
+   "verdicts": {
+    "H_CV_Reproduces": {
+     "verdict": "CONFIRMED (|rho| >= 0.50)",
+     "stat": {
+      "rho": -0.6725932766693201,
+      "abs_rho": 0.6725932766693201,
+      "p": 1.8645209306637133e-08,
+      "n": 55
+     },
+     "threshold": "|rho(CV-CPC_raw, mu)| >= 0.5"
+    },
+    "H_MeanIndependent": {
+     "verdict": "CONFIRMED (|rho| <= 0.50)",
+     "stat": {
+      "per_framing": {
+       "v0.34": {
+        "rho": -0.039231558138145786,
+        "abs_rho": 0.039231558138145786,
+        "p": 0.7214819058231449,
+        "n": 85
+       },
+       "v0.35": {
+        "rho": -0.039231558138145786,
+        "abs_rho": 0.039231558138145786,
+        "p": 0.7214819058231449,
+        "n": 85
+       },
+       "v0.36": {
+        "rho": 0.1541380774494342,
+        "abs_rho": 0.1541380774494342,
+        "p": 0.4160731945398392,
+        "n": 30
+       }
+      },
+      "pooled": {
+       "rho": 0.12660807066326532,
+       "abs_rho": 0.12660807066326532,
+       "p": 0.0740213413760812,
+       "n": 200
+      }
+     },
+     "threshold": "|rho(phi, mu)| <= 0.5 (pooled, make-or-break)",
+     "make_or_break": true,
+     "escalation_triggered": false,
+     "escalation_status": "N/A (pass) — H_MeanIndependent CONFIRMED; beta-binomial ICC NOT entered"
+    },
+    "H_LowRecallDefined": {
+     "verdict": "CONFIRMED (full recovery; 100% phi-defined among >=1-surfacing AND phi-defined strictly contains CV-CPC_raw-defined AND non-empty low-recall gain)",
+     "stat": {
+      "n_nonzero_surfacing": 85,
+      "phi_defined": 85,
+      "cv_raw_defined": 55,
+      "gain_set_size": 30,
+      "gain_nonempty": true,
+      "gain_brands": [
+       {
+        "substrate": "v0.19",
+        "brand": "Dan Clark Audio",
+        "pi_hat": 0.1388888888888889,
+        "mu_count": 0.8333333333333334,
+        "cpc_corr": 2.5952810774495587
+       },
+       {
+        "substrate": "v0.19",
+        "brand": "Meze",
+        "pi_hat": 0.1111111111111111,
+        "mu_count": 0.6666666666666666,
+        "cpc_corr": 2.371708245126285
+       },
+       {
+        "substrate": "v0.19",
+        "brand": "Stax",
+        "pi_hat": 0.1111111111111111,
+        "mu_count": 0.6666666666666666,
+        "cpc_corr": 1.5
+       },
+       {
+        "substrate": "v0.19",
+        "brand": "ZMF Headphones",
+        "pi_hat": 0.08333333333333333,
+        "mu_count": 0.5,
+        "cpc_corr": 2.7633971188310302
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Estée Lauder",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Sisley",
+        "pi_hat": 0.05555555555555555,
+        "mu_count": 0.3333333333333333,
+        "cpc_corr": 2.057983021710106
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Dior Beauty",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Rare Beauty",
+        "pi_hat": 0.08333333333333333,
+        "mu_count": 0.5,
+        "cpc_corr": 1.8090680674665818
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Fenty Skin",
+        "pi_hat": 0.1111111111111111,
+        "mu_count": 0.6666666666666666,
+        "cpc_corr": 1.5
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Goop",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Glossier",
+        "pi_hat": 0.08333333333333333,
+        "mu_count": 0.5,
+        "cpc_corr": 2.7633971188310302
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Tower 28",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Eucerin",
+        "pi_hat": 0.08333333333333333,
+        "mu_count": 0.5,
+        "cpc_corr": 1.8090680674665818
+       },
+       {
+        "substrate": "v0.20",
+        "brand": "Bioderma",
+        "pi_hat": 0.05555555555555555,
+        "mu_count": 0.3333333333333333,
+        "cpc_corr": 2.057983021710106
+       },
+       {
+        "substrate": "v0.21",
+        "brand": "Giorgio Armani Beauty",
+        "pi_hat": 0.1111111111111111,
+        "mu_count": 0.6666666666666666,
+        "cpc_corr": 3.0
+       },
+       {
+        "substrate": "v0.21",
+        "brand": "Hourglass",
+        "pi_hat": 0.05555555555555555,
+        "mu_count": 0.3333333333333333,
+        "cpc_corr": 3.253956867279843
+       },
+       {
+        "substrate": "v0.21",
+        "brand": "Laura Mercier",
+        "pi_hat": 0.1388888888888889,
+        "mu_count": 0.8333333333333334,
+        "cpc_corr": 2.5952810774495587
+       },
+       {
+        "substrate": "v0.21",
+        "brand": "Haus Labs",
+        "pi_hat": 0.1111111111111111,
+        "mu_count": 0.6666666666666666,
+        "cpc_corr": 2.371708245126285
+       },
+       {
+        "substrate": "v0.21",
+        "brand": "Kylie Cosmetics",
+        "pi_hat": 0.1388888888888889,
+        "mu_count": 0.8333333333333334,
+        "cpc_corr": 1.987054880161641
+       },
+       {
+        "substrate": "v0.22",
+        "brand": "Rivian",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S01",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S03",
+        "pi_hat": 0.1388888888888889,
+        "mu_count": 0.8333333333333334,
+        "cpc_corr": 1.0776318121606496
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S06",
+        "pi_hat": 0.05555555555555555,
+        "mu_count": 0.3333333333333333,
+        "cpc_corr": 2.057983021710106
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S08",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S09",
+        "pi_hat": 0.1111111111111111,
+        "mu_count": 0.6666666666666666,
+        "cpc_corr": 2.3717082451262845
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S10",
+        "pi_hat": 0.1388888888888889,
+        "mu_count": 0.8333333333333334,
+        "cpc_corr": 2.5952810774495587
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S12",
+        "pi_hat": 0.027777777777777776,
+        "mu_count": 0.16666666666666666,
+        "cpc_corr": 2.267786838055364
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S22",
+        "pi_hat": 0.1111111111111111,
+        "mu_count": 0.6666666666666666,
+        "cpc_corr": 2.371708245126285
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S23",
+        "pi_hat": 0.05555555555555555,
+        "mu_count": 0.3333333333333333,
+        "cpc_corr": 2.057983021710106
+       },
+       {
+        "substrate": "v0.23",
+        "brand": "S24",
+        "pi_hat": 0.1388888888888889,
+        "mu_count": 0.8333333333333334,
+        "cpc_corr": 2.5952810774495587
+       }
+      ],
+      "coverage_full": true,
+      "phi_contains_cv_raw": true,
+      "n_saturated_ceiling": 0,
+      "saturation_breaks_containment": false,
+      "mu_floor": 1.0,
+      "target": 1.0,
+      "note": "CONFIRMED needs non-empty gain AND no ceiling break; gain_brands list confirms they are genuinely low-recall (pi_hat) and gives the CPC_corr same-domain contrast"
+     },
+     "threshold": "phi-defined strictly-contains CV-CPC_raw-defined with a NON-EMPTY low-recall gain set"
+    },
+    "H_GradedRecognition": {
+     "verdict": "FORWARD-SPEC (frozen data not re-scorable)",
+     "stat": {
+      "status": "FORWARD-SPEC",
+      "reason": "frozen recognition binary by probe design (DEVIATIONS Entry 0)"
+     },
+     "threshold": "n/a (forward-spec)"
+    },
+    "H_PositionalDissociation": {
+     "verdict": "CONFIRMED (non-redundant + discordants exist)",
+     "stat": {
+      "rho": -0.38005529613893707,
+      "abs_rho": 0.38005529613893707,
+      "p": 0.0007082832850435233,
+      "n": 76,
+      "n_discordant_union": 10,
+      "discordant_per_framing": {
+       "v0.34": 10,
+       "v0.35": 10,
+       "v0.36": 2
+      },
+      "rule": "|cons_pct(phi) - cons_pct(J)| >= 0.50 within framing",
+      "j_substrates": [
+       "v0.19",
+       "v0.20",
+       "v0.21",
+       "v0.22",
+       "v0.23"
+      ]
+     },
+     "threshold": "|rho(phi, J)| <= 0.7 AND >=1 discordant brand (percentile rule)"
+    },
+    "H_PhantomSignature": {
+     "verdict": "NULL",
+     "stat": {
+      "n_phantom_defined": 30,
+      "n_84_baseline": 85,
+      "disjoint_contrast": {
+       "phantom_analyzable": 30,
+       "non_phantom": 55
+      },
+      "note": "exploratory; no directional commitment; disjoint 29-vs-55 contrast reported descriptively"
+     },
+     "threshold": "exploratory"
+    }
+   }
+  }
+ },
+ "v0.31": {
+  "before": {
+   "phase": "v0.31",
+   "lock": "v0.31-prereg-r1",
+   "no_new_llm_calls": true,
+   "instrument": "v1.7 CPC, channel-agnostic generalization (total per-model mentions across frames)",
+   "reconciliation_gate": {
+    "pass": true,
+    "checked": 72,
+    "max_abs_diff": 1.1102230246251565e-16,
+    "tolerance": 0.0,
+    "reference": "osf/methodology/v1_7/data/v1_7_cpc.csv"
+   },
+   "omnibus": {
+    "v0.19": {
+     "category": "audiophile headphones",
+     "n_brands": 16,
+     "n_defined": 8,
+     "n_undefined": 8,
+     "undefined_brands": [
+      "Dan Clark Audio",
+      "Denon",
+      "Final Audio",
+      "Koss",
+      "Meze",
+      "Spirit Torino",
+      "Stax",
+      "ZMF Headphones"
+     ],
+     "cpc_median": 0.6674406099710622
+    },
+    "v0.20": {
+     "category": "skincare",
+     "n_brands": 24,
+     "n_defined": 10,
+     "n_undefined": 14,
+     "undefined_brands": [
+      "Estée Lauder",
+      "Lancôme",
+      "Sisley",
+      "Dior Beauty",
+      "Chanel Beauty",
+      "La Prairie",
+      "Clé de Peau Beauté",
+      "Rare Beauty",
+      "Fenty Skin",
+      "Goop",
+      "Glossier",
+      "Tower 28",
+      "Eucerin",
+      "Bioderma"
+     ],
+     "cpc_median": 0.7968489496905815
+    },
+    "v0.21": {
+     "category": "cosmetics",
+     "n_brands": 24,
+     "n_defined": 14,
+     "n_undefined": 10,
+     "undefined_brands": [
+      "Giorgio Armani Beauty",
+      "Hourglass",
+      "Chantecaille",
+      "Laura Mercier",
+      "Haus Labs",
+      "Kylie Cosmetics",
+      "CoverGirl",
+      "Revlon",
+      "Wet n Wild",
+      "Milani Cosmetics"
+     ],
+     "cpc_median": 0.7387961250362586
+    },
+    "v0.22": {
+     "category": "automotive",
+     "n_brands": 24,
+     "n_defined": 14,
+     "n_undefined": 10,
+     "undefined_brands": [
+      "Rivian",
+      "Lucid",
+      "Polestar",
+      "Fisker",
+      "Nissan",
+      "Pontiac",
+      "Oldsmobile",
+      "Plymouth",
+      "Mercury",
+      "Saturn"
+     ],
+     "cpc_median": 0.7592080714932264
+    },
+    "v0.23": {
+     "category": "premium spirits",
+     "n_brands": 24,
+     "n_defined": 9,
+     "n_undefined": 15,
+     "undefined_brands": [
+      "S01",
+      "S03",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S12",
+      "S14",
+      "S16",
+      "S18",
+      "S21",
+      "S22",
+      "S23",
+      "S24"
+     ],
+     "cpc_median": 0.6012054320159286
+    }
+   },
+   "supplementary": {
+    "v0.18": {
+     "category": "indie fragrance",
+     "n_brands": 24,
+     "n_defined": 6,
+     "n_undefined": 18,
+     "note": "3-frame (0..3); descriptive only, excluded from omnibus KW"
+    },
+    "v0.17": {
+     "deferred": true,
+     "reason": "raw-text Phase B (slot JSON), canonical-6 panel confirmed; brand-scoring needs a kitchenware matcher/registry not present. Descriptive-only; out of omnibus regardless."
+    }
+   },
+   "excluded": {
+    "v0.16": "14-model legacy panel; Trends-validation Phase B (no per-model LLM recall)",
+    "v0.24": "off the locked six (opus-4-7 / sonnet-4-6)"
+   },
+   "H_CPC_Computable": {
+    "verdict": "CONFIRM",
+    "per_substrate": {
+     "v0.19": {
+      "n_defined": 8,
+      "cpc_variance": 0.0015334491007207365,
+      "distinct_cpc": 8,
+      "non_degenerate": true,
+      "cpc_min": 0.5651923175029236,
+      "cpc_max": 0.6909830056250527
+     },
+     "v0.20": {
+      "n_defined": 10,
+      "cpc_variance": 0.02147201462732462,
+      "distinct_cpc": 10,
+      "non_degenerate": true,
+      "cpc_min": 0.5222662922462574,
+      "cpc_max": 0.9399488694979569
+     },
+     "v0.21": {
+      "n_defined": 14,
+      "cpc_variance": 0.01521843882252791,
+      "distinct_cpc": 13,
+      "non_degenerate": true,
+      "cpc_min": 0.5,
+      "cpc_max": 0.8433869711737677
+     },
+     "v0.22": {
+      "n_defined": 14,
+      "cpc_variance": 0.010929042717670123,
+      "distinct_cpc": 10,
+      "non_degenerate": true,
+      "cpc_min": 0.6414298263637128,
+      "cpc_max": 1.0
+     },
+     "v0.23": {
+      "n_defined": 9,
+      "cpc_variance": 0.0050689584835400675,
+      "distinct_cpc": 8,
+      "non_degenerate": true,
+      "cpc_min": 0.44209062967510265,
+      "cpc_max": 0.6386979044864147
+     }
+    }
+   },
+   "H_CPC_CrossCategory": {
+    "verdict": "CONFIRM",
+    "kruskal_H": 21.570028089597827,
+    "kruskal_p": 0.00024403831491479842,
+    "alpha": 0.05,
+    "n_groups": 5,
+    "medians": {
+     "v0.19": 0.6674406099710622,
+     "v0.20": 0.7968489496905815,
+     "v0.21": 0.7387961250362586,
+     "v0.22": 0.7592080714932264,
+     "v0.23": 0.6012054320159286
+    }
+   }
+  },
+  "with short names": {
+   "phase": "v0.31",
+   "lock": "v0.31-prereg-r1",
+   "no_new_llm_calls": true,
+   "instrument": "v1.7 CPC, channel-agnostic generalization (total per-model mentions across frames)",
+   "reconciliation_gate": {
+    "pass": true,
+    "checked": 72,
+    "max_abs_diff": 5.551115123125783e-17,
+    "tolerance": 0.0,
+    "reference": "osf/methodology/v1_7/data/v1_7_cpc.csv"
+   },
+   "omnibus": {
+    "v0.19": {
+     "category": "audiophile headphones",
+     "n_brands": 16,
+     "n_defined": 8,
+     "n_undefined": 8,
+     "undefined_brands": [
+      "Dan Clark Audio",
+      "Denon",
+      "Final Audio",
+      "Koss",
+      "Meze",
+      "Spirit Torino",
+      "Stax",
+      "ZMF Headphones"
+     ],
+     "cpc_median": 0.6674406099710622
+    },
+    "v0.20": {
+     "category": "skincare",
+     "n_brands": 24,
+     "n_defined": 10,
+     "n_undefined": 14,
+     "undefined_brands": [
+      "Estée Lauder",
+      "Lancôme",
+      "Sisley",
+      "Dior Beauty",
+      "Chanel Beauty",
+      "La Prairie",
+      "Clé de Peau Beauté",
+      "Rare Beauty",
+      "Fenty Skin",
+      "Goop",
+      "Glossier",
+      "Tower 28",
+      "Eucerin",
+      "Bioderma"
+     ],
+     "cpc_median": 0.7968489496905815
+    },
+    "v0.21": {
+     "category": "cosmetics",
+     "n_brands": 24,
+     "n_defined": 14,
+     "n_undefined": 10,
+     "undefined_brands": [
+      "Giorgio Armani Beauty",
+      "Hourglass",
+      "Chantecaille",
+      "Laura Mercier",
+      "Haus Labs",
+      "Kylie Cosmetics",
+      "CoverGirl",
+      "Revlon",
+      "Wet n Wild",
+      "Milani Cosmetics"
+     ],
+     "cpc_median": 0.7424904398334874
+    },
+    "v0.22": {
+     "category": "automotive",
+     "n_brands": 24,
+     "n_defined": 14,
+     "n_undefined": 10,
+     "undefined_brands": [
+      "Rivian",
+      "Lucid",
+      "Polestar",
+      "Fisker",
+      "Nissan",
+      "Pontiac",
+      "Oldsmobile",
+      "Plymouth",
+      "Mercury",
+      "Saturn"
+     ],
+     "cpc_median": 0.7592080714932264
+    },
+    "v0.23": {
+     "category": "premium spirits",
+     "n_brands": 24,
+     "n_defined": 9,
+     "n_undefined": 15,
+     "undefined_brands": [
+      "S01",
+      "S03",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S12",
+      "S14",
+      "S16",
+      "S18",
+      "S21",
+      "S22",
+      "S23",
+      "S24"
+     ],
+     "cpc_median": 0.6012054320159286
+    }
+   },
+   "supplementary": {
+    "v0.18": {
+     "category": "indie fragrance",
+     "n_brands": 24,
+     "n_defined": 6,
+     "n_undefined": 18,
+     "note": "3-frame (0..3); descriptive only, excluded from omnibus KW"
+    },
+    "v0.17": {
+     "deferred": true,
+     "reason": "raw-text Phase B (slot JSON), canonical-6 panel confirmed; brand-scoring needs a kitchenware matcher/registry not present. Descriptive-only; out of omnibus regardless."
+    }
+   },
+   "excluded": {
+    "v0.16": "14-model legacy panel; Trends-validation Phase B (no per-model LLM recall)",
+    "v0.24": "off the locked six (opus-4-7 / sonnet-4-6)"
+   },
+   "H_CPC_Computable": {
+    "verdict": "CONFIRM",
+    "per_substrate": {
+     "v0.19": {
+      "n_defined": 8,
+      "cpc_variance": 0.0015334491007207365,
+      "distinct_cpc": 8,
+      "non_degenerate": true,
+      "cpc_min": 0.5651923175029236,
+      "cpc_max": 0.6909830056250527
+     },
+     "v0.20": {
+      "n_defined": 10,
+      "cpc_variance": 0.02147201462732462,
+      "distinct_cpc": 10,
+      "non_degenerate": true,
+      "cpc_min": 0.5222662922462574,
+      "cpc_max": 0.9399488694979569
+     },
+     "v0.21": {
+      "n_defined": 14,
+      "cpc_variance": 0.015480174690615104,
+      "distinct_cpc": 13,
+      "non_degenerate": true,
+      "cpc_min": 0.5108747069239427,
+      "cpc_max": 0.8433869711737677
+     },
+     "v0.22": {
+      "n_defined": 14,
+      "cpc_variance": 0.010929042717670123,
+      "distinct_cpc": 10,
+      "non_degenerate": true,
+      "cpc_min": 0.6414298263637128,
+      "cpc_max": 1.0
+     },
+     "v0.23": {
+      "n_defined": 9,
+      "cpc_variance": 0.0050689584835400675,
+      "distinct_cpc": 8,
+      "non_degenerate": true,
+      "cpc_min": 0.44209062967510265,
+      "cpc_max": 0.6386979044864147
+     }
+    }
+   },
+   "H_CPC_CrossCategory": {
+    "verdict": "CONFIRM",
+    "kruskal_H": 20.86184505756376,
+    "kruskal_p": 0.00033727891024964746,
+    "alpha": 0.05,
+    "n_groups": 5,
+    "medians": {
+     "v0.19": 0.6674406099710622,
+     "v0.20": 0.7968489496905815,
+     "v0.21": 0.7424904398334874,
+     "v0.22": 0.7592080714932264,
+     "v0.23": 0.6012054320159286
+    }
+   }
+  }
+ },
+ "v0.33": {
+  "before": {
+   "phase": "v0.33",
+   "title": "Provider-Asymmetric CPC",
+   "lock": "v0.33-prereg-r1",
+   "lock_commit": "c8f2736",
+   "no_new_llm_calls": true,
+   "seed": 280400,
+   "mc_draws": 10000,
+   "panel": [
+    "claude-opus-4-5",
+    "claude-sonnet-4-5",
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite"
+   ],
+   "provider_groups": {
+    "Anthropic": [
+     "claude-opus-4-5",
+     "claude-sonnet-4-5"
+    ],
+    "OpenAI": [
+     "gpt-4o",
+     "gpt-4o-mini"
+    ],
+    "Google": [
+     "gemini-2.5-flash",
+     "gemini-2.5-flash-lite"
+    ]
+   },
+   "n_brand_units": 112,
+   "reconciliation_gate": {
+    "checked": 72,
+    "mismatches": [],
+    "passed": true,
+    "alignment": "by model name (v1.7 sorted-order vs PANEL order)",
+    "scope": "v0.20/0.21/0.22 only; v0.19 & v0.23 have no external anchor (v0.31 provenance)",
+    "reference": "osf/methodology/v1_7/data/v1_7_cpc.csv"
+   },
+   "computation_notes": [
+    "Zero-variance convention applied: SS_total==0 -> eta^2:=0 (not excluded).",
+    "v0.23 Phase A recognition is fully saturated (r_level set = ['R3']); binarized all-recognized, so eta^2_CP==0 for all v0.23 brands (zero-variance).",
+    "Ordinal within-pair consistency normalized by n_frames (=6 omnibus, =3 v0.18); SECONDARY/underpowered, reported descriptively.",
+    "v0.19 & v0.23 recall recompute has no external anchor (v0.31 provenance only)."
+   ],
+   "H_Provider_Asymmetry": {
+    "tier": "PRIMARY",
+    "verdict": "CONFIRMED",
+    "verdict_pre_loso": "CONFIRMED",
+    "mean_eta2_observed": 0.35968556474702484,
+    "mc_p_onesided": 0.0006999300069993001,
+    "null_mean": 0.2928992032924031,
+    "null_q95": 0.3252077271887359,
+    "per_substrate_mean_eta2": {
+     "v0.19": 0.33781203791755593,
+     "v0.20": 0.39170567336830997,
+     "v0.21": 0.3757190475406469,
+     "v0.22": 0.2826899509803922,
+     "v0.23": 0.4032099383183963
+    },
+    "n_brands": 112
+   },
+   "H_Provider_Beyond_Presence": {
+    "tier": "PRIMARY (gate)",
+    "verdict": "CONFIRMED",
+    "delta_eta2_observed": 0.5041332964612915,
+    "mc_p_onesided": 9.999000099990002e-05,
+    "mean_eta2_cvcpc_abovefloor": 0.508678751006746,
+    "mean_eta2_cp_abovefloor": 0.004545454545454545,
+    "null_mean": 0.37804930325332364,
+    "null_q95": 0.43286558374434164,
+    "n_abovefloor": 55
+   },
+   "H_Provider_Ordinal": {
+    "tier": "SECONDARY (underpowered N=5)",
+    "verdict": "UNINFORMATIVE (n.s.; N=5 underpowered)",
+    "kendalls_w": 0.36,
+    "exact_p": 0.18209876543209877,
+    "exact_null_size": 7776,
+    "within_pair_consistency": {
+     "v0.19": {
+      "Anthropic": 0.90625,
+      "OpenAI": 0.8541666666666667,
+      "Google": 0.65625
+     },
+     "v0.20": {
+      "Anthropic": 0.9375,
+      "OpenAI": 0.9305555555555557,
+      "Google": 0.9027777777777778
+     },
+     "v0.21": {
+      "Anthropic": 0.8541666666666666,
+      "OpenAI": 0.9027777777777778,
+      "Google": 0.8125
+     },
+     "v0.22": {
+      "Anthropic": 0.9375,
+      "OpenAI": 0.9305555555555557,
+      "Google": 0.9722222222222223
+     },
+     "v0.23": {
+      "Anthropic": 0.9097222222222223,
+      "OpenAI": 0.8958333333333334,
+      "Google": 0.888888888888889
+     }
+    },
+    "provider_rank_table": {
+     "v0.19": {
+      "Anthropic": 1,
+      "OpenAI": 2,
+      "Google": 3
+     },
+     "v0.20": {
+      "Anthropic": 1,
+      "OpenAI": 2,
+      "Google": 3
+     },
+     "v0.21": {
+      "Anthropic": 2,
+      "OpenAI": 1,
+      "Google": 3
+     },
+     "v0.22": {
+      "Anthropic": 2,
+      "OpenAI": 3,
+      "Google": 1
+     },
+     "v0.23": {
+      "Anthropic": 1,
+      "OpenAI": 2,
+      "Google": 3
+     }
+    }
+   },
+   "H_Provider_Phantom": {
+    "tier": "TERTIARY (exploratory, walled)",
+    "n_below_floor": 57,
+    "n_above_floor": 55,
+    "mean_eta2_below": 0.2159202095841361,
+    "mean_eta2_above": 0.508678751006746,
+    "note": "descriptive only; no confirmatory threshold (exploratory)",
+    "descriptive_mwu_p": 1.0790580672696049e-07
+   },
+   "v0_18_concordance_aside": {
+    "n_brands": 24,
+    "mean_eta2_cvcpc_3frame": 0.21802591463414633,
+    "provider_consistency_rank": [
+     "OpenAI",
+     "Anthropic",
+     "Google"
+    ],
+    "omnibus_provider_rank": [
+     "Anthropic",
+     "OpenAI",
+     "Google"
+    ],
+    "rank_order_agrees": false,
+    "note": "WALLED — 3-frame geometry non-comparable; directional concordance only, not pooled into PRIMARY/delta/Kendall"
+   },
+   "loso": {
+    "survives_all": true,
+    "per_leftout": {
+     "v0.19": {
+      "left_out": "v0.19",
+      "n_brands": 96,
+      "mean_eta2": 0.3633311525519363,
+      "p": 0.00029997000299970003,
+      "significant": true
+     },
+     "v0.20": {
+      "left_out": "v0.20",
+      "n_brands": 88,
+      "mean_eta2": 0.35095280785031074,
+      "p": 0.0028997100289971,
+      "significant": true
+     },
+     "v0.21": {
+      "left_out": "v0.21",
+      "n_brands": 88,
+      "mean_eta2": 0.3553127967124006,
+      "p": 0.000999900009999,
+      "significant": true
+     },
+     "v0.22": {
+      "left_out": "v0.22",
+      "n_brands": 88,
+      "mean_eta2": 0.38068436850156107,
+      "p": 0.0026997300269973002,
+      "significant": true
+     },
+     "v0.23": {
+      "left_out": "v0.23",
+      "n_brands": 88,
+      "mean_eta2": 0.3478152810457417,
+      "p": 0.0030996900309969004,
+      "significant": true
+     }
+    }
+   },
+   "deviations": []
+  },
+  "with short names": {
+   "phase": "v0.33",
+   "title": "Provider-Asymmetric CPC",
+   "lock": "v0.33-prereg-r1",
+   "lock_commit": "c8f2736",
+   "no_new_llm_calls": true,
+   "seed": 280400,
+   "mc_draws": 10000,
+   "panel": [
+    "claude-opus-4-5",
+    "claude-sonnet-4-5",
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite"
+   ],
+   "provider_groups": {
+    "Anthropic": [
+     "claude-opus-4-5",
+     "claude-sonnet-4-5"
+    ],
+    "OpenAI": [
+     "gpt-4o",
+     "gpt-4o-mini"
+    ],
+    "Google": [
+     "gemini-2.5-flash",
+     "gemini-2.5-flash-lite"
+    ]
+   },
+   "n_brand_units": 112,
+   "reconciliation_gate": {
+    "checked": 72,
+    "mismatches": [],
+    "passed": true,
+    "alignment": "by model name (v1.7 sorted-order vs PANEL order)",
+    "scope": "v0.20/0.21/0.22 only; v0.19 & v0.23 have no external anchor (v0.31 provenance)",
+    "reference": "osf/methodology/v1_7/data/v1_7_cpc.csv"
+   },
+   "computation_notes": [
+    "Zero-variance convention applied: SS_total==0 -> eta^2:=0 (not excluded).",
+    "v0.23 Phase A recognition is fully saturated (r_level set = ['R3']); binarized all-recognized, so eta^2_CP==0 for all v0.23 brands (zero-variance).",
+    "Ordinal within-pair consistency normalized by n_frames (=6 omnibus, =3 v0.18); SECONDARY/underpowered, reported descriptively.",
+    "v0.19 & v0.23 recall recompute has no external anchor (v0.31 provenance only)."
+   ],
+   "H_Provider_Asymmetry": {
+    "tier": "PRIMARY",
+    "verdict": "CONFIRMED",
+    "verdict_pre_loso": "CONFIRMED",
+    "mean_eta2_observed": 0.36425100370625074,
+    "mc_p_onesided": 0.0004999500049995,
+    "null_mean": 0.29649295966458555,
+    "null_q95": 0.3293403354638867,
+    "per_substrate_mean_eta2": {
+     "v0.19": 0.3663834664889845,
+     "v0.20": 0.40837234003497674,
+     "v0.21": 0.36260324708435815,
+     "v0.22": 0.2826899509803922,
+     "v0.23": 0.4019168348701205
+    },
+    "n_brands": 112
+   },
+   "H_Provider_Beyond_Presence": {
+    "tier": "PRIMARY (gate)",
+    "verdict": "CONFIRMED",
+    "delta_eta2_observed": 0.5011373108076381,
+    "mc_p_onesided": 0.00019998000199980003,
+    "mean_eta2_cvcpc_abovefloor": 0.5056827653530928,
+    "mean_eta2_cp_abovefloor": 0.004545454545454545,
+    "null_mean": 0.3780271950797243,
+    "null_q95": 0.4322252600601036,
+    "n_abovefloor": 55
+   },
+   "H_Provider_Ordinal": {
+    "tier": "SECONDARY (underpowered N=5)",
+    "verdict": "UNINFORMATIVE (n.s.; N=5 underpowered)",
+    "kendalls_w": 0.36,
+    "exact_p": 0.18209876543209877,
+    "exact_null_size": 7776,
+    "within_pair_consistency": {
+     "v0.19": {
+      "Anthropic": 0.90625,
+      "OpenAI": 0.8541666666666667,
+      "Google": 0.65625
+     },
+     "v0.20": {
+      "Anthropic": 0.9375,
+      "OpenAI": 0.9305555555555557,
+      "Google": 0.8958333333333334
+     },
+     "v0.21": {
+      "Anthropic": 0.8125,
+      "OpenAI": 0.9027777777777778,
+      "Google": 0.7986111111111112
+     },
+     "v0.22": {
+      "Anthropic": 0.9375,
+      "OpenAI": 0.9305555555555557,
+      "Google": 0.9722222222222223
+     },
+     "v0.23": {
+      "Anthropic": 0.9027777777777778,
+      "OpenAI": 0.8958333333333334,
+      "Google": 0.888888888888889
+     }
+    },
+    "provider_rank_table": {
+     "v0.19": {
+      "Anthropic": 1,
+      "OpenAI": 2,
+      "Google": 3
+     },
+     "v0.20": {
+      "Anthropic": 1,
+      "OpenAI": 2,
+      "Google": 3
+     },
+     "v0.21": {
+      "Anthropic": 2,
+      "OpenAI": 1,
+      "Google": 3
+     },
+     "v0.22": {
+      "Anthropic": 2,
+      "OpenAI": 3,
+      "Google": 1
+     },
+     "v0.23": {
+      "Anthropic": 1,
+      "OpenAI": 2,
+      "Google": 3
+     }
+    }
+   },
+   "H_Provider_Phantom": {
+    "tier": "TERTIARY (exploratory, walled)",
+    "n_below_floor": 57,
+    "n_above_floor": 55,
+    "mean_eta2_below": 0.2277817600119297,
+    "mean_eta2_above": 0.5056827653530928,
+    "note": "descriptive only; no confirmatory threshold (exploratory)",
+    "descriptive_mwu_p": 4.3405180805061545e-07
+   },
+   "v0_18_concordance_aside": {
+    "n_brands": 24,
+    "mean_eta2_cvcpc_3frame": 0.21802591463414633,
+    "provider_consistency_rank": [
+     "OpenAI",
+     "Anthropic",
+     "Google"
+    ],
+    "omnibus_provider_rank": [
+     "OpenAI",
+     "Anthropic",
+     "Google"
+    ],
+    "rank_order_agrees": true,
+    "note": "WALLED — 3-frame geometry non-comparable; directional concordance only, not pooled into PRIMARY/delta/Kendall"
+   },
+   "loso": {
+    "survives_all": true,
+    "per_leftout": {
+     "v0.19": {
+      "left_out": "v0.19",
+      "n_brands": 96,
+      "mean_eta2": 0.36389559324246185,
+      "p": 0.0008999100089991,
+      "significant": true
+     },
+     "v0.20": {
+      "left_out": "v0.20",
+      "n_brands": 88,
+      "mean_eta2": 0.35221791198023467,
+      "p": 0.0021997800219978004,
+      "significant": true
+     },
+     "v0.21": {
+      "left_out": "v0.21",
+      "n_brands": 88,
+      "mean_eta2": 0.36470039187585795,
+      "p": 0.00029997000299970003,
+      "significant": true
+     },
+     "v0.22": {
+      "left_out": "v0.22",
+      "n_brands": 88,
+      "mean_eta2": 0.38649492717693956,
+      "p": 0.0027997200279972004,
+      "significant": true
+     },
+     "v0.23": {
+      "left_out": "v0.23",
+      "n_brands": 88,
+      "mean_eta2": 0.3539785042979227,
+      "p": 0.0024997500249975004,
+      "significant": true
+     }
+    }
+   },
+   "deviations": []
+  }
+ },
+ "v0.37": {
+  "before": {
+   "prereg_tag": "v0.37-prereg-r2",
+   "design": "Identity-Load (IL-Direct) x phi moderation, trio n<=72",
+   "constants": {
+    "M": 6,
+    "F": 6,
+    "MF": 36,
+    "rho_confirm": 0.3,
+    "rho_falsify": 0.15,
+    "alpha": 0.05,
+    "mc_draws": 10000,
+    "perm_seed": 370037,
+    "n_floor": 45
+   },
+   "reconciliation_gate": {
+    "checked": 72,
+    "mismatches": [],
+    "passed": true,
+    "alignment": "by model name (v1.7 sorted-order vs PANEL order)",
+    "scope": "v0.20/0.21/0.22 only; v0.19 & v0.23 have no external anchor (v0.31 provenance)",
+    "reference": "osf/methodology/v1_7/data/v1_7_cpc.csv"
+   },
+   "descriptive_J": {
+    "frame_resolved": {
+     "v0.20": true,
+     "v0.21": true,
+     "v0.22": true,
+     "v0.23": true
+    },
+    "v23_walled": {
+     "frame_resolved": true,
+     "n_brands": 24,
+     "j_defined": 16,
+     "note": "v0.23 walled descriptive J (non-verdict)"
+    },
+    "note": "J is descriptive, non-verdict (METRIC_DEFINITION 'reported where frame-resolved')"
+   },
+   "verdicts": {
+    "H_IL_Consistency": {
+     "verdict": "FALSIFIED",
+     "primary_band_raw": "FALSIFIED",
+     "headline_cell": "CLEAN-NULL",
+     "stat": {
+      "rho": -0.006011045787954833,
+      "p_perm": 0.9659,
+      "mc_se": 0.0018148606007073937,
+      "seed_sensitive_at_alpha": false,
+      "n": 53,
+      "predicted_sign": "rho>0 (IL up -> consistency down)"
+     },
+     "loso": {
+      "per_drop": [
+       {
+        "dropped": "v0.20",
+        "rho": -0.11101091584941006,
+        "n": 34
+       },
+       {
+        "dropped": "v0.21",
+        "rho": 0.08946036083868253,
+        "n": 34
+       },
+       {
+        "dropped": "v0.22",
+        "rho": -0.015034331389857766,
+        "n": 38
+       }
+      ],
+      "nonsurvival": true,
+      "downgrade": null
+     },
+     "realized_n": {
+      "pooled_analyzable_n": 53,
+      "n_floor": 45,
+      "per_substrate": {
+       "v0.20": {
+        "trio_brands": 24,
+        "analyzable": 19,
+        "fragile": false
+       },
+       "v0.21": {
+        "trio_brands": 24,
+        "analyzable": 19,
+        "fragile": false
+       },
+       "v0.22": {
+        "trio_brands": 24,
+        "analyzable": 15,
+        "fragile": false
+       }
+      },
+      "fork_a_saturation_diagnostic": {
+       "v0.20": {
+        "n_zero_floor": 5,
+        "n_saturation_ceiling": 0,
+        "n_analyzable": 19,
+        "excluded_il_mean": 0.0,
+        "included_il_mean": 0.7894736842105263,
+        "n_excluded": 5
+       },
+       "v0.21": {
+        "n_zero_floor": 5,
+        "n_saturation_ceiling": 0,
+        "n_analyzable": 19,
+        "excluded_il_mean": 0.0,
+        "included_il_mean": 2.1052631578947367,
+        "n_excluded": 5
+       },
+       "v0.22": {
+        "n_zero_floor": 9,
+        "n_saturation_ceiling": 0,
+        "n_analyzable": 15,
+        "excluded_il_mean": 0.0,
+        "included_il_mean": 1.4,
+        "n_excluded": 9
+       }
+      },
+      "il_direct_reconciliation": "first-run-baseline-to-be-recorded",
+      "il_direct_reconciliation_note": "DV-side bit-for-bit = Stage-0 r_per_model gate (DECISION-2); IL axis = SHA256 baseline with halt-on-mismatch on reuse (clause 3, same footing as DV-side inputs)."
+     }
+    },
+    "H_IL_Presence_Robustness": {
+     "verdict": "partial_NULL",
+     "role": "SECONDARY (robustness; not a gate). Feeds the verdict-matrix cell.",
+     "stat": {
+      "rho_partial": 0.0022811050258874275,
+      "p_perm": 0.9859,
+      "mc_se": 0.0011790330784163777,
+      "seed_sensitive_at_alpha": false,
+      "n": 53,
+      "method": "4-var Spearman rank-correlation-matrix inversion (r2 single locked computation)"
+     }
+    },
+    "H_IL_Cross_Substrate": {
+     "verdict": "DESCRIPTIVE (N=3 substrates; no inferential claim)",
+     "per_substrate": {
+      "v0.20": {
+       "rho": 0.14127457532912022,
+       "n": 19
+      },
+      "v0.21": {
+       "rho": -0.16989462949867515,
+       "n": 19
+      },
+      "v0.22": {
+       "rho": -0.12466372726728965,
+       "n": 15
+      }
+     }
+    },
+    "H_IL_t2_Stability": {
+     "verdict": "DESCRIPTIVE (walled; no confirmatory threshold)",
+     "phi_t1_t2_rank_agreement": 0.6297985813291282,
+     "n_pairs": 52
+    },
+    "SUPPLEMENTARY_IL_CVCPC": {
+     "role": "SUPPLEMENTARY-ILLUSTRATIVE — non-gating (touches no verdict)",
+     "rho_il_cvcpc": 0.12883449883449885,
+     "n": 38,
+     "note": "retired v1.7 instrument; shown for the 'only the instrument that worked' objection"
+    }
+   }
+  },
+  "with short names": {
+   "prereg_tag": "v0.37-prereg-r2",
+   "design": "Identity-Load (IL-Direct) x phi moderation, trio n<=72",
+   "constants": {
+    "M": 6,
+    "F": 6,
+    "MF": 36,
+    "rho_confirm": 0.3,
+    "rho_falsify": 0.15,
+    "alpha": 0.05,
+    "mc_draws": 10000,
+    "perm_seed": 370037,
+    "n_floor": 45
+   },
+   "reconciliation_gate": {
+    "checked": 72,
+    "mismatches": [],
+    "passed": true,
+    "alignment": "by model name (v1.7 sorted-order vs PANEL order)",
+    "scope": "v0.20/0.21/0.22 only; v0.19 & v0.23 have no external anchor (v0.31 provenance)",
+    "reference": "osf/methodology/v1_7/data/v1_7_cpc.csv"
+   },
+   "descriptive_J": {
+    "frame_resolved": {
+     "v0.20": true,
+     "v0.21": true,
+     "v0.22": true,
+     "v0.23": true
+    },
+    "v23_walled": {
+     "frame_resolved": true,
+     "n_brands": 24,
+     "j_defined": 16,
+     "note": "v0.23 walled descriptive J (non-verdict)"
+    },
+    "note": "J is descriptive, non-verdict (METRIC_DEFINITION 'reported where frame-resolved')"
+   },
+   "verdicts": {
+    "H_IL_Consistency": {
+     "verdict": "FALSIFIED",
+     "primary_band_raw": "FALSIFIED",
+     "headline_cell": "CLEAN-NULL",
+     "stat": {
+      "rho": 0.0010224794774343418,
+      "p_perm": 0.993,
+      "mc_se": 0.0008337265738837887,
+      "seed_sensitive_at_alpha": false,
+      "n": 54,
+      "predicted_sign": "rho>0 (IL up -> consistency down)"
+     },
+     "loso": {
+      "per_drop": [
+       {
+        "dropped": "v0.20",
+        "rho": -0.12237094937500809,
+        "n": 34
+       },
+       {
+        "dropped": "v0.21",
+        "rho": 0.10559807135550554,
+        "n": 35
+       },
+       {
+        "dropped": "v0.22",
+        "rho": -0.015375144886286912,
+        "n": 39
+       }
+      ],
+      "nonsurvival": true,
+      "downgrade": null
+     },
+     "realized_n": {
+      "pooled_analyzable_n": 54,
+      "n_floor": 45,
+      "per_substrate": {
+       "v0.20": {
+        "trio_brands": 24,
+        "analyzable": 20,
+        "fragile": false
+       },
+       "v0.21": {
+        "trio_brands": 24,
+        "analyzable": 19,
+        "fragile": false
+       },
+       "v0.22": {
+        "trio_brands": 24,
+        "analyzable": 15,
+        "fragile": false
+       }
+      },
+      "fork_a_saturation_diagnostic": {
+       "v0.20": {
+        "n_zero_floor": 4,
+        "n_saturation_ceiling": 0,
+        "n_analyzable": 20,
+        "excluded_il_mean": 0.0,
+        "included_il_mean": 0.8,
+        "n_excluded": 4
+       },
+       "v0.21": {
+        "n_zero_floor": 5,
+        "n_saturation_ceiling": 0,
+        "n_analyzable": 19,
+        "excluded_il_mean": 0.0,
+        "included_il_mean": 1.894736842105263,
+        "n_excluded": 5
+       },
+       "v0.22": {
+        "n_zero_floor": 9,
+        "n_saturation_ceiling": 0,
+        "n_analyzable": 15,
+        "excluded_il_mean": 0.0,
+        "included_il_mean": 1.4,
+        "n_excluded": 9
+       }
+      },
+      "il_direct_reconciliation": "first-run-baseline-to-be-recorded",
+      "il_direct_reconciliation_note": "DV-side bit-for-bit = Stage-0 r_per_model gate (DECISION-2); IL axis = SHA256 baseline with halt-on-mismatch on reuse (clause 3, same footing as DV-side inputs)."
+     }
+    },
+    "H_IL_Presence_Robustness": {
+     "verdict": "partial_NULL",
+     "role": "SECONDARY (robustness; not a gate). Feeds the verdict-matrix cell.",
+     "stat": {
+      "rho_partial": 0.010731519671573111,
+      "p_perm": 0.9396,
+      "mc_se": 0.0023822644689454613,
+      "seed_sensitive_at_alpha": false,
+      "n": 54,
+      "method": "4-var Spearman rank-correlation-matrix inversion (r2 single locked computation)"
+     }
+    },
+    "H_IL_Cross_Substrate": {
+     "verdict": "DESCRIPTIVE (N=3 substrates; no inferential claim)",
+     "per_substrate": {
+      "v0.20": {
+       "rho": 0.13050937735052182,
+       "n": 20
+      },
+      "v0.21": {
+       "rho": -0.18750029058662077,
+       "n": 19
+      },
+      "v0.22": {
+       "rho": -0.12466372726728965,
+       "n": 15
+      }
+     }
+    },
+    "H_IL_t2_Stability": {
+     "verdict": "DESCRIPTIVE (walled; no confirmatory threshold)",
+     "phi_t1_t2_rank_agreement": 0.6494178955079771,
+     "n_pairs": 53
+    },
+    "SUPPLEMENTARY_IL_CVCPC": {
+     "role": "SUPPLEMENTARY-ILLUSTRATIVE — non-gating (touches no verdict)",
+     "rho_il_cvcpc": 0.120083104446157,
+     "n": 38,
+     "note": "retired v1.7 instrument; shown for the 'only the instrument that worked' objection"
+    }
+   }
+  }
+ },
+ "v0.36": {
+  "before": {
+   "H_RegimeInheritance": {
+    "scope": "v0.23 (n=24); ARI against frozen brand_details[].regime; within-substrate permutation null.",
+    "verdict": "NOT SUPPORTED",
+    "ari": 0.0,
+    "ari_null_pct": 0.0,
+    "ari_p": 1.0,
+    "n": 9,
+    "selected_k": 1,
+    "prediction": "SUPPORTED"
+   },
+   "H_RegimeAutonomy": {
+    "scope": "internal-structure criteria (gap k, silhouette, silhouette null) OMNIBUS (112); ARI<0.30 leg on v0.23 (n=24). Composed across scopes; each component reported with its scope.",
+    "verdict": "SUPPORTED",
+    "omnibus_internal": {
+     "k": 2,
+     "silhouette": 0.3543,
+     "null_pct": 100.0
+    },
+    "v23_ari_below_0.30": true,
+    "mutually_exclusive_note": "moot if inheritance SUPPORTED"
+   },
+   "H_ResidualStructure": {
+    "scope": "v0.23 (n=24), residualized on composite_presence (PRIMARY). SECONDARY sensitivity (omnibus, 112): residualize 6-dim CPC on per-brand mean recall; sensitivity-only, never verdict-determining.",
+    "verdict": "NOT SUPPORTED",
+    "v23_residual": {
+     "k": 1,
+     "silhouette": 0.0,
+     "null_pct": 0.0
+    },
+    "omnibus_mean_recall_sensitivity": {
+     "verdict_sensitivity_only": "SUPPORTED",
+     "k": 2,
+     "silhouette": 0.2866,
+     "null_pct": 100.0
+    },
+    "prediction": "NOT SUPPORTED"
+   },
+   "H_SaturationDegeneracy": {
+    "scope": "OMNIBUS (112); saturated list = ANALYSIS_SET_SPEC['saturated_substrate_list']['operative'].",
+    "verdict": "NOT SUPPORTED",
+    "prediction": "SUPPORTED",
+    "per_substrate_cvcpc_variance": {
+     "v0.19": 0.00153,
+     "v0.20": 0.02147,
+     "v0.21": 0.01522,
+     "v0.22": 0.01093,
+     "v0.23": 0.00507
+    },
+    "per_substrate_gap_k": {
+     "v0.19": 2,
+     "v0.20": 3,
+     "v0.21": 2,
+     "v0.22": 4,
+     "v0.23": 1
+    },
+    "bf_levene_W": 9.3466,
+    "bf_levene_p_two_sided": 0.0035,
+    "bf_directional_p": 0.99965,
+    "dev_mean_saturated": 0.0946,
+    "dev_mean_unsaturated": 0.0243,
+    "criterion_a_variance": false,
+    "criterion_b_gap_majority": false,
+    "sat_substrates_k1": 1,
+    "uns_substrates_k2plus": 1
+   }
+  },
+  "with short names": {
+   "H_RegimeInheritance": {
+    "scope": "v0.23 (n=24); ARI against frozen brand_details[].regime; within-substrate permutation null.",
+    "verdict": "NOT SUPPORTED",
+    "ari": 0.0,
+    "ari_null_pct": 0.0,
+    "ari_p": 1.0,
+    "n": 9,
+    "selected_k": 1,
+    "prediction": "SUPPORTED"
+   },
+   "H_RegimeAutonomy": {
+    "scope": "internal-structure criteria (gap k, silhouette, silhouette null) OMNIBUS (112); ARI<0.30 leg on v0.23 (n=24). Composed across scopes; each component reported with its scope.",
+    "verdict": "SUPPORTED",
+    "omnibus_internal": {
+     "k": 2,
+     "silhouette": 0.3586,
+     "null_pct": 100.0
+    },
+    "v23_ari_below_0.30": true,
+    "mutually_exclusive_note": "moot if inheritance SUPPORTED"
+   },
+   "H_ResidualStructure": {
+    "scope": "v0.23 (n=24), residualized on composite_presence (PRIMARY). SECONDARY sensitivity (omnibus, 112): residualize 6-dim CPC on per-brand mean recall; sensitivity-only, never verdict-determining.",
+    "verdict": "NOT SUPPORTED",
+    "v23_residual": {
+     "k": 1,
+     "silhouette": 0.0,
+     "null_pct": 0.0
+    },
+    "omnibus_mean_recall_sensitivity": {
+     "verdict_sensitivity_only": "NOT SUPPORTED",
+     "k": 1,
+     "silhouette": 0.0,
+     "null_pct": 0.0
+    },
+    "prediction": "NOT SUPPORTED"
+   },
+   "H_SaturationDegeneracy": {
+    "scope": "OMNIBUS (112); saturated list = ANALYSIS_SET_SPEC['saturated_substrate_list']['operative'].",
+    "verdict": "NOT SUPPORTED",
+    "prediction": "SUPPORTED",
+    "per_substrate_cvcpc_variance": {
+     "v0.19": 0.00153,
+     "v0.20": 0.02147,
+     "v0.21": 0.01548,
+     "v0.22": 0.01093,
+     "v0.23": 0.00507
+    },
+    "per_substrate_gap_k": {
+     "v0.19": 2,
+     "v0.20": 3,
+     "v0.21": 2,
+     "v0.22": 4,
+     "v0.23": 1
+    },
+    "bf_levene_W": 9.7057,
+    "bf_levene_p_two_sided": 0.00296,
+    "bf_directional_p": 0.99969,
+    "dev_mean_saturated": 0.0958,
+    "dev_mean_unsaturated": 0.0243,
+    "criterion_a_variance": false,
+    "criterion_b_gap_majority": false,
+    "sat_substrates_k1": 1,
+    "uns_substrates_k2plus": 1
+   }
+  }
+ },
+ "newest models, v1.12 and v1.29 (printed lines)": [
+  "v1.12 mentions added 199 [(('v0.21', 'MAC Cosmetics'), 48), (('v0.21', 'e.l.f. Cosmetics'), 38), (('v0.21', 'NYX Professional Makeup'), 35), (('v0.19', 'ZMF Headphones'), 32), (('v0.21', 'Milani Cosmetics'), 25), (('v0.21', 'Giorgio Armani Beauty'), 10), (('v0.22', 'Mercedes-Benz'), 6), (('v0.20', 'Dior Beauty'), 2), (('v0.22', 'Volkswagen'), 1), (('v0.23', 'S24'), 1), (('v0.23', 'S23'), 1)]",
+  "## published rated Cov 51 C* 70",
+  "  Cov-P (0.0546, 51, [-0.2804, 0.373]) Cov-C (-0.0605, 47, [-0.3966, 0.2806]) P-C (H_PC_N3) (-0.0075, 70, [-0.2456, 0.2382])",
+  "  joint U3 n 47 R2 0.006 R_adj 0.0 pairs on U3 0.039 -0.0605 0.1442",
+  "## apostrophe rated Cov 51 C* 71",
+  "  Cov-P (0.13, 51, [-0.1943, 0.4232]) Cov-C (-0.016, 48, [-0.3831, 0.3233]) P-C (H_PC_N3) (0.0075, 71, [-0.2294, 0.2405])",
+  "  joint U3 n 48 R2 0.0029 R_adj 0.0 pairs on U3 0.0482 -0.016 0.1621",
+  "## short rated Cov 53 C* 72",
+  "  Cov-P (0.1198, 53, [-0.1931, 0.4179]) Cov-C (0.0315, 49, [-0.2964, 0.3273]) P-C (H_PC_N3) (-0.0107, 72, [-0.2313, 0.2189])",
+  "  joint U3 n 49 R2 0.0016 R_adj 0.0 pairs on U3 0.0293 0.0315 0.1558",
+  "changed P {'ZMF Headphones': (34.6, 37.0), 'Giorgio Armani Beauty': (49.4, 59.3), 'MAC Cosmetics': (65.4, 72.8), 'NYX Professional Makeup': (64.2, 76.5), 'e.l.f. Cosmetics': (76.5, 88.9), 'Mercedes-Benz': (76.5, 77.8), 'Bacardi': (38.3, 40.7), 'Mezcal Vago': (43.2, 44.4)}",
+  "changed C* {'Giorgio Armani Beauty': (59.3, 87.8), 'MAC Cosmetics': (79.4, 97.4), 'NYX Professional Makeup': (63.5, 96.4), 'e.l.f. Cosmetics': (83.8, 91.1), 'Mercedes-Benz': (93.6, 92.3), 'Bacardi': (None, 94.0), 'Mezcal Vago': (93.0, 95.1)}",
+  "score across panels as counted (0.4357, 50, [0.1721, 0.6168])",
+  "score across panels short (0.4592, 50, [0.202, 0.6397])",
+  "v0.42 as counted Presence (0.8285, 112, [0.7194, 0.8885]) ratio (0.3096, 73, [0.0555, 0.5296])",
+  "v0.42 short Presence (0.8148, 112, [0.7035, 0.8776]) ratio (0.3394, 74, [0.0831, 0.5492])",
+  "v1.29 mentions added 258 [(('v0.21', 'e.l.f. Cosmetics'), 76), (('v0.21', 'NYX Professional Makeup'), 56), (('v0.21', 'MAC Cosmetics'), 54), (('v0.19', 'ZMF Headphones'), 21), (('v0.21', 'Milani Cosmetics'), 20), (('v0.21', 'Giorgio Armani Beauty'), 17), (('v0.22', 'Mercedes-Benz'), 12), (('v0.23', 'S24'), 2)]",
+  "v1.29 published {'H32b_Parallel': 'FALSIFIED', 'H32b_SameUniverse': 'DESCRIPTIVE', 'H32b_Retest': 'MARGINAL', 'H32b_Sep_Naming': 'CONFIRMED', 'H32b_Sep_Presence': 'MARGINAL', 'study': 'FALSIFIED'} {'H32b_Parallel': (0.0213, 42, [-0.3175, 0.3816]), 'H32b_Retest': (0.5209, 30, [0.0383, 0.8892]), 'H32b_Sep_Naming': (0.0093, 45, [-0.3058, 0.4121]), 'H32b_Sep_Presence': (0.494, 45, [0.1292, 0.7527])}",
+  "v1.29 apostrophe {'H32b_Parallel': 'FALSIFIED', 'H32b_SameUniverse': 'DESCRIPTIVE', 'H32b_Retest': 'MARGINAL', 'H32b_Sep_Naming': 'CONFIRMED', 'H32b_Sep_Presence': 'FALSIFIED', 'study': 'FALSIFIED'} {'H32b_Parallel': (0.0396, 42, [-0.3056, 0.4041]), 'H32b_Retest': (0.5342, 32, [0.0884, 0.8621]), 'H32b_Sep_Naming': (0.048, 45, [-0.2708, 0.4455]), 'H32b_Sep_Presence': (0.5607, 45, [0.2056, 0.7772])}",
+  "v1.29 short {'H32b_Parallel': 'FALSIFIED', 'H32b_SameUniverse': 'DESCRIPTIVE', 'H32b_Retest': 'MARGINAL', 'H32b_Sep_Naming': 'CONFIRMED', 'H32b_Sep_Presence': 'FALSIFIED', 'study': 'FALSIFIED'} {'H32b_Parallel': (0.0413, 43, [-0.2859, 0.3682]), 'H32b_Retest': (0.5185, 36, [0.1334, 0.8071]), 'H32b_Sep_Naming': (0.1245, 46, [-0.1972, 0.4917]), 'H32b_Sep_Presence': (0.6121, 46, [0.2577, 0.8229])}"
+ ]
+}
